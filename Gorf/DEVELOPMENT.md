@@ -23,3 +23,7 @@ The new verification/run_platform_verification.py runner completed 29/29 compile
 ## P004 offline asset-builder development
 
 67/67 synthetic Python regressions, 14 HDL simulations and 29/29 compile/test checks passed. The generic offline backend accepts only local user-supplied data with a trusted manifest; hashes and sizes are validated and existing output is never overwritten. No game-specific data or manifest is included. See [source review and qualification](P004_QUALIFICATION.md). Actual arcade hardware integration and release checks remain outstanding.
+
+## P005 provenance checkpoint
+
+Pinned the source revision, traced the eight unmarked hardware modules to earliest observed commits, and matched 16 Votrax-related source blobs against their upstream equivalents. The mathematical coefficient tables are distinct from the original phoneme ROM data. The [provenance report](P005_PROVENANCE.md) records remaining licensing questions; no hardware integration or release qualification is claimed.
