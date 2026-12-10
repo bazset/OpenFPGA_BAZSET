@@ -92,7 +92,7 @@ Optional autofire (5–30 Hz), weapon choice, sneakers, helmet, infinite lives, 
 
 Look for the helmet and jumping power-ups in the original arcade game; use firing and jumping together.
 
-[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+[Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 ## 🛠️ Inside the arcade hardware
 

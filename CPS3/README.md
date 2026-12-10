@@ -56,7 +56,7 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 For the original Street Fighter III games, learn the three strengths of punches and kicks. Pocket mappings are experimental.
 
-[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+[Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 ## 🛠️ Inside the arcade hardware
 

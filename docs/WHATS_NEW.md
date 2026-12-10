@@ -10,7 +10,7 @@
 
 ## Collection updates — December 10, 2026
 
-- Added a compatibility dashboard, visual controls, arcade history and playing tips, community high-score submissions, and a dedicated arcade catalogue website source.
+- Added a compatibility dashboard, visual controls, arcade history and playing tips, and a dedicated arcade catalogue website source.
 - Illustrated ROM Builder walkthrough, per-game ROM filenames and troubleshooting.
 - Transparent chip branding and consistent game pages with reference artwork, fun facts and Patreon post links.
 

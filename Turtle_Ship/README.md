@@ -58,7 +58,7 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 Learn the ordinary fire and special weapon controls before a run; save Super Thunder for crowded screens.
 
-[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+[Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 ## 🛠️ Inside the arcade hardware
 

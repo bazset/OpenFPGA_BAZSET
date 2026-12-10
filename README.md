@@ -50,7 +50,7 @@ Happy Gaming!
 
 ## 📊 Your arcade at a glance
 
-[Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Hall of Fame](docs/HALL_OF_FAME.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+[Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 **6 public releases · 7 development projects · 13 total**
 
@@ -58,7 +58,7 @@ Happy Gaming!
 
 **The arcade website is live!** Browse the searchable catalogue without the GitHub file list.
 
-Check the dashboard for published versions, original display orientation, controller notes, and direct links. Submit a high score or report an issue using the new guided forms.
+Check the dashboard for published versions, original display orientation, controller notes, and direct links. Report an issue using the guided bug report form.
 
 ---
 

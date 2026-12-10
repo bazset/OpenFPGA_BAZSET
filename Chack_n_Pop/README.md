@@ -62,7 +62,7 @@ Now available on the Analogue Pocket through the BAZSET openFPGA project.
 
 Watch the egg colours; red means hatching is getting close. Plan your route before throwing bombs.
 
-[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+[Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
 ## 🛠️ Inside the arcade hardware
 
