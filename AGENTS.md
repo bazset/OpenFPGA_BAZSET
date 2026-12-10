@@ -78,3 +78,5 @@ The owner-approved [Chack'n Pop README](Chack_n_Pop/README.md) is the canonical 
 - Retain every current technical detail, build instructions, release qualifications, known limitations, licenses and upstream provenance. Documentation changes must not change the core, ROM builder, source or ZIP.
 - End with **Follow BAZSET** and links to Patreon (https://www.patreon.com/c/bazset) and X (https://x.com/bazset_). Do not include fundraising, donation, paid membership, or financial-support appeals. End with **Happy Gaming!**
 - Use GitHub-compatible Markdown, simple HTML tables/images and descriptive alt text; verify links and current repository paths.
+
+- Maintain `docs/COMPATIBILITY.md`, `docs/WHATS_NEW.md`, the visual controller SVG and the searchable arcade site (`docs/index.html`, `docs/arcade.css`, `docs/arcade.js`) for each new public release. Keep original arcade features distinct from verified Pocket features. Link the Hall of Fame and bug form; only add reviewed scores. Never publish unapproved private footage or ROMs.

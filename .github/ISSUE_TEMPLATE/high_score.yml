@@ -1,0 +1,99 @@
+{
+  "name": "Submit a Hall of Fame score",
+  "description": "Share your arcade high score for BAZSET review.",
+  "title": "[High score] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Use your public nickname and attach a score screenshot, not ROMs or private information. Entries are reviewed before appearing on the Hall of Fame."
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "game",
+      "attributes": {
+        "label": "Game",
+        "description": "Choose an available core.",
+        "options": [
+          "Chack'n Pop",
+          "Turtle Ship",
+          "Pack 'n Bang Bang",
+          "B.Rap Boys",
+          "Blood Warrior"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "alias",
+      "attributes": {
+        "label": "Player alias",
+        "description": "Public nickname"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "score",
+      "attributes": {
+        "label": "Score",
+        "description": "As displayed in-game"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "Core version and game variant",
+        "description": "Include the region."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "settings",
+      "attributes": {
+        "label": "Difficulty and settings",
+        "description": "Declare continues or non-default settings."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "proof",
+      "attributes": {
+        "label": "Screenshot or video evidence",
+        "description": "Attach a clear screenshot or photo of the final score."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "checkboxes",
+      "id": "fair_play",
+      "attributes": {
+        "label": "Fair play",
+        "options": [
+          {
+            "label": "I used a BAZSET Pocket core and no cheats or score-modifying tools.",
+            "required": true
+          }
+        ]
+      }
+    }
+  ]
+}

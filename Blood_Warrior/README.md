@@ -54,6 +54,20 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Game history sources: [Arcade History](https://www.arcade-history.com/game/293) and [Loading Geek arcade reference](https://www.youtube.com/watch?v=Hp600-n86xQ).*
 
+## 🏆 Playing tips
+
+Learn each fighter's weak and strong punch/kick buttons before experimenting with special moves.
+
+[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+## 🛠️ Inside the arcade hardware
+
+- **Main processor:** Motorola 68000 (Kaneko arcade hardware)
+- **Sound hardware:** Sample-based arcade sound
+- **Original display:** Horizontal.
+
+[Arcade History](https://www.arcade-history.com/game/293) · [Loading Geek arcade reference](https://www.youtube.com/watch?v=Hp600-n86xQ) — historical arcade and hardware references. Original arcade features are not a claim of Pocket feature qualification.
+
 ## 📋 Game information
 
 | | Details |
@@ -69,6 +83,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 | Status | Hardware tested |
 
 ## 🎮 Pocket controls
+
+<img src="../docs/assets/controls-blood_warrior.svg" alt="Illustrated Blood Warrior control guide" width="850">
 
 | Button | Action |
 | --- | --- |

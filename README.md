@@ -31,6 +31,18 @@
 
 ---
 
+## 📊 Your arcade at a glance
+
+[Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Hall of Fame](docs/HALL_OF_FAME.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+**5 released cores · 1 source preview · 1 experimental preview**
+
+The standalone arcade website is prepared for GitHub Pages. [Website information and source](docs/WEBSITE.md).
+
+Check the dashboard for published versions, original display orientation, controller notes, and direct links. Submit a high score or report an issue using the new guided forms.
+
+---
+
 ## 🕹️ Browse the arcade
 
 Choose your next arcade adventure. Open a game page to discover its history, screenshots, fun facts, controls and installation guide. The Patreon post buttons lead to BAZSET's matching gameplay and release posts; Patreon may require sign-in.

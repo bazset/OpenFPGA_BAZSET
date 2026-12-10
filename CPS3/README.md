@@ -52,6 +52,21 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Game history sources: [Arcades World — CPS-3 hardware](https://arcades.world/systems/capcom-cps-3) and [System 16](https://www.system16.com/hardware.php?id=799).*
 
+## 🏆 Playing tips
+
+For the original Street Fighter III games, learn the three strengths of punches and kicks. Pocket mappings are experimental.
+
+[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+## 🛠️ Inside the arcade hardware
+
+- **Main processor:** Hitachi SH-2 architecture
+- **Sound hardware:** CPS III custom audio
+- **Original display:** Horizontal.
+- **Original PCB photo gallery:** [System 16 — CPS III board, RAM and cartridge photographs](https://www.system16.com/hardware.php?id=799).
+
+[Arcades World — CPS-3 hardware](https://arcades.world/systems/capcom-cps-3) · [System 16](https://www.system16.com/hardware.php?id=799) — historical arcade and hardware references. Original arcade features are not a claim of Pocket feature qualification.
+
 ## 📋 Game information
 
 | | Details |
@@ -67,6 +82,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 | Status | Experimental WIP |
 
 ## 🎮 Pocket controls
+
+<img src="../docs/assets/controls-cps3.svg" alt="Illustrated Capcom CPS III control guide" width="850">
 
 Controls and title-specific mappings remain subject to ongoing Pocket development and qualification; the original Street Fighter III arcade games use six attack buttons.
 

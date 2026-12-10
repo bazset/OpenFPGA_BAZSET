@@ -54,6 +54,20 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Game history sources: [Arcade History](https://www.arcade-history.com/game/161/).*
 
+## 🏆 Playing tips
+
+Use both attack and jump as you move through crowds. Select the correct World ROM set and matching M15 builder.
+
+[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+## 🛠️ Inside the arcade hardware
+
+- **Main processor:** Motorola 68000
+- **Sound hardware:** Dual OKI6295
+- **Original display:** Horizontal.
+
+[Arcade History](https://www.arcade-history.com/game/161/) — historical arcade and hardware references. Original arcade features are not a claim of Pocket feature qualification.
+
 ## 📋 Game information
 
 | | Details |
@@ -92,6 +106,8 @@ testing remains outstanding. The exact ZIP passed openFPGA Library validator 0.7
 The M15 bitstream is unchanged from the private test. The original M15 qualification record reported static timing slack of -1.204 ns and incomplete full gameplay/hardware qualification. BAZSET has since designated M15 a full public release; this does not assert new static timing closure or change the recorded test results.
 
 ### Controls
+
+<img src="../docs/assets/controls-b_rap_boys.svg" alt="Illustrated B.Rap Boys control guide" width="850">
 
 | Pocket / controller | Action |
 | --- | --- |

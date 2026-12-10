@@ -58,6 +58,21 @@ Now available on the Analogue Pocket through the BAZSET openFPGA project.
 
 *Game history sources: [Arcade History](https://www.arcade-history.com/?id=429&n=chackn-pop&page=detail) and [Collected Games](https://collected.games/catalog/games/chackn-pop/).*
 
+## 🏆 Playing tips
+
+Watch the egg colours; red means hatching is getting close. Plan your route before throwing bombs.
+
+[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+## 🛠️ Inside the arcade hardware
+
+- **Main processor:** Zilog Z80
+- **Sound hardware:** Dual AY-3-8910
+- **Original display:** Horizontal.
+- **Hardware family:** [System 16 — Taito Z80 hardware](https://www.system16.com/hardware.php?id=628).
+
+[Arcade History](https://www.arcade-history.com/?id=429&n=chackn-pop&page=detail) · [Collected Games](https://collected.games/catalog/games/chackn-pop/) — historical arcade and hardware references. Original arcade features are not a claim of Pocket feature qualification.
+
 ## 📋 Game information
 
 | | Details |
@@ -73,6 +88,8 @@ Now available on the Analogue Pocket through the BAZSET openFPGA project.
 | Core release date | December 6, 2026 |
 
 ## 🎮 Pocket controls
+
+<img src="../docs/assets/controls-chack_n_pop.svg" alt="Illustrated Chack'n Pop control guide" width="850">
 
 | Button | Action |
 | --- | --- |

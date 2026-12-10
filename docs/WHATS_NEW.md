@@ -1,0 +1,49 @@
+<div align="center">
+<img src="assets/bazset-logo-transparent.png" alt="BAZSET" width="180">
+
+# What's new
+
+[← Arcade catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md)
+</div>
+
+---
+
+## Collection updates — December 10, 2026
+
+- Added a compatibility dashboard, visual controls, arcade history and playing tips, community high-score submissions, and a dedicated arcade catalogue website source.
+- Illustrated ROM Builder walkthrough, per-game ROM filenames and troubleshooting.
+- Transparent chip branding and consistent game pages with reference artwork, fun facts and Patreon post links.
+
+## Published core snapshots
+
+These are current public repository snapshots, not a chronological log or a claim that each package was released today.
+
+### [Blood Warrior](../Blood_Warrior/) · R16
+
+Public release: user-supplied MCU descriptor data, shorter SDRAM arbitration path, passing timing and owner hardware test.
+
+### [B.Rap Boys](../B_Rap_Boys/) · M15
+
+Full public release designated by BAZSET. Runtime initialization uses user-generated ROM assets; M14 assets must be rebuilt. Prior timing caveat remains documented.
+
+### [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) · B02
+
+Registered SRAM strobes, write readback and retry; corrected throw-button mapping.
+
+### [Turtle Ship](../Turtle_Ship/) · B01
+
+Public Pocket package and regional ROM Builder.
+
+### [Chack'n Pop](../Chack_n_Pop/) · B01
+
+Public Pocket package with BAZSET branding, mapped bomb controls and ROM Builder.
+
+### [Toki](../Toki/) · P024
+
+Source preview only.
+
+### [Capcom CPS III](../CPS3/) · P066
+
+Historical experimental package; New Generation and Red Earth privately tested, other titles unqualified. Newer development separate.
+
+See each game's documentation for technical history and full qualification details.

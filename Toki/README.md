@@ -46,6 +46,20 @@ A wicked spell has turned our hero into an ape! Spit magical projectiles, leap o
 
 *Game history sources: [Arcade History — JuJu Densetsu](https://www.arcade-history.com/game/1235).*
 
+## 🏆 Playing tips
+
+Look for the helmet and jumping power-ups in the original arcade game; use firing and jumping together.
+
+[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+## 🛠️ Inside the arcade hardware
+
+- **Main processor:** 68000 + Z80
+- **Sound hardware:** YM3812 + OKI6295
+- **Original display:** Horizontal.
+
+[Arcade History — JuJu Densetsu](https://www.arcade-history.com/game/1235) — historical arcade and hardware references. Original arcade features are not a claim of Pocket feature qualification.
+
 ## 📋 Game information
 
 | | Details |
@@ -61,6 +75,8 @@ A wicked spell has turned our hero into an ape! Spit magical projectiles, leap o
 | Status | Source preview |
 
 ## 🎮 Pocket controls
+
+<img src="../docs/assets/controls-toki.svg" alt="Illustrated Toki control guide" width="850">
 
 | Button | Action (checked-in development metadata) |
 | --- | --- |

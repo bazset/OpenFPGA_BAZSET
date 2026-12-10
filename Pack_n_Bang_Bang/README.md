@@ -54,6 +54,20 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Game history sources: [Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang) and [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/packbang).*
 
+## 🏆 Playing tips
+
+Use jumps to reposition before throwing bombs; the arcade flyer also advertises dart-shooting action.
+
+[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+## 🛠️ Inside the arcade hardware
+
+- **Main processor:** Motorola 68000
+- **Sound hardware:** Dual YM2149 + OKI6295
+- **Original display:** Vertical (original ROT90).
+
+[Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang) · [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/packbang) — historical arcade and hardware references. Original arcade features are not a claim of Pocket feature qualification.
+
 ## 📋 Game information
 
 | | Details |
@@ -69,6 +83,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 | Status | Download available |
 
 ## 🎮 Pocket controls
+
+<img src="../docs/assets/controls-pack_n_bang_bang.svg" alt="Illustrated Pack 'n Bang Bang control guide" width="850">
 
 | Button | Action |
 | --- | --- |

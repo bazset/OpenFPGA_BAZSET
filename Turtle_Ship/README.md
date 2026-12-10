@@ -54,6 +54,20 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Game history sources: [Museum of the Game](https://www.arcade-museum.com/tech-center/machine/turtship) and [Arcade Flyer Archive](https://flyers.arcade-museum.com/arcades/show/1190).*
 
+## 🏆 Playing tips
+
+Learn the ordinary fire and special weapon controls before a run; save Super Thunder for crowded screens.
+
+[Explore the Hall of Fame](../docs/HALL_OF_FAME.md) · [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+## 🛠️ Inside the arcade hardware
+
+- **Main processor:** Dual Z80
+- **Sound hardware:** YM2203
+- **Original display:** Horizontal.
+
+[Museum of the Game](https://www.arcade-museum.com/tech-center/machine/turtship) · [Arcade Flyer Archive](https://flyers.arcade-museum.com/arcades/show/1190) — historical arcade and hardware references. Original arcade features are not a claim of Pocket feature qualification.
+
 ## 📋 Game information
 
 | | Details |
@@ -69,6 +83,8 @@ View the original BAZSET post for gameplay footage and release information. Patr
 | Status | Download available |
 
 ## 🎮 Pocket controls
+
+<img src="../docs/assets/controls-turtle_ship.svg" alt="Illustrated Turtle Ship control guide" width="850">
 
 The arcade game uses an eight-way directional control and three action buttons. The checked-in Pocket input definition has no explicit custom button mappings; consult the Pocket's controller settings rather than assuming a fixed mapping.
 
