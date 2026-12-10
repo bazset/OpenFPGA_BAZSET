@@ -74,6 +74,8 @@ A wicked spell has turned our hero into an ape! Spit magical projectiles, leap o
 
 ## 📥 Installation / getting started
 
+> [BAZSET ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) — general installation help for released cores. Toki is a development source preview, not an installable release.
+
 **Development source only.** There is no public installable ZIP in this folder. The checked-in [ROM preparation script](tools/prepare_rom.py) and [Pocket configuration](apf/) are available for developers; do not treat this source snapshot as a hardware-qualified release.
 
 ## ⚙️ Developer information & release notes

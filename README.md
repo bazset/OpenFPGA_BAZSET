@@ -15,9 +15,19 @@
 [![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
 [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
-[🕹️ Browse the arcade](#-browse-the-arcade) · [🧪 Development lab](#-development-lab) · [📥 Getting started](#-getting-started) · [⚙️ Developer information](#-developer-information)
+[🕹️ Browse the arcade](#-browse-the-arcade) · [🧪 Development lab](#-development-lab) · [📘 ROM Builder tutorial](docs/ROM_BUILDER_GUIDE.md) · [📥 Getting started](#-getting-started) · [⚙️ Developer information](#-developer-information)
 
 </div>
+
+---
+
+## 🎮 New to Analogue Pocket? Start here!
+
+**No FPGA compiling required.** If this is your first BAZSET arcade core, follow the illustrated guide. It shows how to install the core, choose your own arcade ZIP, run the ROM Builder, and put the generated game data on your Pocket SD card.
+
+[![Start here](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](docs/ROM_BUILDER_GUIDE.md)
+
+**Download core → Extract to SD root → Build your ROM → Play!**
 
 ---
 
@@ -118,6 +128,8 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 ---
 
 ## 📥 Getting started
+
+[Read the illustrated ROM Builder tutorial](docs/ROM_BUILDER_GUIDE.md) for the full walkthrough, game-by-game filenames and troubleshooting.
 
 - Choose a game and read its current release status.
 - Download its core ZIP when available.

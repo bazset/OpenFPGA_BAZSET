@@ -1,0 +1,148 @@
+<div align="center">
+
+<img src="assets/bazset-logo-transparent.png" alt="BAZSET" width="210">
+
+# Pocket ROM Builder — Quick Start Guide
+
+**From your own arcade ROM ZIP to playing on Analogue Pocket.**
+
+[![Arcade catalogue](https://img.shields.io/badge/BACK-Arcade_catalogue-395f9f?style=for-the-badge)](../README.md)
+
+</div>
+
+---
+
+## 🕹️ What you'll need
+
+- An Analogue Pocket set up for openFPGA.
+- A compatible SD card and a way to read it on your computer.
+- The BAZSET Pocket core ZIP for the game you want to play.
+- Your own lawfully obtained, complete arcade ROM ZIP for that game.
+- A Windows PC for the included Windows ROM Builder. B.Rap Boys also has a portable Python option for macOS and Linux (native macOS GUI testing is outstanding).
+
+> **You do not need Quartus, an FPGA development toolkit, or an installation of MAME to use a precompiled core.** The BAZSET ROM Builder checks and prepares your own ROMs; it does not provide or download arcade game ROMs.
+
+## 1️⃣ Download the game core
+
+Open the [arcade catalogue](../README.md) and choose an available game. Click its **Download** button to obtain the compiled Pocket ZIP.
+
+Extract the ZIP on your computer. Copy the `Cores`, `Platforms` and `Assets` folders to the **root of your Pocket SD card**, merging folders where necessary. Preserve any existing ROMs and saves. Copy other included installation folders (such as `Presets`) if present.
+
+Keep the ROM Builder program on your computer. It is not an Analogue Pocket app.
+
+## 2️⃣ Run the BAZSET ROM Builder
+
+Find the included ROM Builder executable in the extracted package and double-click it.
+
+<img src="assets/rom-builder-quickstart.svg" alt="Illustrated guide showing the game version, ZIP selector, SD root, and verify button" width="900">
+
+*Illustration of the shared BAZSET workflow, not an exact screenshot. The number of fields varies by game and builder version.*
+
+- **Choose your game version** (when offered). Select the variant matching your arcade archive.
+- Click **Choose ZIP** (or **Find in folder** where available) and select your original arcade MAME-format ZIP, such as `chaknpop.zip`.
+- Under **Choose an output / Pocket SD root**, click **Browse** and select the root of your SD card, such as `E:\`. Your drive letter may be different.
+- Click **VERIFY & BUILD ROM**.
+
+> Select the arcade ROM ZIP as the input — **not** the downloaded BAZSET core ZIP. The builder handles the game-specific file arrangement automatically. Don't rename an archive or unzip its contents to try to bypass verification.
+
+## 3️⃣ For Blood Warrior and B.Rap Boys: one extra step
+
+These games need two compatible MAME C++ source references to generate their special runtime initialization data from your own ROM.
+
+On the first run, the builder asks permission to download the references from the official pinned MAME GitHub repository.
+
+1. Review the request and choose **Yes** if you want the automatic process.
+2. The builder checks each reference before caching it. The reference paths should populate automatically.
+3. Select your own game ZIP and the SD root, then click **VERIFY & BUILD ROM**.
+
+If you choose **No**, nothing is downloaded. You can use **Browse** on the reference fields and select compatible local files instead. A verified cache can be reused offline. Neither builder downloads or uploads your arcade ROM archive.
+
+- [B.Rap Boys detailed ROM Builder instructions](../B_Rap_Boys/tools/rom_builder/README.txt)
+- [Blood Warrior detailed ROM Builder instructions](../Blood_Warrior/tools/rom_builder/START_HERE.txt)
+
+## 4️⃣ Check the result
+
+Wait for the verification/build process to finish without errors. Look for the success message and the generated `.rom` path; use **Open output** if available.
+
+For example, Chack'n Pop should look like this on a Windows SD card mounted as `E:\`:
+
+```text
+E:\
+├── Assets
+│   └── chaknpop
+│       └── common
+│           └── chaknpop.rom
+├── Cores
+│   └── bazset.ChacknPop
+└── Platforms
+```
+
+Notice that `Assets`, `Cores`, and `Platforms` are at the same level. Do **not** choose the `Assets` or `common` folder as the builder's destination — choose the SD root. The builder creates the correct subfolders.
+
+You can also build to an empty staging folder on your PC first, then copy the generated `Assets` folder to the SD root.
+
+## 5️⃣ Play!
+
+1. Safely eject the SD card from the computer.
+2. Insert it into your Pocket.
+3. Open the **openFPGA** menu, navigate to the arcade core, and select the matching game asset/variant when prompted.
+4. Enjoy!
+
+---
+
+## 📋 Which ROM file do I need?
+
+These are the confirmed asset paths for the regular public BAZSET Pocket packages. Use the exact builder supplied with the matching core version.
+
+| Game | Your original ZIP | Generated asset (relative to SD root) |
+| --- | --- | --- |
+| [Chack'n Pop](../Chack_n_Pop/) | `chaknpop.zip` | `Assets/chaknpop/common/chaknpop.rom` |
+| [Turtle Ship — North America](../Turtle_Ship/) | `turtship.zip` | `Assets/turtship/common/turtship.rom` |
+| Turtle Ship — Japan | `turtshipj.zip` (plus parent `turtship.zip` if required) | `Assets/turtship/common/turtshipj.rom` |
+| Turtle Ship — Korea | `turtshipk.zip` (plus parent if required) | `Assets/turtship/common/turtshipk.rom` |
+| Turtle Ship — Korea, 88/9 | `turtshipkn.zip` (plus parent if required) | `Assets/turtship/common/turtshipkn.rom` |
+| Turtle Ship — Korea, older | `turtshipko.zip` (plus parent if required) | `Assets/turtship/common/turtshipko.rom` |
+| [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [B.Rap Boys](../B_Rap_Boys/) — M15 | `brapboys.zip` (World, complete set) | `Assets/brapboys/common/brapboys.rom` |
+| [Blood Warrior](../Blood_Warrior/) — R16 | `bloodwar.zip` | `Assets/bloodwar/common/bloodwar.rom` |
+
+**Version notes:** B.Rap Boys M14 and M15 use different ROM formats. Rebuild the asset with the matching M15 builder; keep your previous asset backed up. Blood Warrior R14 and R16 use the same verified ROM format. Turtle Ship variants have separate output names.
+
+**Development projects:** [Toki](../Toki/) is source-only here; there is no regular public installable ZIP in this folder. [Capcom CPS III](../CPS3/) has a separately labelled historical P066 experimental preview with its own matching ROM builder. Only use its package-specific instructions; don't mix preview assets with newer experimental builds.
+
+## 🛠️ Troubleshooting
+
+| Problem | What to check |
+| --- | --- |
+| The builder can't find my ROM | Select the original arcade ZIP, not the BAZSET release ZIP. Make sure your set is complete and matches the desired variant. |
+| CRC or checksum error | The selected ROM contains missing or different data. Use the matching lawful ROM set. Don't ignore the verification warning. |
+| Cannot download MAME references | Check Internet connectivity, approve the download if you choose to, or use compatible local references via **Browse**. Verified caches work offline. |
+| ROM built, but the game isn't listed | Check that the package's `Cores` and `Platforms` folders are at the SD root, not inside an extra ZIP folder. |
+| Core opens, but can't find the ROM | Check the exact `.rom` filename and relative `Assets/.../common` path from the table. |
+| Already have an older ROM | Check the version notes first. If the format changed, keep a backup, then use the new matching builder. |
+| Builder doesn't start | Extract the whole ZIP before running the executable. Use the game-specific builder and the supported platform. Check the supplied instructions. |
+| Need help | [Open an issue](https://github.com/bazset/OpenFPGA_BAZSET/issues) if you have a reproducible issue. Include the game/core version, your Pocket firmware and the exact error message. Never attach ROMs or private data. |
+
+## ❓ FAQ
+
+**Do I need MAME installed?** No. You need your own compatible MAME-format ROM archive, not the emulator itself. The special builders may download the verified source references described above.
+
+**Does this include game ROMs?** No. You must supply your own lawful game files.
+
+**Does the builder upload my ROMs?** No. It locally verifies and prepares the ROM files.
+
+**Can I just copy an existing ROM from another core?** Only if its format is verified to be compatible with this core/version. When in doubt, use the matching builder.
+
+**Do I need to compile the FPGA?** Not for a downloadable precompiled release; the ROM Builder prepares game data, not the FPGA core.
+
+---
+
+<div align="center">
+
+[![Browse games](https://img.shields.io/badge/BROWSE-OpenFPGA_COLLECTION-395f9f?style=for-the-badge)](../README.md)
+
+[Follow BAZSET on Patreon](https://www.patreon.com/c/bazset) • [Follow on X](https://x.com/bazset_)
+
+**Happy Gaming!**
+
+</div>

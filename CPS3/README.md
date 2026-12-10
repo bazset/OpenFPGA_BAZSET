@@ -72,6 +72,8 @@ Controls and title-specific mappings remain subject to ongoing Pocket developmen
 
 ## 📥 Installation / getting started
 
+> [BAZSET ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) — general installation help. Use the matched P066 historical preview builder and its package-specific instructions for CPS III.
+
 **Historical experimental preview only.** The P066 download is not the latest development build and is not timing closed. See the development status below before testing.
 
 ## ⚙️ Developer information & release notes
