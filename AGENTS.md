@@ -80,3 +80,5 @@ The owner-approved [Chack'n Pop README](Chack_n_Pop/README.md) is the canonical 
 - Use GitHub-compatible Markdown, simple HTML tables/images and descriptive alt text; verify links and current repository paths.
 
 - Maintain `docs/COMPATIBILITY.md`, `docs/WHATS_NEW.md`, the visual controller SVG and the searchable arcade site (`docs/index.html`, `docs/arcade.css`, `docs/arcade.js`) for each new public release. Keep original arcade features distinct from verified Pocket features. Link the Hall of Fame and bug form; only add reviewed scores. Never publish unapproved private footage or ROMs.
+
+- Apply the illustrated arcade page standard to **development announcements too**: original arcade artwork, at least two working historical gallery images where available, sourced history/fun facts, original hardware/control notes with unverified Pocket mappings explicitly labelled, progress goals, credits, and follow links. Use the same art in the README development lab and GitHub Pages cards. Never imply a downloadable release or completed hardware validation until documented.

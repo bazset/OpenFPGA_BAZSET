@@ -4,6 +4,8 @@
 
 <h3>OpenFPGA COLLECTION</h3>
 
+<img src="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg" alt="Dragon Gun — Original North American promotional flyer" width="390">
+
 # Dragon Gun
 
 **Data East • 1992 • ANALOGUE POCKET**
@@ -17,7 +19,43 @@
 
 ---
 
-## Development Lab
+## 🕹️ Welcome to Dragon Gun!
+
+Leave the everyday world behind and step into Data East’s fantasy shooting adventure. Fight strange monsters with the magical Dragon Gun, alone or with a partner in the original arcade.
+
+## 📸 Original arcade artwork & screenshots
+
+<table>
+<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg" alt="Original North American promotional flyer" width="320"><br><b>Original North American promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/5cc561fc-5541-4d47-878a-217d02c4a2c8.png" alt="Arcade title screen" width="320"><br><b>Arcade title screen</b></td></tr>
+<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/36106feb-cc6b-4a97-931a-95c9e153d105.png" alt="Original arcade cabinet reference" width="320"><br><b>Original arcade cabinet reference</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/10cd4df9-9771-471d-8b05-702f148f36db.png" alt="Arcade marquee" width="320"><br><b>Arcade marquee</b></td></tr>
+</table>
+
+*Images are original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/details/35995-dragon-gun), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*
+
+[Explore more arcade imagery](https://gamesdb.launchbox-app.com/games/details/35995-dragon-gun) · [Additional arcade reference](https://gamesdb.launchbox-app.com/games/images/35995-dragon-gun)
+
+## 💡 Did you know?
+
+- The Museum of the Game dates the original Data East release to 1992.
+- The original arcade supports two simultaneous players.
+- The Japanese release has different voice acting.
+- The Museum of the Game notes shared staff and hardware connections with Locked ’n Loaded.
+
+*Historical references: [Arcade history](https://www.arcade-museum.com/Videogame/dragon-gun) · [Additional reference](https://gamesdb.launchbox-app.com/games/images/35995-dragon-gun).*
+
+## 🏆 Playing tips
+
+Prioritize incoming threats before moving to the larger enemies.
+
+## 🛠️ Inside the arcade hardware
+
+Original horizontal arcade display; Data East gun-game hardware, with an additional sound processor documented by the Museum of the Game.
+
+## 🎮 Pocket controls
+
+Original arcade: gun aiming and firing. Pocket mapping and accessory support are not finalized.
+
+## 🧪 Development Lab
 
 Dragon Gun is in development for the BAZSET Analogue Pocket collection. This is a project announcement, not a hardware-qualified or installable release.
 
@@ -29,7 +67,13 @@ Dragon Gun is in development for the BAZSET Analogue Pocket collection. This is 
 | Target platform | Analogue Pocket |
 | Status | In development |
 
+Focus: Pocket resource optimization, data loading and hardware/control qualification; no installable build has been published.
+
 No public bitstream, ROM Builder or installation instructions are available in this folder yet. No game ROMs are distributed.
+
+## 📥 Installation
+
+There is currently no installable public package for this project. For the released cores, use the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
 
 ## Credits and references
 

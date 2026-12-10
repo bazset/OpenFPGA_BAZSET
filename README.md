@@ -139,54 +139,54 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="Gorf/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<a href="Gorf/"><img src="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg" alt="Gorf — Original North American promotional flyer" width="250"></a><br>
 <h3><a href="Gorf/">Gorf</a></h3>
 <strong>Dave Nutting Associates / Midway · 1981</strong><br>
-Space shooter<br><br>
+Defend Earth across five space battles with a talking arcade enemy.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Gorf/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
 <td align="center" width="50%">
-<a href="Mug_Smashers/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<a href="Mug_Smashers/"><img src="https://images.launchbox-app.com/3b92350c-4298-4b34-a122-b253d26e4983.jpg" alt="Mug Smashers — Original arcade marquee" width="250"></a><br>
 <h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
 <strong>Electronic Devices · 1990</strong><br>
-Scrolling beat-em-up<br><br>
+A colourful Italian street brawler with weapon pickups.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Mug_Smashers/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="The_Berlin_Wall/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<a href="The_Berlin_Wall/"><img src="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg" alt="The Berlin Wall — Original promotional flyer" width="250"></a><br>
 <h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
 <strong>Kaneko · 1991</strong><br>
-Arcade platformer<br><br>
+Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="The_Berlin_Wall/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
 <td align="center" width="50%">
-<a href="Space_Gun/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<a href="Space_Gun/"><img src="https://images.launchbox-app.com/984d1ef8-ddde-4c67-b68f-de5c6bbed335.jpg" alt="Space Gun — Original North American flyer" width="250"></a><br>
 <h3><a href="Space_Gun/">Space Gun</a></h3>
 <strong>Taito · 1990</strong><br>
-Arcade shooter<br><br>
+Rescue hostages in an alien-infested spaceship.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="Dragon_Gun/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<a href="Dragon_Gun/"><img src="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg" alt="Dragon Gun — Original North American promotional flyer" width="250"></a><br>
 <h3><a href="Dragon_Gun/">Dragon Gun</a></h3>
 <strong>Data East · 1992</strong><br>
-Arcade shooter<br><br>
+Enter a magical world in Data East’s fantasy gun game.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Dragon_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
 <td align="center" width="50%">
-<a href="Bonze_Adventure/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<a href="Bonze_Adventure/"><img src="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg" alt="Bonze Adventure — Original Japanese promotional flyer" width="250"></a><br>
 <h3><a href="Bonze_Adventure/">Bonze Adventure</a></h3>
 <strong>Taito · 1988</strong><br>
-Action platformer<br><br>
+A monk battles supernatural creatures through a colourful underworld.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Bonze_Adventure/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>

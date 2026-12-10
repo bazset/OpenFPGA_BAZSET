@@ -4,6 +4,8 @@
 
 <h3>OpenFPGA COLLECTION</h3>
 
+<img src="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg" alt="Gorf — Original North American promotional flyer" width="390">
+
 # Gorf
 
 **DAVE NUTTING ASSOCIATES / MIDWAY • 1981 • ANALOGUE POCKET**
@@ -22,7 +24,9 @@
 
 ## 🕹️ Welcome to Gorf!
 
-Midway's 1981 space shooter is remembered for its varied missions, distinctive pistol-grip controller and synthesized voice. BAZSET is investigating hardware platform compatibility on Analogue Pocket.
+Five distinct space battles, a taunting synthesised voice and a distinctive arcade control make Gorf one of Midway's memorable early multi-stage shooters.
+
+BAZSET is investigating hardware platform compatibility on Analogue Pocket.
 
 > **In development.** This is an early, ROM-free platform verification snapshot, not a playable core. No RBF, installable ZIP or release date is available yet.
 
@@ -34,6 +38,38 @@ Midway's 1981 space shooter is remembered for its varied missions, distinctive p
 - The arcade hardware belongs to the Bally Midway Astrocade family.
 
 Historical arcade references and cabinet imagery: [Museum of the Game](https://www.arcade-museum.com/Videogame/gorf) · [Arcade History](https://www.arcade-history.com/?id=991&n=gorf-model-873&page=detail) · [ArcadeRTFM](https://arcadertfm.com/m/gorf). These are references, not Pocket captures.
+
+## 📸 Original arcade artwork & screenshots
+
+<table>
+<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg" alt="Original North American promotional flyer" width="320"><br><b>Original North American promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/e2ea092f-e5cb-450c-9b82-f72c38d10809.png" alt="Original arcade gameplay, mission sequence" width="320"><br><b>Original arcade gameplay, mission sequence</b></td></tr>
+<tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/5f67cc52-edcf-4cac-9b9f-20e9f53c5398.png" alt="Another arcade mission" width="320"><br><b>Another arcade mission</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/ce770a98-266d-4ba1-a50c-90c8bbdaa14e.png" alt="Original arcade circuit board" width="320"><br><b>Original arcade circuit board</b></td></tr>
+</table>
+
+*Images are original arcade references from the [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/29811-gorf), not BAZSET Pocket captures. Game imagery belongs to its respective rights holders.*
+
+[Explore more arcade imagery](https://gamesdb.launchbox-app.com/games/images/29811-gorf) · [Additional arcade reference](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1981/CB-1981-04-18.pdf#page=57)
+
+## 💡 Did you know?
+
+- The original cabinet challenges players across five missions.
+- The Votrax SC-01 speech chip gives the opponent its distinctive voice.
+- The original controller is a pistol-grip joystick with a firing trigger.
+- It belongs to Midway’s Astrocade hardware family.
+
+*Historical references: [Arcade history](https://www.arcade-museum.com/Videogame/gorf) · [Additional reference](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1981/CB-1981-04-18.pdf#page=57).*
+
+## 🏆 Playing tips
+
+Treat each mission as a different challenge; learn the attack patterns before going for a long scoring run.
+
+## 🛠️ Inside the arcade hardware
+
+Zilog Z80; Astrocade sound with Votrax SC-01; vertical display.
+
+## 🎮 Pocket controls
+
+Original arcade: joystick and trigger. Pocket mapping and speech compatibility remain under qualification.
 
 ## 📋 Game information
 
