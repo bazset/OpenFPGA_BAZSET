@@ -49,7 +49,7 @@ Public Pocket package with BAZSET branding, mapped bomb controls and ROM Builder
 
 ### [Toki](../Toki/) · P024
 
-Source preview only.
+Public ROM-free P024 (0.24.4) package, using the owner-tested FPGA image unchanged. Native ROM Builder verified both World and Japan; highlights authentic arcade slowdown, music, and optional early Toki sprites and other Cutting Room Floor extras. Validator v0.7.0 passed.
 
 ### [Capcom CPS III](../CPS3/) · P066
 

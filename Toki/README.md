@@ -12,7 +12,9 @@
 
 ![CORE](https://img.shields.io/badge/CORE-P024-8b5cf6?style=for-the-badge)
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-Source%20preview-d97706?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/STATUS-Released-238636?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip)
 
 [![Source](https://img.shields.io/badge/VIEW-Development_Source-8b5cf6?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Toki)
 
@@ -36,6 +38,45 @@ A wicked spell has turned our hero into an ape! Spit magical projectiles, leap o
 </table>
 
 *Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: [Arcade History](https://www.arcade-history.com/game/1235), Xataka/Blogs.es and RetroBros arcade reference imagery; cover reference from Imgur. Game imagery belongs to its respective rights holders.*
+
+
+## 🏆 Arcade-accurate by design
+
+**The owner has play-tested the original P024 FPGA core on Analogue Pocket and reports exceptionally accurate gameplay, music sounding spot-on, and the authentic arcade slowdown rather than artificially smoothing it out.** This public package preserves that exact FPGA image and explicit ROM loader; no new Quartus compilation. Original settings remain the default. Optional extras let players explore the arcade's history without replacing the stock experience.
+
+## ✨ The Cutting Room Floor — play with the early design
+
+Toki's original arcade ROM contains unused artwork that reveals an earlier, more fierce-looking design of the monkey hero. The [Cutting Room Floor arcade research](https://tcrf.net/Toki_(Arcade)#Unreferenced_Graphics) compares this early eyeless, scowling look with the familiar blue-eyed final design. BAZSET brings optional settings to the Pocket core so you can explore this hidden history.
+
+<table>
+<tr><th>Early Toki</th><th>Final Toki</th></tr>
+<tr><td align="center"><a href="https://tcrf.net/File:TokiArcTokiWalkE.gif"><img src="https://tcrf.net/images/2/25/TokiArcTokiWalkE.gif" alt="Early Toki walking" width="128"></a><br>Early walking animation</td><td align="center"><a href="https://tcrf.net/File:TokiArcTokiWalkF.gif"><img src="https://tcrf.net/images/5/59/TokiArcTokiWalkF.gif" alt="Final Toki walking" width="128"></a><br>Final walking animation</td></tr>
+<tr><td align="center"><a href="https://tcrf.net/File:TokiArcTokiCrouchE.png"><img src="https://tcrf.net/images/e/ef/TokiArcTokiCrouchE.png" alt="Early Toki crouching" width="128"></a><br>Early crouching sprite</td><td align="center"><a href="https://tcrf.net/File:TokiArcTokiCrouchF.png"><img src="https://tcrf.net/images/9/9e/TokiArcTokiCrouchF.png" alt="Final Toki crouching" width="128"></a><br>Final crouching sprite</td></tr>
+<tr><td align="center"><a href="https://tcrf.net/File:TokiArcTokiClimbE.gif"><img src="https://tcrf.net/images/f/f4/TokiArcTokiClimbE.gif" alt="Early climbing animation" width="128"></a></td><td align="center"><a href="https://tcrf.net/File:TokiArcTokiClimbF.gif"><img src="https://tcrf.net/images/8/8b/TokiArcTokiClimbF.gif" alt="Final climbing animation" width="128"></a></td></tr>
+<tr><td align="center"><a href="https://tcrf.net/File:TokiArcTokiVictoryAltsE.gif"><img src="https://tcrf.net/images/1/1b/TokiArcTokiVictoryAltsE.gif" alt="Early alternate victory animations" width="128"></a></td><td align="center"><a href="https://tcrf.net/File:TokiArcTokiVictoryAltsF.gif"><img src="https://tcrf.net/images/0/0f/TokiArcTokiVictoryAltsF.gif" alt="Final alternate victory animations" width="128"></a></td></tr>
+</table>
+
+*External historical comparisons from [The Cutting Room Floor](https://tcrf.net/Toki_(Arcade)); not images captured from the Pocket core. Click the images to view the original research files. No game art is packaged in the ZIP.*
+
+### An earlier face, an earlier profile
+
+The early character is identifiable by the different forehead and fierce expression. The arcade graphics also contain a [different HUD portrait](https://tcrf.net/File:TokiArcTokiIconP.png) versus the [final portrait](https://tcrf.net/File:TokiArcTokiIconF.png). The Japanese title screen even shows the scowling design in the original game: compare [JuJu Densetsu](https://tcrf.net/File:TokiArcIntroJP.png) with [Toki Europe](https://tcrf.net/File:TokiArcIntroINT.png).
+
+### Arcade Extras — available in Core Settings
+
+| Setting | What it offers |
+|---|---|
+| **Early Toki** | Optional early design toggle — inspired by the early sprite graphics documented by TCRF. |
+| **Title Screen** | Toki / JuJu Densetsu. |
+| **Victory Animations** | Original, stage-specific, default, or six alternate selections. TCRF documents seven total victory sequences including the final default. |
+| **Ice Platform** | Original / Alternate A / Alternate B; compare [unused ice-platform graphics](https://tcrf.net/Toki_(Arcade)#Referenced_Graphics). |
+| **Blastums Attacks** | Original horizontal behavior or vertical option; use Reset Game to apply reset-latched settings. |
+
+These are actual P024 Core Settings entries. Individual extras, all regional combinations, high-score SD persistence and Dock multiplayer have not been exhaustively re-qualified on the repackaged core. TCRF also documents missing enemies, backgrounds and other cut graphics; those are **historical research**, not a claim they are playable in this core.
+
+### More settings
+
+Optional autofire (5–30 Hz), weapon choice, sneakers, helmet, infinite lives, invincibility (not against pits), timer freeze, disable flying skulls and start-stage selection. All cheats are off / original by default. Save High Scores is included; after entering initials, select the action, resume for a few seconds, then Quit. Physical save persistence still needs confirmation.
 
 ## 💡 Did you know?
 
@@ -72,13 +113,13 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 | Core platform | Analogue Pocket |
 | Pocket port | BAZSET |
 | Core snapshot | P024 |
-| Status | Source preview |
+| Status | Released — owner-play-tested P024 baseline (0.24.4 package) |
 
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-toki.svg" alt="Illustrated Toki control guide" width="850">
 
-| Button | Action (checked-in development metadata) |
+| Button | Action (release metadata) |
 | --- | --- |
 | D-pad | Move |
 | A | Fire |
@@ -90,13 +131,24 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 
 ## 📥 Installation / getting started
 
-> [BAZSET ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) — general installation help for released cores. Toki is a development source preview, not an installable release.
+[**Download the ROM-free Toki Pocket ZIP**](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip) · [BAZSET ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md)
 
-**Development source only.** There is no public installable ZIP in this folder. The checked-in [ROM preparation script](tools/prepare_rom.py) and [Pocket configuration](apf/) are available for developers; do not treat this source snapshot as a hardware-qualified release.
+1. Extract the ZIP. Copy `Cores`, `Platforms` and `Assets` to your SD card root.
+2. Run `BAZSET_Toki_ROM_Builder.exe` (native Windows tool, no Python installation required).
+3. Choose World or Japan and select your own lawful ROM ZIP or folder. World uses `toki.zip`; Japan uses `juju.zip` plus parent `toki.zip` if needed, or a compatible merged `toki.zip`.
+4. Choose the SD root and click **VERIFY & BUILD ROM**. It checks chip CRCs, losslessly encodes graphics, and checks SHA-256 against the tested P024 output.
+5. Safely eject and insert SD. Choose openFPGA > Arcade > Toki > toki_bazset, then select the built ROM.
+
+| Variant | Expected SD path |
+|---|---|
+| World | `Assets/toki/common/Toki (World).rom` |
+| Japan | `Assets/toki/common/JuJu Densetsu (Japan).rom` |
+
+Each verified image is exactly 2,949,632 bytes. No game ROMs included. Both native builder outputs passed exact known-good SHA-256 checks and overwrite protection. Source and [Python CLI fallback](tools/prepare_rom.py) are also included in this repository.
 
 ## ⚙️ Developer information & release notes
 
-P024 Pocket development baseline; not a new release qualification. Independent BAZSET Toki implementation with FX68K, TV80 and OPL2 upstream components. Their original license files and source notices are retained.
+P024 owner-tested Pocket baseline, fitted with +0.142 ns timing slack; the public 0.24.4 package retains the same bitstream and loader bytes. Official openFPGA Library validator v0.7.0 passed (exit 0). No new hardware run was claimed for cosmetic packaging changes. Independent BAZSET Toki implementation with FX68K, TV80 and OPL2 upstream components. Their original license files and source notices are retained.
 
 ### Build
 
@@ -111,6 +163,16 @@ under tools/. Original arcade game ROMs must be supplied separately.
 Small, non-game build dependencies such as CPU microcode, fonts, and OSD
 message tables are retained. No game program, graphics, audio or MCU ROM dumps
 are included.
+
+## Credits and research
+
+- Original arcade: **TAD Corporation**; US distributor Fabtek.
+- Original FPGA implementation and Pocket adaptation: **BAZSET**. Original component authors and license notices are retained with the source.
+- CPU cores: [FX68K](https://github.com/ijor/fx68k) and TV80; original upstream authors and licenses in the source tree.
+- OPL2 FPGA core: [Greg Taylor and contributors](https://github.com/gtaylormb/opl2_fpga_MiSTer), LGPL; provenance in the source.
+- Historical research and comparison animations: [The Cutting Room Floor — Toki (Arcade)](https://tcrf.net/Toki_(Arcade)), its community researchers and contributors, including the linked original research and BackintoysTV interviews. See the full article for documented graphics, regional differences, and debug features.
+- Arcade history artwork references as credited above; all game imagery belongs to the original rights holders.
+- [Analogue openFPGA](https://www.analogue.co/developer/docs/openfpga/overview) framework.
 
 ---
 

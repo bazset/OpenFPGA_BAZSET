@@ -107,7 +107,16 @@ Roll into a hip-hop street brawl.<br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download B.Rap Boys"></a>
 <br><a href="https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
-<td align="center" width="50%"><img src="docs/assets/bazset-logo-transparent.png" width="150" alt="BAZSET"><br><strong>More arcade releases coming</strong><br>Follow BAZSET for updates.</td>
+<td align="center" width="50%">
+<a href="Toki/"><img src="https://i.blogs.es/094490/180719-mejores1989-19/450_1000.webp" alt="Toki arcade reference" width="250"></a><br>
+<h3><a href="Toki/">Toki</a></h3>
+<strong>TAD Corporation · 1989</strong><br>
+Owner-play-tested arcade accuracy, authentic slowdown &amp; Cutting Room Floor extras.<br><br>
+<img src="https://img.shields.io/badge/CORE-P024%20Released-238636?style=flat-square" alt="P024 Released"><br><br>
+<a href="Toki/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+
+<br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Toki"></a>
+</td>
 </tr>
 </table>
 
@@ -117,15 +126,7 @@ Follow the projects in development. Historical previews may have known issues; s
 
 <table>
 <tr>
-<td align="center" width="50%">
-<a href="Toki/"><img src="https://i.blogs.es/094490/180719-mejores1989-19/450_1000.webp" alt="Toki arcade reference" width="250"></a><br>
-<h3><a href="Toki/">Toki</a></h3>
-<strong>TAD Corporation · 1989</strong><br>
-A magic-spitting ape on a quest to rescue Miho.<br><br>
-<img src="https://img.shields.io/badge/CORE-P024%20Source%20preview-d97706?style=flat-square" alt="P024 Source preview"><br><br>
-<a href="Toki/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
-
-</td>
+<td align="center" width="50%"><img src="docs/assets/bazset-logo-transparent.png" width="150" alt="BAZSET"><br><strong>More development projects coming</strong></td>
 <td align="center" width="50%">
 <a href="CPS3/"><img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Capcom CPS III arcade reference" width="250"></a><br>
 <h3><a href="CPS3/">Capcom CPS III</a></h3>
