@@ -67,7 +67,11 @@ After creation, report the issue link, inspect the New Core Issue Actions run an
 
 ## 4. Arcade collection documentation standard
 
-The owner-approved [Chack'n Pop README](Chack_n_Pop/README.md) is the canonical visual baseline for every BAZSET Pocket game page. Apply it when adding a core or refreshing documentation, and update the main [illustrated catalogue](README.md).
+**Owner-approved default (December 10, 2026):** the [Chack'n Pop README](Chack_n_Pop/README.md) is the canonical template for every new BAZSET Pocket GitHub entry, including development entries. Start by reading that live README and mirror its layout, presentation, content depth and navigation; substitute game-specific verified details rather than copying Chack'n Pop facts. This is the default, not an optional embellishment. Apply it when adding a core or refreshing documentation, and update the main [illustrated catalogue](README.md) and the [public arcade website](https://bazset.github.io/OpenFPGA_BAZSET/).
+
+**Default section order:** branded hero and download/status badges → welcome → screenshots and arcade artwork → Did you know? → playing tips → original arcade hardware → game information → Pocket controls and visual guide → ROM Builder and installation → developer information, build instructions, credits and licenses → Follow BAZSET / Happy Gaming! Keep additional features unique to each game in clearly named sections. For development entries, mark unconfirmed details as such and replace download/install instructions with progress and availability notes.
+
+**Publication check:** every game must have its own game-specific artwork on its README, the main GitHub catalogue, and the arcade website card. Never use the BAZSET logo as a substitute for a game's artwork; the shared chip logo remains in branding/header positions. Verify the artwork and links on the rendered pages, confirm the correct status and version, and verify the website deployment.
 
 - Use the shared transparent BAZSET chip logo at `docs/assets/bazset-logo-transparent.png` (documentation only), the header **OpenFPGA COLLECTION**, original game title, developer/publisher and year, openFPGA/platform and accurate version/status badges.
 - Place a prominent direct ZIP download link near the top when an installable package exists; for source-only projects link to the source. Label historical, experimental or public previews honestly and retain all qualification caveats.
