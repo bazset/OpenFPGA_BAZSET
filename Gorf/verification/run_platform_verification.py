@@ -88,6 +88,12 @@ def main():
                 hdl(f"Actual handler two-slot endian {little}","tb_apf_two_slot_command_integration",
                     common+["apf_two_asset_barrier.sv","tb_apf_two_slot_command_integration.sv"],
                     [f"LITTLE={little}"],files)
+            for little in (0,1):
+                for c in (101,151):
+                    hdl(f"Actual handler rapid two-slot endian {little} C_HALF {c}",
+                        "tb_apf_two_slot_rapid_commands",
+                        common+["apf_two_asset_barrier.sv","tb_apf_two_slot_rapid_commands.sv"],
+                        [f"LITTLE={little}",f"C_HALF={c}"],files)
         elif args.require_host_tests:
             parser.error("--donor is required for actual host-command tests")
         else:

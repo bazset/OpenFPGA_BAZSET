@@ -35,3 +35,7 @@ Pinned the source revision, traced the eight unmarked hardware modules to earlie
 ## P007 minimum configuration
 
 Dependency audit and original generic byte-lane memory primitive: four added HDL simulations passed. 138/138 Python tests, 26/26 HDL simulations, 53/53 compile/test checks. See [P007 minimum configuration and memory verification](P007_MINIMUM_CONFIGURATION.md). No actual arcade RTL integration, block RAM mapping or physical gameplay qualification; licensing enquiries still pending.
+
+## P008 actual APF host-command stress
+
+A two-slot rapid reset/restart and cancellation stress test reproduced the pre-P006 failure using the actual locally installed host-command RTL. Current adapter passed all four deliberately slow core-clock/byte-order cases; 138 Python tests, 30 HDL simulations and 61/61 checks passed. See [P008 stress qualification](P008_HOST_COMMAND_STRESS.md). No integrated arcade hardware or playable core; permissions and physical timing remain outstanding.
