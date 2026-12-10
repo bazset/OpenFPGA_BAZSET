@@ -34,7 +34,7 @@ def main():
             cmd.extend(extra)
             if run(name+" compile",cmd):
                 run(name+" simulate",[args.vvp,out],"PASS:")
-        run("Python synthetic interface tests",[sys.executable,"-B","-m","unittest","discover","-v"],"Ran 59 tests")
+        run("Python synthetic interface tests",[sys.executable,"-B","-m","unittest","discover","-v"],"Ran 67 tests")
         hdl("Asset byte-loader","tb_asset_loader_fixture",["asset_loader_fixture.sv","tb_asset_loader_fixture.sv"])
         hdl("Dual-clock word store","tb_external_word_store",["external_word_store.sv","tb_external_word_store.sv"])
         for b,c in ((5,7),(3,11),(11,3),(5,5)):

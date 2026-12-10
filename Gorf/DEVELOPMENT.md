@@ -19,3 +19,7 @@ Actual hardware integration, authorized data loading, clock/reset constraints, v
 ## P003 repeatable regression
 
 The new verification/run_platform_verification.py runner completed 29/29 compile/test checks on the developer PC, including 59 Python unit tests and 14 separate HDL simulations. Actual APF host-command checks require the separately installed donor RTL; no game data or donor code is distributed.
+
+## P004 offline asset-builder development
+
+67/67 synthetic Python regressions, 14 HDL simulations and 29/29 compile/test checks passed. The generic offline backend accepts only local user-supplied data with a trusted manifest; hashes and sizes are validated and existing output is never overwritten. No game-specific data or manifest is included. See [source review and qualification](P004_QUALIFICATION.md). Actual arcade hardware integration and release checks remain outstanding.
