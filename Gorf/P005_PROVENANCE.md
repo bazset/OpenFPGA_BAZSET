@@ -38,3 +38,9 @@ The console project https://github.com/MiSTer-devel/Astrocade_MiSTer has a GPL-3
 - Do not claim integration, fitting, timing closure, hardware playability or release approval yet.
 
 Upstream clarification is pending. No redistribution permission is implied by the provenance review.
+
+## Upstream licence enquiries posted (2026-12-10)
+- [Arcade HDL licence scope — issue #32](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer/issues/32)
+- [Votrax wrapper and coefficient licence scope — issue #4](https://github.com/shufps/votrax-sc01a-vhdl/issues/4)
+
+Both enquiries were posted by BAZSET and verified open. Written clarification is pending; this does not establish redistribution permission.
