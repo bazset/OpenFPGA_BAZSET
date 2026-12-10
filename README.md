@@ -8,6 +8,8 @@
 
 **Discover classic arcade hardware, faithfully pursued in FPGA — one game at a time.**
 
+[![Visit the arcade](https://img.shields.io/badge/VISIT-Arcade_website-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
+
 ![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/PROJECTS-13-eab308?style=for-the-badge)
 ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
@@ -35,9 +37,11 @@
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Hall of Fame](docs/HALL_OF_FAME.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**5 released cores · 1 source preview · 1 experimental preview**
+**5 public releases · 8 development projects · 13 total**
 
-The standalone arcade website is prepared for GitHub Pages. [Website information and source](docs/WEBSITE.md).
+[![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
+
+**The arcade website is live!** Browse the searchable catalogue without the GitHub file list.
 
 Check the dashboard for published versions, original display orientation, controller notes, and direct links. Submit a high score or report an issue using the new guided forms.
 
@@ -72,7 +76,7 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="Pack_n_Bang_Bang/"><img src="https://data.spludlow.co.uk/mame/machine/packbang.png" alt="Pack 'n Bang Bang arcade reference" width="250"></a><br>
+<a href="Pack_n_Bang_Bang/"><img src="https://images.launchbox-app.com/5394ef0f-7756-4dc7-b9cb-b6e0349c6e11.jpg" alt="Pack 'n Bang Bang arcade reference" width="250"></a><br>
 <h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
 <strong>Kaneko · 1994</strong><br>
 Jump, dodge and unleash explosive mayhem.<br><br>

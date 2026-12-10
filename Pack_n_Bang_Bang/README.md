@@ -4,7 +4,7 @@
 
 <h3>OpenFPGA COLLECTION</h3>
 
-<img src="https://data.spludlow.co.uk/mame/machine/packbang.png" alt="Pack 'n Bang Bang arcade reference" width="320">
+<img src="https://images.launchbox-app.com/5394ef0f-7756-4dc7-b9cb-b6e0349c6e11.jpg" alt="Original Pack 'n Bang Bang arcade flyer" width="320">
 
 # Pack 'n Bang Bang
 
@@ -38,12 +38,12 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/packbang.png" alt="Arcade game reference" width="320"><br><b>Arcade game reference</b></td>
-<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/packbangp.png" alt="Prototype arcade gameplay" width="320"><br><b>Prototype arcade gameplay</b></td>
+<td align="center" width="50%"><img src="https://images.launchbox-app.com/8bbcd931-1424-432f-b400-33eb6c18c106.png" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td>
+<td align="center" width="50%"><img src="https://images.launchbox-app.com/5394ef0f-7756-4dc7-b9cb-b6e0349c6e11.jpg" alt="Original arcade promotional flyer" width="320"><br><b>Original arcade promotional flyer</b></td>
 </tr>
 </table>
 
-*Historical game and artwork references, not captures from the BAZSET Pocket core. [View the original promotional flyer at the Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Image sources: [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/packbang) and [Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Game imagery belongs to its respective rights holders.*
+*Historical game and artwork references, not captures from the BAZSET Pocket core. [View the original promotional flyer at the Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Image sources: [LaunchBox arcade artwork and screenshots](https://gamesdb.launchbox-app.com/games/images/75067-packn-bang-bang), [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/packbang) and [Arcade Museum](https://www.arcade-museum.com/Videogame/packin-bang-bang). Game imagery belongs to its respective rights holders.*
 
 ## 💡 Did you know?
 

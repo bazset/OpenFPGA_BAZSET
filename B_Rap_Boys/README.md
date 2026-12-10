@@ -62,6 +62,10 @@ Use both attack and jump as you move through crowds. Select the correct World RO
 
 ## 🛠️ Inside the arcade hardware
 
+<table><tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/6036a9cb-8d1a-47e9-9e6c-bf7bfce47737.png" alt="B.Rap Boys original arcade circuit board" width="320"><br><b>Original circuit board</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/4c358c47-975b-4324-9a44-231c84ac2df0.png" alt="B.Rap Boys arcade cabinet" width="200"><br><b>Original arcade cabinet</b></td></tr></table>
+
+*Historical imagery: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/details/35031).*
+
 - **Main processor:** Motorola 68000
 - **Sound hardware:** Dual OKI6295
 - **Original display:** Horizontal.

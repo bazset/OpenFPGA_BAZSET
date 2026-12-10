@@ -39,7 +39,6 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | Blood Warrior | `bloodwar.zip` | [Guide](../Blood_Warrior/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | Toki | `Package-specific` | [Guide](../Toki/README.md) | Source only |
 | Capcom CPS III | `Package-specific` | [Guide](../CPS3/README.md) | Historical package-specific builder |
-
 | Gorf | Not finalized | [Development page](../Gorf/README.md) | Not released |
 | Mug Smashers | Not finalized | [Development page](../Mug_Smashers/README.md) | Not released |
 | The Berlin Wall | Not finalized | [Development page](../The_Berlin_Wall/README.md) | Not released |
