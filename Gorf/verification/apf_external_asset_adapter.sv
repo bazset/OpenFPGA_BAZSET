@@ -17,6 +17,7 @@ module apf_external_asset_adapter #(
  output wire [31:0] core_data,output wire core_valid
 );
  reg slot_seen,complete_d,host_reset_d,receiving;
+ reg restart_pending;
  wire loaded,busy,reject;
  wire in_range=(bridge_addr>=BASE_ADDR && bridge_addr-BASE_ADDR<WORDS*4);
  wire begin_load=slot_request && !slot_seen && slot_id==SLOT_ID
@@ -26,15 +27,23 @@ module apf_external_asset_adapter #(
  wire [31:0] idx=bridge_addr[1:0]==0 ? (bridge_addr-BASE_ADDR)>>2 : 32'hffffffff;
  wire [31:0] normalized=bridge_little_endian ? bridge_data :
    {bridge_data[7:0],bridge_data[15:8],bridge_data[23:16],bridge_data[31:24]};
- wire start_run=host_reset_n && !host_reset_d;
+ wire host_start_edge=host_reset_n && !host_reset_d;
+ // Defer only an already-loaded store's restart through its busy CDC transition.
+ // Unloaded/partially loaded stores still reject a premature first boot.
+ wire defer_restart=host_start_edge && loaded && busy;
+ wire start_run=(host_start_edge && !defer_restart) ||
+   (restart_pending && host_reset_n && loaded && !busy);
  wire stop_run=!host_reset_n && host_reset_d;
  assign setup_done=loaded && !receiving;
  always @(posedge bridge_clk or negedge reset_n) begin
    if(!reset_n) begin
      slot_seen<=0;slot_ack<=0;slot_ok<=0;
      complete_d<=0;host_reset_d<=0;receiving<=0;
+     restart_pending<=0;
    end else begin
      complete_d<=all_complete;host_reset_d<=host_reset_n;
+     if(!host_reset_n || !loaded || start_run) restart_pending<=0;
+     else if(defer_restart) restart_pending<=1;
      if(!slot_request) begin slot_seen<=0;slot_ack<=0;slot_ok<=0;end
      else if(!slot_seen) begin
        slot_seen<=1;slot_ack<=1;slot_ok<=begin_load;

@@ -39,6 +39,24 @@ def unique_object(pairs):
     return result
 
 
+def reject_constant(value):
+    raise ValueError(f"non-standard JSON constant {value!r}")
+
+
+def plain_filename(value, limit):
+    # Empty filenames are checked separately by callers which permit a browser
+    # selection. Other declared names must be portable SD-card components.
+    return (isinstance(value, str) and 0 < len(value) <= limit
+            and value not in (".", "..") and not value.endswith((".", " "))
+            and not any(c in '/\\:<>|"?*' or ord(c) < 32 for c in value))
+
+
+def instance_filename(value):
+    # Instance paths (unlike ordinary data slots) may name subfolders.
+    return (isinstance(value, str) and 0 < len(value) <= 255
+            and all(plain_filename(part, 255) for part in value.split("/")))
+
+
 def validate(path):
     errors, warnings = [], []
     def error(message):
@@ -77,7 +95,9 @@ def validate(path):
                     item = files[name]
                     if item.file_size > 1024 * 1024:
                         raise ValueError("metadata exceeds 1 MiB")
-                    raw = json.loads(z.read(item).decode("utf-8"), object_pairs_hook=unique_object)
+                    raw = json.loads(z.read(item).decode("utf-8"),
+                                     object_pairs_hook=unique_object,
+                                     parse_constant=reject_constant)
                     if root is not None:
                         raw = raw[root]
                     if not isinstance(raw, dict):
@@ -190,8 +210,10 @@ def validate(path):
                         check(not (0xf8000000<=addr<=0xf8ffffff),f"{d}: asset load address overlaps reserved bridge range")
                     except ValueError:
                         error(f"{d}: invalid slot integer")
+                    name=s.get("name")
+                    check(isinstance(name,str) and 0<len(name)<=15,f"{d}: invalid slot name")
                     filename=s.get("filename","")
-                    check(isinstance(filename,str) and len(filename)<=31 and "/" not in filename and "\\" not in filename and filename not in (".",".."),f"{d}: invalid slot filename")
+                    check(filename == "" or plain_filename(filename,31),f"{d}: invalid slot filename")
                     exts=s.get("extensions",[])
                     check(isinstance(exts,list) and len(exts)<=4 and all(isinstance(e,str) and re.fullmatch(r"[A-Za-z0-9]{1,7}",e) for e in exts),f"{d}: invalid slot extensions")
                     if isinstance(filename,str) and filename and isinstance(exts,list) and exts:
@@ -207,7 +229,8 @@ def validate(path):
                         continue
                     for key in ("width","height","aspect_w","aspect_h"):
                         check(type(m.get(key)) is int and m[key]>0,f"{d}: invalid scaler {key}")
-                    check(m.get("rotation") in (0,90,180,270),f"{d}: invalid rotation")
+                    rotation=m.get("rotation")
+                    check(type(rotation) is int and rotation in (0,90,180,270),f"{d}: invalid rotation")
             for n in files:
                 parts=n.split("/")
                 if n in permitted_files:
@@ -219,8 +242,20 @@ def validate(path):
                     continue
                 if parts[0]=="Assets" and len(parts)>=4 and parts[1] in platforms and (parts[2]=="common" or f"Cores/{parts[2]}" in core_dirs) and n.endswith(".json"):
                     instance=read_json(n,"instance",magic=True)
-                    if "data_slots" not in instance:
+                    slots=instance.get("data_slots")
+                    if (not isinstance(slots,list) or len(slots)>32
+                            or not all(isinstance(s,dict) and "id" in s and "filename" in s for s in slots)):
                         error(f"{n}: not a recognized instance declaration")
+                    else:
+                        ids=set()
+                        for s in slots:
+                            try:
+                                sid=integer(s.get("id"))
+                                check(0<=sid<=65535 and sid not in ids,f"{n}: invalid instance slot ID")
+                                ids.add(sid)
+                            except ValueError:
+                                error(f"{n}: invalid instance slot ID")
+                            check(instance_filename(s.get("filename")),f"{n}: invalid instance slot filename")
                     warn(f"{n}: manual check that instance references only user-supplied payloads")
                     continue
                 error(f"unexpected or possible ROM/payload file: {n}")

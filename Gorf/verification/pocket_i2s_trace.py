@@ -36,6 +36,11 @@ class I2SError(ValueError):
     """An I2S timing, framing or data mismatch."""
 
 
+def _delta_roundoff(a: float, b: float, delta: float) -> float:
+    """Bound input timestamp rounding plus floating subtraction (not jitter)."""
+    return (math.ulp(a) + math.ulp(b) + math.ulp(delta)) / 2
+
+
 def validate_i2s(
     edges: Iterable[Edge],
     *,
@@ -53,23 +58,45 @@ def validate_i2s(
     for i, row in enumerate(rows):
         if not math.isfinite(row.time_ns):
             raise I2SError(f"edge {i}: non-finite timestamp")
-        if row.lrck not in (0, 1) or row.sd not in (0, 1):
-            raise I2SError(f"edge {i}: LRCK and SD must be binary")
+        if (type(row.lrck) is not int or type(row.sd) is not int
+                or row.lrck not in (0, 1) or row.sd not in (0, 1)):
+            raise I2SError(f"edge {i}: LRCK and SD must be binary integers")
         channel = (i // SLOT_BITS) % 2
         if row.lrck != channel:
             raise I2SError(
                 f"edge {i}: LRCK {row.lrck}, expected {channel} for 32-edge slot"
             )
         if i:
-            dt = row.time_ns - rows[i - 1].time_ns
-            if abs(dt - PERIOD_NS) > PERIOD_NS * period_tolerance:
+            prior = rows[i - 1].time_ns
+            dt = row.time_ns - prior
+            if not math.isfinite(dt) or dt <= 0:
+                raise I2SError(f"edge {i}: period must be finite and positive")
+            limit = PERIOD_NS * period_tolerance
+            roundoff = (_delta_roundoff(prior, row.time_ns, dt)
+                        + (math.ulp(PERIOD_NS) + math.ulp(limit)) / 2)
+            if abs(dt - PERIOD_NS) > limit + roundoff:
                 raise I2SError(
                     f"edge {i}: period {dt:.4f} ns, expected {PERIOD_NS:.4f} ns"
                 )
 
-    measured_period = (rows[-1].time_ns - rows[0].time_ns) / (len(rows) - 1)
-    measured_sample_rate = 1_000_000_000 / measured_period / (2 * SLOT_BITS)
-    if abs(measured_sample_rate / SAMPLE_RATE - 1) > rate_tolerance:
+    count = len(rows) - 1
+    first, last = rows[0].time_ns, rows[-1].time_ns
+    span = last - first
+    if not math.isfinite(span) or span <= 0:
+        raise I2SError("mean sample rate requires a finite positive capture span")
+    measured_period = span / count
+    rate_ratio = PERIOD_NS / measured_period
+    measured_sample_rate = rate_ratio * SAMPLE_RATE
+    # Propagate timestamp/mean-period ULP bounds through nominal/measured.
+    # No fixed epsilon or enlarged physical jitter/rate tolerance.
+    period_roundoff = (_delta_roundoff(first, last, span) / count
+                      + (math.ulp(measured_period) + math.ulp(PERIOD_NS)) / 2)
+    relative_roundoff = period_roundoff / measured_period
+    if relative_roundoff >= 1:
+        raise I2SError("mean sample rate cannot be resolved at timestamp precision")
+    rate_roundoff = (abs(rate_ratio) * relative_roundoff /
+                     (1 - relative_roundoff) + math.ulp(rate_ratio) / 2)
+    if abs(rate_ratio - 1) > rate_tolerance + rate_roundoff:
         raise I2SError(f"mean sample rate {measured_sample_rate:.4f} Hz, expected 48000")
 
     values: list[int] = []
@@ -98,9 +125,13 @@ def synthesize(frames: Iterable[tuple[int, int]]) -> list[Edge]:
     """Generate synthetic, ideal rising-edge captures for given PCM pairs."""
     edges: list[Edge] = []
     for pair in frames:
-        for lrck, value in enumerate(pair):
-            if not -32768 <= value <= 32767:
-                raise I2SError("synthetic PCM values must fit signed 16 bits")
+        try:
+            left, right = pair
+        except (TypeError, ValueError) as exc:
+            raise I2SError("synthetic PCM frame must contain exactly two samples") from exc
+        for lrck, value in enumerate((left, right)):
+            if type(value) is not int or not -32768 <= value <= 32767:
+                raise I2SError("synthetic PCM values must be signed 16-bit integers")
             word = value & 0xFFFF
             bits = [0] + [(word >> shift) & 1 for shift in range(15, -1, -1)] + [0] * 15
             for bit in bits:

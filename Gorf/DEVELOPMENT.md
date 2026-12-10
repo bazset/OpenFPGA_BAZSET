@@ -27,3 +27,7 @@ The new verification/run_platform_verification.py runner completed 29/29 compile
 ## P005 provenance checkpoint
 
 Pinned the source revision, traced the eight unmarked hardware modules to earliest observed commits, and matched 16 Votrax-related source blobs against their upstream equivalents. The mathematical coefficient tables are distinct from the original phoneme ROM data. The [provenance report](P005_PROVENANCE.md) records remaining licensing questions; no hardware integration or release qualification is claimed.
+
+## P006 platform robustness
+
+138/138 Python tests, 22/22 HDL simulations and 45/45 compile/test checks passed on the developer PC. A previously lost rapid-reset restart was reproduced and corrected in the generic adapter; further reset/reload, external-data, package, video/audio and controller tests passed. Ten distinct agents participated in concurrency-limited waves. See [P006 qualification](P006_QUALIFICATION.md). Source licensing enquiries, actual game hardware integration, fitting, timing closure and physical validation remain outstanding.

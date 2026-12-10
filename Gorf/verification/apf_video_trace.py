@@ -28,6 +28,14 @@ class Sample:
     rgb: int = 0
 
 
+def parse_csv_int(value):
+    """Preserve prefixed integers and accept ordinary zero-padded decimal."""
+    try:
+        return int(value, 0)
+    except ValueError:
+        return int(value, 10)
+
+
 def read_csv(stream):
     expected = ("cycle", "vs", "hs", "de", "skip", "rgb")
     reader = csv.DictReader(stream)
@@ -37,7 +45,7 @@ def read_csv(stream):
         try:
             if None in row:
                 raise ValueError("extra column")
-            yield Sample(**{key: int(row[key], 0) for key in expected})
+            yield Sample(**{key: parse_csv_int(row[key]) for key in expected})
         except (ValueError, TypeError) as exc:
             raise TraceError(f"CSV row {reader.line_num}: malformed numeric sample") from exc
 

@@ -31,7 +31,9 @@ def load_manifest(path):
     try:
         obj = json.loads(_read_bounded(path, MAX_MANIFEST),
                          object_pairs_hook=_unique_pairs)
-    except (UnicodeError, json.JSONDecodeError) as exc:
+    except AssetError:
+        raise
+    except (ValueError, RecursionError) as exc:
         raise AssetError("invalid JSON manifest") from exc
     if (not isinstance(obj, dict) or set(obj) != {"schema", "members"} or
             type(obj["schema"]) is not int or obj["schema"] != 1 or

@@ -13,6 +13,22 @@ import stat
 import zipfile
 from collections.abc import Sequence
 
+# zipfile handles optional compression modules independently; normalize their
+# corrupt-stream exceptions without requiring them on minimal Python builds.
+_ARCHIVE_READ_ERRORS = (zipfile.BadZipFile, OSError, RuntimeError, EOFError, UnicodeError)
+try:
+    import zlib
+except ImportError:
+    pass
+else:
+    _ARCHIVE_READ_ERRORS += (zlib.error,)
+try:
+    import lzma
+except ImportError:
+    pass
+else:
+    _ARCHIVE_READ_ERRORS += (lzma.LZMAError,)
+
 MAX_TOTAL_SIZE = 64 * 1024 * 1024
 _SEGMENT = re.compile(r"[A-Za-z0-9_][A-Za-z0-9_.-]*\Z")
 _DIGEST = re.compile(r"[A-Fa-f0-9]{64}\Z")
@@ -113,5 +129,5 @@ def validate_and_build(
                     raise AssetError(f"SHA-256 mismatch: {asset.name!r}")
                 verified.append(payload)
             return b"".join(verified)
-    except (zipfile.BadZipFile, OSError, RuntimeError, NotImplementedError) as exc:
+    except _ARCHIVE_READ_ERRORS as exc:
         raise AssetError("unreadable ZIP archive") from exc
