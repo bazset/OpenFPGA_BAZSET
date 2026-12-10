@@ -1,0 +1,17 @@
+# P002 development qualification
+
+This public source snapshot includes original generic platform verification modules, testbenches and branding staging only. No original arcade game or chip ROM data, donor framework implementation, compiled core or installable ZIP is included.
+
+## Completed checks
+- 59/59 synthetic Python regressions (video, audio, controller, asset and package validation).
+- Icarus Verilog generic asset-load/reset fixture and dual-clock word-store: passed.
+- Generic one-slot adapter: passed four bridge/core clock ratios.
+- Generic two-slot barrier: passed four clock ratios, including unequal asset lengths.
+- One- and two-slot host-command integration harness: passed both endian modes on the developer's local APF command-handler RTL, using a behavioral data-table stub.
+- BAZSET icon and platform artwork match approved source byte-for-byte; About text verified.
+
+## Reproduction
+From the verification directory, run `python -B -m unittest discover -v`. For HDL fixture tests, use Icarus Verilog in SystemVerilog mode, selecting each testbench top. The host-command integration tests require a compatible, separately available Analogue APF command handler, common synchronization module and data-table simulation model; those donor files are not redistributed here.
+
+## Release gates
+Actual hardware integration, authorized data loading, clock/reset constraints, video/audio/input qualification, fitting, timing closure, on-device testing, exact package and official validator checks are outstanding. The first compiled RBF is a release candidate, not an automatic public release. No game ROMs or uncertain-provenance embedded data will be distributed. Full author and upstream credits are in the project README.

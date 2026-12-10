@@ -19,6 +19,12 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | [Blood Warrior](../Blood_Warrior/) | 🟢 Released | R16 (0.1.0) | Horizontal | Not verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip) |
 | [Toki](../Toki/) | 🔵 Source preview | P024 | Horizontal | Not verified on Pocket | Source only |
 | [Capcom CPS III](../CPS3/) | 🟠 Experimental | P066 historical preview | Horizontal | Title-specific; unverified | [Historical ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) |
+| [Gorf](../Gorf/) | 🟠 In development | No release | Vertical | Not verified on Pocket | None |
+| [Mug Smashers](../Mug_Smashers/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [The Berlin Wall](../The_Berlin_Wall/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [Bonze Adventure](../Bonze_Adventure/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat; CPS III P066 is a historical, non-timing-closed experimental preview. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
 
@@ -33,5 +39,12 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | Blood Warrior | `bloodwar.zip` | [Guide](../Blood_Warrior/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | Toki | `Package-specific` | [Guide](../Toki/README.md) | Source only |
 | Capcom CPS III | `Package-specific` | [Guide](../CPS3/README.md) | Historical package-specific builder |
+
+| Gorf | Not finalized | [Development page](../Gorf/README.md) | Not released |
+| Mug Smashers | Not finalized | [Development page](../Mug_Smashers/README.md) | Not released |
+| The Berlin Wall | Not finalized | [Development page](../The_Berlin_Wall/README.md) | Not released |
+| Space Gun | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
+| Dragon Gun | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
+| Bonze Adventure | Not finalized | [Development page](../Bonze_Adventure/README.md) | Not released |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.

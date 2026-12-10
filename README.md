@@ -9,7 +9,7 @@
 **Discover classic arcade hardware, faithfully pursued in FPGA — one game at a time.**
 
 ![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
-![Projects](https://img.shields.io/badge/PROJECTS-7-eab308?style=for-the-badge)
+![Projects](https://img.shields.io/badge/PROJECTS-13-eab308?style=for-the-badge)
 ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
@@ -131,6 +131,60 @@ Six legendary fighters, one ambitious FPGA project.<br><br>
 <a href="CPS3/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Historical%20ZIP-d97706?style=flat-square" alt="Download Capcom CPS III"></a>
 <br><a href="https://www.patreon.com/bazset/posts/cps-3-system-177444858"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="Gorf/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<h3><a href="Gorf/">Gorf</a></h3>
+<strong>Dave Nutting Associates / Midway · 1981</strong><br>
+Space shooter<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Gorf/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
+</td>
+<td align="center" width="50%">
+<a href="Mug_Smashers/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
+<strong>Electronic Devices · 1990</strong><br>
+Scrolling beat-em-up<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Mug_Smashers/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="The_Berlin_Wall/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
+<strong>Kaneko · 1991</strong><br>
+Arcade platformer<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="The_Berlin_Wall/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
+</td>
+<td align="center" width="50%">
+<a href="Space_Gun/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<h3><a href="Space_Gun/">Space Gun</a></h3>
+<strong>Taito · 1990</strong><br>
+Arcade shooter<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="Dragon_Gun/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<h3><a href="Dragon_Gun/">Dragon Gun</a></h3>
+<strong>Data East · 1992</strong><br>
+Arcade shooter<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Dragon_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
+</td>
+<td align="center" width="50%">
+<a href="Bonze_Adventure/"><img src="docs/assets/bazset-logo-transparent.png" alt="BAZSET development project" width="150"></a><br>
+<h3><a href="Bonze_Adventure/">Bonze Adventure</a></h3>
+<strong>Taito · 1988</strong><br>
+Action platformer<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Bonze_Adventure/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
 </tr>
 </table>
