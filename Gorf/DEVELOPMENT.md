@@ -15,3 +15,7 @@ From the verification directory, run `python -B -m unittest discover -v`. For HD
 
 ## Release gates
 Actual hardware integration, authorized data loading, clock/reset constraints, video/audio/input qualification, fitting, timing closure, on-device testing, exact package and official validator checks are outstanding. The first compiled RBF is a release candidate, not an automatic public release. No game ROMs or uncertain-provenance embedded data will be distributed. Full author and upstream credits are in the project README.
+
+## P003 repeatable regression
+
+The new verification/run_platform_verification.py runner completed 29/29 compile/test checks on the developer PC, including 59 Python unit tests and 14 separate HDL simulations. Actual APF host-command checks require the separately installed donor RTL; no game data or donor code is distributed.
