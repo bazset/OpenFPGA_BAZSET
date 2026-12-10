@@ -69,6 +69,10 @@ def main():
             hdl(f"Two-slot reset/reload {b}/{c}","tb_p006_two_slot_reset_reload",
                 common+["apf_two_asset_barrier.sv","tb_p006_two_slot_reset_reload.sv"],
                 [f"BH={b}",f"CH={c}"])
+        for words,byte_count,a,b in ((13,4,3,11),(13,4,11,3),(16,2,5,5),(1,1,5,7)):
+            hdl(f"Generic byte RAM {words}/{byte_count} clocks {a}/{b}","tb_pocket_byte_ram",
+                ["pocket_byte_ram.sv","tb_pocket_byte_ram.sv"],
+                [f"WORDS={words}",f"BYTES={byte_count}",f"AH={a}",f"BH={b}"])
         if args.donor:
             donor=args.donor.resolve()
             files=[donor/"apf/src/fpga/core/core_bridge_cmd.v",

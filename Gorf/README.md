@@ -10,7 +10,7 @@
 
 **DAVE NUTTING ASSOCIATES / MIDWAY • 1981 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-P006%20Development-8b5cf6?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-P007%20Development-8b5cf6?style=for-the-badge)
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
 ![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
 
@@ -83,7 +83,7 @@ Original arcade: joystick and trigger. Pocket mapping and speech compatibility r
 | Sound | Astrocade custom sound and Votrax SC-01 |
 | Original display | Vertical |
 | Platform target | Analogue Pocket |
-| Development snapshot | P006 |
+| Development snapshot | P007 |
 | Status | Platform verification / in development |
 
 ## ⚙️ Progress and source
@@ -93,6 +93,7 @@ Original arcade: joystick and trigger. Pocket mapping and speech compatibility r
 - [P004 asset-builder prototype and source review](P004_QUALIFICATION.md).
 - [P005 upstream provenance and remaining permissions](P005_PROVENANCE.md).
 - [P006 synthetic platform robustness verification](P006_QUALIFICATION.md).
+- [P007 minimum configuration and generic memory qualification](P007_MINIMUM_CONFIGURATION.md).
 - [BAZSET branding staging](branding_preview_NOT_INSTALLABLE/) — not an SD installation package.
 
 The intended first compiled RBF is a release candidate only after integrated simulation, fitting/timing closure, hardware checks and release validation. Controls, ROM Builder manifest and exact asset locations remain unverified. No game-specific ROM data is distributed.
