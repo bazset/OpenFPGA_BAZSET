@@ -14,12 +14,27 @@
 ![Projects](https://img.shields.io/badge/PROJECTS-13-eab308?style=for-the-badge)
 ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
-[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
+[![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK)
 [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
-[🕹️ Browse the arcade](#-browse-the-arcade) · [🧪 Development lab](#-development-lab) · [📘 ROM Builder tutorial](docs/ROM_BUILDER_GUIDE.md) · [📥 Getting started](#-getting-started) · [⚙️ Developer information](#-developer-information)
+[💬 Join the community](#-join-the-community) · [🕹️ Browse the arcade](#-browse-the-arcade) · [🧪 Development lab](#-development-lab) · [📘 ROM Builder tutorial](docs/ROM_BUILDER_GUIDE.md) · [📥 Getting started](#-getting-started) · [⚙️ Developer information](#-developer-information)
 
 </div>
+
+---
+
+## 💬 Join the community
+
+**Come hang out with me!** If you enjoy these cores, want to talk arcade games, or are curious about what I'm working on next, these are the best places to find me.
+
+| [Patreon — Chat & Quips](https://www.patreon.com/c/bazset) | [Slop Goblins Discord](https://discord.gg/epjZXhukK) |
+| :--- | :--- |
+| Follow my Patreon to interact with me, see quick Quips, sneak peeks and behind-the-scenes updates on upcoming cores. | Join the Slop Goblins Discord — this is where I like to lurk! Come chat about FPGA development, classic arcade games and whatever we're working on. |
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK)
+
+Happy Gaming!
 
 ---
 
@@ -37,7 +52,7 @@
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Hall of Fame](docs/HALL_OF_FAME.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**5 public releases · 8 development projects · 13 total**
+**6 public releases · 7 development projects · 13 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -225,9 +240,10 @@ Individual upstream licenses and notices apply to their respective components. S
 
 ## Follow BAZSET
 
-Follow for new arcade cores, betas, development updates and community discussions.
+Follow me on Patreon for conversations, Quips and sneak peeks at upcoming projects. You can also find me lurking in the Slop Goblins Discord. Come say hi!
 
-[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
+[![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK)
 [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
 **Happy Gaming!**
