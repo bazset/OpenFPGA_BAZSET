@@ -16,7 +16,7 @@
 
 ## New Development Lab entries
 
-- [Gorf](../Gorf/) — in development; no public installable package.
+- [Gorf](../Gorf/) — P008 platform verification (138 Python tests, 30 HDL simulations; 61/61 checks) completed. Awaiting upstream licence clarification; no playable or installable package.
 - [Mug Smashers](../Mug_Smashers/) — in development; no public installable package.
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.

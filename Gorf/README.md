@@ -12,7 +12,7 @@
 
 ![CORE](https://img.shields.io/badge/CORE-P008%20Development-8b5cf6?style=for-the-badge)
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/STATUS-AWAITING%20LICENCE%20CLARIFICATION-d97706?style=for-the-badge)
 
 [![Source](https://img.shields.io/badge/VIEW-Development_Source-8b5cf6?style=for-the-badge&logo=github)](verification/)
 
@@ -28,7 +28,9 @@ Five distinct space battles, a taunting synthesised voice and a distinctive arca
 
 BAZSET is investigating hardware platform compatibility on Analogue Pocket.
 
-> **In development.** This is an early, ROM-free platform verification snapshot, not a playable core. No RBF, installable ZIP or release date is available yet.
+> **Development paused at P008 — awaiting upstream licence clarification.** The Pocket platform infrastructure has passed 138 Python tests and 30 HDL simulations (61/61 compile/test checks), using synthetic data only. The essential arcade hardware is not yet integrated. No playable RBF, installable ZIP or release date is available.
+>
+> We have requested clarification from the original contributors: [Astrocade hardware licence scope (#32)](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer/issues/32) and [Votrax speech hardware licence scope (#4)](https://github.com/shufps/votrax-sc01a-vhdl/issues/4). Both were open and unanswered as of 2026-12-10. We will resume meaningful integration work once the required licence scope is established.
 
 ### Arcade history
 
@@ -84,7 +86,7 @@ Original arcade: joystick and trigger. Pocket mapping and speech compatibility r
 | Original display | Vertical |
 | Platform target | Analogue Pocket |
 | Development snapshot | P008 |
-| Status | Platform verification / in development |
+| Status | P008 qualified platform infrastructure; awaiting upstream licence clarification |
 
 ## ⚙️ Progress and source
 
@@ -95,6 +97,7 @@ Original arcade: joystick and trigger. Pocket mapping and speech compatibility r
 - [P006 synthetic platform robustness verification](P006_QUALIFICATION.md).
 - [P007 minimum configuration and generic memory qualification](P007_MINIMUM_CONFIGURATION.md).
 - [P008 actual host-command stress qualification](P008_HOST_COMMAND_STRESS.md).
+- [Essential hardware provenance and pause checkpoint](P008_ESSENTIAL_PROVENANCE_FOLLOWUP.md).
 - [BAZSET branding staging](branding_preview_NOT_INSTALLABLE/) — not an SD installation package.
 
 The intended first compiled RBF is a release candidate only after integrated simulation, fitting/timing closure, hardware checks and release validation. Controls, ROM Builder manifest and exact asset locations remain unverified. No game-specific ROM data is distributed.

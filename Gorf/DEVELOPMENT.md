@@ -39,3 +39,7 @@ Dependency audit and original generic byte-lane memory primitive: four added HDL
 ## P008 actual APF host-command stress
 
 A two-slot rapid reset/restart and cancellation stress test reproduced the pre-P006 failure using the actual locally installed host-command RTL. Current adapter passed all four deliberately slow core-clock/byte-order cases; 138 Python tests, 30 HDL simulations and 61/61 checks passed. See [P008 stress qualification](P008_HOST_COMMAND_STRESS.md). No integrated arcade hardware or playable core; permissions and physical timing remain outstanding.
+
+## P008 hold checkpoint — 2026-12-10
+
+138/138 synthetic Python tests, 30/30 HDL simulations and 61/61 compile/test checks remain the latest verified baseline. See [essential hardware provenance follow-up](P008_ESSENTIAL_PROVENANCE_FOLLOWUP.md). The required pattern processor has no explicit licence notice in the examined source history; no independently licensed replacement has been established. The [Astrocade enquiry #32](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer/issues/32) and [Votrax enquiry #4](https://github.com/shufps/votrax-sc01a-vhdl/issues/4) remain open, awaiting clarification. Development is paused at this checkpoint rather than running further low-value generic tests or unqualified compilation. No playable core or installable package is available.
