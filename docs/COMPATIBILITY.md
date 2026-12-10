@@ -24,7 +24,7 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | [The Berlin Wall](../The_Berlin_Wall/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
-| [Bonze Adventure](../Bonze_Adventure/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [Bonze Adventure](../Bonze_Adventure/) | Released | 1.0.0 (P011) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip) |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat; CPS III P066 is a historical, non-timing-closed experimental preview. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
 
@@ -44,6 +44,6 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | The Berlin Wall | Not finalized | [Development page](../The_Berlin_Wall/README.md) | Not released |
 | Space Gun | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
 | Dragon Gun | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
-| Bonze Adventure | Not finalized | [Development page](../Bonze_Adventure/README.md) | Not released |
+| Bonze Adventure | `bonzeadv.zip` and `cchip.zip` | [Guide](../Bonze_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.

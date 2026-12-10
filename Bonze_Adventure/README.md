@@ -11,9 +11,13 @@
 **Taito • 1988 • ANALOGUE POCKET**
 
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
-[All BAZSET Cores](../)
+![CORE](https://img.shields.io/badge/CORE-1.0.0%20(P011)-8b5cf6?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip)
+
+[ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [FPGA Source](source/) | [All BAZSET Cores](../)
 
 </div>
 
@@ -51,33 +55,55 @@ Collect projectile upgrades and learn the timing of jumps across dangerous platf
 
 Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 
-## 🎮 Pocket controls
-
-Original arcade: eight-way joystick and two buttons. Pocket mappings are not finalized.
-
-## 🧪 Development Lab
-
-Bonze Adventure is in development for the BAZSET Analogue Pocket collection. This is a project announcement, not a hardware-qualified or installable release.
+## Game information
 
 | | Details |
-| --- | --- |
-| Original publisher | Taito |
-| Original arcade era | 1988 |
+|---|---|
+| Publisher | Taito |
+| Year | 1988 |
 | Genre | Action platformer |
-| Target platform | Analogue Pocket |
-| Status | In development |
+| Display | Horizontal |
+| Pocket release | 1.0.0 (P011), owner-tested |
 
-Focus: adapting the Taito hardware to Pocket and validating display, controls, music and package installation.
+## Pocket controls
 
-No public bitstream, ROM Builder or installation instructions are available in this folder yet. No game ROMs are distributed.
+| Pocket control | Action |
+|---|---|
+| D-pad | Move |
+| A | Fire |
+| B | Jump |
+| Select | Coin |
+| Start | Start |
+| R | Service |
 
-## 📥 Installation
+![Bonze Adventure controller guide](../docs/assets/controls-bonze_adventure.svg)
 
-There is currently no installable public package for this project. For the released cores, use the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+## ROM Builder and installation
+
+**Both ZIPs are required.** Use your own compatible MAME ROM files; the package contains no game ROMs.
+
+| Browse field | Required archive | Verification |
+|---|---|---|
+| Main game ROM | `bonzeadv.zip` | World set, including `cchip_b41-05.43` (8,192 bytes, CRC32 `75c52553`) |
+| C-chip BIOS ROM | `cchip.zip` | `cchip_upd78c11.bin` (4,096 bytes, CRC32 `43021521`) |
+
+1. [Download the Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip).
+2. Extract and copy the Cores, Platforms and Assets folders to your Pocket SD root.
+3. Run `BAZSET_BonzeAdventure_ROM_Builder.exe` on Windows. Browse separately for both archives.
+4. Select your SD root and click **VERIFY & BUILD ROM**. The output is `Assets/bonzeadv/common/bonzeadv.rom`.
+5. Launch Bonze Adventure from openFPGA Arcade.
+
+[Illustrated ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) | [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+## Developer information
+
+P011 hardware-tested bitstream is unchanged; only public metadata and the ROM Builder were updated. Fitter: 11,520 / 18,480 ALMs, 211 / 308 RAM blocks. All constrained timing corners passed; external I/O timing remains incompletely constrained. Dock and multiplayer have not been independently qualified.
+
+[Build instructions](BUILD.md) | [Exact P011 source](source/) | [ROM Builder source](tools/rom_builder/) | [Licenses and notices](NOTICE.txt) | [Artifact hashes](RELEASE_SHA256.json)
 
 ## Credits and references
 
-Original arcade title: Taito. [Museum of the Game — Bonze Adventure](https://www.arcade-museum.com/Videogame/bonze-adventure) provides historical reference information. Any upstream FPGA hardware source and applicable contributor credits will be documented when the corresponding source snapshot is published. Game names and historical references belong to their respective rights holders.
+Original arcade title: Taito. [Museum of the Game — Bonze Adventure](https://www.arcade-museum.com/Videogame/bonze-adventure) provides historical reference information. FPGA port by BAZSET. C-chip RTL by Raki; fx68k, jt2610 and jt51 upstream notices are included. Analogue Pocket Framework copyright Analogue Enterprises Limited; see the original source headers and license terms. Game names and historical references belong to their respective rights holders.
 
 <div align="center">
 

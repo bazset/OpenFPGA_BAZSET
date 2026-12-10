@@ -1,0 +1,7 @@
+{
+  "zip_sha256": "bd37ca43a31455624f85cbb53274cf2aeaff2f70b92633fc79f202e723c6b4c1",
+  "tested_bitstream_sha256": "4805b75310ad8fef04f7f315b5b3316f8a5f9b14e7b452b9579aac9a65231647",
+  "source_lock_sha256": "4b313843a11315af59bc5f907636942a9773f1a249b244b3e598ce135719b474",
+  "rom_builder_sha256": "2f3be7f02bb439322b81e39383af701ced03c8ce361f7daeb3d72824d645ff0c",
+  "owner_tested": "P011 owner confirmed works; release metadata/builder only"
+}

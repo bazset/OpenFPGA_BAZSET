@@ -21,9 +21,12 @@
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
-- [Bonze Adventure](../Bonze_Adventure/) — in development; no public installable package.
 
 ## Published core snapshots
+
+### [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011)
+
+- Owner-tested Pocket build, unchanged compressed bitstream; new dual-ZIP ROM Builder with explicit C-chip BIOS verification.
 
 These are current public repository snapshots, not a chronological log or a claim that each package was released today.
 

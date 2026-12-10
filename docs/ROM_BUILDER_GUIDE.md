@@ -105,8 +105,11 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
 | [B.Rap Boys](../B_Rap_Boys/) — M15 | `brapboys.zip` (World, complete set) | `Assets/brapboys/common/brapboys.rom` |
 | [Blood Warrior](../Blood_Warrior/) — R16 | `bloodwar.zip` | `Assets/bloodwar/common/bloodwar.rom` |
+| [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011) | `bonzeadv.zip` and `cchip.zip` (cchip_upd78c11.bin; CRC32 43021521) | `Assets/bonzeadv/common/bonzeadv.rom` |
 | [Toki — World](../Toki/) | `toki.zip` | `Assets/toki/common/Toki (World).rom` |
 | Toki — Japan | `juju.zip` + parent if needed, or merged `toki.zip` | `Assets/toki/common/JuJu Densetsu (Japan).rom` |
+
+**Bonze Adventure:** Select both ZIPs separately. The C-chip ZIP must contain `cchip_upd78c11.bin` (4,096 bytes, CRC32 `43021521`).
 
 **Version notes:** B.Rap Boys M14 and M15 use different ROM formats. Rebuild the asset with the matching M15 builder; keep your previous asset backed up. Blood Warrior R14 and R16 use the same verified ROM format. Turtle Ship variants have separate output names.
 

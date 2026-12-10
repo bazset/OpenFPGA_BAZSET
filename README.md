@@ -52,7 +52,7 @@ Happy Gaming!
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**6 public releases · 7 development projects · 13 total**
+**7 public releases · 6 development projects · 13 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -133,6 +133,18 @@ Owner-play-tested arcade accuracy, authentic slowdown &amp; Cutting Room Floor e
 <br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Toki"></a>
 </td>
 </tr>
+<tr>
+<td align="center" width="50%">
+<a href="Bonze_Adventure/"><img src="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg" alt="Bonze Adventure — Original Japanese promotional flyer" width="250"></a><br>
+<h3><a href="Bonze_Adventure/">Bonze Adventure</a></h3>
+<strong>Taito · 1988</strong><br>
+A monk battles supernatural creatures through a colourful underworld.<br><br>
+<img src="https://img.shields.io/badge/CORE-1.0.0%20Released-238636?style=flat-square" alt="Released"><br><br>
+<a href="Bonze_Adventure/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Bonze Adventure"></a>
+</td>
+<td align="center" width="50%"></td>
+</tr>
 </table>
 
 ## 🧪 Development lab
@@ -198,14 +210,7 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Dragon_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
-<td align="center" width="50%">
-<a href="Bonze_Adventure/"><img src="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg" alt="Bonze Adventure — Original Japanese promotional flyer" width="250"></a><br>
-<h3><a href="Bonze_Adventure/">Bonze Adventure</a></h3>
-<strong>Taito · 1988</strong><br>
-A monk battles supernatural creatures through a colourful underworld.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
-<a href="Bonze_Adventure/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
-</td>
+
 </tr>
 </table>
 
