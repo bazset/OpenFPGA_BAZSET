@@ -4,7 +4,7 @@
 
 <h3>OpenFPGA COLLECTION</h3>
 
-<img src="https://flyers.arcade-museum.com/videogame-flyers/5/gals-panic-ii-05527-01.jpg" alt="Original 1993 Kaneko Gals Panic II arcade flyer" width="420">
+<img src="../docs/assets/gals-panic-ii-flyer.webp" alt="Original 1993 Kaneko Gals Panic II arcade flyer" width="420">
 
 # Gals Panic II
 

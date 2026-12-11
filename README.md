@@ -162,7 +162,7 @@ Follow the projects in development. Historical previews may have known issues; s
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="Gals_Panic_II/"><img src="https://flyers.arcade-museum.com/videogame-flyers/5/gals-panic-ii-05527-01.jpg" alt="Gals Panic II original Kaneko arcade flyer" width="250"></a><br>
+<a href="Gals_Panic_II/"><img src="docs/assets/gals-panic-ii-flyer.webp" alt="Gals Panic II original Kaneko arcade flyer" width="250"></a><br>
 <h3><a href="Gals_Panic_II/">Gals Panic II</a></h3>
 <strong>Kaneko · 1993</strong><br>Territory-capture puzzle; known percentage and background issues.<br><br>
 <img src="https://img.shields.io/badge/CORE-P029%20EXPERIMENTAL-d97706?style=flat-square" alt="Experimental P029"><br><br>
