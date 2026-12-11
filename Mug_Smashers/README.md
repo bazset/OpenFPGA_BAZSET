@@ -4,7 +4,7 @@
 
 <h3>OpenFPGA COLLECTION</h3>
 
-<img src="https://images.launchbox-app.com/3b92350c-4298-4b34-a122-b253d26e4983.jpg" alt="Mug Smashers — Original arcade marquee" width="520">
+<img src="../docs/assets/mug-smashers-title.webp" alt="Mug Smashers original arcade title screen" width="520">
 
 # Mug Smashers
 

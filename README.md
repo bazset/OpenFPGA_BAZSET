@@ -144,7 +144,7 @@ A monk battles supernatural creatures through a colourful underworld.<br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Bonze Adventure"></a>
 </td>
 <td align="center" width="50%">
-<a href="Mug_Smashers/"><img src="https://images.launchbox-app.com/3b92350c-4298-4b34-a122-b253d26e4983.jpg" alt="Mug Smashers — Original arcade marquee" width="250"></a><br>
+<a href="Mug_Smashers/"><img src="docs/assets/mug-smashers-title.webp" alt="Mug Smashers original arcade title screen" width="250"></a><br>
 <h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
 <strong>Electronic Devices · 1990</strong><br>
 A colourful Italian street brawler with weapon pickups.<br><br>
