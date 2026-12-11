@@ -17,7 +17,7 @@
 ## New Development Lab entries
 
 - [Sega System 1 / 2](../Sega_System_1_2/) — early P001 Pocket development, 30 staged game/version profiles, batch ROM Builder planned; no public installable package.
-- [Gorf](../Gorf/) — P008 platform verification (138 Python tests, 30 HDL simulations; 61/61 checks) completed. Awaiting upstream licence clarification; no playable or installable package.
+- [Gorf](../Gorf/) — P009 arcade logic integration resumed after [the upstream GPL clarification](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer/issues/32#issuecomment-7602860837). Synthetic Z80, RAM, pattern DMA and program-loader integration tests passed. Speech clarification and Pocket integration remain pending; no playable or installable package.
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.

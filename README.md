@@ -208,7 +208,7 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 <h3><a href="Gorf/">Gorf</a></h3>
 <strong>Dave Nutting Associates / Midway · 1981</strong><br>
 Defend Earth across five space battles with a talking arcade enemy.<br><br>
-<img src="https://img.shields.io/badge/STATUS-AWAITING%20LICENCE%20CLARIFICATION-d97706?style=flat-square" alt="Awaiting licence clarification"><br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Gorf/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
 </tr>

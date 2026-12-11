@@ -45,7 +45,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Capcom CPS III](../CPS3/) | 🟠 Experimental | P066 historical preview | Horizontal | Title-specific; unverified | [Historical ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) |
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Gals Panic II](../Gals_Panic_II/) | 🟠 In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
-| [Gorf](../Gorf/) | 🟠 Awaiting licence clarification | No release | Vertical | Not verified on Pocket | None |
+| [Gorf](../Gorf/) | 🟠 In development — P009 arcade logic resumed; speech clarification pending | No release | Vertical | Not verified on Pocket | None |
 | [Sega System 1 / 2](../Sega_System_1_2/) | 🟠 In development | No release | Varies by title | Not verified on Pocket | None |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [The Berlin Wall](../The_Berlin_Wall/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
