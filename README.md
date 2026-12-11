@@ -169,7 +169,7 @@ Follow the projects in development. Historical previews may have known issues; s
 <a href="Gals_Panic_II/">Game page and known issues</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip">Experimental ZIP</a>
 </td>
 <td align="center" width="50%">
-<a href="CPS3/"><img src="docs/assets/cps3-hardware-flyer.jpg" alt="Original Capcom CP-System III hardware promotional brochure page" width="250"></a><br>
+<a href="CPS3/"><img src="docs/assets/cps3-third-strike-flyer.webp" alt="Original Street Fighter III: 3rd Strike arcade flyer" width="250"></a><br>
 <h3><a href="CPS3/">Capcom CPS III</a></h3>
 <strong>Capcom · 1996–1999</strong><br>
 Six legendary fighters, one ambitious FPGA project.<br><br>
