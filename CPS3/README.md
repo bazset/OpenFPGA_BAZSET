@@ -4,7 +4,7 @@
 
 <h3>OpenFPGA COLLECTION</h3>
 
-<img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Capcom CPS III reference artwork" width="520">
+<img src="../docs/assets/cps3-hardware-flyer.jpg" alt="Original 1997 Capcom CP-System III hardware promotional brochure page" width="420">
 
 # Capcom CPS III
 
@@ -41,7 +41,7 @@ View the original BAZSET post for gameplay footage and release information. Patr
 </tr>
 </table>
 
-*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: [Capcom Unity](https://www.capcom-unity.com/) and [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/sfiii) Street Fighter III reference image. Game imagery belongs to its respective rights holders.*
+*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: [Capcom Unity](https://www.capcom-unity.com/) and [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/sfiii) Street Fighter III reference image; [original Capcom CPS III hardware promotional brochure (1997), Arcade Flyer Archive](https://flyers.arcade-museum.com/videogames/show/1044). Game imagery belongs to its respective rights holders.*
 
 ## 💡 Did you know?
 

@@ -4,7 +4,7 @@
 
 <h3>OpenFPGA COLLECTION</h3>
 
-<img src="https://i.imgur.com/XdOimJ9.jpg" alt="Toki reference artwork" width="520">
+<img src="../docs/assets/toki-japanese-flyer.webp" alt="Original Japanese JuJu Densetsu (Toki) arcade flyer" width="420">
 
 # Toki
 
@@ -37,7 +37,7 @@ A wicked spell has turned our hero into an ape! Spit magical projectiles, leap o
 </tr>
 </table>
 
-*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: [Arcade History](https://www.arcade-history.com/game/1235), Xataka/Blogs.es and RetroBros arcade reference imagery; cover reference from Imgur. Game imagery belongs to its respective rights holders.*
+*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: [Arcade History](https://www.arcade-history.com/game/1235), Xataka/Blogs.es and RetroBros arcade reference imagery; original Japanese flyer supplied by BAZSET. Game imagery belongs to its respective rights holders.*
 
 
 ## 🏆 Arcade-accurate by design

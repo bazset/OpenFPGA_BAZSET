@@ -123,7 +123,7 @@ Roll into a hip-hop street brawl.<br><br>
 <br><a href="https://www.patreon.com/bazset/posts/b-rap-boys-1992-177829797"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
 <td align="center" width="50%">
-<a href="Toki/"><img src="https://i.blogs.es/094490/180719-mejores1989-19/450_1000.webp" alt="Toki arcade reference" width="250"></a><br>
+<a href="Toki/"><img src="docs/assets/toki-japanese-flyer.webp" alt="Original Japanese JuJu Densetsu (Toki) arcade flyer" width="250"></a><br>
 <h3><a href="Toki/">Toki</a></h3>
 <strong>TAD Corporation · 1989</strong><br>
 Owner-play-tested arcade accuracy, authentic slowdown &amp; Cutting Room Floor extras.<br><br>
@@ -169,7 +169,7 @@ Follow the projects in development. Historical previews may have known issues; s
 <a href="Gals_Panic_II/">Game page and known issues</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip">Experimental ZIP</a>
 </td>
 <td align="center" width="50%">
-<a href="CPS3/"><img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Capcom CPS III arcade reference" width="250"></a><br>
+<a href="CPS3/"><img src="docs/assets/cps3-hardware-flyer.jpg" alt="Original Capcom CP-System III hardware promotional brochure page" width="250"></a><br>
 <h3><a href="CPS3/">Capcom CPS III</a></h3>
 <strong>Capcom · 1996–1999</strong><br>
 Six legendary fighters, one ambitious FPGA project.<br><br>
