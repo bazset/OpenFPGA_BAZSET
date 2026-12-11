@@ -52,7 +52,7 @@ Happy Gaming!
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**8 public releases · 7 development / experimental projects · 15 total**
+**8 public releases · 8 development / experimental projects · 16 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -224,7 +224,14 @@ Enter a magical world in Data East’s fantasy gun game.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Dragon_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
-
+<td align="center" width="50%">
+<a href="Sega_System_1_2/"><img src="docs/assets/sega-system12/wbml-flyer.jpg" alt="Wonder Boy in Monster Land original arcade flyer" width="250"></a><br>
+<h3><a href="Sega_System_1_2/">Sega System 1 / System 2</a></h3>
+<strong>Sega · 1983–1987</strong><br>
+Wonder Boy, Monster Land, Flicky, Choplifter and more in one planned Arcade Multi core.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Sega_System_1_2/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
+</td>
 </tr>
 </table>
 

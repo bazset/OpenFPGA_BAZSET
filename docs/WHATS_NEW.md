@@ -16,6 +16,7 @@
 
 ## New Development Lab entries
 
+- [Sega System 1 / 2](../Sega_System_1_2/) — early P001 Pocket development, 30 staged game/version profiles, batch ROM Builder planned; no public installable package.
 - [Gorf](../Gorf/) — P008 platform verification (138 Python tests, 30 HDL simulations; 61/61 checks) completed. Awaiting upstream licence clarification; no playable or installable package.
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
 - [Asuka & Asuka](../Asuka_and_Asuka/) — in development; no public installable package.
