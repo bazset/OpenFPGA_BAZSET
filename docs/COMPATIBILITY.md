@@ -20,7 +20,7 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | [Toki](../Toki/) | 🟢 Released | P024 (0.24.4) | Horizontal | Owner-tested baseline; multiplayer not qualified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip) |
 | [Capcom CPS III](../CPS3/) | 🟠 Experimental | P066 historical preview | Horizontal | Title-specific; unverified | [Historical ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) |
 | [Gorf](../Gorf/) | 🟠 Awaiting licence clarification | No release | Vertical | Not verified on Pocket | None |
-| [Mug Smashers](../Mug_Smashers/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
+| [Mug Smashers](../Mug_Smashers/) | Released | 1.0.0 (P012) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip) |
 | [The Berlin Wall](../The_Berlin_Wall/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
@@ -40,7 +40,7 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | Toki | `toki.zip` / `juju.zip` (parent if needed) | [Guide](../Toki/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | Capcom CPS III | `Package-specific` | [Guide](../CPS3/README.md) | Historical package-specific builder |
 | Gorf | Not finalized | [Development page](../Gorf/README.md) | Not released |
-| Mug Smashers | Not finalized | [Development page](../Mug_Smashers/README.md) | Not released |
+| Mug Smashers | mugsmash.zip | [Guide](../Mug_Smashers/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | The Berlin Wall | Not finalized | [Development page](../The_Berlin_Wall/README.md) | Not released |
 | Space Gun | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
 | Dragon Gun | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |

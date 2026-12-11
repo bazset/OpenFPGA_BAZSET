@@ -11,9 +11,12 @@
 **Electronic Devices • 1990 • ANALOGUE POCKET**
 
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
-[All BAZSET Cores](../)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip)
+![VERSION](https://img.shields.io/badge/CORE-1.0.0%20(P012)-238636?style=for-the-badge)
+
+[ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [All BAZSET Cores](../)
 
 </div>
 
@@ -52,11 +55,22 @@ Motorola 68000; Zilog Z80; Yamaha YM2151 and OKI6295.
 
 ## 🎮 Pocket controls
 
-Original arcade: eight-way joystick, three buttons. Pocket button mapping is not finalized.
+Original arcade: eight-way joystick, three buttons. Pocket mapping:
 
-## 🧪 Development Lab
+| Pocket input | Action |
+| --- | --- |
+| D-pad | Move |
+| B | Punch |
+| A | Jump |
+| X | Kick |
+| Start | Start |
+| Select | Coin |
 
-Mug Smashers is in development for the BAZSET Analogue Pocket collection. This is a project announcement, not a hardware-qualified or installable release.
+![Mug Smashers illustrated controls](../docs/assets/controls-mug_smashers.svg)
+
+## Release 1.0.0 (P012)
+
+The original P011 framework readiness repair was retained. P012 corrects the OKI sound effect level by +12.04 dB relative to the previous mixer, preserves FM music gain, and saturates mixed audio instead of wrapping. The owner tested P012 on original Pocket hardware and reported the result was perfect. All 144 reported timing checks were nonnegative (minimum +0.107 ns). The public archive uses the exact hardware-tested bitstream, with Library-compatible metadata. Dock, multiplayer and original PCB analog audio parity have not been independently qualified.
 
 | | Details |
 | --- | --- |
@@ -64,25 +78,35 @@ Mug Smashers is in development for the BAZSET Analogue Pocket collection. This i
 | Original arcade era | 1990 |
 | Genre | Scrolling beat-em-up |
 | Target platform | Analogue Pocket |
-| Status | In development |
+| Display | Horizontal |
+| Status | Released, owner hardware tested |
+| FPGA revision | P012 |
 
-Focus: stable framework startup and graphics/sound qualification before a public package.
+## ROM Builder and installation
 
-No public bitstream, ROM Builder or installation instructions are available in this folder yet. No game ROMs are distributed.
+1. Download and extract the Pocket ZIP directly to the root of the SD card.
+2. Run BAZSET_MugSmashers_Pocket_ROM_Builder.exe on Windows.
+3. Select your own compatible mugsmash.zip and the SD card root.
+4. The builder checks the input chip CRCs and final SHA-256, creating Assets/mugsmash/common/mugsmash.rom (6,062,080 bytes).
+5. Launch Mug Smashers from openFPGA.
 
-## 📥 Installation
+No original game ROMs are included. [Illustrated guide](../docs/ROM_BUILDER_GUIDE.md) | [ROM Builder source](tools/rom_builder/) | [Beginner instructions](START_HERE.txt).
 
-There is currently no installable public package for this project. For the released cores, use the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+## Developer information
+
+[Build instructions](BUILD.md) | [Exact corresponding FPGA sources](source/) | [Source hashes](P012_SOURCE_SHA256.json) | [Release verification](RELEASE_VERIFICATION.json) | [License and notices](NOTICE.txt).
+
+The source hierarchy is self-contained for Quartus Prime 17.0.2 Lite with Cyclone V support; it requires no game ROM to compile. The original framework headers and upstream licenses are retained.
 
 ## Credits and references
 
-Original arcade title: Electronic Devices. [Museum of the Game — Mug Smashers](https://www.arcade-museum.com/Videogame/mug-smashers) provides historical reference information. Any upstream FPGA hardware source and applicable contributor credits will be documented when the corresponding source snapshot is published. Game names and historical references belong to their respective rights holders.
+Original arcade title: Electronic Devices. [Museum of the Game — Mug Smashers](https://www.arcade-museum.com/Videogame/mug-smashers) provides historical reference information. FPGA implementation by BAZSET, with FX68K, JT51/JT6295, TV80 and Analogue Pocket Framework contributions; see the included upstream licenses and notices. Game names and historical references belong to their respective rights holders.
 
 <div align="center">
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_)
+[Patreon](https://www.patreon.com/c/bazset) • [Slop Goblins Discord](https://discord.gg/epjZXhukK) | [X / Twitter](https://x.com/bazset_)
 
 **Happy Gaming!**
 

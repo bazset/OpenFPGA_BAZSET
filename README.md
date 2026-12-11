@@ -52,7 +52,7 @@ Happy Gaming!
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**7 public releases · 6 development projects · 13 total**
+**8 public releases · 5 development projects · 13 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -143,7 +143,15 @@ A monk battles supernatural creatures through a colourful underworld.<br><br>
 <a href="Bonze_Adventure/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Bonze Adventure"></a>
 </td>
-<td align="center" width="50%"></td>
+<td align="center" width="50%">
+<a href="Mug_Smashers/"><img src="https://images.launchbox-app.com/3b92350c-4298-4b34-a122-b253d26e4983.jpg" alt="Mug Smashers — Original arcade marquee" width="250"></a><br>
+<h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
+<strong>Electronic Devices · 1990</strong><br>
+A colourful Italian street brawler with weapon pickups.<br><br>
+<img src="https://img.shields.io/badge/CORE-1.0.0%20Released-238636?style=flat-square" alt="Released"><br><br>
+<a href="Mug_Smashers/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Mug Smashers"></a>
+</td>
 </tr>
 </table>
 
@@ -174,14 +182,7 @@ Defend Earth across five space battles with a talking arcade enemy.<br><br>
 <img src="https://img.shields.io/badge/STATUS-AWAITING%20LICENCE%20CLARIFICATION-d97706?style=flat-square" alt="Awaiting licence clarification"><br><br>
 <a href="Gorf/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
-<td align="center" width="50%">
-<a href="Mug_Smashers/"><img src="https://images.launchbox-app.com/3b92350c-4298-4b34-a122-b253d26e4983.jpg" alt="Mug Smashers — Original arcade marquee" width="250"></a><br>
-<h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
-<strong>Electronic Devices · 1990</strong><br>
-A colourful Italian street brawler with weapon pickups.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
-<a href="Mug_Smashers/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
-</td>
+<td align="center" width="50%"></td>
 </tr>
 <tr>
 <td align="center" width="50%">

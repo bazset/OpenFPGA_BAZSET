@@ -17,12 +17,15 @@
 ## New Development Lab entries
 
 - [Gorf](../Gorf/) — P008 platform verification (138 Python tests, 30 HDL simulations; 61/61 checks) completed. Awaiting upstream licence clarification; no playable or installable package.
-- [Mug Smashers](../Mug_Smashers/) — in development; no public installable package.
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 
 ## Published core snapshots
+
+### [Mug Smashers](../Mug_Smashers/) - 1.0.0 (P012)
+
+- Owner-tested on Pocket. Sound effects corrected by +12.04 dB nominal, FM music unchanged, clipping protection, timing checks nonnegative. ROM Builder and corresponding FPGA sources included.
 
 ### [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011)
 
