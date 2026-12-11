@@ -26,7 +26,7 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Bonze Adventure](../Bonze_Adventure/) | Released | 1.0.0 (P011) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip) |
 | [Gals Panic II](../Gals_Panic_II/) | In development — P029 experimental preview; known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
-| [Asuka & Asuka](../Asuka_and_Asuka/) | In development | No release | Vertical | Not verified on Pocket | None |
+| [Asuka & Asuka](../Asuka_and_Asuka/) | Released | 1.0.0 (P011) | Vertical | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) |
 | [Sega System 1 / 2](../Sega_System_1_2/) | In development | No release | Varies by title | Not verified on Pocket | None |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat; CPS III P066 is a historical, non-timing-closed experimental preview. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
@@ -49,7 +49,7 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | Dragon Gun | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
 | Bonze Adventure | `bonzeadv.zip` and `cchip.zip` | [Guide](../Bonze_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | Gals Panic II | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
-| Asuka & Asuka | Not finalized | [Development page](../Asuka_and_Asuka/README.md) | Not released |
+| Asuka & Asuka | `asuka.zip` (World) | [Guide](../Asuka_and_Asuka/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | Sega System 1 / 2 | [30 staged MAME game/version profiles](../Sega_System_1_2/#planned-game-and-mame-rom-catalogue) | [Development page](../Sega_System_1_2/) | Batch builder in development; not released |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.

@@ -19,11 +19,15 @@
 - [Sega System 1 / 2](../Sega_System_1_2/) — early P001 Pocket development, 30 staged game/version profiles, batch ROM Builder planned; no public installable package.
 - [Gorf](../Gorf/) — P008 platform verification (138 Python tests, 30 HDL simulations; 61/61 checks) completed. Awaiting upstream licence clarification; no playable or installable package.
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
-- [Asuka & Asuka](../Asuka_and_Asuka/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 
 ## Published core snapshots
+
+### [Asuka & Asuka](../Asuka_and_Asuka/) - 1.0.0 (P011), December 11, 2026
+
+- Owner-tested on Analogue Pocket. ROM-free release ZIP, verified Windows ROM Builder and locked source snapshot included.
+
 
 ### [Gals Panic II](../Gals_Panic_II/) — in development (P029 experimental preview)
 

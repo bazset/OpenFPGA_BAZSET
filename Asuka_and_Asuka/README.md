@@ -11,9 +11,9 @@
 **TAITO · 1988/1989 · ANALOGUE POCKET**
 
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/STATUS-RELEASED-22863a?style=for-the-badge)
 
-[All BAZSET Cores](../)
+[Download Asuka & Asuka 1.0.0](Asuka_Pocket.zip) | [All BAZSET Cores](../)
 
 </div>
 
@@ -57,11 +57,20 @@ Keep moving to avoid enemy fire and watch the attack patterns of each boss. Lear
 
 ## Pocket controls
 
-Pocket controls, video orientation and multiplayer support are still being qualified. Original arcade controls are shown above; no final Pocket button mapping is promised.
+| Pocket | Action |
+| --- | --- |
+| D-pad | Move |
+| A | Fire |
+| B | Bomb |
+| Select | Coin |
+| Start | Start |
+| R | Service |
 
-## Development Lab
+Vertical display; owner-tested on Pocket. Multiplayer and Dock have not been independently qualified.
 
-Asuka & Asuka is in active development for the BAZSET Analogue Pocket collection, based on the existing FPGA hardware implementation.
+## Release 1.0.0 (P011)
+
+The first public release uses the exact P011 bitstream confirmed working on Analogue Pocket by BAZSET. The source snapshot and builder are included in this repository.
 
 | | Details |
 | --- | --- |
@@ -69,18 +78,23 @@ Asuka & Asuka is in active development for the BAZSET Analogue Pocket collection
 | Arcade era | 1988/1989 |
 | Genre | Vertical scrolling shooter |
 | Target platform | Analogue Pocket |
-| Status | **In development** |
-| Public release | Not yet available |
+| Status | **Released** |
+| Public release | [ROM-free ZIP](Asuka_Pocket.zip) |
 
-Current focus: reliable hardware boot and ROM loading, followed by gameplay, video, audio and control qualification. Private test candidates are not public installable releases.
+P011 corrects SDRAM read capture timing and sprite-cache write-data capture. Earlier private black-screen builds are superseded. This release does not claim exhaustive qualification of every feature.
 
 ## Installation
 
-There is no public package yet. Source, build instructions and a ROM-free install package will be published when ready. No game ROMs are distributed.
+1. Download [Asuka_Pocket.zip](Asuka_Pocket.zip) and extract Cores, Platforms and Assets to the root of your Pocket SD card.
+2. Run `BAZSET_Asuka_ROM_Builder.exe` on Windows. Select your own MAME `asuka.zip` (World), select the SD-card root or a staging folder, and click Build.
+3. The builder validates chip CRCs, output size (2,359,296 bytes) and SHA-256 before writing `Assets/asuka/common/asuka.rom`. If using a staging folder, copy that generated file to the SD card.
+4. Launch openFPGA > Arcade > Asuka & Asuka and select `asuka.rom`.
+
+No game ROMs are distributed. The builder's P009 label identifies the unchanged ROM assembly baseline used by P011. See [build instructions](BUILD.md), [release verification](RELEASE_SHA256.json), and [source notices](NOTICE.txt).
 
 ## Credits and references
 
-Original arcade title: Taito. [Arcade hardware reference](https://www.arcade-museum.com/tech-center/machine/asuka) · [Game Machine trade coverage](https://onitama.tv/gamemachine/pdf/19890201p.pdf#page=10) · [Original arcade imagery](https://gamesdb.launchbox-app.com/games/images/11637-asuka-asuka). Upstream FPGA contributor credits will be documented with the source snapshot.
+Original arcade title: Taito. [Arcade hardware reference](https://www.arcade-museum.com/tech-center/machine/asuka) · [Game Machine trade coverage](https://onitama.tv/gamemachine/pdf/19890201p.pdf#page=10) · [Original arcade imagery](https://gamesdb.launchbox-app.com/games/images/11637-asuka-asuka). Upstream FPGA contributor credits and licenses are preserved in the source snapshot; see [NOTICE.txt](NOTICE.txt).
 
 <div align="center">
 

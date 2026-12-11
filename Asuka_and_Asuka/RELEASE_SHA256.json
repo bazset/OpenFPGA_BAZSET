@@ -1,0 +1,8 @@
+{
+  "zip_sha256": "23301b373e5f4f5631ce82d7295f4fd5c8669c3431330b2167557e55b54a9590",
+  "tested_bitstream_sha256": "4ed861193f175dd62ca64ea451519ddd74cc1dec18d5fc868eea75eb37f9a1f8",
+  "source_lock_sha256": "ff0b4b83d3528b1d9baad15a88cb668195f43d33927e724d6006e018833715e6",
+  "rom_builder_sha256": "17acf303ac1bf8d80b50c943b96811ed98d322b769858ba972055ad614b85962",
+  "owner_tested": "P011 owner confirmed works; FPGA bytes unchanged",
+  "game_rom_included": false
+}

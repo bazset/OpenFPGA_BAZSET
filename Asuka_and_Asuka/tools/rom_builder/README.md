@@ -1,0 +1,2 @@
+# Asuka & Asuka ROM Builder
+The supplied Windows executable is the exact verified P009 builder used in the hardware-tested P011 package. Its P009 label refers to the unchanged ROM assembly baseline. Select your own MAME asuka.zip (World), choose the Pocket SD card root or a staging directory, and click Build. The builder verifies per-chip CRCs, output length and SHA-256; it refuses to overwrite conflicting data. No game ROMs are included.

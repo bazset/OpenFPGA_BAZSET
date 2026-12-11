@@ -1,0 +1,7 @@
+BAZSET Asuka & Asuka - 1.0.0 (hardware-tested P011)
+1. Extract Cores, Platforms and Assets to the root of your Pocket SD card.
+2. Run BAZSET_Asuka_ROM_Builder.exe on Windows. Select your own MAME asuka.zip (World), choose the SD-card root as the destination, then click Build.
+3. The builder creates and verifies Assets/asuka/common/asuka.rom (2,359,296 bytes). If you chose a staging folder, copy that file to the SD card.
+4. Open openFPGA > Arcade > Asuka & Asuka and select asuka.rom.
+A = Fire; B = Bomb; Select = Coin; Start = Start; R = Service; D-pad = Move.
+The FPGA bitstream is unchanged from the successful owner hardware test. No game ROMs are distributed. Happy Gaming!

@@ -193,8 +193,8 @@ Defend Earth across five space battles with a talking arcade enemy.<br><br>
 <h3><a href="Asuka_and_Asuka/">Asuka &amp; Asuka</a></h3>
 <strong>Taito · 1988/1989</strong><br>
 Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
-<a href="Asuka_and_Asuka/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"><br><br>
+<a href="Asuka_and_Asuka/Asuka_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Asuka core"></a>
 </td>
 </tr>
 <tr>
