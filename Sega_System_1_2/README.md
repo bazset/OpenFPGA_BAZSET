@@ -10,11 +10,11 @@
 
 **SEGA · 1983–1987 ARCADE ERA · ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-P001%20development-8b5cf6?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-B01%20(P001)-238636?style=for-the-badge)
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/STATUS-PUBLIC%20BETA-238636?style=for-the-badge)
 
-[MiSTer source and history](https://github.com/bazset/BAZSET_CORES/tree/main/Sega_System_1_2) · [Full ROM catalogue](#planned-game-and-mame-rom-catalogue) · [All BAZSET Cores](../)
+[MiSTer source and history](https://github.com/bazset/BAZSET_CORES/tree/main/Sega_System_1_2) · [Full ROM catalogue](#game-and-mame-rom-catalogue) · [All BAZSET Cores](../)
 
 </div>
 
@@ -24,9 +24,11 @@
 
 I spent a long time developing and refining my Sega System 1/2 core for MiSTer FPGA, building on the excellent original work by MiSTer-X and Blackwine. From Wonder Boy to Monster Land, I have worked on sound, sprite behaviour, scrolling, game-specific compatibility and lots of fun optional extras. Now it's time to bring that work to the Analogue Pocket!
 
-The plan is one **Arcade Multi** core, covering a whole family of Sega arcade classics rather than separate downloads for every game. Rescue hostages in Choplifter, gather little birds in Flicky, race against the clock in Wonder Boy and equip your hero for the next boss in Monster Land.
+This is one **Arcade Multi** core, covering a whole family of Sega arcade classics rather than separate downloads for every game. Rescue hostages in Choplifter, gather little birds in Flicky, race against the clock in Wonder Boy and equip your hero for the next boss in Monster Land.
 
-**This Pocket port is in early development.** The P001 engineering snapshot has no playable Pocket bitstream or public installation package.
+**B01 (P001) public beta is available!** Owner reported successful Pocket operation on December 11, 2026. All 57 ROM asset checksums passed; individual catalogue gameplay and timing closure are not fully qualified.
+
+**[Download SegaSystem12_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip)** (ROM-free).
 
 ## 📸 Screenshots & arcade artwork
 
@@ -80,82 +82,90 @@ The plan is one **Arcade Multi** core, covering a whole family of Sega arcade cl
 | Arcade era | 1983–1987 |
 | Genres | Platformer, puzzle, shooter, action and more |
 | Target platform | Analogue Pocket / openFPGA |
-| Core format | Arcade Multi (planned) |
+| Core format | Arcade Multi |
 | MiSTer baseline | BAZSET B24 (October 2026 source preview) |
 | Pocket development snapshot | P001 |
-| Current ROM catalogue | 30 game/version profiles |
-| Status | **In development — no public installable package** |
+| Current ROM catalogue | 57 game/version profiles |
+| Status | **Released - B01 public beta; owner smoke test passed** |
 
-## Planned game and MAME ROM catalogue
+## Game and MAME ROM catalogue
 
-This is the full set of 30 profiles in the current Pocket ROM Builder staging catalogue. Multiple versions of the same game are deliberately listed separately. The previous MiSTer beta included 65 configurations, including alternative versions, bootlegs and experimental protected sets; that larger historical set is **not** yet the Pocket support list.
+The actual B01 instance catalogue contains 57 game/version profiles (55 ordinary, two experimental special-control entries: Dakkochan House and Water Match). MAME parent archives may also be required for split/merged sets; the builder discovers them recursively. A filename alone does not guarantee the required checksums match.
 
-The archive column records the exact recognized filenames from each staged profile, including parent archives and split-set names where they differ. A filename alone does not guarantee the contents match: the builder checks required ROM data. All entries are development targets, not verified playable Pocket games.
+| Game / revision | MAME set | Pocket asset |
+|---|---|---|
+| 4-D Warriors (315-5162) | `4dwarrio.zip` | `4dwarrio.rom` |
+| Brain | `brain.zip` | `brain.rom` |
+| Bullfight (315-5065) | `bullfgt.zip` | `bullfgt.rom` |
+| Choplifter (unprotected) | `chopliftu.zip` | `chopliftu.rom` |
+| Dakkochan House | `dakkochn.zip` | `dakkochn.rom` |
+| Flicky (128k Version (B22 source-only candidate) | `flickya.zip` | `flickya.rom` |
+| Flicky (128k Version (B22 source-only candidate) | `flickys2.zip` | `flickys2.rom` |
+| Flicky (128k Version, 315-5051) | `flicky.zip` | `flicky.rom` |
+| Flicky (64k Version (B22 source-only candidate) | `flickyo.zip` | `flickyo.rom` |
+| Flicky (64k Version (B22 source-only candidate) | `flickys1.zip` | `flickys1.rom` |
+| Flicky (64k Version (B22 source-only candidate) | `flickyup.zip` | `flickyup.rom` |
+| Gardia (317-0006) | `gardia.zip` | `gardia.rom` |
+| Gardia (317-0007_ (B22 source-only candidate) | `gardiab.zip` | `gardiab.rom` |
+| Gonbee no I'm Sorry (315-5110 (B22 source-only candidate) | `imsorryj.zip` | `imsorryj.rom` |
+| Heavy Metal (315-5135) | `hvymetal.zip` | `hvymetal.rom` |
+| I'm Sorry | `imsorry.zip` | `imsorry.rom` |
+| Mister Viking (315-5041 (B22 source-only candidate) | `mrvikingj.zip` | `mrvikingj.rom` |
+| Mister Viking (315-5041) | `mrviking.zip` | `mrviking.rom` |
+| My Hero (bootleg (B22 source-only candidate) | `myherobl.zip` | `myherobl.rom` |
+| My Hero | `myhero.zip` | `myhero.rom` |
+| Ninja (315-5102) (B22 source-only candidate) | `ninja.zip` | `ninja.rom` |
+| Noboranka (bootleg) | `nobb.zip` | `nobb.rom` |
+| Pitfall II (315-5093 (B22 source-only candidate) | `pitfall2a.zip` | `pitfall2a.rom` |
+| Pitfall II (315-5093) | `pitfall2.zip` | `pitfall2.rom` |
+| Pitfall II (not encrypted) (B22 source-only candidate) | `pitfall2u.zip` | `pitfall2u.rom` |
+| Rafflesia (315-5162) | `raflesia.zip` | `raflesia.rom` |
+| Rafflesia (not encrypted) (B22 source-only candidate) | `raflesiau.zip` | `raflesiau.rom` |
+| Regulus (315-5033) (B22 source-only candidate) | `reguluso.zip` | `reguluso.rom` |
+| Regulus (315-5033, Rev A.) | `regulus.zip` | `regulus.rom` |
+| Regulus (not encrypted) (B22 source-only candidate) | `regulusu.zip` | `regulusu.rom` |
+| Sanrin San Chan (Japan (B22 source-only candidate) | `ssanchan.zip` | `ssanchan.rom` |
+| Sega Ninja (315-5102) | `seganinj.zip` | `seganinj.rom` |
+| Spatter (315-5099) (B22 source-only candidate) | `spattera.zip` | `spattera.rom` |
+| Spatter (315-5xxx) | `spatter.zip` | `spatter.rom` |
+| Star Jacker (Sega) | `starjack.zip` | `starjack.rom` |
+| Star Jacker | `starjacks.zip` | `starjacks.rom` |
+| SWAT (315-5048) | `swat.zip` | `swat.rom` |
+| TeddyBoy Blues (315-5115 (B22 source-only candidate) | `teddybbo.zip` | `teddybbo.rom` |
+| TeddyBoy Blues (315-5115, New Ver.) | `teddybb.zip` | `teddybb.rom` |
+| The Togyu (315-5065 (B22 source-only candidate) | `thetogyu.zip` | `thetogyu.rom` |
+| Toki no Senshi - Chrono Soldier (MC-8123, 317-0040) - source staged | `tokisens.zip` | `tokisens.rom` |
+| Toki no Senshi - Chrono Soldier (prototype_) (B22 source-only candidate) | `tokisensa.zip` | `tokisensa.rom` |
+| UFO Senshi Yohko Chan (MC-8123, 317-0064) - source staged | `ufosensi.zip` | `ufosensi.rom` |
+| Up'n Down (not encrypted) (B22 source-only candidate) | `upndownu.zip` | `upndownu.rom` |
+| Up_n Down (315-5030) | `upndown.zip` | `upndown.rom` |
+| Water Match (315-5064) | `wmatch.zip` | `wmatch.rom` |
+| Wonder Boy (315-5162 (B22 source-only candidate) | `wboy4.zip` | `wboy4.rom` |
+| Wonder Boy (prototype_) (B22 source-only candidate) | `wboyu.zip` | `wboyu.rom` |
+| Wonder Boy (set 1, 315-5177) | `wboy.zip` | `wboy.rom` |
+| Wonder Boy (set 2 (B22 source-only candidate) | `wboy2.zip` | `wboy2.rom` |
+| Wonder Boy (set 2 (B22 source-only candidate) | `wboyo.zip` | `wboyo.rom` |
+| Wonder Boy (set 3 (B22 source-only candidate) | `wboy3.zip` | `wboy3.rom` |
+| Wonder Boy Deluxe (B22 source-only candidate) | `wbdeluxe.zip` | `wbdeluxe.rom` |
+| Wonder Boy in Monster Land (English - Virtual Console Decrypted) | `wbmlvcd.zip` | `wbmlvcd.rom` |
+| Wonder Boy in Monster Land (Japan New Ver., MC-8123) | `wbml.zip` | `wbml.rom` |
+| Wonder Boy_ Monster Land (English (B22 source-only candidate) | `wbmlvc.zip` | `wbmlvc.rom` |
+| Wonder Boy_ Monster Land (Japan Old Ver. (B22 source-only candidate) | `wbmljo.zip` | `wbmljo.rom` |
 
-| Game / version | MAME short name | Recognized MAME ZIP filenames |
-| --- | --- | --- |
-| 4-D Warriors (315-5162) | `4dwarrio` | `4dwarrio.zip` |
-| Block Gal (MC-8123B, 317-0029) | `blockgal` | `blockgal.zip` |
-| Brain | `brain` | `brain.zip` |
-| Bullfight (315-5065) | `bullfgt` | `bullfgt.zip` |
-| Choplifter (unprotected) | `chopliftu` | `choplift.zip`, `chopliftu.zip` |
-| Dakkochan House | `dakkochn` | `dakkochn.zip` |
-| Flicky (128k Version, 315-5051) | `flicky` | `flicky.zip` |
-| Gardia (317-0006) | `gardia` | `gardia.zip` |
-| Heavy Metal (315-5135) | `hvymetal` | `hvymetal.zip` |
-| I'm Sorry | `imsorry` | `imsorry.zip` |
-| Mister Viking (315-5041) | `mrviking` | `mrviking.zip` |
-| My Hero | `myhero` | `myhero.zip` |
-| Noboranka (bootleg) | `nobb` | `nob.zip`, `nobb.zip` |
-| Pitfall II (315-5093) | `pitfall2` | `pitfall2.zip` |
-| Rafflesia (315-5162) | `raflesia` | `raflesia.zip` |
-| Regulus (315-5033, Rev A.) | `regulus` | `regulus.zip` |
-| Sega Ninja (315-5102) | `seganinj` | `seganinj.zip` |
-| Spatter (315-5xxx) | `spatter` | `spatter.zip` |
-| Star Jacker | `starjacks` | `starjack.zip`, `starjacks.zip` |
-| Star Jacker (Sega) | `starjack` | `starjack.zip` |
-| SWAT (315-5048) | `swat` | `swat.zip` |
-| TeddyBoy Blues (315-5115, New Ver.) | `teddybb` | `teddybb.zip` |
-| Toki no Senshi - Chrono Soldier (MC-8123, 317-0040) - BAZSET b21 beta | `tokisens` | `tokisens.zip` |
-| UFO Senshi Yohko Chan (MC-8123, 317-0064) - BAZSET b21 beta | `ufosensi` | `ufosensi.zip` |
-| Up'n Down (315-5030) | `upndown` | `upndown.zip` |
-| Water Match (315-5064) | `wmatch` | `wmatch.zip` |
-| Wonder Boy (set 1, 315-5177) | `wboy` | `wboy.zip` |
-| Wonder Boy (World / English, 315-5177) | `wboy` | `wboy.zip` |
-| Wonder Boy in Monster Land (English - Virtual Console Decrypted) | `wbmlvcd` | `wbml.zip`, `wbmlvcd.zip` |
-| Wonder Boy in Monster Land (Japan New Ver., MC-8123) | `wbml` | `wbml.zip` |
 
-**Special cases:** Block Gal, protected Choplifter, protected Noboranka, Shooting Master and other protection-heavy variants have outstanding work in the older MiSTer development history. Shooting Master is not in the current Pocket profile catalogue. Dakkochan House's unusual Mahjong controls require dedicated qualification. Support for additional variants will be documented as they are integrated and tested.
+## Pocket controls and Monster Land cheats
 
-## 🎮 Pocket controls
+Per-game controls and DIP options use the supplied APF instances. The seven optional Monster Land cheats are beta, off by default, and nonpersistent; the supported cheat instance is `wbmlvcd`, not `wbmlvc`. Other games do not expose the cheat menu. Jukebox, replays and high-score extras are omitted. Special controls and multiplayer are not fully tested.
 
-Each game will have a game-specific control profile and the proper screen orientation. The Pocket mapping and external controller behaviour are not yet hardware-qualified.
+## Batch ROM Builder & installation
 
-| Original arcade example | Controls |
-| --- | --- |
-| Wonder Boy | Left/right movement, jump and attack |
-| Wonder Boy in Monster Land | Move, jump and attack |
-| Flicky | Move and jump |
-| Choplifter | Directional movement and action controls |
-| Dakkochan House | Special Mahjong control matrix; mapping pending |
+1. [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip).
+2. Extract to your Pocket SD root.
+3. Run **ROM Builder / Build All Games.bat** on Windows, choose your own MAME ROM collection folder and the SD root; click **BUILD ALL GAMES** once.
+4. Run **Verify Pocket ROMs.bat** against the SD root. Files must be in `Assets/segasys12/common/`; missing files trigger framework ROM ID 1. Matching existing files are preserved; incompatible files are not silently overwritten.
+5. Eject safely and choose the Sega System 1 / 2 Arcade Multi entry in openFPGA.
 
-No final Pocket button assignments, high-score persistence, multiplayer or optional cheats are promised at this stage.
-
-## 📦 Batch ROM Builder & installation
-
-Because this core has so many games, I don't want anyone to have to process the ROMs one at a time.
-
-The planned Windows BAZSET ROM Builder will be able to:
-
-1. Point it at a folder containing your own legally obtained MAME ZIPs (including subfolders).
-2. Select an output folder or the Pocket SD card.
-3. Click **BUILD ALL GAMES** once.
-4. Match recognized archives, check required chip CRCs, assemble the appropriate game data and skip missing or incompatible profiles without stopping the entire batch.
-5. Review the result log. The provisional output path is `Assets/segasys12/common/`, with .rom files containing game-specific metadata.
-
-The development builder already has a staged profile catalogue. Final packaging, game compatibility, Pocket ROM loading and asset placement still need hardware qualification. There is **no public core ZIP or ROM Builder download yet**. See the [BAZSET ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) for the usual workflow used by released cores.
-
-No commercial game ROMs are included or distributed.
+No copyrighted ROMs are included. See [BUILD.md](BUILD.md), [qualification](BUILD_QUALIFICATION.json) and [compatibility](COMPATIBILITY.txt). The fitted build has positive global setup/hold and SDRAM margins, but unresolved reset recovery (-13.210 ns); it is not fully timing-closed.
 
 ## 🔧 Developer information
 
@@ -171,29 +181,9 @@ My earlier MiSTer work included the following enhancements and investigations:
 
 These are historical MiSTer development features, **not a promise that they are already available on the Pocket**. The goal is to preserve the original arcade behaviour first, then qualify useful optional features.
 
-### Current Pocket development
+### Current Pocket release
 
-| Milestone | Progress |
-| --- | --- |
-| P001 baseline | Based on BAZSET B24; existing board logic retained |
-| Simulation | Static reference audit and partial elaboration passed; synthetic slot-router tests passed |
-| ROM Builder | Staged batch conversion catalogue; hardware qualification pending |
-| Integration | APF transport, memory service, reset, clocks, audio, video and game-specific control mapping still in progress |
-| Hardware build | No Pocket RBF produced at the P001 checkpoint |
-| Release | No public installable package |
-
-The next priorities are memory-efficient ROM storage, complete mixed-language simulation and Pocket transport verification, then FPGA fitting and real-device testing.
-
-### Source and credits
-
-- [BAZSET Sega System 1/2 MiSTer source](https://github.com/bazset/BAZSET_CORES/tree/main/Sega_System_1_2)
-- Original FPGA core: [MiSTer-X / Blackwine Arcade-SEGASYS1_MiSTer](https://github.com/blackwine/Arcade-SEGASYS1_MiSTer).
-- BAZSET MiSTer modifications and Analogue Pocket adaptation.
-- Upstream GPLv3 and individual component notices will be retained with the published Pocket source. The Pocket source and build instructions will be made available when ready.
-
----
-
-<div align="center">
+B01 public beta (P001); owner smoke test passed. 57 assets verified, full gameplay checks pending. See BUILD.md.
 
 ## Follow BAZSET
 

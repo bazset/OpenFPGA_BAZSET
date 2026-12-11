@@ -1,0 +1,8 @@
+{
+  "version": "B01 (P001)",
+  "zip_sha256": "a15f676260e851a63667dd7e466b1f4364ecdf9401d0a9fe1b3725917ea8dc8a",
+  "bitstream_sha256": "f0f45a40157ba74b7babc63ad6d7f83d3a8fd745b56b0e7c6ca82aa524bd24d5",
+  "rom_files_in_archive": 0,
+  "owner_smoke_test_pass": true,
+  "full_timing_pass": false
+}

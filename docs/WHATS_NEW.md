@@ -16,12 +16,16 @@
 
 ## New Development Lab entries
 
-- [Sega System 1 / 2](../Sega_System_1_2/) — early P001 Pocket development, 30 staged game/version profiles, batch ROM Builder planned; no public installable package.
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 
 ## Published core snapshots
+
+### [Sega System 1 / 2](../Sega_System_1_2/) ? B01 public beta (December 11, 2026)
+
+Owner confirmed the core works on Pocket after installing all 57 matching ROM assets. Includes native batch ROM Builder, ROM installation preflight, and optional Monster Land cheats. Timing recovery and full game coverage remain unqualified. [Download ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip).
+
 
 ### [Gorf](../Gorf/) - 1.1.0 (B02/P016), December 11, 2026
 
