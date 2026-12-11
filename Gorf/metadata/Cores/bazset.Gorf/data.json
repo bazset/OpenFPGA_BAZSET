@@ -10,8 +10,8 @@
         "extensions": [
           "rom"
         ],
-        "size_exact": 32768,
-        "size_maximum": 32768,
+        "size_exact": 33280,
+        "size_maximum": 33280,
         "address": "0x10000000",
         "filename": "gorf.rom"
       }

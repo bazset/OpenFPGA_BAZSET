@@ -129,7 +129,7 @@ Rescue stolen hearts in a charming maze adventure.<br><br>
 <strong>Dave Nutting Associates / Midway · 1981</strong><br>
 Defend Earth across five space battles. Owner-tested; voice disabled pending approval.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=flat-square" alt="Released"><br><br>
-<a href="Gorf/Gorf_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Gorf core"></a><br><a href="https://github.com/shufps/votrax-sc01a-vhdl/issues/4">Voice approval pending</a>
+<a href="Gorf/Gorf_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.1.0-395f9f?style=flat-square" alt="Download Gorf core"></a><br><strong>Voice restored (B02)</strong>
 </td>
 </tr>
 <tr>

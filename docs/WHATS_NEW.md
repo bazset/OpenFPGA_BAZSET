@@ -23,9 +23,9 @@
 
 ## Published core snapshots
 
-### [Gorf](../Gorf/) - 1.0.0 (P014a), December 11, 2026
+### [Gorf](../Gorf/) - 1.1.0 (B02/P016), December 11, 2026
 
-- Owner-confirmed Pocket build; ROM-free ZIP, verified ROM Builder and corresponding source. Voice disabled pending [upstream approval](https://github.com/shufps/votrax-sc01a-vhdl/issues/4).
+- Owner-confirmed Pocket build; ROM-free ZIP, verified ROM Builder and corresponding source. Speech restored using independent SC-01 synthesis and confirmed on Pocket. Rebuild the 33,280-byte asset with both user-supplied ZIPs; B01 assets are incompatible.
 
 ### [Asuka & Asuka](../Asuka_and_Asuka/) - 1.0.0 (P011), December 11, 2026
 

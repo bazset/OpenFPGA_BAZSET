@@ -6,10 +6,10 @@
         "gorf"
       ],
       "shortname": "Gorf",
-      "description": "Gorf (Midway, 1981) - speech disabled",
+      "description": "Gorf (Midway, 1981) - synthesized speech",
       "author": "bazset",
       "url": "https://github.com/bazset",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "date_release": "2026-12-11"
     },
     "framework": {

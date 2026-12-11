@@ -1,8 +1,8 @@
 # Build from source
 
-The corresponding hardware-tested FPGA source is in [source/P014_IRQ_AND_CDC](source/P014_IRQ_AND_CDC/), with SHA-256 lock for every input. The release uses the exact P014a tested bitstream. No speech RTL or proprietary game data is included.
+B02 (1.1.0) uses the owner-tested FPGA image from P016. Corresponding source: [P016_SC01_TIMING](source/P016_SC01_TIMING/). The previous B01 source remains available in [P014_IRQ_AND_CDC](source/P014_IRQ_AND_CDC/).
 
-From that directory, use Quartus Prime Lite 17.0 (Cyclone V 5CEBA4F23C8), running:
+From the P016 source directory, use Quartus Prime Lite 17.0 for Cyclone V 5CEBA4F23C8:
 
     quartus_map ap_core -c ap_core
     quartus_fit ap_core -c ap_core
@@ -10,8 +10,10 @@ From that directory, use Quartus Prime Lite 17.0 (Cyclone V 5CEBA4F23C8), runnin
     quartus_asm ap_core -c ap_core
     quartus_cpf -c -o bitstream_compression=on output_files/ap_core.sof output_files/ap_core_compressed.rbf
 
-Reverse bits in each byte of the compressed RBF for Pocket bit order, then place it at Cores/bazset.Gorf/bitstream.rbf_r using the metadata tree. Use the included ROM builder separately with user-supplied ROMs. Do not publish ROMs.
+Reverse the bits within each byte of the compressed RBF for Pocket bit order and place it at Cores/bazset.Gorf/bitstream.rbf_r using the metadata tree. The included equation-generated coefficient banks can be reproduced with:
 
-P014 fit: 2,658/18,480 ALMs (14%), 2,259 registers, 69/308 RAM blocks; reported STA checks nonnegative (minimum slack 0.139 ns). P014a corrected missing interact.json and shortened slot name; owner confirmed the corrected package worked on hardware. Public release changes metadata only. Speech is disabled pending [approval](https://github.com/shufps/votrax-sc01a-vhdl/issues/4). No claim of exhaustive multiplayer, Dock or audio qualification.
+    python gen_filter_coeff.py --master-hz 756000 --out generated_filter_coeffs_756000
 
-See NOTICE.txt and COPYING for upstream licensing.
+See the included source lock and COEFFICIENTS.md for details. The separately supplied user asset is built with gorf_b02_builder.py; no original game or speech data is distributed.
+
+P016 fit: 6,461/18,480 ALMs, 99/308 RAM blocks, 34/66 DSPs. All 76 reported timing checks nonnegative, minimum slack +0.097 ns. Compressed image: 1,287,756 bytes. Owner confirmed speech on actual Pocket hardware. No claim of exhaustive Dock, multiplayer or Program 1 hardware qualification. See [release checksums](RELEASE_SHA256.json), [qualification](P016_QUALIFICATION.md), NOTICE.txt and COPYING.

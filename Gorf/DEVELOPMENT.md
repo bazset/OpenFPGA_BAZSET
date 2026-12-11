@@ -43,3 +43,8 @@ A two-slot rapid reset/restart and cancellation stress test reproduced the pre-P
 ## P008 hold checkpoint — 2026-12-10
 
 138/138 synthetic Python tests, 30/30 HDL simulations and 61/61 compile/test checks remain the latest verified baseline. See [essential hardware provenance follow-up](P008_ESSENTIAL_PROVENANCE_FOLLOWUP.md). The required pattern processor has no explicit licence notice in the examined source history; no independently licensed replacement has been established. The [Astrocade enquiry #32](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer/issues/32) and [Votrax enquiry #4](https://github.com/shufps/votrax-sc01a-vhdl/issues/4) remain open, awaiting clarification. Development is paused at this checkpoint rather than running further low-value generic tests or unqualified compilation. No playable core or installable package is available.
+
+
+## 2026-12-11: B02 / version 1.1.0 release
+
+P016 independent SC-01 speech implementation passed simulation, fit and timing checks, and the owner confirmed it working on Pocket. The public ZIP retains the tested FPGA image and omits all original ROM data. The new 33,280-byte asset must be rebuilt. See [P016 qualification](P016_QUALIFICATION.md) and [build instructions](BUILD.md). Historical B01 permission checkpoints remain as recorded; they do not block this independent implementation.

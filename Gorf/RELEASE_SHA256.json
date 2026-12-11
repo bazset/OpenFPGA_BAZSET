@@ -1,15 +1,18 @@
 {
-  "version": "1.0.0",
-  "tested_snapshot": "P014a",
-  "zip_sha256": "cb35fdbe13c23a72f61796c4bedb3b0a32d0fa09d685115e3fca869777a6d088",
-  "bitstream_sha256": "83deaf38319e42bc532516d2edab523f2cce19d4959fee8e5838afa6e34e43f8",
-  "source_files": 41,
+  "version": "1.1.0",
+  "tested_snapshot": "P016",
+  "release_label": "B02",
+  "zip_sha256": "da6888bb030480e49c79fa968b4b04066deffc0b1e1e07d87e79ee2fc11d027a",
+  "bitstream_sha256": "cd530cf4a94817b88017401cb1095c7a1f03a7d229e9d048496c215841ce0df7",
+  "source_files": 59,
   "rom_included": false,
   "owner_hardware_confirmed": "2026-12-11",
   "metadata_only_changes": [
     "version",
-    "cartridge_adapter integer -1 (cartridge power off)",
+    "description",
     "info.txt"
   ],
-  "speech": "disabled; permission pending"
+  "speech": "independent synthesized speech, owner-confirmed",
+  "compressed_rbf_bytes": 1287756,
+  "minimum_slack_ns": 0.097
 }
