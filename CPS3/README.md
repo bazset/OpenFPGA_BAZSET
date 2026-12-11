@@ -32,16 +32,26 @@ Capcom's final in-house arcade platform is renowned for expressive hand-drawn fi
 
 View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
-## 📸 Screenshots & arcade history
+## All six games planned for CPS III
+
+The goal is a single Analogue Pocket core supporting the entire original CPS III arcade library. These six titles are the intended lineup, not a claim that every title is already playable on Pocket. See the current development status and experimental P066 caveats below.
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Red Earth — arcade reference" width="320"><br><b>Red Earth — arcade reference</b></td>
-<td align="center" width="50%"><img src="https://data.spludlow.co.uk/mame/machine/sfiii.png" alt="Street Fighter III: New Generation" width="320"><br><b>Street Fighter III: New Generation</b></td>
+<td align="center" width="50%"><a href="https://gamesdb.launchbox-app.com/games/images/7956-red-earth"><img src="../docs/assets/cps3-games/redearth.png" alt="Red Earth / Warzard arcade gameplay screenshot" width="384"></a><br><b>Red Earth / Warzard (1996)</b><br>Fantasy boss battles and character progression.<br><a href="https://gamesdb.launchbox-app.com/games/images/7956-red-earth">Arcade reference</a></td>
+<td align="center" width="50%"><a href="https://gamesdb.launchbox-app.com/games/images/12251-street-fighter-iii-new-generation"><img src="../docs/assets/cps3-games/sfiii.png" alt="Street Fighter III: New Generation arcade gameplay screenshot" width="384"></a><br><b>Street Fighter III: New Generation (1997)</b><br>The first Street Fighter III entry introduced a new cast and parrying.<br><a href="https://gamesdb.launchbox-app.com/games/images/12251-street-fighter-iii-new-generation">Arcade reference</a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://gamesdb.launchbox-app.com/games/images/39182-street-fighter-iii-2nd-impact-giant-attack"><img src="../docs/assets/cps3-games/sfiii2.png" alt="Street Fighter III: 2nd Impact - Giant Attack arcade gameplay screenshot" width="384"></a><br><b>Street Fighter III: 2nd Impact - Giant Attack (1997)</b><br>Expanded roster and upgraded combat mechanics.<br><a href="https://gamesdb.launchbox-app.com/games/images/39182-street-fighter-iii-2nd-impact-giant-attack">Arcade reference</a></td>
+<td align="center" width="50%"><a href="https://gamesdb.launchbox-app.com/games/images/36950-jojos-venture"><img src="../docs/assets/cps3-games/jojo.png" alt="JoJo&#x27;s Venture arcade gameplay screenshot" width="384"></a><br><b>JoJo&#x27;s Venture (1998)</b><br>Manga-inspired fighting with Stand abilities.<br><a href="https://gamesdb.launchbox-app.com/games/images/36950-jojos-venture">Arcade reference</a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://gamesdb.launchbox-app.com/games/images/39183-street-fighter-iii-3rd-strike-fight-for-the-future"><img src="../docs/assets/cps3-games/sfiii3.png" alt="Street Fighter III: 3rd Strike - Fight for the Future arcade gameplay screenshot" width="384"></a><br><b>Street Fighter III: 3rd Strike - Fight for the Future (1999)</b><br>The third Street Fighter III entry, with Chun-Li&#x27;s return.<br><a href="https://gamesdb.launchbox-app.com/games/images/39183-street-fighter-iii-3rd-strike-fight-for-the-future">Arcade reference</a></td>
+<td align="center" width="50%"><a href="https://gamesdb.launchbox-app.com/games/images/32138-jojos-bizarre-adventure-heritage-for-the-future"><img src="../docs/assets/cps3-games/jojoba.jpg" alt="JoJo&#x27;s Bizarre Adventure: Heritage for the Future arcade gameplay screenshot" width="384"></a><br><b>JoJo&#x27;s Bizarre Adventure: Heritage for the Future (1999)</b><br>An expanded follow-up with additional characters and mechanics.<br><a href="https://gamesdb.launchbox-app.com/games/images/32138-jojos-bizarre-adventure-heritage-for-the-future">Arcade reference</a></td>
 </tr>
 </table>
 
-*Historical game and artwork references, not captures from the BAZSET Pocket core. Image sources: [Capcom Unity](https://www.capcom-unity.com/) and [MAME data / Spludlow](https://data.spludlow.co.uk/mame/machine/sfiii) Street Fighter III reference image; original 1999 Street Fighter III: 3rd Strike flyer supplied by BAZSET. Game imagery belongs to its respective rights holders.*
+*Authentic original arcade gameplay screenshots from the linked LaunchBox Games Database arcade entries. These are historical reference images, not captures of the BAZSET Pocket port. The 1999 Street Fighter III: 3rd Strike cover flyer was supplied by BAZSET. Game images belong to their respective rights holders.*
 
 ## 💡 Did you know?
 
