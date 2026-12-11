@@ -24,7 +24,7 @@
 
 ## Published core snapshots
 
-### [Gals Panic II](../Gals_Panic_II/) — P029 experimental
+### [Gals Panic II](../Gals_Panic_II/) — in development (P029 experimental preview)
 
 - Public preview with known incorrect completion percentages, intermittent background failures and unresolved strict timing. Includes the preserved P029 FPGA bytes, ROM Builder and documented source dependencies. Not a fully qualified release.
 

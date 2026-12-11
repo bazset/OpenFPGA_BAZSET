@@ -164,8 +164,8 @@ Follow the projects in development. Historical previews may have known issues; s
 <td align="center" width="50%">
 <a href="Gals_Panic_II/"><img src="docs/assets/gals-panic-ii-flyer.webp" alt="Gals Panic II original Kaneko arcade flyer" width="250"></a><br>
 <h3><a href="Gals_Panic_II/">Gals Panic II</a></h3>
-<strong>Kaneko · 1993</strong><br>Territory-capture puzzle; known percentage and background issues.<br><br>
-<img src="https://img.shields.io/badge/CORE-P029%20EXPERIMENTAL-d97706?style=flat-square" alt="Experimental P029"><br><br>
+<strong>Kaneko · 1993</strong><br>Territory-capture puzzle in development; known percentage and background issues.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Gals_Panic_II/">Game page and known issues</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip">Experimental ZIP</a>
 </td>
 <td align="center" width="50%">

@@ -12,7 +12,7 @@
 
 ![Core](https://img.shields.io/badge/CORE-P029-8b5cf6?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![Release](https://img.shields.io/badge/STATUS-EXPERIMENTAL-d97706?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Pocket_ZIP-d97706?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip)
 [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
@@ -25,7 +25,7 @@
 
 ## Welcome to Gals Panic II
 
-Kaneko's territory-capture arcade puzzle game challenges players to draw lines and claim areas of the playfield while avoiding enemies. This BAZSET Pocket port is available as a public experimental preview. The original game contains adult-themed content; the historical images below are external references, not Pocket captures. Game ROMs are not included.
+Kaneko's territory-capture arcade puzzle game challenges players to draw lines and claim areas of the playfield while avoiding enemies. This BAZSET Pocket port is in active development. P029 remains available as an experimental preview. The original game contains adult-themed content; the historical images below are external references, not Pocket captures. Game ROMs are not included.
 
 ## Known issues — please read before downloading
 
@@ -34,7 +34,7 @@ Kaneko's territory-capture arcade puzzle game challenges players to draw lines a
 - **Timing:** P029 did not close strict all-corner FPGA timing (worst setup slack -0.764 ns). Runtime instability or crashes are possible.
 - **Qualification:** The owner reports playable hardware with the above issues; the original P029 build receipt does not establish a separately recorded P029 hardware pass. Individual variants, Dock and diagnostic save export are not fully qualified.
 
-This is an **experimental release**, not a finished, fully accurate core. Back up your SD card before testing. [Report reproducible bugs](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml).
+The core is **in development**. P029 is an experimental preview, not a finished, fully accurate core. Back up your SD card before testing. [Report reproducible bugs](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml).
 
 
 ## 📸 Screenshots and original arcade artwork
@@ -83,7 +83,7 @@ Move along the existing boundary to stay out of danger. When you see an opening,
 | Original cabinet | JAMMA; 8-way joystick; up to 2 simultaneous players |
 | Pocket port | BAZSET |
 | Core | P029 (0.29.0-experimental) |
-| Status | Experimental — known issues |
+| Status | In development - P029 experimental preview with known issues |
 | Core folder | bazset.gp2test |
 | Asset folder | Assets/gp2_bazset/common/ |
 
