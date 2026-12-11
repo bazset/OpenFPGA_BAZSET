@@ -18,6 +18,7 @@
 
 - [Gorf](../Gorf/) — P008 platform verification (138 Python tests, 30 HDL simulations; 61/61 checks) completed. Awaiting upstream licence clarification; no playable or installable package.
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
+- [Asuka & Asuka](../Asuka_and_Asuka/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 

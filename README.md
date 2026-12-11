@@ -52,7 +52,7 @@ Happy Gaming!
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**8 public releases · 6 development / experimental projects · 14 total**
+**8 public releases · 7 development / experimental projects · 15 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -188,7 +188,14 @@ Defend Earth across five space battles with a talking arcade enemy.<br><br>
 <img src="https://img.shields.io/badge/STATUS-AWAITING%20LICENCE%20CLARIFICATION-d97706?style=flat-square" alt="Awaiting licence clarification"><br><br>
 <a href="Gorf/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
-<td align="center" width="50%"></td>
+<td align="center" width="50%">
+<a href="Asuka_and_Asuka/"><img src="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg" alt="Asuka &amp; Asuka - Original arcade promotional flyer" width="250"></a><br>
+<h3><a href="Asuka_and_Asuka/">Asuka &amp; Asuka</a></h3>
+<strong>Taito · 1988/1989</strong><br>
+Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter.<br><br>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
+<a href="Asuka_and_Asuka/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
+</td>
 </tr>
 <tr>
 <td align="center" width="50%">

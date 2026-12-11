@@ -25,8 +25,8 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | [Space Gun](../Space_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Dragon Gun](../Dragon_Gun/) | 🟠 In development | No release | Not verified | Not verified on Pocket | None |
 | [Bonze Adventure](../Bonze_Adventure/) | Released | 1.0.0 (P011) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip) |
-
 | [Gals Panic II](../Gals_Panic_II/) | Experimental — known percentage/background issues; timing not closed | P029 (0.29.0-experimental) | Vertical | Not fully qualified | [Experimental ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
+| [Asuka & Asuka](../Asuka_and_Asuka/) | In development | No release | Vertical | Not verified on Pocket | None |
 
 > **Released** means a public installable package, not a promise that every feature or configuration is fully qualified. B.Rap Boys M15 retains the documented timing qualification caveat; CPS III P066 is a historical, non-timing-closed experimental preview. Original arcade orientation and multiplayer do not automatically imply equivalent Pocket options.
 
@@ -47,7 +47,7 @@ A snapshot of the **published packages**, not private builds. Updated December 1
 | Space Gun | Not finalized | [Development page](../Space_Gun/README.md) | Not released |
 | Dragon Gun | Not finalized | [Development page](../Dragon_Gun/README.md) | Not released |
 | Bonze Adventure | `bonzeadv.zip` and `cchip.zip` | [Guide](../Bonze_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
-
 | Gals Panic II | Parent / regional MAME archives | [Guide](../Gals_Panic_II/) | Included; manual copy to Assets/gp2_bazset/common/ |
+| Asuka & Asuka | Not finalized | [Development page](../Asuka_and_Asuka/README.md) | Not released |
 
 High-score saving, link play, save states, filters and controller compatibility are **not assumed**. Check the individual game notes for confirmed features.
