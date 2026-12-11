@@ -4,7 +4,7 @@
 
 <h3>OpenFPGA COLLECTION</h3>
 
-<img src="../docs/assets/gals-panic-ii-project.svg" alt="Gals Panic II experimental project title card" width="520">
+<img src="https://flyers.arcade-museum.com/videogame-flyers/5/gals-panic-ii-05527-01.jpg" alt="Original 1993 Kaneko Gals Panic II arcade flyer" width="420">
 
 # Gals Panic II
 
@@ -25,7 +25,7 @@
 
 ## Welcome to Gals Panic II
 
-Kaneko's territory-capture arcade puzzle game challenges players to draw lines and claim areas of the playfield while avoiding enemies. This BAZSET Pocket port is available as a public experimental preview. The original game contains adult-themed content; original game artwork and ROMs are not bundled here.
+Kaneko's territory-capture arcade puzzle game challenges players to draw lines and claim areas of the playfield while avoiding enemies. This BAZSET Pocket port is available as a public experimental preview. The original game contains adult-themed content; the historical images below are external references, not Pocket captures. Game ROMs are not included.
 
 ## Known issues — please read before downloading
 
@@ -36,6 +36,40 @@ Kaneko's territory-capture arcade puzzle game challenges players to draw lines a
 
 This is an **experimental release**, not a finished, fully accurate core. Back up your SD card before testing. [Report reproducible bugs](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml).
 
+
+## 📸 Screenshots and original arcade artwork
+
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://www.arcade-museum.com/images-game/27/gals-panic-ii-27210.jpg" alt="Gals Panic II original arcade title screen" width="300"><br>
+<b>Original arcade title screen</b>
+</td>
+<td align="center" width="50%">
+<img src="https://images.launchbox-app.com/b6b11db1-4998-4343-be36-1f2a549eb212.png" alt="Gals Panic II original Kaneko arcade cabinet" width="250"><br>
+<b>Original arcade cabinet</b>
+</td>
+</tr>
+</table>
+
+<img src="https://images.launchbox-app.com/93fa4224-7c0b-4de4-9c9d-b846be8f7db5.png" alt="Original Gals Panic II game logo" width="440">
+
+*Historical reference images, not Pocket captures. Original 1993 flyer: [The Arcade Flyer Archive](https://flyers.arcade-museum.com/videogames/show/5534); title-screen screenshot: [Museum of the Game](https://www.arcade-museum.com/Videogame/gals-panic-ii); cabinet and game logo: [LaunchBox Games Database](https://gamesdb.launchbox-app.com/games/images/36340-gals-panic-ii). Game imagery © Kaneko.*
+
+## 💡 Did you know?
+
+- **A sequel with more variety:** The 1993 follow-up expanded the 1990 original with new enemies and improved graphics.
+- **A dual-CPU arcade board:** Kaneko used two Motorola 68000 CPUs running at 13.5 MHz, alongside two OKI MSM6295 audio devices.
+- **Made for vertical cabinets:** Its original raster display is rotated 90 degrees, running at 60 Hz.
+- **Different editions:** Kaneko also produced regional versions, a Quiz Version and a 1994 Special Edition. The Pocket ROM Builder supports Asia, English, Special Edition and Quiz output, with variant hardware qualification still incomplete.
+
+*History and hardware references: [Museum of the Game](https://www.arcade-museum.com/Videogame/gals-panic-ii), [MAME machine data](https://www.arcade-museum.com/tech-center/machine/galpani2), [MAME regional-set catalogue](https://adb.arcadeitalia.net/lista_mame.php?arcade_only=0&current_version=0&game_sourcefile=galpani2.cpp), and [original flyer](https://flyers.arcade-museum.com/videogames/show/5534).*
+
+## 🏆 Playing tips
+
+Move along the existing boundary to stay out of danger. When you see an opening, draw a line and reconnect to the claimed area before enemies intercept you. Claim smaller sections first when the playfield becomes crowded.
+
+
 ## Arcade hardware and game information
 
 | Item | Details |
@@ -43,16 +77,17 @@ This is an **experimental release**, not a finished, fully accurate core. Back u
 | Developer | Kaneko |
 | Year | 1993 |
 | Genre | Territory-capture puzzle |
-| CPU | Dual Motorola 68000 + MCU |
+| CPU | Dual Motorola 68000 (13.5 MHz each) + MCU |
 | Audio | Dual OKIM6295 |
-| Original display | Vertical |
+| Original display | 320 × 240 native raster, 90° vertical, 60 Hz |
+| Original cabinet | JAMMA; 8-way joystick; up to 2 simultaneous players |
 | Pocket port | BAZSET |
 | Core | P029 (0.29.0-experimental) |
 | Status | Experimental — known issues |
 | Core folder | bazset.gp2test |
 | Asset folder | Assets/gp2_bazset/common/ |
 
-Source for original hardware: [MAME's Gals Panic II driver by Luca Elia](https://github.com/mamedev/mame/blob/master/src/mame/kaneko/galpani2.cpp). Original arcade details do not imply Pocket qualification. The project title graphic above is not an arcade or Pocket screenshot.
+Source for original hardware: [MAME's Gals Panic II driver by Luca Elia](https://github.com/mamedev/mame/blob/master/src/mame/kaneko/galpani2.cpp). Original arcade details do not imply Pocket qualification. Pocket multiplayer and variant support are not fully qualified.
 
 ## Pocket controls
 
