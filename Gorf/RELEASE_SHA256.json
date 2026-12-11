@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "tested_snapshot": "P014a",
+  "zip_sha256": "cb35fdbe13c23a72f61796c4bedb3b0a32d0fa09d685115e3fca869777a6d088",
+  "bitstream_sha256": "83deaf38319e42bc532516d2edab523f2cce19d4959fee8e5838afa6e34e43f8",
+  "source_files": 41,
+  "rom_included": false,
+  "owner_hardware_confirmed": "2026-12-11",
+  "metadata_only_changes": [
+    "version",
+    "cartridge_adapter integer -1 (cartridge power off)",
+    "info.txt"
+  ],
+  "speech": "disabled; permission pending"
+}

@@ -107,6 +107,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Blood Warrior](../Blood_Warrior/) — R16 | `bloodwar.zip` | `Assets/bloodwar/common/bloodwar.rom` |
 | [Mug Smashers](../Mug_Smashers/) - 1.0.0 (P012) | `mugsmash.zip` | `Assets/mugsmash/common/mugsmash.rom` |
 | [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011) | `bonzeadv.zip` and `cchip.zip` (cchip_upd78c11.bin; CRC32 43021521) | `Assets/bonzeadv/common/bonzeadv.rom` |
+| [Gorf](../Gorf/) - 1.0.0 (P014a) | `gorf.zip` (World, eight 4 KiB program chips) | `Assets/gorf/common/gorf.rom` |
 | [Toki — World](../Toki/) | `toki.zip` | `Assets/toki/common/Toki (World).rom` |
 | Toki — Japan | `juju.zip` + parent if needed, or merged `toki.zip` | `Assets/toki/common/JuJu Densetsu (Japan).rom` |
 

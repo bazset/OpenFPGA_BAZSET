@@ -1,0 +1,11 @@
+BAZSET Gorf - 1.0.0 (P014a)
+Owner-tested on Analogue Pocket. Speech/voice is not included; upstream approval pending:
+https://github.com/shufps/votrax-sc01a-vhdl/issues/4
+1. Extract this ZIP. Copy Cores and Platforms to the root of your Pocket SD card.
+2. Run ROM Builder/gorf_rom_builder.py with Python 3 (Tkinter for the Browse GUI).
+3. Select your own Gorf World gorf.zip, containing gorf-a.bin through gorf-h.bin (eight 4096-byte chips).
+4. Build gorf.rom and save it in Assets/gorf/common/ on the SD card (create the folders if needed).
+CLI alternative: python "ROM Builder/gorf_rom_builder.py" gorf.zip gorf.rom
+D-pad: move; A/B: fire; Select: coin; Start: start.
+No game ROM is included. No Votrax ROM is required.
+Happy Gaming!

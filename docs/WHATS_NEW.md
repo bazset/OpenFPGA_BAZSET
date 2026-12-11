@@ -17,12 +17,15 @@
 ## New Development Lab entries
 
 - [Sega System 1 / 2](../Sega_System_1_2/) — early P001 Pocket development, 30 staged game/version profiles, batch ROM Builder planned; no public installable package.
-- [Gorf](../Gorf/) — P009 arcade logic integration resumed after [the upstream GPL clarification](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer/issues/32#issuecomment-7602860837). Synthetic Z80, RAM, pattern DMA and program-loader integration tests passed. Speech clarification and Pocket integration remain pending; no playable or installable package.
 - [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 
 ## Published core snapshots
+
+### [Gorf](../Gorf/) - 1.0.0 (P014a), December 11, 2026
+
+- Owner-confirmed Pocket build; ROM-free ZIP, verified ROM Builder and corresponding source. Voice disabled pending [upstream approval](https://github.com/shufps/votrax-sc01a-vhdl/issues/4).
 
 ### [Asuka & Asuka](../Asuka_and_Asuka/) - 1.0.0 (P011), December 11, 2026
 

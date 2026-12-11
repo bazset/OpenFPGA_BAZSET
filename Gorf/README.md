@@ -10,11 +10,13 @@
 
 **DAVE NUTTING ASSOCIATES / MIDWAY • 1981 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-P009%20Development-8b5cf6?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-1.0.0-16a34a?style=for-the-badge)
 ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge)
 
-[![Source](https://img.shields.io/badge/VIEW-Development_Source-8b5cf6?style=for-the-badge&logo=github)](verification/)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Gorf_Pocket.zip-395f9f?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip)
+
+[ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [Build from source](BUILD.md)
 
 [Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
 
@@ -26,11 +28,9 @@
 
 Five distinct space battles, a taunting synthesised voice and a distinctive arcade control make Gorf one of Midway's memorable early multi-stage shooters.
 
-BAZSET is investigating hardware platform compatibility on Analogue Pocket.
+BAZSET Gorf 1.0.0 is now released for Analogue Pocket, based on the owner-tested P014a build.
 
-> **Development resumed at P009.** The main arcade author [confirmed his listed modules are GPL-licensed](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer/issues/32#issuecomment-7602860837) except for an unidentified RAM implementation. BAZSET has replaced that RAM with original RTL and passed synthetic tests of the real Z80, RAM access, pattern processor, raster activity and 16 KiB program-store integration.
->
-> The separate [Votrax speech wrapper and coefficient clarification (#4)](https://github.com/shufps/votrax-sc01a-vhdl/issues/4) remains pending. This is source-only development, not gameplay verification; there is no playable RBF, installable ZIP or release date. See the [P009 development record](P009_ARCADE_LOGIC_RESUMED.md).
+> **Voice/speech is disabled in this release.** The separate Votrax SC-01 speech implementation is not included while upstream permission is pending. [Follow the original approval request here](https://github.com/shufps/votrax-sc01a-vhdl/issues/4). The arcade logic author separately confirmed GPL permission in [Astrocade issue #32](https://github.com/MiSTer-devel/Arcade-Astrocade_MiSTer/issues/32).
 
 ### Arcade history
 
@@ -71,7 +71,7 @@ Zilog Z80; Astrocade sound with Votrax SC-01; vertical display.
 
 ## 🎮 Pocket controls
 
-Original arcade: joystick and trigger. Pocket mapping and speech compatibility remain under qualification.
+Original arcade: joystick and trigger. Pocket controls: D-pad moves, A or B fires, Select inserts a coin, Start starts the game. External controller and multiplayer behavior have not been independently verified.
 
 ## 📋 Game information
 
@@ -85,11 +85,12 @@ Original arcade: joystick and trigger. Pocket mapping and speech compatibility r
 | Sound | Astrocade custom sound and Votrax SC-01 |
 | Original display | Vertical |
 | Platform target | Analogue Pocket |
-| Development snapshot | P009 (private source integration; P008 public verification source) |
-| Status | P009 arcade logic resumed; speech and Pocket qualification pending |
+| Release | 1.0.0 (P014a), December 11, 2026 |
+| Status | Released; owner-confirmed on Pocket; [speech permission pending](https://github.com/shufps/votrax-sc01a-vhdl/issues/4) |
 
 ## ⚙️ Progress and source
 
+- [Corresponding FPGA source](source/P014_IRQ_AND_CDC/) and [build instructions](BUILD.md).
 - [Verification source and testbenches](verification/) — generic external-data loading, host command interface, video/audio/input and package validation.
 - [Development qualification record](DEVELOPMENT.md).
 - [P004 asset-builder prototype and source review](P004_QUALIFICATION.md).
@@ -101,11 +102,19 @@ Original arcade: joystick and trigger. Pocket mapping and speech compatibility r
 - [P009 arcade logic integration resumed](P009_ARCADE_LOGIC_RESUMED.md).
 - [BAZSET branding staging](branding_preview_NOT_INSTALLABLE/) — not an SD installation package.
 
-The intended first compiled RBF is a release candidate only after integrated simulation, fitting/timing closure, hardware checks and release validation. Controls, ROM Builder manifest and exact asset locations remain unverified. No game-specific ROM data is distributed.
+The public release retains the exact FPGA bitstream confirmed on Pocket. See [release checksums](RELEASE_SHA256.json) and [build instructions](BUILD.md). No game ROM or Votrax implementation is distributed.
 
 ## 📥 Installation
 
-There is no installable package for this project yet. For released BAZSET cores, see the [general ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+1. [Download Gorf_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip) and extract it.
+2. Copy Cores and Platforms to your Pocket SD root.
+3. Open the included Python 3/Tkinter ROM Builder (ROM Builder/gorf_rom_builder.py), browse for your own World **gorf.zip** containing gorf-a.bin through gorf-h.bin (each 4 KiB), and build gorf.rom.
+4. Save the result at Assets/gorf/common/gorf.rom on your SD card (create the folders if necessary).
+5. Launch Gorf in openFPGA.
+
+The builder checks the individual CRCs and combined program hash. No game ROM or speech ROM is included. CLI: python "ROM Builder/gorf_rom_builder.py" gorf.zip gorf.rom.
+
+[Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues)
 
 ---
 
@@ -118,7 +127,7 @@ There is no installable package for this project yet. For released BAZSET cores,
 - **Platform framework reference:** [Analogue openFPGA developer documentation](https://www.analogue.co/developer/docs/openfpga/overview).
 - **Platform adaptation, original verification fixtures and branding:** BAZSET.
 
-Upstream licences and notices apply to their respective source files. No upstream arcade RTL, donor framework files, original game ROMs, speech-ROM data or other game assets are included in this development snapshot. The references above do not grant rights to redistribute ROM data. Game names and historical references belong to their respective rights holders.
+Upstream licences and notices apply to their respective source files. The corresponding arcade RTL, CPU and Pocket framework source are included with original headers; [notices](NOTICE.txt) and [GPL license text](COPYING) accompany the release. No original game ROMs, speech RTL or phoneme data are included. The references above do not grant rights to redistribute ROM data. Game names and historical references belong to their respective rights holders.
 
 <div align="center">
 
