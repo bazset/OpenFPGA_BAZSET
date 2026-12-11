@@ -23,6 +23,10 @@
 
 ## Published core snapshots
 
+### [Gals Panic II](../Gals_Panic_II/) — P029 experimental
+
+- Public preview with known incorrect completion percentages, intermittent background failures and unresolved strict timing. Includes the preserved P029 FPGA bytes, ROM Builder and documented source dependencies. Not a fully qualified release.
+
 ### [Mug Smashers](../Mug_Smashers/) - 1.0.0 (P012)
 
 - Owner-tested on Pocket. Sound effects corrected by +12.04 dB nominal, FM music unchanged, clipping protection, timing checks nonnegative. ROM Builder and corresponding FPGA sources included.

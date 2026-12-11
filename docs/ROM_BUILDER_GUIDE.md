@@ -114,6 +114,8 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 
 **Version notes:** B.Rap Boys M14 and M15 use different ROM formats. Rebuild the asset with the matching M15 builder; keep your previous asset backed up. Blood Warrior R14 and R16 use the same verified ROM format. Turtle Ship variants have separate output names.
 
+**Gals Panic II experimental (P029):** Use the matching included ROM Builder with your own regional MAME archives. Build to a normal folder, leave direct installation unchecked, and copy the generated .rom to Assets/gp2_bazset/common/. See [known issues and installation](../Gals_Panic_II/).
+
 **Development projects:** [Capcom CPS III](../CPS3/) has a separately labelled historical P066 experimental preview with its own matching ROM builder. Only use its package-specific instructions; don't mix preview assets with newer experimental builds.
 
 ## 🛠️ Troubleshooting

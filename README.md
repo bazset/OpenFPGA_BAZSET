@@ -11,7 +11,7 @@
 [![Visit the arcade](https://img.shields.io/badge/VISIT-Arcade_website-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
 ![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
-![Projects](https://img.shields.io/badge/PROJECTS-13-eab308?style=for-the-badge)
+![Projects](https://img.shields.io/badge/PROJECTS-14-eab308?style=for-the-badge)
 ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
@@ -52,7 +52,7 @@ Happy Gaming!
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**8 public releases · 5 development projects · 13 total**
+**8 public releases · 6 development / experimental projects · 14 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -161,7 +161,13 @@ Follow the projects in development. Historical previews may have known issues; s
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="docs/assets/bazset-logo-transparent.png" width="150" alt="BAZSET"><br><strong>More development projects coming</strong></td>
+<td align="center" width="50%">
+<a href="Gals_Panic_II/"><img src="docs/assets/gals-panic-ii-project.svg" alt="Gals Panic II experimental project title card" width="250"></a><br>
+<h3><a href="Gals_Panic_II/">Gals Panic II</a></h3>
+<strong>Kaneko · 1993</strong><br>Territory-capture puzzle; known percentage and background issues.<br><br>
+<img src="https://img.shields.io/badge/CORE-P029%20EXPERIMENTAL-d97706?style=flat-square" alt="Experimental P029"><br><br>
+<a href="Gals_Panic_II/">Game page and known issues</a> · <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip">Experimental ZIP</a>
+</td>
 <td align="center" width="50%">
 <a href="CPS3/"><img src="https://cdn.capcom-unity.com/2022/02/Screenshot-%E2%80%93-Red-Earth-1024x576.jpg" alt="Capcom CPS III arcade reference" width="250"></a><br>
 <h3><a href="CPS3/">Capcom CPS III</a></h3>
