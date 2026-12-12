@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Mysterious Stones
+
+- Owner-tested P001; three original revisions in a ROM-free 1.0.0 package with native Windows builder and authentic grayscale marquee. [Game guide](../Mysterious_Stones/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mysterious_Stones/MysteriousStones_Pocket.zip).
+
 ## December 12, 2026 - Krull
 
 - Owner-tested P020 working great on Pocket. ROM-free 1.0.0 release, original grayscale Pocket marquee and standard native Windows ROM Builder. [Game guide](../Krull/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip).
