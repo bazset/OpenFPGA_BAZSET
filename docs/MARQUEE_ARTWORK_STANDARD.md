@@ -9,7 +9,7 @@
 - No BAZSET logo, branding overlay, border, flyer collage, or generic split flyer/title-screen layout in a platform marquee. This does not remove the separate core author icon or About branding.
 - Where a good wide cabinet marquee is unavailable or the owner prefers the logo only, use a high-resolution genuine game logo centred on a clean black background (Pack 'n Bang Bang and Bonze Adventure are approved examples). Keep lettering legible and preserve the source design; no extraneous words.
 - Arcade Multi platforms should use their genuine manufacturer or system marks and concise platform wording, not the marquee of only one supported game as a substitute for the system.
-- Convert to well-balanced, high-contrast grayscale. Preserve the complete title and key imagery; allow only modest resizing to fit, with no awkward clipping or padding. Show a native-size reference sheet and obtain approval before publishing new artwork.
+- Convert to well-balanced, high-contrast grayscale. Preserve the complete title and key imagery; allow only modest resizing to fit, with no awkward clipping or padding. Verify native-size appearance; collection-matching authentic grayscale title artwork has standing owner approval (2026-12-12), so request separate approval only for deviations or unclear source permission.
 - Document original artwork source URL and preserve the rights holders' attribution.
 
 ## Technical format and release gate
@@ -23,4 +23,4 @@
 
 ## Owner refinement (December 12, 2026)
 
-Default to the collection-matching clean monochrome genuine title-logo layout on black for new Pocket releases. Do not use a full original arcade marquee when it conflicts with this style. Preserve the authentic lettering; use source scans rather than redrawing or inventing game logos. Require the same native-size preview, approval and encoding checks.
+Default to the collection-matching clean monochrome genuine title-logo layout on black for new Pocket releases. Do not use a full original arcade marquee when it conflicts with this style. Preserve the authentic lettering; use source scans rather than redrawing or inventing game logos. Require the same native-size visual and encoding checks; matching artwork has standing owner approval.

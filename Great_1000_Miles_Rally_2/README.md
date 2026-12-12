@@ -15,6 +15,7 @@
 ![Release](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_B01-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip)
+[![ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows_EXE-f5bc2b?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/BAZSET_Rally2_ROM_Builder.exe)
 [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
 
 [Follow BAZSET](https://www.patreon.com/c/bazset) / [X / Twitter](https://x.com/bazset_) / [FPGA Source](source/) / [All BAZSET Cores](../)
@@ -80,7 +81,7 @@ Watch the corner indicators, brake early for tight bends, and accelerate on the 
 
 ## ROM Builder & installation
 
-[Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip). The native standalone Windows GUI EXE is included. Extract the SD folders, run the builder with your own MAME 0.289 merged gtmr2.zip, then select the SD root. It verifies the input and creates Assets/gtmr2/common/gtmr2a.rom (43,122,688 bytes). No game ROMs are supplied.
+[Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip). The native standalone Windows GUI EXE is included. [Download standalone ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/BAZSET_Rally2_ROM_Builder.exe). Extract the SD folders, run the builder with your own MAME 0.289 merged gtmr2.zip, then select the SD root. It verifies the input and creates Assets/gtmr2/common/gtmr2a.rom (43,122,688 bytes). No game ROMs are supplied.
 
 See [START_HERE](START_HERE.txt) and the [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md).
 

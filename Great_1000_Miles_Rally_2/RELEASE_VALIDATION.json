@@ -19,5 +19,7 @@
   "builder_manifest_resources": [
     "logo.jpg",
     "manifest.json"
-  ]
+  ],
+  "standalone_builder_sha256": "bd5ee6c439783a63eceb14e2878ded973fc079a5654eec15f60efa0dcf670dfd",
+  "standalone_builder_matches_zip": true
 }
