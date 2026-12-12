@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [What's new](WHATS_NEW.md)
 
-**15 released · 4 development / experimental · 19 total**
+**16 released · 4 development / experimental · 20 total**
 
 </div>
 
@@ -42,6 +42,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [The Berlin Wall](../The_Berlin_Wall/) | 🟢 Released | 1.0.0 (B01/P013) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Berlin_Wall/BerlinWall_Pocket.zip) |
 | [Toki](../Toki/) | 🟢 Released | P024 (0.24.4) | Horizontal | Owner-tested baseline; multiplayer not qualified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip) |
 | [Turtle Ship](../Turtle_Ship/) | 🟢 Released | B01 | Horizontal | Not verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip) |
+| [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | Released | 1.0.0 (B01/P005) | Per-title portrait/landscape | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip) |
 
 ## Development and experimental
 
@@ -79,6 +80,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [The Berlin Wall](../The_Berlin_Wall/) | `berlwall.zip` (World) | [Guide](../The_Berlin_Wall/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Toki](../Toki/) | `toki.zip` / `juju.zip` (parent if needed) | [Guide](../Toki/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Turtle Ship](../Turtle_Ship/) | `turtship.zip (regional variants available)` | [Guide](../Turtle_Ship/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | Nine MAME sets | [Guide](../Mr_Do_Castle_Family/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 
 ### Development and experimental — ROM requirements
 

@@ -1,0 +1,17 @@
+{
+  "source": "https://flyers.arcade-museum.com/videogames/show/1510",
+  "source_image": "https://flyers.arcade-museum.com/videogame-flyers/1/mr-do-s-castle-01510-02.jpg",
+  "attribution": "Universal, 1983; International Arcade Museum TAFA archival scan",
+  "source_sha256": "75f442a353f7fa2adf5da3c0f27f7756d350b5220a638ae28722ec5c24cd265f",
+  "crop": [
+    38,
+    120,
+    163,
+    150
+  ],
+  "format": "521x165 grayscale, 16-bit LE inverted rotated CCW",
+  "png_sha256": "348f13b09e170fac1d8c5d52185f6e92d22fc17f328234d5ccfdad39cafc0733",
+  "bin_sha256": "9e5b468433a69efa7b59bbdd7cb5d19ed7baf57a16497dd7d39b6f7302d95ddc",
+  "roundtrip": "PASS",
+  "status": "owner authorized reuse for public release 2026-12-12"
+}

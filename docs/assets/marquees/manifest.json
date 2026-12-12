@@ -328,5 +328,22 @@
     },
     "packaging_source": "Great_1000_Miles_Rally_2/metadata/Platforms/_images/gtmr2.bin",
     "pixel_roundtrip_verified": true
+  },
+  {
+    "id": "docastlefamily",
+    "name": "Universal Do! Castle Family",
+    "kind": "Authentic Universal 1983 flyer mark; grayscale",
+    "source_url": "https://flyers.arcade-museum.com/videogames/show/1510",
+    "sha256": "348f13b09e170fac1d8c5d52185f6e92d22fc17f328234d5ccfdad39cafc0733",
+    "core_directory": "Mr_Do_Castle_Family",
+    "published_package": "Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip",
+    "platform_image": "Platforms/_images/docastlefamily.bin",
+    "artwork_bin_sha256": "9e5b468433a69efa7b59bbdd7cb5d19ed7baf57a16497dd7d39b6f7302d95ddc",
+    "new_zip_sha256": "e0556682899eb669d27aa74958219b74c003042ffec581ca64bfc3ee7cc6457f",
+    "new_zip_bytes": 654111,
+    "bitstream_sha256": {
+      "Cores/bazset.DoCastleFamily/bitstream.rbf_r": "c46794c48e030a370d7f0ccc168779a8a073cd71077004eb799593da8efc19bd"
+    },
+    "packaging_source": "Mr_Do_Castle_Family/metadata/Platforms/_images/docastlefamily.bin"
   }
 ]

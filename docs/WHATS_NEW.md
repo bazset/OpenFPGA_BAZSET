@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Universal Do! Castle Family
+
+- Owner-tested B01/P005 working on Pocket; nine individually selectable games, startup video/audio guard, named mappable Pause, native branded ROM Builder and grayscale Universal artwork. All 76 internal timing checks passed. [Game guide](../Mr_Do_Castle_Family/).
+
 ## December 12, 2026 - Great 1000 Miles Rally 2
 
 - Owner-tested P001; B01 (1.0.0) retains exact working bitstream, positive timing, grayscale title artwork and native BAZSET Windows ROM Builder EXE. [Game guide](../Great_1000_Miles_Rally_2/) / [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip).

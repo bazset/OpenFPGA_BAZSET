@@ -15,7 +15,7 @@
 **The best way to explore my Analogue Pocket games — browse artwork, search the collection, find new releases and download cores.**
 
 ![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
-![Projects](https://img.shields.io/badge/PROJECTS-19-eab308?style=for-the-badge)
+![Projects](https://img.shields.io/badge/PROJECTS-20-eab308?style=for-the-badge)
 ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
@@ -56,7 +56,7 @@ Happy Gaming!
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**15 public releases · 4 development / experimental projects · 19 total**
+**16 public releases · 4 development / experimental projects · 20 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -223,7 +223,14 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Turtle Ship"></a>
 <br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
-<td width="50%"></td>
+<td align="center" width="50%">
+<a href="Mr_Do_Castle_Family/"><img src="docs/assets/marquees/docastlefamily.png" alt="Universal Do! Castle family arcade marquee" width="250"></a><br>
+<h3><a href="Mr_Do_Castle_Family/">Universal Do! Castle Family</a></h3>
+<strong>Universal · 1983–1987</strong><br>
+Nine classics in one Arcade Multi core, with in-core game switching and pause.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=flat-square" alt="Released"><br><br>
+<a href="Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Universal Do! Castle Family"></a>
+</td>
 </tr>
 </table>
 

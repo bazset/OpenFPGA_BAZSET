@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0 B01 P005",
+  "owner_hardware_test": "working (2026-12-12)",
+  "zip_sha256": "e0556682899eb669d27aa74958219b74c003042ffec581ca64bfc3ee7cc6457f",
+  "bitstream_sha256": "c46794c48e030a370d7f0ccc168779a8a073cd71077004eb799593da8efc19bd",
+  "builder_sha256": "cfc047f1402964269f9cdc1fbf22ce30e4718a0d6bb10d02172e0d2aedf983f2",
+  "artwork_bin_sha256": "9e5b468433a69efa7b59bbdd7cb5d19ed7baf57a16497dd7d39b6f7302d95ddc",
+  "internal_min_slack_ns": 0.123,
+  "rom_count": 0,
+  "upstream_permission": "BAZSET confirmed permission to redistribute derived HDL and bitstream, 2026-12-12",
+  "artwork": "owner requested existing approved artwork",
+  "library_validator": "openfpga-validator 0.7.0 exit 0"
+}
