@@ -1,0 +1,121 @@
+<a name="cabinet"></a>
+<div align="center">
+
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
+
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#seicross"><img src="../docs/assets/marquees/seicross.png" alt="Seicross original title artwork" width="800"></a>
+
+# Seicross Arcade Multi
+
+**NICHIBUTSU / ALICE &middot; 1981-1984 &middot; ANALOGUE POCKET**
+
+![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip)
+
+[![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder_EXE-238636?style=for-the-badge&logo=windows)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/BAZSET_Seicross_ROM_Builder.exe)
+
+[![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+
+[Follow BAZSET](https://www.patreon.com/c/bazset) &middot; [FPGA Source](source/) &middot; [All BAZSET Cores](../)
+
+[Controls](#play-controls) &middot; [Setup](#pocket-setup) &middot; [Playing tips](#play-tips) &middot; [Hardware](#arcade-board) &middot; [Gallery](#arcade-gallery)
+
+</div>
+
+---
+
+## Welcome to Seicross Arcade Multi!
+
+Three early arcade games on one Pocket core: ride a futuristic bike in Seicross, repair pipes in Frisky Tom, and tackle the action in Radical Radial. Ported from Meathax's existing MiSTer core, preserving the original FPGA game logic. BAZSET tested P001 on real Pocket hardware and reported it working.
+
+## Supported games
+
+| Game | MAME input | Year | Original display |
+| --- | --- | --- | --- |
+| Seicross (set 1) | seicross.zip | 1984 | Vertical |
+| Frisky Tom (set 1) | friskyt.zip | 1981 | Horizontal |
+| Radical Radial (US) | radrad.zip | 1982 | Horizontal |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+## Screenshots and arcade artwork
+
+<table><tr><td align="center"><img src="https://images.launchbox-app.com/8d3238f1-ddb5-4b86-995f-7b2f223b4dfc.png" alt="Seicross original arcade title" width="240"><br>Original title screen</td><td align="center"><img src="https://images.launchbox-app.com/67118585-fad1-4bd3-92a6-89fa692252ab.png" alt="Seicross original arcade gameplay" width="240"><br>Original gameplay</td></tr></table>
+
+Historical reference images, not Pocket captures. [LaunchBox gallery](https://gamesdb.launchbox-app.com/games/images/38779-seicross). Original title artwork and trademarks belong to their respective rights holders.
+
+## Did you know?
+
+- Seicross and Sector Zone are related titles in the same hardware family.
+- Frisky Tom dates to 1981 and was released by Nichibutsu.
+- Radical Radial's US version dates to 1982 and was licensed by Nichibutsu USA.
+- This Pocket core lets you select three different games without separate core installations.
+
+Source: [MAME Seicross hardware driver](https://github.com/mamedev/mame/blob/master/src/mame/nichibutsu/seicross.cpp).
+
+<a name="play-tips"></a>
+## Playing tips
+
+Seicross: steer around obstacles, collect energy and use fire against enemies. Frisky Tom: navigate the pipes and repair breaks while evading hazards. Radical Radial: use movement, shooting and jumping to negotiate obstacles.
+
+<a name="arcade-board"></a>
+## Original arcade hardware
+
+| | Details |
+| --- | --- |
+| Main CPU | Z80 |
+| Companion CPU | 6801-family |
+| Audio | AY-compatible PSG and DAC |
+| Native raster | 256 x 224 |
+| Pocket category | Arcade Multi |
+| Release | 1.0.0 (B01 / P001) |
+| Status | Owner-tested working |
+
+<a name="play-controls"></a>
+## Pocket controls
+
+<img src="../docs/assets/controls-seicross.svg" alt="Seicross Arcade Multi Pocket controller guide" width="850">
+
+| Button | Action |
+| --- | --- |
+| D-pad | Move |
+| A | Fire / Shoot |
+| B | Jump (Radical Radial) |
+| Select | Insert coin |
+| Start | Start 1P |
+| L | Start 2P |
+| R | Pause |
+| X | Service |
+
+Frisky Tom uses directions only. Allow the original self-test to complete; multiplayer and Dock are not independently qualified.
+
+<a name="pocket-setup"></a>
+## ROM Builder and installation
+
+1. [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip).
+2. Copy Cores, Platforms and Assets to your Pocket SD root.
+3. Run the included [native Windows BAZSET GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/BAZSET_Seicross_ROM_Builder.exe), choose your own lawful MAME archives and SD root, and build the desired games.
+4. The builder creates Assets/seicross/bazset.Seicross/roms/&lt;set&gt;.rom (47,428 bytes per game).
+5. Launch Arcade Multi > Seicross and choose a game.
+
+No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+
+## Developer information and credits
+
+[FPGA source](source/) | [Build instructions](BUILD.md) | [Qualification](DEVELOPMENT.md) | [Checksums](RELEASE_SHA256.json) | [Licenses and notices](NOTICE.txt)
+
+Original MiSTer FPGA design by Andrea Bogazzi (Meathax), from [Meatsauce](https://github.com/meathax/meatsauce/tree/00383ea96e0ba72af8039b32b895a952eec2d832/cores/Seicross). Thanks to Jose Tejada (Jotego), JTFRAME, JT680x, JT49 and all component contributors. Analogue Pocket adaptation, verification and packaging by BAZSET. Original component terms preserved. No original arcade ROMs are distributed.
+
+---
+
+<div align="center">
+
+## Follow BAZSET
+
+[Patreon](https://www.patreon.com/c/bazset) &middot; [Slop Goblins Discord](https://discord.gg/epjZXhukK) &middot; [X](https://x.com/bazset_)
+
+**Happy Gaming!**
+
+</div>

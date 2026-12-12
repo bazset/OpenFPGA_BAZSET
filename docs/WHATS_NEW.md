@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Seicross Arcade Multi
+
+- Three-game Arcade Multi, owner-tested P001 working. ROM-free 1.0.0 release with authentic grayscale title marquee, per-game screen rotation and native Windows GUI ROM Builder. Thanks to Meathax and Jotego. [Game guide](../Seicross/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip).
+
 ## December 12, 2026 - Irem M62
 
 - 11-game Arcade Multi, owner-tested P014 working perfectly. ROM-free 1.0.0 release with corrected native video and rotation, verified grayscale system marquee and native Windows GUI builder. [Game guide](../Irem_M62/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip).

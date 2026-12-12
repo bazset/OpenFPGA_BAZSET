@@ -463,5 +463,19 @@
     "id": "iremm62",
     "name": "Irem M62",
     "kind": "Owner-approved original multi-system artwork"
+  },
+  {
+    "platform_id": "seicross",
+    "name": "Seicross Arcade Multi",
+    "source_url": "https://images.launchbox-app.com/796231ad-b473-4cb4-bfd0-764799eed3ce.png",
+    "sha256": "fd71f7a09e403a3d521f2c2ee8bfe6f29efe7a0176462c433d09911910b5730f",
+    "core_directory": "Seicross",
+    "published_package": "Seicross/Seicross_Pocket.zip",
+    "platform_image": "Platforms/_images/seicross.bin",
+    "artwork_bin_sha256": "04633e15bab3933506e128920df232b782104771293e3121040246082d1b95fc",
+    "packaging_source": "Seicross/metadata/Platforms/_images/seicross.bin",
+    "format": "521 x 165 grayscale, inverted 16-bit little-endian rotated CCW; exact round-trip verified",
+    "new_zip_sha256": "b178d99b6e0dda5bf6b55daab150ad4917a1bc57eeafffd8e02bd9e3bd96df70",
+    "validator": "openfpga-validator@0.7.0 check: exit 0"
   }
 ]
