@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.IO;
 using System.IO.Compression;
 using System.Linq;
@@ -92,7 +92,7 @@ class Builder : Form {
   LabelAt(this,"BAZSET  |  patreon.com/bazset  |  x.com/bazset_  |  Happy Gaming!",22,575,836,22,MUTED);
   variants.SelectedIndexChanged+=(s,e)=>RefreshVariant();variants.SelectedIndex=0;RefreshVariant();
  }
- void RefreshVariant(){req.Text="Required: "+(V.archives.Length==1?V.archives[0]:V.archives[0]+" (standalone), "+V.archives[0]+" + "+V.archives[1]+" (split), or "+V.archives[1]+" (merged)")+"  |  MAME "+Engine.M.mame_version+" reference";expected.Text="Pocket SD location: "+Engine.SDPath(V);}
+ void RefreshVariant(){req.Text="Required: "+String.Join(" or ",V.archives)+"  |  MAME "+Engine.M.mame_version+" reference";expected.Text="Pocket SD location: "+Engine.SDPath(V);}
  void ChooseZip(){if(busy)return;using(var d=new OpenFileDialog()){d.Title="Select the required MAME ZIP";d.Filter="Required MAME ZIPs|"+String.Join(";",V.archives);d.CheckFileExists=true;if(d.ShowDialog()==DialogResult.OK)source.Text=d.FileName;}}
  void ChooseFolder(){if(busy)return;using(var d=new FolderBrowserDialog()){d.Description="Select MAME ROM collection (subfolders searched)";if(d.ShowDialog()==DialogResult.OK)source.Text=d.SelectedPath;}}
  void ChooseDest(){if(busy)return;using(var d=new FolderBrowserDialog()){d.Description="Choose Pocket SD card root or staging folder";if(d.ShowDialog()==DialogResult.OK)dest.Text=d.SelectedPath;}}
