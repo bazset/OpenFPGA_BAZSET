@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "tested_candidate": "P014",
+  "owner_test": "works perfect (December 12, 2026)",
+  "zip_sha256": "8eb513406f615119d310ecc8f622859466a498159bf3ba977940e995bbf74278",
+  "zip_bytes": 795750,
+  "bitstream_sha256": "e9c03ad7c2e88150c3ea68862febd72f7acc7c7122ea30b74bda0d9c7b6a2439",
+  "builder_sha256": "8a3bbba9e9030c67623ee61c243d96c6e8864d8468e28b39ef1ccab754906a2a",
+  "artwork_bin_sha256": "360dbd9b31c5ba4861e2c6fa69b1eca1c9931a60dc8e02e7e6a30af64bcffa7f",
+  "rom_count": 0,
+  "instances": 11,
+  "private_bitstream_unchanged": true,
+  "timing_reported_minimum_slack_ns": 0.078
+}

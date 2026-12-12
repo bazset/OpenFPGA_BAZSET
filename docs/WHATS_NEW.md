@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Irem M62
+
+- 11-game Arcade Multi, owner-tested P014 working perfectly. ROM-free 1.0.0 release with corrected native video and rotation, verified grayscale system marquee and native Windows GUI builder. [Game guide](../Irem_M62/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip).
+
 ## December 12, 2026 - Mysterious Stones
 
 - Owner-tested P001; three original revisions in a ROM-free 1.0.0 package with native Windows builder and authentic grayscale marquee. [Game guide](../Mysterious_Stones/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mysterious_Stones/MysteriousStones_Pocket.zip).
