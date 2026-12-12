@@ -14,3 +14,6 @@ Apply this process to every new public core or update. The owner expressly reque
 10. Preserve final receipt with build/source/ZIP/builder/art checksums, owner hardware result, formal qualification caveats, commit, Pages URL and Library issue/registration status. Do not publish private media or copyrighted ROMs.
 
 For engineering, continue to apply Golden Rule 50 and the project-specific testing rules. For new Pocket work include a mappable pause where qualified and support reset-free game switching for applicable multi-cores; document limitations rather than claim unsupported features.
+
+## Owner reaffirmation (2026-12-12)
+Every release and update must mirror the existing BAZSET illustrated game README, main catalogue and public website cards, and update What's New, compatibility and ROM Builder guide together. Every ROM-free ZIP must include the tested standalone native Windows GUI ROM Builder EXE and START_HERE; scripts alone do not qualify. For authentic original game artwork matching the approved grayscale style, the owner has granted standing approval to use that style without seeking repeat approval, subject to permission to use the original source and the 521 x 165 grayscale/round-trip gate. Private test ROMs are never public. Validate and audit the final ZIP before publication.

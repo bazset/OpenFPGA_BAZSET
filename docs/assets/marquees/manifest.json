@@ -311,5 +311,22 @@
     "packaging_source": "Solomons_Key/metadata/Platforms/_images/solomon.bin",
     "non_art_entries_verified": 16,
     "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "gtmr2",
+    "name": "Great 1000 Miles Rally 2",
+    "kind": "Owner-approved original arcade title logo, grayscale",
+    "source_url": "https://images.launchbox-app.com/b428e929-7117-49e8-8f6f-34584ef63d78.png",
+    "sha256": "babec5d6d0f1e272b9d84cfe0610c2a18c34e4b16b302cf3597d63f75af24147",
+    "core_directory": "Great_1000_Miles_Rally_2",
+    "published_package": "Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip",
+    "platform_image": "Platforms/_images/gtmr2.bin",
+    "artwork_bin_sha256": "e7f1c9ecca4261a8f06b802e9ad09347f556a27f57c252309c7f0c82d2b1fe63",
+    "zip_sha256": "892dffdac8c5b5f57ca67b0a18439b45ddba1d45fc2e5b214b957bbfb316b7de",
+    "bitstream_unchanged": {
+      "Cores/bazset.Rally2/bitstream.rbf_r": "16192da8c4bcdc836024574df3cbab92df24dd0d84ea407d15069bbb5bd3bbcf"
+    },
+    "packaging_source": "Great_1000_Miles_Rally_2/metadata/Platforms/_images/gtmr2.bin",
+    "pixel_roundtrip_verified": true
   }
 ]

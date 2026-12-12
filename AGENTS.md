@@ -95,3 +95,6 @@ Owner-approved (December 11, 2026): whenever updating GitHub documentation, addi
 ## 6. Standard public release workflow
 
 Follow [the BAZSET Pocket release checklist](docs/POCKET_RELEASE_WORKFLOW.md) for all new public releases and Library submissions. Preserve owner-tested bitstreams, distinguish hardware testing from formal timing closure, and require approved artwork and exact-package validation before publication.
+
+## Owner reaffirmation (2026-12-12)
+Every release and update must mirror the existing BAZSET illustrated game README, main catalogue and public website cards, and update What's New, compatibility and ROM Builder guide together. Every ROM-free ZIP must include the tested standalone native Windows GUI ROM Builder EXE and START_HERE; scripts alone do not qualify. For authentic original game artwork matching the approved grayscale style, the owner has granted standing approval to use that style without seeking repeat approval, subject to permission to use the original source and the 521 x 165 grayscale/round-trip gate. Private test ROMs are never public. Validate and audit the final ZIP before publication.

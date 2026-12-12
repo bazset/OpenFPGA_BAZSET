@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Great 1000 Miles Rally 2
+
+- Owner-tested P001; B01 (1.0.0) retains exact working bitstream, positive timing, grayscale title artwork and native BAZSET Windows ROM Builder EXE. [Game guide](../Great_1000_Miles_Rally_2/) / [ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip).
+
 ## December 12, 2026 - Solomon's Key
 
 - Owner-tested P002 is working on Pocket; formal timing closure remains outstanding. ROM-free 1.0.0 package, standard GUI builder and arcade marquee. [Game guide](../Solomons_Key/).

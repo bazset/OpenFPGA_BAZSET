@@ -107,6 +107,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [B.Rap Boys](../B_Rap_Boys/) — M15 | `brapboys.zip` (World, complete set) | `Assets/brapboys/common/brapboys.rom` |
 | [Blood Warrior](../Blood_Warrior/) — R16 | `bloodwar.zip` | `Assets/bloodwar/common/bloodwar.rom` |
 | [Bonk's Adventure](../Bonks_Adventure/) — B01 | `bonkadv.zip` (World) | `Assets/bonkadv/common/bonkadv.rom` |
+| [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) - B01 | gtmr2.zip (gtmr2a merged) | Assets/gtmr2/common/gtmr2a.rom |
 | [Mug Smashers](../Mug_Smashers/) - 1.0.0 (P012) | `mugsmash.zip` | `Assets/mugsmash/common/mugsmash.rom` |
 | [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011) | `bonzeadv.zip` and `cchip.zip` (cchip_upd78c11.bin; CRC32 43021521) | `Assets/bonzeadv/common/bonzeadv.rom` |
 | [Gorf](../Gorf/) - 1.1.0 (B02) | `gorf.zip` (World, eight 4 KiB program chips) and `votrsc01.zip` (sc01.bin; rebuild B01 assets) | `Assets/gorf/common/gorf.rom` |

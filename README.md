@@ -15,7 +15,7 @@
 **The best way to explore my Analogue Pocket games — browse artwork, search the collection, find new releases and download cores.**
 
 ![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge)
-![Projects](https://img.shields.io/badge/PROJECTS-18-eab308?style=for-the-badge)
+![Projects](https://img.shields.io/badge/PROJECTS-19-eab308?style=for-the-badge)
 ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
@@ -56,7 +56,7 @@ Happy Gaming!
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**14 public releases · 4 development / experimental projects · 18 total**
+**15 public releases · 4 development / experimental projects · 19 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -143,6 +143,17 @@ Defend Earth across five space battles. Owner-tested; voice disabled pending app
 <a href="Gorf/Gorf_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.1.0-395f9f?style=flat-square" alt="Download Gorf core"></a><br><strong>Voice restored (B02)</strong>
 </td>
 <td align="center" width="50%">
+<a href="Great_1000_Miles_Rally_2/"><img src="https://images.launchbox-app.com/0678875f-f426-42c9-9754-8fcc462f8d82.jpg" alt="Great 1000 Miles Rally 2 original arcade flyer" width="250"></a><br>
+<h3><a href="Great_1000_Miles_Rally_2/">Great 1000 Miles Rally 2</a></h3>
+<strong>Kaneko - 1995</strong><br>
+Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead arcade racer.<br><br>
+<img src="https://img.shields.io/badge/CORE-B01%20Hardware%20tested-2ea44f?style=flat-square" alt="B01 Hardware tested"><br><br>
+<a href="Great_1000_Miles_Rally_2/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
+<a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Great 1000 Miles Rally 2"></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 <a href="Mug_Smashers/"><img src="docs/assets/mug-smashers-title.webp" alt="Mug Smashers original arcade title screen" width="250"></a><br>
 <h3><a href="Mug_Smashers/">Mug Smashers</a></h3>
 <strong>Electronic Devices · 1990</strong><br>
@@ -151,8 +162,6 @@ A colourful Italian street brawler with weapon pickups.<br><br>
 <a href="Mug_Smashers/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Mug Smashers"></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
 <a href="Pack_n_Bang_Bang/"><img src="https://images.launchbox-app.com/5394ef0f-7756-4dc7-b9cb-b6e0349c6e11.jpg" alt="Pack 'n Bang Bang arcade reference" width="250"></a><br>
 <h3><a href="Pack_n_Bang_Bang/">Pack 'n Bang Bang</a></h3>
@@ -163,6 +172,8 @@ Jump, dodge and unleash explosive mayhem.<br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Pack 'n Bang Bang"></a>
 <br><a href="https://www.patreon.com/bazset/posts/packn-bang-bang-177688956"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="50%">
 <a href="Sega_System_1_2/"><img src="docs/assets/sega-system12/wbml-flyer.jpg" alt="Wonder Boy in Monster Land original arcade flyer" width="250"></a><br>
 <h3><a href="Sega_System_1_2/">Sega System 1 / System 2</a></h3>
@@ -172,8 +183,6 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 <a href="Sega_System_1_2/"><img src="https://img.shields.io/badge/VIEW-GAME%20PAGE-395f9f?style=flat-square" alt="View game page"></a>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Sega System 1 / 2"></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
 <a href="Solomons_Key/"><img src="https://images.launchbox-app.com/b077492e-6f15-49bc-aea1-dfd18ef50840.jpg" alt="Solomon's Key original arcade flyer" width="250"></a><br>
 <h3><a href="Solomons_Key/">Solomon's Key</a></h3>
@@ -182,6 +191,8 @@ Puzzle-platform action with Dana's block magic. Owner-tested; timing qualificati
 <img src="https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=flat-square" alt="Released"><br><br>
 <a href="Solomons_Key/SolomonsKey_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Solomon's Key core"></a><br><strong>Working P002</strong>
 </td>
+</tr>
+<tr>
 <td align="center" width="50%">
 <a href="The_Berlin_Wall/"><img src="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg" alt="The Berlin Wall — Original promotional flyer" width="250"></a><br>
 <h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
@@ -190,8 +201,6 @@ Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle.<br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"><br><br>
 <a href="The_Berlin_Wall/BerlinWall_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Berlin Wall core"></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
 <a href="Toki/"><img src="docs/assets/toki-japanese-flyer.webp" alt="Original Japanese JuJu Densetsu (Toki) arcade flyer" width="250"></a><br>
 <h3><a href="Toki/">Toki</a></h3>
@@ -202,6 +211,8 @@ Owner-play-tested arcade accuracy, authentic slowdown &amp; Cutting Room Floor e
 
 <br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Toki"></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="50%">
 <a href="Turtle_Ship/"><img src="https://data.spludlow.co.uk/mame/machine/turtship.png" alt="Turtle Ship arcade reference" width="250"></a><br>
 <h3><a href="Turtle_Ship/">Turtle Ship</a></h3>
@@ -212,6 +223,7 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Turtle Ship"></a>
 <br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
