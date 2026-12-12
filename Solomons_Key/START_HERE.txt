@@ -1,0 +1,5 @@
+Solomon's Key 1.0.0 (P002), BAZSET
+Copy Cores, Platforms and Assets to the root of the Pocket SD card.
+Run the included Windows GUI ROM builder and select your own solomon.zip. Choose your SD root. Output: Assets/solomon/common/solomon.rom (266240 bytes).
+Hardware-tested by owner; formal TimeQuest timing closure has NOT passed. No Dock, multiplayer, high score or pause qualification.
+No game ROMs included. Happy Gaming!

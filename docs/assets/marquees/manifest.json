@@ -292,5 +292,24 @@
     },
     "packaging_source": "CPS3/artwork/cps3.bin",
     "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "solomon",
+    "name": "Solomon's Key",
+    "kind": "Original title logo centered on black; grayscale BAZSET standard",
+    "source_url": "https://images.launchbox-app.com/ab206a03-5f84-46f4-94d7-fde36e686cdb.png",
+    "sha256": "5abb136bb1f9739e8377964a8c01837490ab0b1adb44169e3ef8597b3945e710",
+    "core_directory": "Solomons_Key",
+    "published_package": "Solomons_Key/SolomonsKey_Pocket.zip",
+    "platform_image": "Platforms/_images/solomon.bin",
+    "artwork_bin_sha256": "4c4621c4a653ee27da5a8daf5c85749438c32d07cc9c9fe4e04bcb8594a7facb",
+    "new_zip_sha256": "f0f0ca4df80a7a745f329afeb71e8297fa1f0365f9eefc7eb423a1c13327d836",
+    "new_zip_bytes": 475785,
+    "bitstream_sha256": {
+      "Cores/bazset.SolomonsKey/bitstream.rbf_r": "b56b02b992f5b01b0e9038df8faae81e9fbcb1084d756500070ffbecadcd3c91"
+    },
+    "packaging_source": "Solomons_Key/metadata/Platforms/_images/solomon.bin",
+    "non_art_entries_verified": 16,
+    "all_non_art_entries_byte_identical": true
   }
 ]

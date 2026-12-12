@@ -110,6 +110,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mug Smashers](../Mug_Smashers/) - 1.0.0 (P012) | `mugsmash.zip` | `Assets/mugsmash/common/mugsmash.rom` |
 | [Bonze Adventure](../Bonze_Adventure/) - 1.0.0 (P011) | `bonzeadv.zip` and `cchip.zip` (cchip_upd78c11.bin; CRC32 43021521) | `Assets/bonzeadv/common/bonzeadv.rom` |
 | [Gorf](../Gorf/) - 1.1.0 (B02) | `gorf.zip` (World, eight 4 KiB program chips) and `votrsc01.zip` (sc01.bin; rebuild B01 assets) | `Assets/gorf/common/gorf.rom` |
+| [Solomon's Key](../Solomons_Key/) - 1.0.0 (P002) | solomon.zip (arcade) | Assets/solomon/common/solomon.rom |
 | [Toki — World](../Toki/) | `toki.zip` | `Assets/toki/common/Toki (World).rom` |
 | Toki — Japan | `juju.zip` + parent if needed, or merged `toki.zip` | `Assets/toki/common/JuJu Densetsu (Japan).rom` |
 

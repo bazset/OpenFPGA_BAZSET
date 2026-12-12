@@ -20,3 +20,7 @@
 - Every release pack must contain this binary, its corresponding platform JSON, and core JSON with the matching platform ID. Missing platform artwork must fail packaging qualification.
 - For artwork-only updates preserve existing FPGA bitstream, loader, assets, ROM builder, menu metadata and every other ZIP member byte-for-byte. Verify ZIP CRCs and all non-art entry SHA-256 hashes; refresh the release ZIP checksum and keep prior engineering/hardware qualification distinct from the art-only verification.
 - Commit the updated package at its existing path: the openFPGA Library importer follows repository-file commit URLs and generates its own platform PNG from the binary. No FPGA recompilation is needed.
+
+## Owner refinement (December 12, 2026)
+
+Default to the collection-matching clean monochrome genuine title-logo layout on black for new Pocket releases. Do not use a full original arcade marquee when it conflicts with this style. Preserve the authentic lettering; use source scans rather than redrawing or inventing game logos. Require the same native-size preview, approval and encoding checks.

@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Solomon's Key
+
+- Owner-tested P002 is working on Pocket; formal timing closure remains outstanding. ROM-free 1.0.0 package, standard GUI builder and arcade marquee. [Game guide](../Solomons_Key/).
+
 [← Arcade catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md)
 </div>
 

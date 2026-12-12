@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0 (P002)",
+  "zip_sha256": "f0f0ca4df80a7a745f329afeb71e8297fa1f0365f9eefc7eb423a1c13327d836",
+  "bitstream_sha256": "b56b02b992f5b01b0e9038df8faae81e9fbcb1084d756500070ffbecadcd3c91",
+  "rom_builder_sha256": "42ec6e1b11f4c16122c5b566ab6cbea7defdfca394ce2a6fdb3c2f550923a56e",
+  "hardware_owner_test": "working perfectly",
+  "timing_closed": false,
+  "rom_included": false,
+  "artwork_approval": "Owner approved matching monochrome title-logo style and instructed immediate correction",
+  "artwork_source": "https://images.launchbox-app.com/ab206a03-5f84-46f4-94d7-fde36e686cdb.png"
+}
