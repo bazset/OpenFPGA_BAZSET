@@ -1,0 +1,107 @@
+<a name="cabinet"></a>
+<div align="center">
+
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
+
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#sunsoft_arcade_collection"><img src="../docs/assets/marquees/sunsoft_arcade_collection.jpg" alt="Sunsoft Arcade Collection colour marquee" width="800"></a>
+
+# Sunsoft Arcade Collection
+
+**SUN ELECTRONICS &middot; 1983-1985 &middot; ANALOGUE POCKET**
+
+![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/POCKET-Download_available-2ea44f?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip)
+
+[![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder_EXE-238636?style=for-the-badge&logo=windows)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/BAZSET_IkkiSunsoft_ROM_Builder.exe)
+
+[![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+
+[Follow BAZSET](https://www.patreon.com/c/bazset) &middot; [FPGA Source](source/) &middot; [All BAZSET Cores](../)
+
+[Controls](#play-controls) &middot; [Setup](#pocket-setup) &middot; [Hardware](#arcade-board) &middot; [Gallery](#arcade-gallery)
+
+</div>
+
+---
+
+## Welcome to Sunsoft Arcade Collection!
+
+Four early Sun Electronics arcade titles, selectable in one Pocket Arcade Multi core. BAZSET adapted Meathax's authorized MiSTer Ikki core and independently implemented the additional board functions for Markham, Strength & Skill and BanBam. P004 was tested on real Pocket hardware by BAZSET and reported working.
+
+## Supported games
+
+| Game | MAME input | Year | Original display |
+| --- | --- | --- | --- |
+| Ikki | ikki.zip | 1985 | Horizontal |
+| Markham | markham.zip | 1983 | Horizontal |
+| Strength & Skill | strnskil.zip | 1984 | Horizontal |
+| BanBam | banbam.zip | 1984 | Horizontal |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+## Screenshots and arcade artwork
+
+<table><tr><td align="center"><img src="../docs/assets/sunsoft_arcade_collection/ikki.png" width="240" alt="Ikki"><br>Ikki</td><td align="center"><img src="../docs/assets/sunsoft_arcade_collection/markham.png" width="240" alt="Markham"><br>Markham</td></tr><tr><td align="center"><img src="../docs/assets/sunsoft_arcade_collection/strnskil.png" width="240" alt="Strength & Skill"><br>Strength & Skill</td><td align="center"><img src="../docs/assets/sunsoft_arcade_collection/banbam.png" width="240" alt="BanBam"><br>BanBam</td></tr></table>
+
+FPGA simulation captures using original arcade data, not photographs of Pocket hardware. Original title artwork and trademarks belong to their respective rights holders.
+
+## Did you know?
+
+- These four titles share related early Sun Electronics arcade architecture.
+- Ikki dates to 1985; Markham dates to 1983.
+- All four are selectable without separate core installations.
+
+Sources: [MAME Markham-family driver](https://github.com/mamedev/mame/blob/mame0289/src/mame/sunelectronics/markham.cpp) and [Ikki driver](https://github.com/mamedev/mame/blob/mame0289/src/mame/sunelectronics/ikki.cpp).
+
+<a name="arcade-board"></a>
+## Original arcade hardware
+
+| | Details |
+| --- | --- |
+| CPUs | Two Z80 at 4 MHz |
+| Audio | Two SN76489-family PSGs |
+| Display | 240 x 224, 4:3 |
+| Pocket category | Arcade Multi |
+| Release | 1.0.0 (P004) |
+| Status | Owner-tested working |
+
+<a name="play-controls"></a>
+## Pocket controls
+
+<img src="../docs/assets/controls-sunsoft_arcade_collection.svg" alt="Sunsoft Arcade Collection Pocket controls" width="850">
+
+| Button | Action |
+| --- | --- |
+| D-pad | Move |
+| A | Action 1 |
+| B | Action 2 (Markham and Strength & Skill) |
+| Select | Insert coin |
+| Start | Start 1P |
+| L | Start 2P |
+| R | Mappable pause |
+| X | Service |
+
+Dock and multiplayer have not been separately qualified.
+
+<a name="pocket-setup"></a>
+## ROM Builder and installation
+
+1. [Download the ROM-free Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip).
+2. Copy Cores, Platforms and Assets to the Pocket SD root.
+3. Run the included [native Windows BAZSET GUI ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/BAZSET_IkkiSunsoft_ROM_Builder.exe), select your own lawful MAME archives and the SD root.
+4. The builder creates Assets/ikkisunsoft/common/ followed by the selected set name and .rom extension (176,648 bytes each).
+5. Launch Arcade Multi > Sunsoft Arcade Collection and choose one of the four games.
+
+No game ROMs included. [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
+
+## Developer information and credits
+
+[FPGA source](source/) | [Build instructions](BUILD.md) | [Checksums and verification](RELEASE_SHA256.json) | [Source provenance](source/docs/SOURCE_PROVENANCE.md) | [Licenses and notices](NOTICE.txt)
+
+Original Ikki FPGA design: Andrea Bogazzi (Meathax), used with permission. Pocket adaptation and independent additional board logic: BAZSET. Thanks to Jose Tejada (Jotego), T80 contributors, MAME contributors and Analogue's APF framework contributors. Original component terms are preserved.
+
+P004 simulation qualification: 560 native frames, 150 hot-reload frames, six bridge transfers with no overruns. All 76 timing slacks positive; minimum +0.125 ns. BanBam uses original-board-compatible high-level protection behavior, not execution of the original MCU; its random nibble behavior is approximate. No physical PCB parity is asserted.
+
+**Happy Gaming!**

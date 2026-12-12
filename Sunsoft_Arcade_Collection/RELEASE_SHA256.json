@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "candidate": "P004",
+  "owner_test": "Barry reported P004 worked on real Pocket",
+  "zip_sha256": "369b5dd53bd26a36a3a69e69a4129e8c35bce7f83887d8f681c18b55acbbd156",
+  "pocket_bitstream_sha256": "eccc7f6bdaeeea2994328f0c43254be341b198747dc22e258cbe2ec6637c9f42",
+  "original_source_lock_verified": true,
+  "builder_sha256": "f0a18f2fd068a56a084e1add1de57a1c4a76b53351db5bcfa2f8880802baa569",
+  "ROMs_included": false,
+  "native_frames": 560,
+  "hot_reload_frames": 150,
+  "timing_slacks": 76,
+  "minimum_slack_ns": 0.125,
+  "ALMs": 4319,
+  "RAM_blocks": 187,
+  "DSP": 0,
+  "qualification": "Owner-tested working; BanBam HLE protection not original MCU execution; Dock/multiplayer not separately qualified."
+}

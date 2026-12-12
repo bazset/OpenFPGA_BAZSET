@@ -3,6 +3,14 @@
 
 # What's new
 
+## December 12, 2026 - Sunsoft Arcade Collection
+
+- Released 1.0.0 (P004), owner-tested on Analogue Pocket.
+- Four selectable Arcade Multi games: Ikki, Markham, Strength & Skill and BanBam.
+- Mappable pause, native Windows BAZSET ROM Builder, colour website artwork and grayscale Pocket marquee.
+- ROM-free package and corresponding FPGA source; official Library ZIP validation passed.
+- [Game guide](../Sunsoft_Arcade_Collection/) | [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip)
+
 ## December 12, 2026 - Seicross Arcade Multi
 
 - Three-game Arcade Multi, owner-tested P001 working. ROM-free 1.0.0 release with authentic grayscale title marquee, per-game screen rotation and native Windows GUI ROM Builder. Thanks to Meathax and Jotego. [Game guide](../Seicross/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip).
