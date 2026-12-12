@@ -1,22 +1,23 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="../docs/assets/mug-smashers-title.webp" alt="Mug Smashers original arcade title screen" width="520">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#mug_smashers"><img src="../docs/assets/readme/mugsmash.jpg" alt="Mug Smashers arcade marquee" width="800"></a>
 
 # Mug Smashers
 
 **Electronic Devices • 1990 • ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
 [![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mug_Smashers/MugSmashers_Pocket.zip)
 ![VERSION](https://img.shields.io/badge/CORE-1.0.0%20(P012)-238636?style=for-the-badge)
 
 [ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -26,7 +27,26 @@
 
 A bold, colourful early-1990s street brawler from Italy. Take on gangs of enemies, grab weapons and battle through the streets in classic side-scrolling arcade style.
 
+| Pocket guide | Scrolling beat-em-up · 1.0.0 (P012) |
+| :--- | :--- |
+| Original display | Horizontal |
+| Multiplayer | Owner-tested. Multiplayer not independently verified |
+| ROM input | `mugsmash.zip` |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## 📸 Original arcade artwork & screenshots
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="../docs/assets/mug-smashers-title.webp" alt="Mug Smashers original arcade title screen" width="520">
+</p>
+
+</details>
 
 <table>
 <tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/3b92350c-4298-4b34-a122-b253d26e4983.jpg" alt="Original arcade marquee" width="320"><br><b>Original arcade marquee</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/ef854ba8-30de-4330-b1d5-1b4ce29be4b1.png" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td></tr>
@@ -45,13 +65,19 @@ A bold, colourful early-1990s street brawler from Italy. Take on gangs of enemie
 
 *Historical references: [Arcade history](https://www.arcade-history.com/game/1701/mug-smashers) · [Additional reference](https://www.mobygames.com/game/77261/mug-smashers/screenshots/arcade/830689/).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 Watch for dropped weapons and use movement to keep enemies from surrounding you.
 
+<a name="arcade-board"></a>
+
 ## 🛠️ Inside the arcade hardware
 
 Motorola 68000; Zilog Z80; Yamaha YM2151 and OKI6295.
+
+<a name="play-controls"></a>
 
 ## 🎮 Pocket controls
 
@@ -82,6 +108,8 @@ The original P011 framework readiness repair was retained. P012 corrects the OKI
 | Status | Released, owner hardware tested |
 | FPGA revision | P012 |
 
+<a name="pocket-setup"></a>
+
 ## ROM Builder and installation
 
 1. Download and extract the Pocket ZIP directly to the root of the SD card.
@@ -106,7 +134,13 @@ Original arcade title: Electronic Devices. [Museum of the Game — Mug Smashers]
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) • [Slop Goblins Discord](https://discord.gg/epjZXhukK) | [X / Twitter](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

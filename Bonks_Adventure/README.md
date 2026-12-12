@@ -1,24 +1,24 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="https://images.launchbox-app.com/16827d46-7811-4a1d-a101-8c8a80e37818.jpg" alt="Bonk's Adventure original European arcade flyer" width="420">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#bonks_adventure"><img src="../docs/assets/readme/bonkadv.jpg" alt="Bonk&#x27;s Adventure arcade marquee" width="800"></a>
 
 # Bonk's Adventure
 
 **KANEKO • 1994 • ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-B01%20(1.0.0)-8b5cf6?style=for-the-badge)
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![Release](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-B01%20(1.0.0)-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_B01-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonks_Adventure/BonksAdventure_Pocket.zip)
 
 [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
 
 [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [FPGA Source](source/) • [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -30,7 +30,26 @@ Guide the prehistoric hero through short, colourful arcade stages, head-butting 
 
 Kaneko's arcade version has its own fast-paced structure, with a selection of stages and arcade-style score challenges. Now available for Analogue Pocket through BAZSET openFPGA.
 
+| Pocket guide | Action / Platformer · 1.0.0 (B01/P001) |
+| :--- | :--- |
+| Original display | Horizontal |
+| Multiplayer | Owner-tested. Multiplayer not independently verified |
+| ROM input | `bonkadv.zip` (World) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## 📸 Screenshots & arcade artwork
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="https://images.launchbox-app.com/16827d46-7811-4a1d-a101-8c8a80e37818.jpg" alt="Bonk's Adventure original European arcade flyer" width="420">
+</p>
+
+</details>
 
 <table>
 <tr>
@@ -50,11 +69,15 @@ Kaneko's arcade version has its own fast-paced structure, with a selection of st
 
 *Game history sources: [The Bonk Compendium](https://bonkzonk.com/game.ktn?Game=kpcg) and [Hardcore Gaming 101](https://hardcoregaming101.net/bonks-adventure-arcade-version/).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 Use your head butt to manage enemies and make good use of the short stages; collect bonuses when it is safe to do so.
 
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -80,6 +103,8 @@ Use your head butt to manage enemies and make good use of the short stages; coll
 | Release date | December 11, 2026 |
 | Status | Owner-tested on Analogue Pocket |
 
+<a name="play-controls"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-bonks_adventure.svg" alt="Illustrated Bonk's Adventure control guide" width="850">
@@ -94,6 +119,8 @@ Use your head butt to manage enemies and make good use of the short stages; coll
 | SELECT | Coin |
 
 Both controller mappings exist in the core; multiplayer on Pocket has not been independently confirmed.
+
+<a name="pocket-setup"></a>
 
 ## 📥 ROM Builder and installation
 
@@ -138,7 +165,13 @@ CPU simulation passed 900 frames with no address exception. Independent captured
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [Slop Goblins Discord](https://discord.gg/epjZXhukK)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

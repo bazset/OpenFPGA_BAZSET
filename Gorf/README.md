@@ -1,24 +1,24 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg" alt="Gorf — Original North American promotional flyer" width="390">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#gorf"><img src="../docs/assets/readme/gorf.jpg" alt="Gorf arcade marquee" width="800"></a>
 
 # Gorf
 
 **DAVE NUTTING ASSOCIATES / MIDWAY • 1981 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-1.1.0-16a34a?style=for-the-badge)
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-1.1.0-16a34a?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Gorf_Pocket.zip-395f9f?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip)
 
 [ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [Build from source](BUILD.md)
 
 [Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -41,7 +41,26 @@ BAZSET Gorf 1.1.0 (B02) is now released for Analogue Pocket, based on the owner-
 
 Historical arcade references and cabinet imagery: [Museum of the Game](https://www.arcade-museum.com/Videogame/gorf) · [Arcade History](https://www.arcade-history.com/?id=991&n=gorf-model-873&page=detail) · [ArcadeRTFM](https://arcadertfm.com/m/gorf). These are references, not Pocket captures.
 
+| Pocket guide | Space shooter · 1.1.0 (B02) |
+| :--- | :--- |
+| Original display | Vertical |
+| Multiplayer | Owner-tested with speech. Multiplayer not independently verified |
+| ROM input | `gorf.zip` (World, 8 chips) and `votrsc01.zip` (`sc01.bin`) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## 📸 Original arcade artwork & screenshots
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg" alt="Gorf — Original North American promotional flyer" width="390">
+</p>
+
+</details>
 
 <table>
 <tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/ac0bda4e-a4d2-45f3-a67f-2df63cc1e806.jpg" alt="Original North American promotional flyer" width="320"><br><b>Original North American promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/e2ea092f-e5cb-450c-9b82-f72c38d10809.png" alt="Original arcade gameplay, mission sequence" width="320"><br><b>Original arcade gameplay, mission sequence</b></td></tr>
@@ -61,13 +80,19 @@ Historical arcade references and cabinet imagery: [Museum of the Game](https://w
 
 *Historical references: [Arcade history](https://www.arcade-museum.com/Videogame/gorf) · [Additional reference](https://www.worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1981/CB-1981-04-18.pdf#page=57).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 Treat each mission as a different challenge; learn the attack patterns before going for a long scoring run.
 
+<a name="arcade-board"></a>
+
 ## 🛠️ Inside the arcade hardware
 
 Zilog Z80; Astrocade sound with Votrax SC-01; vertical display.
+
+<a name="play-controls"></a>
 
 ## 🎮 Pocket controls
 
@@ -104,6 +129,8 @@ Original arcade: joystick and trigger. Pocket controls: D-pad moves, A or B fire
 
 The public release retains the exact FPGA bitstream confirmed on Pocket. See [release checksums](RELEASE_SHA256.json) and [build instructions](BUILD.md). Independent speech RTL is included; no game ROM, Votrax chip ROM, or phoneme data is distributed.
 
+<a name="pocket-setup"></a>
+
 ## 📥 Installation
 
 1. [Download Gorf_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gorf/Gorf_Pocket.zip) and extract it.
@@ -133,10 +160,13 @@ Upstream licences and notices apply to their respective source files. The corres
 
 ## Follow BAZSET
 
-Keep up with new arcade FPGA projects and development news.
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 
-[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
-[![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

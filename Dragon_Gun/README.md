@@ -1,19 +1,22 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg" alt="Dragon Gun — Original North American promotional flyer" width="390">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#dragon_gun"><img src="../docs/assets/readme/dragngun.jpg" alt="Dragon Gun arcade marquee" width="800"></a>
 
 # Dragon Gun
 
 **Data East • 1992 • ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+
+**In development** · No installable Pocket release yet.
 
 [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Availability](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -23,7 +26,26 @@
 
 Leave the everyday world behind and step into Data East’s fantasy shooting adventure. Fight strange monsters with the magical Dragon Gun, alone or with a partner in the original arcade.
 
+| Pocket guide | Arcade shooter · Development |
+| :--- | :--- |
+| Original display | Not verified |
+| Multiplayer | Not verified on Pocket |
+| ROM input | Not finalized |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## 📸 Original arcade artwork & screenshots
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg" alt="Dragon Gun — Original North American promotional flyer" width="390">
+</p>
+
+</details>
 
 <table>
 <tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/0907c132-df56-4af7-852c-5e293c70a071.jpg" alt="Original North American promotional flyer" width="320"><br><b>Original North American promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/5cc561fc-5541-4d47-878a-217d02c4a2c8.png" alt="Arcade title screen" width="320"><br><b>Arcade title screen</b></td></tr>
@@ -43,13 +65,19 @@ Leave the everyday world behind and step into Data East’s fantasy shooting adv
 
 *Historical references: [Arcade history](https://www.arcade-museum.com/Videogame/dragon-gun) · [Additional reference](https://gamesdb.launchbox-app.com/games/images/35995-dragon-gun).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 Prioritize incoming threats before moving to the larger enemies.
 
+<a name="arcade-board"></a>
+
 ## 🛠️ Inside the arcade hardware
 
 Original horizontal arcade display; Data East gun-game hardware, with an additional sound processor documented by the Museum of the Game.
+
+<a name="play-controls"></a>
 
 ## 🎮 Pocket controls
 
@@ -71,6 +99,8 @@ Focus: Pocket resource optimization, data loading and hardware/control qualifica
 
 No public bitstream, ROM Builder or installation instructions are available in this folder yet. No game ROMs are distributed.
 
+<a name="pocket-setup"></a>
+
 ## 📥 Installation
 
 There is currently no installable public package for this project. For the released cores, use the [illustrated ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md).
@@ -83,7 +113,13 @@ Original arcade title: Data East. [Museum of the Game — Dragon Gun](https://ww
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

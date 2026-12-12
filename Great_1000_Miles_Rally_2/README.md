@@ -1,24 +1,22 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="https://images.launchbox-app.com/0678875f-f426-42c9-9754-8fcc462f8d82.jpg" alt="Great 1000 Miles Rally 2 original arcade flyer" width="420">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#great_1000_miles_rally_2"><img src="../docs/assets/readme/gtmr2.jpg" alt="Great 1000 Miles Rally 2 arcade marquee" width="800"></a>
 
 # Great 1000 Miles Rally 2
 
 **KANEKO / 1995 / ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-B01%20(1.0.0)-8b5cf6?style=for-the-badge)
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![Release](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-B01%20(1.0.0)-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Release](https://img.shields.io/badge/STATUS-Hardware%20tested-2ea44f?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_B01-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip)
-[![ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows_EXE-f5bc2b?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/BAZSET_Rally2_ROM_Builder.exe)
-[![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core_B01-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip) [![ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows_EXE-f5bc2b?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Great_1000_Miles_Rally_2/BAZSET_Rally2_ROM_Builder.exe) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
 
 [Follow BAZSET](https://www.patreon.com/c/bazset) / [X / Twitter](https://x.com/bazset_) / [FPGA Source](source/) / [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -28,7 +26,26 @@
 
 Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead arcade racer. Also known as Mille Miglia 2, the sequel challenges players to complete each stage against the clock.
 
+| Pocket guide | Racing · 1.0.0 (B01/P001) |
+| :--- | :--- |
+| Original display | Horizontal |
+| Multiplayer | Owner-tested. Dock/multiplayer not independently verified |
+| ROM input | `gtmr2.zip` (gtmr2a merged) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## Screenshots & arcade artwork
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="https://images.launchbox-app.com/0678875f-f426-42c9-9754-8fcc462f8d82.jpg" alt="Great 1000 Miles Rally 2 original arcade flyer" width="420">
+</p>
+
+</details>
 
 <table>
 <tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/ee2112c7-0fa9-4a18-97a7-ad01b9043c3c.jpg" alt="Original arcade title screen" width="320"><br><b>Original arcade title screen</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/a96a4a3c-8fe8-42bd-a1ae-5cb5028333bf.png" alt="Original arcade gameplay" width="320"><br><b>Original arcade gameplay</b></td></tr>
@@ -44,9 +61,13 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 
 [Arcade history](https://gamesdb.launchbox-app.com/games/details/31640-mille-miglia-2-great-1000-miles-rally)
 
+<a name="play-tips"></a>
+
 ## Playing tips
 
 Watch the corner indicators, brake early for tight bends, and accelerate on the exits to make the timer.
+
+<a name="arcade-board"></a>
 
 ## Inside the arcade hardware
 
@@ -66,6 +87,8 @@ Watch the corner indicators, brake early for tight bends, and accelerate on the 
 | Supported set | Mille Miglia 2 (gtmr2a) |
 | Dock / multiplayer | Not independently verified |
 
+<a name="play-controls"></a>
+
 ## Pocket controls
 
 | Pocket control | Arcade action |
@@ -78,6 +101,8 @@ Watch the corner indicators, brake early for tight bends, and accelerate on the 
 | L | Pause |
 
 <img src="../docs/assets/controls-great_1000_miles_rally_2.svg" alt="Pocket Rally 2 control guide" width="600">
+
+<a name="pocket-setup"></a>
 
 ## ROM Builder & installation
 
@@ -93,4 +118,20 @@ Owner confirmed P001 worked perfectly on Pocket. B01 keeps the exact FPGA image 
 
 [Patreon](https://www.patreon.com/bazset) / [X](https://x.com/bazset_)
 
+---
+
+<div align="center">
+
+## Follow BAZSET
+
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
+
 **Happy Gaming!**
+
+</div>

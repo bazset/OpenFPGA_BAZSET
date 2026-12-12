@@ -1,24 +1,24 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="../docs/assets/toki-japanese-flyer.webp" alt="Original Japanese JuJu Densetsu (Toki) arcade flyer" width="420">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#toki"><img src="../docs/assets/readme/toki.jpg" alt="Toki arcade marquee" width="800"></a>
 
 # Toki
 
 **TAD CORPORATION • 1989 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-P024-8b5cf6?style=for-the-badge)
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-Released-238636?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-P024-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Released-238636?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip)
 
 [![Source](https://img.shields.io/badge/VIEW-Development_Source-8b5cf6?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Toki)
 
 [Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -28,7 +28,26 @@
 
 A wicked spell has turned our hero into an ape! Spit magical projectiles, leap over traps and battle enormous bosses as you rescue Miho and try to regain your human form.
 
+| Pocket guide | Action platformer · P024 |
+| :--- | :--- |
+| Original display | Horizontal |
+| Multiplayer | Owner-tested baseline. Multiplayer not qualified |
+| ROM input | `toki.zip` / `juju.zip` (parent if needed) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## 📸 Screenshots & arcade history
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="../docs/assets/toki-japanese-flyer.webp" alt="Original Japanese JuJu Densetsu (Toki) arcade flyer" width="420">
+</p>
+
+</details>
 
 <table>
 <tr>
@@ -88,11 +107,15 @@ Optional autofire (5–30 Hz), weapon choice, sneakers, helmet, infinite lives, 
 
 *Game history sources: [Arcade History — JuJu Densetsu](https://www.arcade-history.com/game/1235).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 Look for the helmet and jumping power-ups in the original arcade game; use firing and jumping together.
 
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -116,6 +139,8 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 | Core snapshot | P024 |
 | Status | Released — owner-play-tested P024 baseline (0.24.4 package) |
 
+<a name="play-controls"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-toki.svg" alt="Illustrated Toki control guide" width="850">
@@ -129,6 +154,8 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 | L | Capture high scores (player 1) |
 | START | Start |
 | SELECT | Coin |
+
+<a name="pocket-setup"></a>
 
 ## 📥 Installation / getting started
 
@@ -181,10 +208,13 @@ are included.
 
 ## Follow BAZSET
 
-Keep up with the latest arcade FPGA cores, beta releases, development news and community discussions.
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 
-[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
-[![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

@@ -1,20 +1,22 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<a href="https://gamesdb.launchbox-app.com/games/images/8425-wonder-boy-monster-land"><img src="../docs/assets/sega-system12/wbml-flyer.jpg" alt="Wonder Boy in Monster Land original North American arcade promotional flyer" width="420"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#sega_system_1_2"><img src="../docs/assets/readme/segasys12.jpg" alt="Sega System 1 / System 2 arcade marquee" width="800"></a>
 
 # Sega System 1 / System 2
 
 **SEGA · 1983–1987 ARCADE ERA · ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-B01%20(P001)-238636?style=for-the-badge)
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-PUBLIC%20BETA-238636?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-B01%20(P001)-238636?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-PUBLIC%20BETA-238636?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Public_beta_B01-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](../docs/ROM_BUILDER_GUIDE.md)
 
 [MiSTer source and history](https://github.com/bazset/BAZSET_CORES/tree/main/Sega_System_1_2) · [Full ROM catalogue](#game-and-mame-rom-catalogue) · [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -30,7 +32,26 @@ This is one **Arcade Multi** core, covering a whole family of Sega arcade classi
 
 **[Download SegaSystem12_Pocket.zip](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip)** (ROM-free).
 
+| Pocket guide | Arcade Multi · B01 (P001) |
+| :--- | :--- |
+| Original display | Varies by title |
+| Multiplayer | Owner smoke test passed. Full catalogue and multiplayer unverified |
+| ROM input | [57 game/version profiles](#game-and-mame-rom-catalogue) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## 📸 Screenshots & arcade artwork
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<a href="https://gamesdb.launchbox-app.com/games/images/8425-wonder-boy-monster-land"><img src="../docs/assets/sega-system12/wbml-flyer.jpg" alt="Wonder Boy in Monster Land original North American arcade promotional flyer" width="420"></a>
+</p>
+
+</details>
 
 <table>
 <tr>
@@ -54,6 +75,8 @@ This is one **Arcade Multi** core, covering a whole family of Sega arcade classi
 
 *History sources: [System 16](https://www.system16.com/hardware.php?id=693) · [Monster Land arcade history](https://arcades.world/games/sega/wonder-boy-monster-land) · [MAME System 1/2 driver](https://github.com/mamedev/mame/blob/master/src/mame/sega/system1.cpp).*
 
+<a name="play-tips"></a>
+
 ## 🎯 Playing tips
 
 - **Wonder Boy in Monster Land:** Look for doors, collect gold, and buy useful equipment as you go. Don't let the hourglass run down.
@@ -62,6 +85,8 @@ This is one **Arcade Multi** core, covering a whole family of Sega arcade classi
 - **Choplifter:** Land near hostages, let them board, and return to base. Avoid unnecessary fire around the people you're rescuing.
 
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -153,9 +178,13 @@ The actual B01 instance catalogue contains 57 game/version profiles (55 ordinary
 | Wonder Boy_ Monster Land (Japan Old Ver. (B22 source-only candidate) | `wbmljo.zip` | `wbmljo.rom` |
 
 
+<a name="play-controls"></a>
+
 ## Pocket controls and Monster Land cheats
 
 Per-game controls and DIP options use the supplied APF instances. The seven optional Monster Land cheats are beta, off by default, and nonpersistent; the supported cheat instance is `wbmlvcd`, not `wbmlvc`. Other games do not expose the cheat menu. Jukebox, replays and high-score extras are omitted. Special controls and multiplayer are not fully tested.
+
+<a name="pocket-setup"></a>
 
 ## Batch ROM Builder & installation
 
@@ -187,7 +216,13 @@ B01 public beta (P001); owner smoke test passed. 57 assets verified, full gamepl
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) for Quips, previews and development updates · [Slop Goblins Discord](https://discord.gg/epjZXhukK) · [X / Twitter](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

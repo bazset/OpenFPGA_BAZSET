@@ -1,22 +1,24 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="artwork/docastlefamily.png" alt="Universal arcade hardware marquee" width="521">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#mr_do_castle_family"><img src="../docs/assets/readme/docastlefamily.jpg" alt="Universal Do! Castle Family arcade marquee" width="800"></a>
 
 # Universal Do! Castle Family
 
 **UNIVERSAL · 1983–1987 · ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge)
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-Hardware_tested-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-Hardware_tested-2ea44f?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_B01-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mr_Do_Castle_Family/DoCastleFamily_Pocket.zip)
 
 [Download Pocket core](DoCastleFamily_Pocket.zip) · [Windows ROM Builder](BAZSET_DoCastle_Family_ROM_Builder.exe) · [Installation tutorial](../docs/ROM_BUILDER_GUIDE.md)
 
 [Follow BAZSET](https://www.patreon.com/c/bazset) · [X / Twitter](https://x.com/bazset_) · [FPGA Source](source/) · [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -27,6 +29,16 @@
 Nine arcade games in one shared Arcade Multi core. Choose a game from the library or switch via Core Settings > Arcade Game without manually leaving the core. A clean FPGA reload is expected.
 
 The exact B01/P005 bitstream was owner-tested and reported working. All 76 internal timing checks passed; external APF I/O timing remains unspecified.
+
+| Pocket guide | Arcade Multi · 1.0.0 (B01/P005) |
+| :--- | :--- |
+| Original display | Per-title portrait/landscape |
+| Multiplayer | Owner-tested. Multiplayer and Dock not independently verified |
+| ROM input | Nine MAME sets |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
 
 ## Arcade artwork and reference
 
@@ -40,9 +52,13 @@ The exact B01/P005 bitstream was owner-tested and reported working. All 76 inter
 - The nine supported games span 1983–1987, including two soccer variants with dual-stick controls.
 - The three portrait titles and six landscape titles use the same FPGA image, with the display mode selected per title.
 
+<a name="play-tips"></a>
+
 ### Playing tips
 
 In Castle and Unicorns, use the hammer action to navigate the arcade’s challenges. Try the different styles in the collection, and use Pause to take a break.
+
+<a name="arcade-board"></a>
 
 ### Arcade hardware and game information
 
@@ -62,6 +78,8 @@ This port preserves the original Universal board RTL including its T80-compatibl
 | Mr. Do's Wild Ride | dowild.zip | Landscape |
 | Super Pierrot | spiero.zip | Landscape |
 
+<a name="play-controls"></a>
+
 ### Controls
 
 <img src="../docs/assets/controls-mr_do_castle_family.svg" alt="Default Pocket control guide" width="850">
@@ -69,6 +87,8 @@ This port preserves the original Universal board RTL including its T80-compatibl
 - D-pad: movement; A/B/X/Y: game-specific actions (named per game).
 - Start: start; Select: insert coin; R: toggle pause (remappable).
 - Indoor/American Soccer: D-pad left stick, A/B/X/Y right stick.
+
+<a name="pocket-setup"></a>
 
 ### Install
 
@@ -80,8 +100,20 @@ Original Universal arcade hardware; board FPGA implementation by [Meathax](https
 
 BAZSET confirmed upstream redistribution permission. Further gameplay/Dock coverage not claimed.
 
+---
+
+<div align="center">
+
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) · [Slop Goblins Discord](https://discord.gg/epjZXhukK) · [X](https://x.com/bazset_) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
+
+</div>

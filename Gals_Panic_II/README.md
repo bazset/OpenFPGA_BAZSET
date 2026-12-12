@@ -1,23 +1,26 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="../docs/assets/gals-panic-ii-flyer.webp" alt="Original 1993 Kaneko Gals Panic II arcade flyer" width="420">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#gals_panic_ii"><img src="../docs/assets/readme/galpani2.jpg" alt="Gals Panic II arcade marquee" width="800"></a>
 
 # Gals Panic II
 
 **KANEKO • 1993 • ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-P029-8b5cf6?style=for-the-badge)
-![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-P029-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Pocket_ZIP-d97706?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip)
-[![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+**Experimental preview · P029 · Adult themes**
+
+P029 can crash and has known percentage and background issues. P029 can crash and has known percentage and background issues. [Read the known issues](#preview-issues) before downloading.
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Pocket_ZIP-d97706?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
 
 [FPGA source](source/) • [Build instructions](BUILD.md) • [All BAZSET cores](../)
+
+[Known issues](#preview-issues) &nbsp; · &nbsp; [Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -26,6 +29,8 @@
 ## Welcome to Gals Panic II
 
 Kaneko's territory-capture arcade puzzle game challenges players to draw lines and claim areas of the playfield while avoiding enemies. This BAZSET Pocket port is in active development. P029 remains available as an experimental preview. The original game contains adult-themed content; the historical images below are external references, not Pocket captures. Game ROMs are not included.
+
+<a name="preview-issues"></a>
 
 ## Known issues — please read before downloading
 
@@ -36,8 +41,26 @@ Kaneko's territory-capture arcade puzzle game challenges players to draw lines a
 
 The core is **in development**. P029 is an experimental preview, not a finished, fully accurate core. Back up your SD card before testing. [Report reproducible bugs](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml).
 
+| Pocket guide | Territory puzzle · P029 |
+| :--- | :--- |
+| Original display | Vertical |
+| Multiplayer | Not fully qualified |
+| ROM input | Parent / regional MAME archives |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
 
 ## 📸 Screenshots and original arcade artwork
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="../docs/assets/gals-panic-ii-flyer.webp" alt="Original 1993 Kaneko Gals Panic II arcade flyer" width="420">
+</p>
+
+</details>
 
 <table>
 <tr>
@@ -65,10 +88,14 @@ The core is **in development**. P029 is an experimental preview, not a finished,
 
 *History and hardware references: [Museum of the Game](https://www.arcade-museum.com/Videogame/gals-panic-ii), [MAME machine data](https://www.arcade-museum.com/tech-center/machine/galpani2), [MAME regional-set catalogue](https://adb.arcadeitalia.net/lista_mame.php?arcade_only=0&current_version=0&game_sourcefile=galpani2.cpp), and [original flyer](https://flyers.arcade-museum.com/videogames/show/5534).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 Move along the existing boundary to stay out of danger. When you see an opening, draw a line and reconnect to the claimed area before enemies intercept you. Claim smaller sections first when the playfield becomes crowded.
 
+
+<a name="arcade-board"></a>
 
 ## Arcade hardware and game information
 
@@ -89,6 +116,8 @@ Move along the existing boundary to stay out of danger. When you see an opening,
 
 Source for original hardware: [MAME's Gals Panic II driver by Luca Elia](https://github.com/mamedev/mame/blob/master/src/mame/kaneko/galpani2.cpp). Original arcade details do not imply Pocket qualification. Pocket multiplayer and variant support are not fully qualified.
 
+<a name="play-controls"></a>
+
 ## Pocket controls
 
 The archived P029 configuration maps these buttons (in-game semantics can vary by version):
@@ -103,6 +132,8 @@ The archived P029 configuration maps these buttons (in-game semantics can vary b
 | R | Service |
 | Start | Start |
 | Select | Coin |
+
+<a name="pocket-setup"></a>
 
 ## Installation and ROM Builder
 
@@ -130,7 +161,13 @@ The builder supports Asia, English, Special Edition and Quiz output. Support in 
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

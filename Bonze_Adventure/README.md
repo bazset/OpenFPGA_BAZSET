@@ -1,23 +1,24 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg" alt="Bonze Adventure — Original Japanese promotional flyer" width="390">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#bonze_adventure"><img src="../docs/assets/readme/bonzeadv.jpg" alt="Bonze Adventure arcade marquee" width="800"></a>
 
 # Bonze Adventure
 
 **Taito • 1988 • ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-238636?style=for-the-badge)
 
 ![CORE](https://img.shields.io/badge/CORE-1.0.0%20(P011)-8b5cf6?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip)
 
 [ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md) | [FPGA Source](source/) | [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -27,7 +28,26 @@
 
 Guide a Buddhist monk through a supernatural landscape of ghosts, snakes and strange creatures in Taito’s atmospheric 1988 action platformer.
 
+| Pocket guide | Action platformer · 1.0.0 (P011) |
+| :--- | :--- |
+| Original display | Horizontal |
+| Multiplayer | Owner-tested. Multiplayer not independently verified |
+| ROM input | `bonzeadv.zip` and `cchip.zip` |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## 📸 Original arcade artwork & screenshots
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg" alt="Bonze Adventure — Original Japanese promotional flyer" width="390">
+</p>
+
+</details>
 
 <table>
 <tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/ca3c316f-0e13-4df5-aecb-e4bcf017e406.jpg" alt="Original Japanese promotional flyer" width="320"><br><b>Original Japanese promotional flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/d60984cf-02c6-434d-aa59-a003f95a26ea.png" alt="Japanese arcade gameplay" width="320"><br><b>Japanese arcade gameplay</b></td></tr>
@@ -47,9 +67,13 @@ Guide a Buddhist monk through a supernatural landscape of ghosts, snakes and str
 
 *Historical references: [Arcade history](https://www.arcade-history.com/game/1221/jigoku-meguri) · [Additional reference](https://www.arcade-history.com/game/314/bonze-adventure).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 Collect projectile upgrades and learn the timing of jumps across dangerous platforms.
+
+<a name="arcade-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -65,6 +89,8 @@ Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 | Display | Horizontal |
 | Pocket release | 1.0.0 (P011), owner-tested |
 
+<a name="play-controls"></a>
+
 ## Pocket controls
 
 | Pocket control | Action |
@@ -77,6 +103,8 @@ Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 | R | Service |
 
 ![Bonze Adventure controller guide](../docs/assets/controls-bonze_adventure.svg)
+
+<a name="pocket-setup"></a>
 
 ## ROM Builder and installation
 
@@ -109,7 +137,13 @@ Original arcade title: Taito. [Museum of the Game — Bonze Adventure](https://w
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

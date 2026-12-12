@@ -1,24 +1,24 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="https://images.launchbox-app.com/69abae97-6e89-4a1a-a41e-4c07edbb8e7e.jpg" alt="Turtle Ship reference artwork" width="520">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#turtle_ship"><img src="../docs/assets/readme/turtship.jpg" alt="Turtle Ship arcade marquee" width="800"></a>
 
 # Turtle Ship
 
 **PHILKO • 1988 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-B01-8b5cf6?style=for-the-badge)
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-Download%20available-2ea44f?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-B01-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Download%20available-2ea44f?style=for-the-badge)
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_Core-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip)
 
 [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
 
 [Game post on Patreon](https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -28,13 +28,32 @@
 
 An ancient turtle warship becomes a futuristic flying machine! Blast your way through Philko's colourful horizontal shooter, collecting power-ups and taking on waves of enemy craft.
 
+| Pocket guide | Shoot ’em up · B01 |
+| :--- | :--- |
+| Original display | Horizontal |
+| Multiplayer | Not verified on Pocket |
+| ROM input | `turtship.zip` (regional variants available) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
 ## 🎬 BAZSET gameplay & release post
 
 [![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428)
 
 View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
+<a name="arcade-gallery"></a>
+
 ## 📸 Screenshots & arcade history
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="https://images.launchbox-app.com/69abae97-6e89-4a1a-a41e-4c07edbb8e7e.jpg" alt="Turtle Ship reference artwork" width="520">
+</p>
+
+</details>
 
 <table>
 <tr>
@@ -54,11 +73,15 @@ View the original BAZSET post for gameplay footage and release information. Patr
 
 *Game history sources: [Museum of the Game](https://www.arcade-museum.com/tech-center/machine/turtship) and [Arcade Flyer Archive](https://flyers.arcade-museum.com/arcades/show/1190).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 Learn the ordinary fire and special weapon controls before a run; save Super Thunder for crowded screens.
 
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -82,11 +105,15 @@ Learn the ordinary fire and special weapon controls before a run; save Super Thu
 | Core snapshot | B01 |
 | Status | Download available |
 
+<a name="play-controls"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-turtle_ship.svg" alt="Illustrated Turtle Ship control guide" width="850">
 
 The arcade game uses an eight-way directional control and three action buttons. The checked-in Pocket input definition has no explicit custom button mappings; consult the Pocket's controller settings rather than assuming a fixed mapping.
+
+<a name="pocket-setup"></a>
 
 ## 📥 Installation / getting started
 
@@ -128,10 +155,13 @@ are included.
 
 ## Follow BAZSET
 
-Keep up with the latest arcade FPGA cores, beta releases, development news and community discussions.
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 
-[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
-[![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

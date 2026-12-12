@@ -1,22 +1,26 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="../docs/assets/cps3-third-strike-flyer.webp" alt="Original Street Fighter III: 3rd Strike arcade flyer" width="420">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#cps3"><img src="../docs/assets/readme/cps3.jpg" alt="Capcom CPS III arcade marquee" width="800"></a>
 
 # Capcom CPS III
 
 **CAPCOM • 1996–1999 • ANALOGUE POCKET**
 
-![CORE](https://img.shields.io/badge/CORE-P066%20historical%20preview-8b5cf6?style=for-the-badge)
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-Experimental%20WIP-d97706?style=for-the-badge)
+![CORE](https://img.shields.io/badge/CORE-P066%20historical%20preview-8b5cf6?style=for-the-badge) ![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-Experimental%20WIP-d97706?style=for-the-badge)
+
+**Historical preview · P066**
+
+P066 did not close timing. Only New Generation and Red Earth have been played in private hardware testing. [Read the preview notes](#pocket-setup).
 
 [![Download](https://img.shields.io/badge/DOWNLOAD-Experimental_Preview-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip)
 
 [Game post on Patreon](https://www.patreon.com/bazset/posts/cps-3-system-177444858) • [Follow BAZSET](https://www.patreon.com/c/bazset) • [X / Twitter](https://x.com/bazset_) • [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Availability](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Six games](#arcade-gallery)
 
 </div>
 
@@ -26,13 +30,32 @@
 
 Capcom's final in-house arcade platform is renowned for expressive hand-drawn fighting-game animation. BAZSET's ongoing Pocket adaptation aims to preserve the original hardware's look and feel within the handheld FPGA's constraints.
 
+| Pocket guide | Fighting system · P066 historical preview |
+| :--- | :--- |
+| Original display | Horizontal |
+| Multiplayer | Title-specific. Unverified |
+| ROM input | [Depends on the preview package](#pocket-setup) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
 ## 🎬 BAZSET gameplay & release post
 
 [![Watch the BAZSET Patreon post](https://img.shields.io/badge/BAZSET-Patreon_gameplay_post-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/bazset/posts/cps-3-system-177444858)
 
 View the original BAZSET post for gameplay footage and release information. Patreon may require sign-in to view the media.
 
+<a name="arcade-gallery"></a>
+
 ## All six games planned for CPS III
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="../docs/assets/cps3-third-strike-flyer.webp" alt="Original Street Fighter III: 3rd Strike arcade flyer" width="420">
+</p>
+
+</details>
 
 The goal is a single Analogue Pocket core supporting the entire original CPS III arcade library. These six titles are the intended lineup, not a claim that every title is already playable on Pocket. See the current development status and experimental P066 caveats below.
 
@@ -62,11 +85,15 @@ The goal is a single Analogue Pocket core supporting the entire original CPS III
 
 *Game history sources: [Arcades World — CPS-3 hardware](https://arcades.world/systems/capcom-cps-3) and [System 16](https://www.system16.com/hardware.php?id=799).*
 
+<a name="play-tips"></a>
+
 ## 🏆 Playing tips
 
 For the original Street Fighter III games, learn the three strengths of punches and kicks. Pocket mappings are experimental.
 
 [Report a bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-board"></a>
 
 ## 🛠️ Inside the arcade hardware
 
@@ -95,11 +122,15 @@ For the original Street Fighter III games, learn the three strengths of punches 
 | Core snapshot | P066 historical preview |
 | Status | Experimental WIP |
 
+<a name="play-controls"></a>
+
 ## 🎮 Pocket controls
 
 <img src="../docs/assets/controls-cps3.svg" alt="Illustrated Capcom CPS III control guide" width="850">
 
 Controls and title-specific mappings remain subject to ongoing Pocket development and qualification; the original Street Fighter III arcade games use six attack buttons.
+
+<a name="pocket-setup"></a>
 
 ## 📥 Installation / getting started
 
@@ -160,10 +191,13 @@ The included source preview is covered by the project's [GNU GPL v3 license](LIC
 
 ## Follow BAZSET
 
-Keep up with the latest arcade FPGA cores, beta releases, development news and community discussions.
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
 
-[![Patreon](https://img.shields.io/badge/FOLLOW-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset)
-[![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 

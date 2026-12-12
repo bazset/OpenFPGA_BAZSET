@@ -1,19 +1,22 @@
+<a name="cabinet"></a>
+
 <div align="center">
 
-<img src="../docs/assets/bazset-logo-transparent.png" alt="BAZSET" width="220">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<h3>OpenFPGA COLLECTION</h3>
-
-<img src="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg" alt="Asuka &amp; Asuka - Original arcade promotional flyer" width="390">
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#asuka_and_asuka"><img src="../docs/assets/readme/asuka.jpg" alt="Asuka &amp; Asuka arcade marquee" width="800"></a>
 
 # Asuka & Asuka
 
 **TAITO · 1988/1989 · ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge)
-![STATUS](https://img.shields.io/badge/STATUS-RELEASED-22863a?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-22863a?style=for-the-badge)
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge&logo=bookstack&logoColor=0b1727)](../docs/ROM_BUILDER_GUIDE.md)
 
 [Download Asuka & Asuka 1.0.0](Asuka_Pocket.zip) | [All BAZSET Cores](../)
+
+[Controls](#play-controls) &nbsp; · &nbsp; [Setup](#pocket-setup) &nbsp; · &nbsp; [Playing tips](#play-tips) &nbsp; · &nbsp; [Hardware](#arcade-board) &nbsp; · &nbsp; [Gallery](#arcade-gallery)
 
 </div>
 
@@ -23,7 +26,26 @@
 
 Pilot a time-travelling fighter through historic battlefields in Taito's vertical shooter. Fight enemy aircraft and unusual bosses as you travel across different periods of Earth's history.
 
+| Pocket guide | Vertical shooter · 1.0.0 (P011) |
+| :--- | :--- |
+| Original display | Vertical |
+| Multiplayer | Owner-tested. Multiplayer not independently verified |
+| ROM input | `asuka.zip` (World) |
+
+[Compatibility dashboard](../docs/COMPATIBILITY.md) · [What’s new](../docs/WHATS_NEW.md) · [Report a core issue](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
+
+<a name="arcade-gallery"></a>
+
 ## Original arcade artwork & screenshots
+
+<details>
+<summary>View the original arcade artwork</summary>
+
+<p align="center">
+<img src="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg" alt="Asuka &amp; Asuka - Original arcade promotional flyer" width="390">
+</p>
+
+</details>
 
 <table>
 <tr><td align="center" width="50%"><img src="https://images.launchbox-app.com/de7b0a91-8dc4-4eb3-be92-0457bb151836.jpg" alt="Original arcade flyer" width="320"><br><b>Original arcade flyer</b></td><td align="center" width="50%"><img src="https://images.launchbox-app.com/e2ff8b09-2020-4bb4-b250-471da126ce4a.png" alt="Original arcade gameplay" width="240"><br><b>Arcade gameplay</b></td></tr>
@@ -41,9 +63,13 @@ Pilot a time-travelling fighter through historic battlefields in Taito's vertica
 
 *Historical references: [Museum of the Game](https://www.arcade-museum.com/tech-center/machine/asuka) · [Game Machine, February 1, 1989](https://onitama.tv/gamemachine/pdf/19890201p.pdf#page=10).*
 
+<a name="play-tips"></a>
+
 ## Playing tips
 
 Keep moving to avoid enemy fire and watch the attack patterns of each boss. Learn the timing of enemy waves before pushing further up the screen.
+
+<a name="arcade-board"></a>
 
 ## Inside the arcade hardware
 
@@ -54,6 +80,8 @@ Keep moving to avoid enemy fire and watch the attack patterns of each boss. Lear
 | Audio | Yamaha YM2151 and OKI MSM5205 |
 | Display | Vertical raster |
 | Controls | 8-way joystick, two action buttons per player |
+
+<a name="play-controls"></a>
 
 ## Pocket controls
 
@@ -83,6 +111,8 @@ The first public release uses the exact P011 bitstream confirmed working on Anal
 
 P011 corrects SDRAM read capture timing and sprite-cache write-data capture. Earlier private black-screen builds are superseded. This release does not claim exhaustive qualification of every feature.
 
+<a name="pocket-setup"></a>
+
 ## Installation
 
 1. Download [Asuka_Pocket.zip](Asuka_Pocket.zip) and extract Cores, Platforms and Assets to the root of your Pocket SD card.
@@ -100,7 +130,13 @@ Original arcade title: Taito. [Arcade hardware reference](https://www.arcade-mus
 
 ## Follow BAZSET
 
-[Patreon](https://www.patreon.com/c/bazset) · [X / Twitter](https://x.com/bazset_)
+<a href="https://discord.gg/epjZXhukK"><img src="../docs/assets/slop-goblin.svg" alt="Join Slop Goblins on Discord" width="54"></a>
+
+Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips and previews, catch new releases on [X](https://x.com/bazset_), or join me in [Slop Goblins](https://discord.gg/epjZXhukK) to talk arcade hardware.
+
+[![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
+
+[Explore the arcade](https://bazset.github.io/OpenFPGA_BAZSET/) · [All cores](../) · [Back to the top](#cabinet)
 
 **Happy Gaming!**
 
