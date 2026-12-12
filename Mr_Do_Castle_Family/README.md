@@ -42,9 +42,9 @@ The exact B01/P005 bitstream was owner-tested and reported working. All 76 inter
 
 ## Arcade artwork and reference
 
-<img src="artwork/docastlefamily.png" alt="Grayscale Universal hardware marquee" width="521">
+<img src="artwork/docastlefamily.png" alt="Grayscale Mr. Do’s Castle arcade marquee" width="521">
 
-[Original Universal 1983 arcade flyer](https://flyers.arcade-museum.com/videogames/show/1510) — the source of the included monochrome marquee. Historical artwork, not a Pocket gameplay capture.
+[Original Universal 1983 arcade flyer](https://flyers.arcade-museum.com/videogames/show/1510) — historical reference. The included monochrome marquee uses the [original full-colour Castle marquee](https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle). Historical artwork, not a Pocket gameplay capture.
 
 ### Did you know?
 
@@ -96,7 +96,7 @@ Extract the ZIP to the SD root, including Presets. Run the supplied standalone b
 
 ### Credits
 
-Original Universal arcade hardware; board FPGA implementation by [Meathax](https://github.com/meathax/meatsauce), pinned commit 00383ea96e0ba72af8039b32b895a952eec2d832. Analogue Pocket integration by BAZSET. JT89/JT5205 and T80 notices retained. Artwork: [Universal 1983 archival flyer](https://flyers.arcade-museum.com/videogames/show/1510), International Arcade Museum TAFA.
+Original Universal arcade hardware; board FPGA implementation by [Meathax](https://github.com/meathax/meatsauce), pinned commit 00383ea96e0ba72af8039b32b895a952eec2d832. Analogue Pocket integration by BAZSET. JT89/JT5205 and T80 notices retained. Artwork: [Universal 1983 arcade marquee](https://gamesdb.launchbox-app.com/games/images/37744-mr-dos-castle), LaunchBox archival scan; the previous International Arcade Museum TAFA flyer remains a historical reference.
 
 BAZSET confirmed upstream redistribution permission. Further gameplay/Dock coverage not claimed.
 
