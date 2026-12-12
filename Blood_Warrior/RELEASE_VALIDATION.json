@@ -2,12 +2,24 @@
   "release": "R16",
   "hardware_status": "R14 and R16 confirmed working on Analogue Pocket by BAZSET (R16 user report: works great).",
   "source_lock_sha256": "90c55b81c9b94b77ec731c3de0912fb35282afd19d1182312d105dab963af0ab",
-  "zip_sha256": "b15ec234ee3cac6150dbb53e5eb145c6b8b35d4eb529745738379dcde034bbd2",
-  "zip_bytes": 718038,
+  "zip_sha256": "e1b0327a18d795d249ce0eff2820863fc67bbae9d116b66582c00bcd412847d6",
+  "zip_bytes": 769533,
   "validator_version": "0.7.0",
   "validator_exit": 0,
   "timing_min_slack_ns": 0.122,
   "builder_sha256": "874eb9a88561a63773f2efff5e840965cf7e088e65c628d8174360d0f21a850f",
   "rom_free": true,
-  "rom_format_unchanged": true
+  "rom_format_unchanged": true,
+  "artwork_update": {
+    "previous_zip_sha256": "b15ec234ee3cac6150dbb53e5eb145c6b8b35d4eb529745738379dcde034bbd2",
+    "platform_image": "Platforms/_images/bloodwar.bin",
+    "platform_image_sha256": "eb97b7ec4919873ce1f1c28ccfce06b2f948c0cd849fd2122e21e0a89cd113eb",
+    "non_art_payloads_byte_identical": true,
+    "prior_hardware_and_timing_results_unchanged": true,
+    "qualification_note": "Existing validator and hardware results refer to the original release; this artwork-only update passed ZIP CRC, image round-trip and exact non-art payload comparison.",
+    "previous_public_source_manifest_sha256": "a55ceeb325e797c1b5dbf2d2ecc4161c769edd2407031e0a00f9a972f483119f",
+    "updated_public_source_manifest_sha256": "11fa2b68bc7fd5abbb3187b3305ca40a5621c962ef6a86ba911c9c2a7c2977be",
+    "previous_public_manifest_artwork_sha256": "07bd59105ac87646ca68e1613738884b3c8a4a80d6905bcdc6d302af69fa365e",
+    "fitted_source_lock_preserved": true
+  }
 }

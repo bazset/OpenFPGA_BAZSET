@@ -1,0 +1,296 @@
+[
+  {
+    "id": "asuka",
+    "name": "Asuka & Asuka",
+    "kind": "Arcade marquee archive",
+    "source_url": "https://images.launchbox-app.com/6185e147-5f25-4462-8e84-381e4a7d94ee.jpg",
+    "sha256": "7a08317c60b6e2cdc0142063ceae28337bb6e51b862acb26ab4231ee14ab60b8",
+    "core_directory": "Asuka_and_Asuka",
+    "published_package": "Asuka_and_Asuka/Asuka_Pocket.zip",
+    "platform_image": "Platforms/_images/asuka.bin",
+    "artwork_bin_sha256": "c753c7addadf909f6808351061e5caec3cba314a7ba1e40b4021ae1dab78ab7a",
+    "previous_zip_sha256": "23301b373e5f4f5631ce82d7295f4fd5c8669c3431330b2167557e55b54a9590",
+    "new_zip_sha256": "d4077dd3479f7059cdf8bbce95a9dd8f91bbaff53ab8a9af7956c49e20b8e33b",
+    "new_zip_bytes": 843924,
+    "artwork_existed_before": false,
+    "non_art_entries_verified": 20,
+    "bitstream_sha256": {
+      "Cores/bazset.Asuka/bitstream.rbf_r": "4ed861193f175dd62ca64ea451519ddd74cc1dec18d5fc868eea75eb37f9a1f8"
+    },
+    "packaging_source": "Asuka_and_Asuka/metadata/Platforms/_images/asuka.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "brapboys",
+    "name": "B.Rap Boys",
+    "kind": "Retained original artwork",
+    "source_url": "https://hyperspin-fe.com/siteuploads/downloads/screenshots/monthly_06_2015/e2b2c8bfa464ea56838ac1e5f8f0b60f-brapboys.png",
+    "sha256": "4709e872b23fcbe0ff898993843a74ada5828fe4685b0d4527adb81237d99c07",
+    "core_directory": "B_Rap_Boys",
+    "published_package": "B_Rap_Boys/BRapBoys_Pocket.zip",
+    "platform_image": "Platforms/_images/brapboys.bin",
+    "artwork_bin_sha256": "e4433637a58a95a0fd1cde39beec66a9bfcac0c58bee494ae02da4228f04bb2d",
+    "previous_zip_sha256": "6c0335ff319110b94b34ed697da007968314f466248a9d4c4d18ac3c0d84398b",
+    "new_zip_sha256": "6e7eeabf20647697dc644d94e72dd18e9e1f82ece0fb2f2812ad8ed550d5b1e4",
+    "new_zip_bytes": 941476,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 22,
+    "bitstream_sha256": {
+      "Cores/bazset.BRapBoys/bitstream.rbf_r": "49d81ca298fa9f451d3570ae2520b816d11c692dcfdf21bf2c9535554bae6be8"
+    },
+    "packaging_source": "B_Rap_Boys/metadata/Platforms/_images/brapboys.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "bloodwar",
+    "name": "Blood Warrior",
+    "kind": "Arcade marquee archive",
+    "source_url": "https://images.launchbox-app.com/bb06776c-9e4d-4a58-81cc-5e8e906064e8.jpg",
+    "sha256": "e9847bb043e341271ffd8dd1a27cf3094440ea21273eca6c0b294000aae21149",
+    "core_directory": "Blood_Warrior",
+    "published_package": "Blood_Warrior/BloodWarrior_Pocket.zip",
+    "platform_image": "Platforms/_images/bloodwar.bin",
+    "artwork_bin_sha256": "eb97b7ec4919873ce1f1c28ccfce06b2f948c0cd849fd2122e21e0a89cd113eb",
+    "previous_zip_sha256": "b15ec234ee3cac6150dbb53e5eb145c6b8b35d4eb529745738379dcde034bbd2",
+    "new_zip_sha256": "e1b0327a18d795d249ce0eff2820863fc67bbae9d116b66582c00bcd412847d6",
+    "new_zip_bytes": 769533,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 17,
+    "bitstream_sha256": {
+      "Cores/bazset.BloodWarrior/bitstream.rbf_r": "5db291985e0b42a25c547b1a483fea0cfe08f63408d753d9060daaaa3ca622ae"
+    },
+    "packaging_source": "Blood_Warrior/metadata/Platforms/_images/bloodwar.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "bonkadv",
+    "name": "Bonk's Adventure",
+    "kind": "Arcade marquee archive",
+    "source_url": "https://images.launchbox-app.com/6d2fa269-d506-41a9-8485-15d71ca24451.jpg",
+    "sha256": "209b3e37b1be56519991e08b6a222f61ddb746a27ece573c19a4cc1e303e2021",
+    "core_directory": "Bonks_Adventure",
+    "published_package": "Bonks_Adventure/BonksAdventure_Pocket.zip",
+    "platform_image": "Platforms/_images/bonkadv.bin",
+    "artwork_bin_sha256": "2499cfac93b90d361fb178f4810fc894da05a71d43c4fafc702c900fa2dbfd6f",
+    "previous_zip_sha256": "5b611b23308ba4ca7a0d98590b1ed43789f7c8df7fa9b66db7f813b96c93997b",
+    "new_zip_sha256": "60a79e79f6bfc3de05e686deb1993a97b7e369e3621de91b21966c01a71d3671",
+    "new_zip_bytes": 789354,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 17,
+    "bitstream_sha256": {
+      "Cores/bazset.BonksAdventure/bitstream.rbf_r": "ac2b903373eaa763d8803175af3c968ba687fe60fa003317bb627b53d58e05cb"
+    },
+    "packaging_source": "Bonks_Adventure/metadata/Platforms/_images/bonkadv.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "bonzeadv",
+    "name": "Bonze Adventure",
+    "kind": "Original lettering only",
+    "source_url": "https://images.launchbox-app.com/f465a3c1-581e-49c1-b74f-c00b2b3a39c8.png",
+    "sha256": "5b315e83b8ec4a944471dfbfdb00665e30b6e114280c327f3a7b7700869b277e",
+    "core_directory": "Bonze_Adventure",
+    "published_package": "Bonze_Adventure/BonzeAdventure_Pocket.zip",
+    "platform_image": "Platforms/_images/bonzeadv.bin",
+    "artwork_bin_sha256": "493fc60bb7579d5efda0cf5ed4a5b0de2af494c43f17558257718b328d8f56cd",
+    "previous_zip_sha256": "bd37ca43a31455624f85cbb53274cf2aeaff2f70b92633fc79f202e723c6b4c1",
+    "new_zip_sha256": "90b7202f961c427a08e3d25c4acc40373f5c2c2c691296765f46d7ace646b020",
+    "new_zip_bytes": 829393,
+    "artwork_existed_before": false,
+    "non_art_entries_verified": 19,
+    "bitstream_sha256": {
+      "Cores/bazset.BonzeAdventure/bitstream.rbf_r": "4805b75310ad8fef04f7f315b5b3316f8a5f9b14e7b452b9579aac9a65231647"
+    },
+    "packaging_source": "Bonze_Adventure/metadata/Platforms/_images/bonzeadv.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "chaknpop",
+    "name": "Chack'n Pop",
+    "kind": "Arcade marquee archive",
+    "source_url": "https://images.launchbox-app.com/e3698e17-c83f-46b9-bbd4-3e8d0504994f.jpg",
+    "sha256": "a65307dc09d7124bfe8fb96cedd2bfdd8365a838f040bbf74932d61236f2bf32",
+    "core_directory": "Chack_n_Pop",
+    "published_package": "Chack_n_Pop/ChacknPop_Pocket.zip",
+    "platform_image": "Platforms/_images/chaknpop.bin",
+    "artwork_bin_sha256": "bd664963ed4c0e80339f014be10cd4b4e9ab762ad8e781ec4a06ded5dcbffab0",
+    "previous_zip_sha256": "41bfa37867f0f4d42bac8509317db8c4cf05778b02d0f024a8ad31edfad3772c",
+    "new_zip_sha256": "46ac30bbf6d08af6b282186e34837cc68debd38c52983dabf3118ba24d04a9df",
+    "new_zip_bytes": 506191,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 15,
+    "bitstream_sha256": {
+      "Cores/bazset.ChacknPop/bitstream.rbf_r": "df21c7b005a063fbd3ef401c7b3558ef3e85575127f5aaac706bba0e57e56e0d"
+    },
+    "packaging_source": "Chack_n_Pop/artwork/chaknpop.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "gorf",
+    "name": "Gorf",
+    "kind": "Original cabinet marquee",
+    "source_url": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-thumbnail-sources/master/marquees/gorf.png",
+    "sha256": "f651d0aa628bd1340a594a5f780a5f859b6aefed0f0f0ece0a04ebc71a1b1484",
+    "core_directory": "Gorf",
+    "published_package": "Gorf/Gorf_Pocket.zip",
+    "platform_image": "Platforms/_images/gorf.bin",
+    "artwork_bin_sha256": "a2b4f4452ee1fd284581f3028ab8e45819ab5f4f0de24e6a67da438e2ae5e4b7",
+    "previous_zip_sha256": "da6888bb030480e49c79fa968b4b04066deffc0b1e1e07d87e79ee2fc11d027a",
+    "new_zip_sha256": "0683b551cba7666f5fc699b2c2596f02723de9ae2bcc3e6e59cce0b3485dd471",
+    "new_zip_bytes": 586838,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 22,
+    "bitstream_sha256": {
+      "Cores/bazset.Gorf/bitstream.rbf_r": "cd530cf4a94817b88017401cb1095c7a1f03a7d229e9d048496c215841ce0df7"
+    },
+    "packaging_source": "Gorf/metadata/Platforms/_images/gorf.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "mugsmash",
+    "name": "Mug Smashers",
+    "kind": "Arcade marquee archive",
+    "source_url": "https://images.launchbox-app.com/b85e6eab-cf4a-4465-92fe-7deaa5fa5811.jpg",
+    "sha256": "1ef41c05a58b8dd79be10b6d207d634341defc136e08177b5dc017b94e82ee12",
+    "core_directory": "Mug_Smashers",
+    "published_package": "Mug_Smashers/MugSmashers_Pocket.zip",
+    "platform_image": "Platforms/_images/mugsmash.bin",
+    "artwork_bin_sha256": "5e5e1f5bd203a0e641ce5abe34c5f7789d3fb7d5c48c0cf72d0a8fff547ecb7b",
+    "previous_zip_sha256": "92ccfb4077ef783ecd4c8a9de14e5c2c9a76a28a1a253f17d1412b5843611091",
+    "new_zip_sha256": "422c1874ccd0f682ec6bb8c31b75ff9b0eb60fbf83e08806dbf9e400bf2c9421",
+    "new_zip_bytes": 740351,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 20,
+    "bitstream_sha256": {
+      "Cores/bazset.MugSmashers/bitstream.rbf_r": "801b6d8c63908e87dc4f6cf846d819f64c61e77599df1341da4c9fef8952463b"
+    },
+    "packaging_source": "Mug_Smashers/metadata/Platforms/_images/mugsmash.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "packbang",
+    "name": "Pack 'n Bang Bang",
+    "kind": "High-res original logo only",
+    "source_url": "https://images.launchbox-app.com/51487aef-352b-4bce-8058-81873b77def4.png",
+    "sha256": "b435e2ccd33c0846acaea21b6d89cf246065ccd18deaaf51bde790e12cac0628",
+    "core_directory": "Pack_n_Bang_Bang",
+    "published_package": "Pack_n_Bang_Bang/PackNBangBang_Pocket.zip",
+    "platform_image": "Platforms/_images/packbang.bin",
+    "artwork_bin_sha256": "a54fb2d51ab6a5136c591d18893cd00c7943574b4b5c3d35de03753f495cf6db",
+    "previous_zip_sha256": "79f29e59d3f3d3f5a2388dce0e44edf46143f41227414ebee249d458ff0cf965",
+    "new_zip_sha256": "55b093845c7d8b7ed756e06d5476f77ae37a182d91c4501a10fa76347c127a38",
+    "new_zip_bytes": 695550,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 17,
+    "bitstream_sha256": {
+      "Cores/bazset.PackNBangBang/bitstream.rbf_r": "5f1f32d2ebdca6a3c76d3a5bbb0b3cb97a54246bf475bce13b6e9b6c061196df"
+    },
+    "packaging_source": "Pack_n_Bang_Bang/source/metadata/platform.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "segasys12",
+    "name": "Sega System 1 / 2",
+    "kind": "SEGA wordmark / platform name",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/SEGA_logo.svg/1280px-SEGA_logo.svg.png",
+    "sha256": "6f224262a1ca3cf2a3e21bd8090eacb56444645a227037426b7726c24c8177c0",
+    "core_directory": "Sega_System_1_2",
+    "published_package": "Sega_System_1_2/SegaSystem12_Pocket.zip",
+    "platform_image": "Platforms/_images/segasys12.bin",
+    "artwork_bin_sha256": "431d7c11ea5bfd77fceb9d15858922aba793d8783e95e566f232bc768805e860",
+    "previous_zip_sha256": "a15f676260e851a63667dd7e466b1f4364ecdf9401d0a9fe1b3725917ea8dc8a",
+    "new_zip_sha256": "c2c01744f00f786ec1ea1f3aa758a8d889ba51943bb6ae187f1bb3af5110aea3",
+    "new_zip_bytes": 707686,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 247,
+    "bitstream_sha256": {
+      "Cores/bazset.SegaSystem12/bitstream.rbf_r": "f0f45a40157ba74b7babc63ad6d7f83d3a8fd745b56b0e7c6ca82aa524bd24d5"
+    },
+    "packaging_source": "Sega_System_1_2/artwork/segasys12.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "berlwall",
+    "name": "The Berlin Wall",
+    "kind": "Original title lettering",
+    "source_url": "https://images.launchbox-app.com/c5892d83-ef2e-45ed-99ea-b72c0606419b.png",
+    "sha256": "94c58137b5b499cea893bd4912ba97a66018aa0ef58e8c29f7af132a89cb5611",
+    "core_directory": "The_Berlin_Wall",
+    "published_package": "The_Berlin_Wall/BerlinWall_Pocket.zip",
+    "platform_image": "Platforms/_images/berlwall.bin",
+    "artwork_bin_sha256": "ab6e64e4317d22cf7e8623aaf4bbf37a0223dabbedf0b915f8e8324cc707931a",
+    "previous_zip_sha256": "3a935fbf1ed60d6df1a3b40df1e7028a2d8ba8f183c85b8e5f99e6e414951698",
+    "new_zip_sha256": "b04d3b61bb3f89d760bb3e73fd25164f9ef125f88448300a0a5caa8d099df31a",
+    "new_zip_bytes": 707259,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 17,
+    "bitstream_sha256": {
+      "Cores/bazset.BerlinWall/bitstream.rbf_r": "be18439841570afce55ca300acf78914b6b46d905e0388b8b11687231b73cc5d"
+    },
+    "packaging_source": "The_Berlin_Wall/source/metadata/Platforms/_images/berlwall.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "toki",
+    "name": "Toki",
+    "kind": "Original cabinet marquee",
+    "source_url": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-thumbnail-sources/master/marquees/toki.png",
+    "sha256": "eb35d45d5e9c40c24da4598661d8bad029e90885b29eb9244b22cb1404a797ed",
+    "core_directory": "Toki",
+    "published_package": "Toki/Toki_Pocket.zip",
+    "platform_image": "Platforms/_images/toki.bin",
+    "artwork_bin_sha256": "406d925fc36b0652ddcac3b79c737d7522ab86105835455c4c834451a6bf8edd",
+    "previous_zip_sha256": "06a98c2336de7b996b95ce3b3ba137b9475e5825b8f9444498eeebb670fd7e3f",
+    "new_zip_sha256": "af727121fa44a528e48215a1e2f73789bad57ba72312988db4c03401cb4499a7",
+    "new_zip_bytes": 896032,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 19,
+    "bitstream_sha256": {
+      "Cores/bazset.toki_bazset/bitstream.rbf_r": "f440c0d6e1ab55ed079127e8e425db548e238a961706e76641797d67f18dcafe"
+    },
+    "packaging_source": "Toki/apf/platforms/toki.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "turtship",
+    "name": "Turtle Ship",
+    "kind": "Original cabinet marquee",
+    "source_url": "https://raw.githubusercontent.com/libretro-thumbnails/mame2003-thumbnail-sources/master/marquees/turtship.png",
+    "sha256": "be21c37119d1c8474c4e3a9cbd86013dd85045c77c46e6c5f5680322f9663b9a",
+    "core_directory": "Turtle_Ship",
+    "published_package": "Turtle_Ship/TurtleShip_Pocket.zip",
+    "platform_image": "Platforms/_images/turtship.bin",
+    "artwork_bin_sha256": "490a16fa9269a3b1e9e800c7d01413998f44fdd9d6394b9c55b68fc4ab7462af",
+    "previous_zip_sha256": "ff225c89b93f8c57f53e2329f87f0e1c877658609f875645c307f489ffb25076",
+    "new_zip_sha256": "7b54e25ad50e1ce3b16d8d2f2eae8ff15362cd70024dc49d8f5e4483801d116a",
+    "new_zip_bytes": 586588,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 35,
+    "bitstream_sha256": {
+      "Cores/bazset.TurtleShip/bitstream.rbf_r": "e3497eb4d2edfde688ea448f6435eba4c4d266394e17f1f47f2a6c459fcfc55e"
+    },
+    "packaging_source": "Turtle_Ship/apf/Platforms/_images/turtship.bin",
+    "all_non_art_entries_byte_identical": true
+  },
+  {
+    "id": "cps3",
+    "name": "Capcom CPS III",
+    "kind": "Original CP System III mark",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/CP_System_III.png",
+    "sha256": "40484d279f900d0f623acacad8765419004ba452e08366e5c49e252ab6fe6c70",
+    "core_directory": "CPS3",
+    "published_package": "CPS3/CPS3_Pocket.zip",
+    "platform_image": "Platforms/_images/cps3.bin",
+    "artwork_bin_sha256": "6868c4d2e84cc3e6b6eca7b43ee2b3ef5ce157d3dc79ea3c0e1c7a2c633bdb06",
+    "previous_zip_sha256": "3c5936978c41d55a3948628bfe1199686fe4e386e28767b6bdd5247b57f89d20",
+    "new_zip_sha256": "3cc9bfe79d5cf4c1713e899044c63ffbb4266fc8882199c1ce3372aa425d4362",
+    "new_zip_bytes": 11896072,
+    "artwork_existed_before": true,
+    "non_art_entries_verified": 16,
+    "bitstream_sha256": {
+      "Cores/bazset.CPS3/bitstream.rbf_r": "44af719e9a8ccd1658bd8d6d0d58d936383889e6926abd2e78bc71c4942f6881"
+    },
+    "packaging_source": "CPS3/artwork/cps3.bin",
+    "all_non_art_entries_byte_identical": true
+  }
+]
