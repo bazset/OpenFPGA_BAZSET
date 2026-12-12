@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "build": "B01/P013",
+  "zip": "BerlinWall_Pocket.zip",
+  "sha256": "3a935fbf1ed60d6df1a3b40df1e7028a2d8ba8f183c85b8e5f99e6e414951698",
+  "bitstream_rbf_r_sha256": "be18439841570afce55ca300acf78914b6b46d905e0388b8b11687231b73cc5d",
+  "rom_builder_sha256": "4cd5c8578ecd751a9fe7becac979bf8592965aaf0e5eae057273973d4dc41093"
+}

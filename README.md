@@ -56,7 +56,7 @@ Happy Gaming!
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**11 public releases · 5 development / experimental projects · 16 total**
+**12 public releases · 4 development / experimental projects · 16 total**
 
 [![Visit the arcade website](https://img.shields.io/badge/VISIT-BAZSET_ARCADE-f5bc2b?style=for-the-badge)](https://bazset.github.io/OpenFPGA_BAZSET/)
 
@@ -164,6 +164,16 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Sega System 1 / 2"></a>
 </td>
 <td align="center" width="50%">
+<a href="The_Berlin_Wall/"><img src="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg" alt="The Berlin Wall — Original promotional flyer" width="250"></a><br>
+<h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
+<strong>Kaneko · 1991</strong><br>
+Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"><br><br>
+<a href="The_Berlin_Wall/BerlinWall_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-395f9f?style=flat-square" alt="Download Berlin Wall core"></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 <a href="Toki/"><img src="docs/assets/toki-japanese-flyer.webp" alt="Original Japanese JuJu Densetsu (Toki) arcade flyer" width="250"></a><br>
 <h3><a href="Toki/">Toki</a></h3>
 <strong>TAD Corporation · 1989</strong><br>
@@ -173,8 +183,6 @@ Owner-play-tested arcade accuracy, authentic slowdown &amp; Cutting Room Floor e
 
 <br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toki/Toki_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Toki"></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
 <a href="Turtle_Ship/"><img src="https://data.spludlow.co.uk/mame/machine/turtship.png" alt="Turtle Ship arcade reference" width="250"></a><br>
 <h3><a href="Turtle_Ship/">Turtle Ship</a></h3>
@@ -185,7 +193,6 @@ Take to the skies in this rare scrolling arcade shooter.<br><br>
 <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Turtle_Ship/TurtleShip_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Pocket%20ZIP-238636?style=flat-square" alt="Download Turtle Ship"></a>
 <br><a href="https://www.patreon.com/bazset/posts/turtle-ship-1988-177458428"><img src="https://img.shields.io/badge/PLAY-Patreon_post-181818?style=flat-square&logo=patreon&logoColor=white" alt="BAZSET Patreon gameplay and release post"></a>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -230,17 +237,6 @@ Rescue hostages in an alien-infested spaceship.<br><br>
 <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
 <a href="Space_Gun/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
 </td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<a href="The_Berlin_Wall/"><img src="https://images.launchbox-app.com/1dba1086-612e-4542-899b-bed68289f52c.jpg" alt="The Berlin Wall — Original promotional flyer" width="250"></a><br>
-<h3><a href="The_Berlin_Wall/">The Berlin Wall</a></h3>
-<strong>Kaneko · 1991</strong><br>
-Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle.<br><br>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-d97706?style=flat-square" alt="In development"><br><br>
-<a href="The_Berlin_Wall/"><img src="https://img.shields.io/badge/VIEW-Development%20page-395f9f?style=flat-square" alt="View development page"></a>
-</td>
-<td width="50%"></td>
 </tr>
 </table>
 

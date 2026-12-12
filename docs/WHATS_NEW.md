@@ -16,11 +16,14 @@
 
 ## New Development Lab entries
 
-- [The Berlin Wall](../The_Berlin_Wall/) — in development; no public installable package.
 - [Space Gun](../Space_Gun/) — in development; no public installable package.
 - [Dragon Gun](../Dragon_Gun/) — in development; no public installable package.
 
 ## Published core snapshots
+
+### [The Berlin Wall](../The_Berlin_Wall/) — 1.0.0 (B01/P013), December 11, 2026
+
+- Owner-confirmed working on Pocket; reproduced and repaired 68000 ROM-cache address error and implemented coherent sprite snapshots. Timing closed. Exact tested FPGA bytes, ROM-free ZIP, matching Windows ROM Builder and source. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Berlin_Wall/BerlinWall_Pocket.zip).
 
 ### [Sega System 1 / 2](../Sega_System_1_2/) ? B01 public beta (December 11, 2026)
 

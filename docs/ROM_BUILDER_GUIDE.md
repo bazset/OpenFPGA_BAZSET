@@ -102,6 +102,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | Turtle Ship — Korea | `turtshipk.zip` (plus parent if required) | `Assets/turtship/common/turtshipk.rom` |
 | Turtle Ship — Korea, 88/9 | `turtshipkn.zip` (plus parent if required) | `Assets/turtship/common/turtshipkn.rom` |
 | Turtle Ship — Korea, older | `turtshipko.zip` (plus parent if required) | `Assets/turtship/common/turtshipko.rom` |
+| [The Berlin Wall](../The_Berlin_Wall/) | `berlwall.zip` (World) | `Assets/berlwall/common/berlwall.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
 | [B.Rap Boys](../B_Rap_Boys/) — M15 | `brapboys.zip` (World, complete set) | `Assets/brapboys/common/brapboys.rom` |
 | [Blood Warrior](../Blood_Warrior/) — R16 | `bloodwar.zip` | `Assets/bloodwar/common/bloodwar.rom` |
