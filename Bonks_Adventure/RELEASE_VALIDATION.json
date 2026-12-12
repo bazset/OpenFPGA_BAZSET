@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "source_snapshot": "P001",
+  "owner_confirmed_gameplay": "2026-12-11: works great, requested logo correction only",
+  "bitstream_sha256": "ac2b903373eaa763d8803175af3c968ba687fe60fa003317bb627b53d58e05cb",
+  "zip_sha256": "5b611b23308ba4ca7a0d98590b1ed43789f7c8df7fa9b66db7f813b96c93997b",
+  "zip_bytes": 720128,
+  "bitstream_unchanged": true,
+  "original_rom_files": 0,
+  "asset_bytes": 14811136,
+  "branding_template_sha256": "e6b307cc44418bb78fc77b35ab976d841d5ead9385f6e1444b1fa6867a4eaf17",
+  "timing": "PASS",
+  "package_validator": "openfpga-validator 0.7.0: exit 0"
+}

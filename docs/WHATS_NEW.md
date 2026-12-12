@@ -21,6 +21,11 @@
 
 ## Published core snapshots
 
+
+### [Bonk's Adventure](../Bonks_Adventure/) — 1.0.0 (B01/P001), December 11, 2026
+
+- Owner-tested on Pocket. Exact tested FPGA bytes, positive all-corner timing, approved grayscale branding and Windows ROM Builder. [Download ROM-free ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonks_Adventure/BonksAdventure_Pocket.zip).
+
 ### [The Berlin Wall](../The_Berlin_Wall/) — 1.0.0 (B01/P013), December 11, 2026
 
 - Owner-confirmed working on Pocket; reproduced and repaired 68000 ROM-cache address error and implemented coherent sprite snapshots. Timing closed. Exact tested FPGA bytes, ROM-free ZIP, matching Windows ROM Builder and source. [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Berlin_Wall/BerlinWall_Pocket.zip).
