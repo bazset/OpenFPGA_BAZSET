@@ -3,7 +3,7 @@
 
 <a href="https://bazset.github.io/OpenFPGA_BAZSET/"><img src="../docs/assets/bazset-logo-transparent.png" width="68" alt="BAZSET" align="middle"></a> &nbsp; <strong><a href="https://bazset.github.io/OpenFPGA_BAZSET/">OpenFPGA COLLECTION</a></strong>
 
-<a href="https://bazset.github.io/OpenFPGA_BAZSET/#seicross"><img src="../docs/assets/marquees/seicross.png" alt="Seicross original title artwork" width="800"></a>
+<a href="https://bazset.github.io/OpenFPGA_BAZSET/#seicross"><img src="../docs/assets/marquees/seicross-color.webp" alt="Seicross original title artwork" width="800"></a>
 
 # Seicross Arcade Multi
 

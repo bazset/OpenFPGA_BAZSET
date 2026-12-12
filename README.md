@@ -201,7 +201,7 @@ Wonder Boy, Monster Land, Flicky, Choplifter and more in one Arcade Multi core (
 </td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross.png" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>3-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.0</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
+<td align="center" valign="top" width="50%"><a href="Seicross/"><img src="docs/assets/marquees/seicross-color.webp" alt="Seicross arcade artwork" width="480"></a><br><h3><a href="Seicross/">Seicross Arcade Multi</a></h3><strong>Nichibutsu / Alice &middot; 1981-1984</strong><br><em>3-game Arcade Multi &middot; Horizontal and vertical</em><br><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip">Download 1.0.0</a> &middot; <a href="Seicross/README.md">Game guide</a></td>
 <td align="center" valign="top" width="50%">
 <a href="Solomons_Key/"><img src="docs/assets/readme/solomon.jpg" alt="Solomon's Key arcade marquee" width="480"></a><br>
 <h3><a href="Solomons_Key/">Solomon's Key</a></h3>
