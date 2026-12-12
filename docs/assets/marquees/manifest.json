@@ -345,5 +345,22 @@
       "Cores/bazset.DoCastleFamily/bitstream.rbf_r": "c46794c48e030a370d7f0ccc168779a8a073cd71077004eb799593da8efc19bd"
     },
     "packaging_source": "Mr_Do_Castle_Family/metadata/Platforms/_images/docastlefamily.bin"
+  },
+  {
+    "id": "krull",
+    "name": "Krull",
+    "kind": "Original arcade title logo, grayscale on black",
+    "source_url": "https://gamesdb.launchbox-app.com/games/images/11880-krull",
+    "sha256": "d9df6376bb31b413411777ecafbaa1dd6acfed02ab9f972d1adab35a9b6c4c5b",
+    "core_directory": "Krull",
+    "published_package": "Krull/Krull_Pocket.zip",
+    "platform_image": "Platforms/_images/krull.bin",
+    "artwork_bin_sha256": "769dee4fafb1f154c0b5a879585e46d3d2daf1dc1407f13b6b5c2659097372f8",
+    "new_zip_sha256": "cc8548611d04e13ba2c90952b3707efa7333bccf0339af083fe3dfa99427da3a",
+    "new_zip_bytes": 609576,
+    "bitstream_sha256": {
+      "Cores/bazset.Krull/bitstream.rbf_r": "e70873d085f90f44349d2d549c18c2e931a4ec44d26f04941662a92645e7d99c"
+    },
+    "packaging_source": "Krull/metadata/Platforms/_images/krull.bin"
   }
 ]

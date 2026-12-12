@@ -113,6 +113,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Gorf](../Gorf/) - 1.1.0 (B02) | `gorf.zip` (World, eight 4 KiB program chips) and `votrsc01.zip` (sc01.bin; rebuild B01 assets) | `Assets/gorf/common/gorf.rom` |
 | [Solomon's Key](../Solomons_Key/) - 1.0.0 (P002) | solomon.zip (arcade) | Assets/solomon/common/solomon.rom |
 | [Universal Do! Castle Family](../Mr_Do_Castle_Family/) | docastle.zip, douni.zip, dorunrun.zip, dowild.zip, jjack.zip, kickridr.zip, idsoccer.zip, asoccer.zip, spiero.zip | Assets/docastlefamily/common/<game>.rom |
+| [Krull](../Krull/) | krull.zip | Assets/krull/common/krull.rom |
 | [Toki — World](../Toki/) | `toki.zip` | `Assets/toki/common/Toki (World).rom` |
 | Toki — Japan | `juju.zip` + parent if needed, or merged `toki.zip` | `Assets/toki/common/JuJu Densetsu (Japan).rom` |
 

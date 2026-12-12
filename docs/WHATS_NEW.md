@@ -3,6 +3,10 @@
 
 # What's new
 
+## December 12, 2026 - Krull
+
+- Owner-tested P020 working great on Pocket. ROM-free 1.0.0 release, original grayscale Pocket marquee and standard native Windows ROM Builder. [Game guide](../Krull/) / [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip).
+
 ## December 12, 2026 - Universal Do! Castle Family
 
 - Owner-tested B01/P005 working on Pocket; nine individually selectable games, startup video/audio guard, named mappable Pause, native branded ROM Builder and grayscale Universal artwork. All 76 internal timing checks passed. [Game guide](../Mr_Do_Castle_Family/).
