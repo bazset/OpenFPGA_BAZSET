@@ -1,0 +1,33 @@
+name: Build Dragon Gun ROM Builder
+on:
+  push:
+    branches: [dragon-gun-builder-branding]
+    paths: ['Dragon_Gun/tools/**', '.github/workflows/dragon-gun-builder.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: pip install pyinstaller
+      - name: Build and smoke test
+        shell: pwsh
+        working-directory: Dragon_Gun/tools
+        run: |
+          pyinstaller --onefile --windowed --name BAZSET_Dragon_Gun_ROM_Builder --icon "${{ github.workspace }}/Dragon_Gun/tools/app.ico" --add-data "${{ github.workspace }}/Dragon_Gun/tools/Dragon Gun (builder input only).mra;." --add-data "${{ github.workspace }}/Dragon_Gun/tools/deco74_descriptor.hex;." --add-data "${{ github.workspace }}/Dragon_Gun/tools/logo.png;." --add-data "${{ github.workspace }}/Dragon_Gun/tools/app.ico;." --distpath "$env:RUNNER_TEMP\dist" --workpath "$env:RUNNER_TEMP\work" --specpath "$env:RUNNER_TEMP" --paths . dragon_gun_builder.py
+          if ($LASTEXITCODE) { exit 1 }
+          $exe = "$env:RUNNER_TEMP\dist\BAZSET_Dragon_Gun_ROM_Builder.exe"
+          $p = Start-Process $exe -ArgumentList '--gui-smoke', "$env:RUNNER_TEMP\smoke.txt" -PassThru
+          if (-not $p.WaitForExit(120000)) { $p.Kill(); exit 1 }
+          Get-Content "$env:RUNNER_TEMP\smoke.txt"
+          Copy-Item $exe ..\BAZSET_Dragon_Gun_ROM_Builder.exe
+      - name: Commit executable
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Dragon_Gun/BAZSET_Dragon_Gun_ROM_Builder.exe
+          git commit -m "Dragon Gun ROM Builder: rebuild with BAZSET branding"
+          git push
