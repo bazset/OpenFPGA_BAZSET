@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "d70e1c7f1e10ce733ed69b6406b2651823c72131",
+ "revision": "003d9a6be0f9ab941fc27ee09f405fb40e4282e3",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -22376,9 +22376,9 @@
    "id": "technos6502",
    "title": "Technos 6502",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/94564f210d2fdca680afbf9f2a7cf138812d1bf9/Technos6502/Technos6502_Pocket.zip",
-   "package_sha256": "dc636577c91d6db6295ff214beb3ed249dcb305b1ddff12b6531239162bdfe46",
-   "package_size": 968926,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/003d9a6be0f9ab941fc27ee09f405fb40e4282e3/Technos6502/Technos6502_Pocket.zip",
+   "package_sha256": "866672e81814d4e1a8956d3a38b3a388e943d42537882431d40f9a86c9e210a8",
+   "package_size": 1015021,
    "core_ids": [
     "bazset.Technos6502"
    ],
@@ -22708,7 +22708,7 @@
     },
     {
      "path": "Platforms/_images/technos6502.bin",
-     "sha256": "ebc4427eb9ac11651dbf639a58a0a3192dcee42da0cd1b2ee319d6bbfd7755cd",
+     "sha256": "3766e3c71720ababdaf054127f70d010b87f8eb57f259e25228355f14224a665",
      "size": 171930
     },
     {
@@ -23028,9 +23028,9 @@
    "release_date": "2026-12-29",
    "studio": "Technos Japan",
    "description": "Renegade, Super Dodge Ball, V'Ball, Mat Mania and more. 26 sets. Owner-tested on Analogue Pocket.",
-   "artwork_sha256": "cce5f5fded33ceaea0e3b1eb858ddcd6b28d6e4798f244cfeeb2d3aac32c5db0",
-   "artwork_size": 155722,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/technos6502-cce5f5fded33ceae.jpg"
+   "artwork_sha256": "141858704876d4354399b27ba878c2064f66865a3ea186120da4d5fb1fc35016",
+   "artwork_size": 342108,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/technos6502-141858704876d435.jpg"
   },
   {
    "id": "technos68k",
