@@ -26847,9 +26847,9 @@
    "id": "turtle_ship",
    "title": "Turtle Ship",
    "version": "B01",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Turtle_Ship/TurtleShip_Pocket.zip",
-   "package_sha256": "30ea3390c14a1045d54612b578f3f97ba55db85242b3f807fdc215f0c83f282b",
-   "package_size": 524621,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fae23005eb569e1380fc6e13bc993506589ba66a/Turtle_Ship/TurtleShip_Pocket.zip",
+   "package_sha256": "8dab109dffc702bdc7411059d20cf5cd1dd016ca881f6095acb5f05c8fa9e2f4",
+   "package_size": 529229,
    "core_ids": [
     "bazset.TurtleShip"
    ],
@@ -26991,6 +26991,26 @@
      "path": "Platforms/turtship.json",
      "sha256": "a667f4c6e57c66c96a5d890ed3a5ddbf2368befc4d1fe7fc2e12a9e6ba710f88",
      "size": 132
+    },
+    {
+     "path": "Assets/turtship/bazset.TurtleShip/_alternatives/Turtle Ship (Japan).mra",
+     "sha256": "c63d737aa783831f1f7df1cb76a7f07b1c4928c242290a3734a576caf8975638",
+     "size": 2134
+    },
+    {
+     "path": "Assets/turtship/bazset.TurtleShip/_alternatives/Turtle Ship (Korea).mra",
+     "sha256": "de52179cfce28872f44bede0c94dba733fcd12bd9c714e8e17b8a11ca0f38248",
+     "size": 2185
+    },
+    {
+     "path": "Assets/turtship/bazset.TurtleShip/_alternatives/Turtle Ship (Korea, 88-9).mra",
+     "sha256": "0cfb9ac5ac3f3a0249a254d48a8a5333cde59331a3ec9db0d3bd575712a77f81",
+     "size": 2143
+    },
+    {
+     "path": "Assets/turtship/bazset.TurtleShip/_alternatives/Turtle Ship (Korea, older).mra",
+     "sha256": "00bc66255f41bc6c3da4717fb4fe6eecae9bf62a5ffcfae8c96199c886165c77",
+     "size": 2144
     }
    ],
    "adapter": "adapters/by-sha256/bbdbe4dfb293c97b50914e0bfebf2c104bd17f5e72d7afe2f90f10957c8d7f61/turtle_ship.exe",
