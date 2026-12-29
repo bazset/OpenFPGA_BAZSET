@@ -23,5 +23,6 @@
   ],
   "manager_adapter_sha256": "15593b79e03ad0b6cbceb302ac063368967ab4fbef8bcbfd1677b9f8c026b928",
   "manager_install_test": "26 of 26 sets, isolated card folder, real local ROMs",
-  "artwork": "Owner-supplied multicore marquee (2026-12-29)"
+  "artwork": "Owner-supplied multicore marquee (2026-12-29)",
+  "public_core_commit": "9abe5fd8a4080c0778277d59847503913df7a3f7"
 }
