@@ -658,8 +658,8 @@ Trap monsters, break blocks and collect fruit in Kaneko’s platform puzzle. Own
 <em>Arena fighter · Horizontal</em><br>
 <strong>1 game</strong><br><br>
 Two assassins, one arena, any weapon you can grab. Namco’s 1994 arena fighter with zooming stages, owner-tested on Analogue Pocket.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download The Outfoxies 1.0.0"></a><br>
-<sub>1.0.0 (P001) · Owner-tested</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download The Outfoxies 1.0.1"></a><br>
+<sub>1.0.1 (P002) · Owner-tested</sub><br><br>
 <a href="The_Outfoxies/">Game guide</a> · <a href="The_Outfoxies/#pocket-setup">Setup</a> · <a href="The_Outfoxies/#play-controls">Controls</a> · <a href="The_Outfoxies/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/the_outfoxies/marquee-color.jpg">Artwork</a>
 </td>
 <td align="center" valign="top" width="50%">

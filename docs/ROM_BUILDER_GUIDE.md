@@ -167,7 +167,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mysterious Stones](../Mysterious_Stones/) — 1.0.0 | `mystston.zip`<br>`myststono.zip` + `mystston.zip`<br>`myststonoi.zip` + `mystston.zip` | `Assets/mystston/common/mystston.rom`<br>`Assets/mystston/common/myststono.rom`<br>`Assets/mystston/common/myststonoi.rom` |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) — 1.0.1 | `sheriff.zip`<br>`spacefev.zip`<br>`highsplt.zip`<br>`spacelnc.zip`<br>`helifire.zip`<br>`bandido.zip` + `sheriff.zip` | `Assets/nintendo8080/common/sheriff.rom`<br>`Assets/nintendo8080/common/spacefev.rom`<br>`Assets/nintendo8080/common/highsplt.rom`<br>`Assets/nintendo8080/common/spacelnc.rom`<br>`Assets/nintendo8080/common/helifire.rom`<br>`Assets/nintendo8080/common/Bandido.rom` |
 | [Puckman Multi](../Puckman_Multi/) — 1.1.0 | Your MAME sets; use **BUILD ALL GAMES** | `Assets/pacman_bf/common/roms/<set>.rom` |
-| [The Outfoxies](../The_Outfoxies/) — 1.0.0 | `outfxies.zip` + `namcoc75.zip` | `Assets/outfoxies/common/outfoxies.rom` |
+| [The Outfoxies](../The_Outfoxies/) — 1.0.1 | `outfxies.zip` + `namcoc75.zip` | `Assets/outfoxies/common/outfoxies.rom` |
 | [Mach Breakers](../Mach_Breakers/) — 1.0.0 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
 | [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |

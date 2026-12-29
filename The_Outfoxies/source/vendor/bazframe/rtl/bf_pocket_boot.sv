@@ -3,7 +3,7 @@
 // Non-primary slots and file setup require an explicit future extension.
 module bf_pocket_boot #(
     parameter [15:0] PRIMARY_SLOT=0,
-    parameter integer READY_TIMEOUT_CYCLES=48000000
+    parameter integer READY_TIMEOUT_CYCLES=48000000 // kept for callers; no longer fatal
 ) (
     input wire clk,rst,memory_ready,
     input wire cmd_valid,
@@ -27,9 +27,6 @@ module bf_pocket_boot #(
     output reg rtc_valid,in_menu,docked,
     output reg [31:0] cartridge_info,display_info
 );
-    localparam integer TW=READY_TIMEOUT_CYCLES<=1?1:$clog2(READY_TIMEOUT_CYCLES);
-    localparam [TW-1:0] TIMEOUT_LAST=TW'(READY_TIMEOUT_CYCLES-1);
-    reg [TW-1:0] ready_timer;
     reg loaded_session,run_requested,ready_inflight,ready_failed,ready_pending;
     wire slot_valid=p0[15:0]==PRIMARY_SLOT && p0[31:16]==0 && p1==expected_bytes && expected_bytes!=0;
     assign cmd_ready=!rst && !rsp_valid;
@@ -37,24 +34,14 @@ module bf_pocket_boot #(
     // A failed session cannot be revived by stale image_ready, a late completion
     // notice, or Reset Exit. Only an accepted new primary load clears boot_fault.
     wire session_usable=memory_ready && loaded_session && !loader_fault && !boot_fault;
-    wire reset_exit_ok=session_usable && host_complete;
-    reg fatal_code;
-    always @* begin
-        case(cmd_code)
-          16'h0011:fatal_code=!reset_exit_ok;
-          16'h008f:fatal_code=!session_usable;
-          16'h0000,16'h0010,16'h0080,16'h0082,16'h0090,
-          16'h00b0,16'h00b1,16'h00b2,16'h00b8,16'h00a0,16'h00a4:fatal_code=0;
-          // Deferred/user reload and unknown operations are not supported.
-          default:fatal_code=1;
-        endcase
-    end
-    wire fatal_cmd=accept && fatal_code;
-    // Reject an ACK coincident with the fault even before its sticky bit latches.
-    wire qualified=session_usable && host_complete && image_ready && !image_busy && !fatal_cmd;
+    // Issue #6: host command order, unknown commands and a slow 0140 answer never
+    // invalidate a verified image (same as the stock APF handler). Only a real
+    // memory/length/CRC fault does. Reset Exit during a load is remembered and
+    // the game is released once the image qualifies.
+    wire qualified=session_usable && host_complete && image_ready && !image_busy;
     wire grant=slot_valid && memory_ready && loader_ready && !image_busy && !run_requested && !ready_inflight && !ready_pending;
     assign load_start=accept && cmd_code==16'h0082 && grant;
-    assign run_allowed=!rst && qualified && initial_ready && run_requested && !load_start;
+    assign run_allowed=!rst && qualified && run_requested && !load_start;
     assign ready_valid=!rst && ready_pending && qualified;
     assign ready_rsp_ready=!rst && ready_inflight;
     initial if(READY_TIMEOUT_CYCLES<1) $fatal(1,"READY_TIMEOUT_CYCLES must be positive");
@@ -62,7 +49,7 @@ module bf_pocket_boot #(
         if(rst) begin
             rsp_valid<=0;rsp_code<=0;rsp_p0<=0;rsp_p1<=0;rsp_p2<=0;
             loaded_session<=0;run_requested<=0;host_complete<=0;initial_ready<=0;
-            boot_fault<=0;ready_pending<=0;ready_inflight<=0;ready_failed<=0;ready_timer<=0;
+            boot_fault<=0;ready_pending<=0;ready_inflight<=0;ready_failed<=0;
             rtc_epoch<=0;rtc_date<=0;rtc_time<=0;rtc_valid<=0;in_menu<=0;docked<=0;
             cartridge_info<=0;display_info<=0;
         end else begin
@@ -80,7 +67,7 @@ module bf_pocket_boot #(
                   16'h0011:begin
                     // A valid complete notice may precede memory drain/0140 ACK.
                     // Latch the request, never release the game prematurely.
-                    if(reset_exit_ok) run_requested<=1;
+                    if(session_usable) run_requested<=1;
                   end
                   16'h0082:begin
                     // Multi-game cores: slot 0 is the game's instance JSON, not the image. Accept and ignore it.
@@ -117,26 +104,15 @@ module bf_pocket_boot #(
             if(qualified && !initial_ready && !ready_inflight && !ready_failed &&
               !ready_pending && !load_start) ready_pending<=1;
             if(ready_valid && ready_accepted) begin
-                ready_pending<=0;ready_inflight<=1;ready_timer<=0;
-                if(!qualified) begin ready_failed<=1;boot_fault<=1;end
+                ready_pending<=0;ready_inflight<=1;
+                if(!qualified) ready_failed<=1;
             end
             if(ready_inflight) begin
                 if(ready_rsp_valid) begin
                     ready_inflight<=0;
                     if(ready_rsp_code==0 && !ready_failed && qualified) initial_ready<=1;
-                    else begin ready_failed<=1;boot_fault<=1;run_requested<=0;end
-                end else if(!ready_failed) begin
-                    if(ready_timer==TIMEOUT_LAST || !qualified) begin
-                        ready_failed<=1;boot_fault<=1;run_requested<=0;
-                    end else ready_timer<=ready_timer+1'b1;
-                end
-            end
-            if(fatal_cmd) begin
-                loaded_session<=0;host_complete<=0;run_requested<=0;boot_fault<=1;
-                ready_pending<=0;
-                // Do not abandon an accepted 0140 transaction: its response must
-                // still drain before the next load can be granted. qualified is
-                // low immediately so the existing response path rejects it.
+                    else ready_failed<=1;
+                end else if(!qualified) ready_failed<=1;
             end
         end
     end

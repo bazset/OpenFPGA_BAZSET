@@ -634,7 +634,7 @@ set_global_assignment -name SYSTEMVERILOG_FILE vendor/bazframe/rtl/bf_word_ingre
 
 set_global_assignment -name LAST_QUARTUS_VERSION "17.0.2 Lite Edition"
 set_global_assignment -name OPTIMIZATION_MODE "HIGH PERFORMANCE EFFORT"
-set_global_assignment -name SEED 1
+set_global_assignment -name SEED 2
 set_instance_assignment -name FAST_INPUT_REGISTER ON -to dram_dq[*]
 set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to dram_a[*]
 set_instance_assignment -name FAST_OUTPUT_REGISTER ON -to dram_ba[*]

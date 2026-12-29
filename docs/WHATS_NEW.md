@@ -1,3 +1,9 @@
+## December 29, 2026 - The Outfoxies 1.0.1
+
+- Fixed the black screen when starting the core again after Quit Core (issue #6). Owner-tested on Analogue Pocket.
+- Copy the new core files over the old ones. Your ROM and settings stay as they are.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip) · [Game guide](../The_Outfoxies/README.md)
+
 ## December 29, 2026 - New marquees for five multicores
 
 - New colour and Pocket grayscale marquees for Nintendo VS. System, Sega System 16, Irem M72, Namco System 1 and Toaplan 68k.
