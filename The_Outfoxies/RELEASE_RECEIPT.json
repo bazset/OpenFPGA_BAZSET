@@ -30,5 +30,8 @@
     "worst_setup_slack_ns": 0.091,
     "public_core_commit": "8cd9f5e2f78343a005529658e8b5364d77ec9007",
     "zip_sha256_before_1.0.1": "59bcc03312f7f4af67741688f213c1c767a1a3b714d4d67c8e50e50f552fead6"
-  }
+  },
+  "public_core_commit": "86ce5bdea9335c71d07452332e87777adef36135",
+  "verified_public_zip": true,
+  "manager_install_test": "PASS 2026-12-29: public download by pinned URL, isolated card folder, real local ROM"
 }

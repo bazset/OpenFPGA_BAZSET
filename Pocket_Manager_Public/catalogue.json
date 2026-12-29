@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "bf502c8c3a07b6998821300d596074d3ccb9bddd",
+ "revision": "86ce5bdea9335c71d07452332e87777adef36135",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -26329,10 +26329,10 @@
   {
    "id": "the_outfoxies",
    "title": "The Outfoxies",
-   "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/The_Outfoxies/Outfoxies_Pocket.zip",
-   "package_sha256": "59bcc03312f7f4af67741688f213c1c767a1a3b714d4d67c8e50e50f552fead6",
-   "package_size": 891908,
+   "version": "1.0.1",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/86ce5bdea9335c71d07452332e87777adef36135/The_Outfoxies/Outfoxies_Pocket.zip",
+   "package_sha256": "e0a2555dd96e54ac9f9e4818e7d95284760c59879f3687b30b166283361fc657",
+   "package_size": 894976,
    "core_ids": [
     "bazset.Outfoxies"
    ],
@@ -26352,12 +26352,12 @@
     },
     {
      "path": "Cores/bazset.Outfoxies/bitstream.rbf_r",
-     "sha256": "e952a47a48da88ce9b04ed044b3363da6a445c9d19b6197da049c5d3629e5933",
-     "size": 1929648
+     "sha256": "24ed102eaa0350611770818ba069c656b57b22922717800d75480634c262095a",
+     "size": 1926996
     },
     {
      "path": "Cores/bazset.Outfoxies/core.json",
-     "sha256": "f213f1c0524ff75f585dc743b0acf3f44240157cb70cf860c1f55854982b51a2",
+     "sha256": "5acdc8f1a8a22c17b38f4eea9121ca9f866665b485636b96f18299f262f47115",
      "size": 777
     },
     {
@@ -26396,16 +26396,6 @@
      "size": 225
     },
     {
-     "path": "Platforms/_images/outfoxies.bin",
-     "sha256": "3d1d2ab4060d43d509eccd187203328c0a66b8c2c62408d1cb491fc3b02d2868",
-     "size": 171930
-    },
-    {
-     "path": "Platforms/outfoxies.json",
-     "sha256": "b130199862ad44fe2e7f57a8569cc1b86de366ef4d0882b52d0cbee92083cc7c",
-     "size": 125
-    },
-    {
      "path": "Cores/bazset.Outfoxies/licenses/GPL-3.0.txt",
      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
      "size": 35149
@@ -26419,6 +26409,16 @@
      "path": "Cores/bazset.Outfoxies/licenses/NOTICE.txt",
      "sha256": "f49c2bdac5d68500570d3de3094340c02d906d0c06ee34ce9b72d4552c1700a8",
      "size": 968
+    },
+    {
+     "path": "Platforms/_images/outfoxies.bin",
+     "sha256": "3d1d2ab4060d43d509eccd187203328c0a66b8c2c62408d1cb491fc3b02d2868",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/outfoxies.json",
+     "sha256": "b130199862ad44fe2e7f57a8569cc1b86de366ef4d0882b52d0cbee92083cc7c",
+     "size": 125
     }
    ],
    "adapter": "adapters/by-sha256/0030b1466d57d6f13808b59c21f337c40cf6206c75f953af363c764519b64540/the_outfoxies.exe",
@@ -29645,7 +29645,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T17:48:56.083496+00:00",
+ "generated_at": "2026-12-29T19:49:14.606526+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
