@@ -21,6 +21,10 @@
 </div>
 
 
+> [!IMPORTANT]
+> **REQUIRES A MAME 0.290 OR NEWER DRAGON GUN ROM SET.**
+> Your `dragngun.zip` must contain `dvi_decrypt.bin` (1,024 bytes, CRC32 `2d049a30`). Sets from MAME 0.289 or older do not have it, and the ROM Builder will stop with a "Missing authenticated dvi_decrypt.bin" error. No ROMs are included.
+
 **ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).
 
 ---
@@ -176,6 +180,10 @@ Q205 closes the four internal timing corners (setup +0.055 ns, hold +0.109 ns); 
 <a name="guide-install"></a>
 
 ## 📥 Installation
+
+> [!IMPORTANT]
+> **REQUIRES A MAME 0.290 OR NEWER DRAGON GUN ROM SET.**
+> Your `dragngun.zip` must contain `dvi_decrypt.bin` (1,024 bytes, CRC32 `2d049a30`). Sets from MAME 0.289 or older do not have it, and the ROM Builder will stop with a "Missing authenticated dvi_decrypt.bin" error. No ROMs are included.
 
 1. Download [Dragon_Gun_Pocket.zip](Dragon_Gun_Pocket.zip) and extract Cores, Platforms, and Assets to your SD card root.
 2. Use the [Windows ROM Builder](BAZSET_Dragon_Gun_ROM_Builder.exe) and your own local archives; supply the authenticated DVI lookup from a local archive or separate file.

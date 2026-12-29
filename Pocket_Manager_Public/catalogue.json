@@ -2071,7 +2071,7 @@
    ],
    "release_date": "2026-12-16",
    "studio": "Data East | 1992",
-   "description": "Fantasy arcade gun shooter. Owner-tested Q205, internal timing closed. DGR2 input requires the local DVI lookup.",
+   "description": "Fantasy arcade gun shooter. Owner-tested Q205, internal timing closed. REQUIRES a MAME 0.290 or newer dragngun ROM set (contains dvi_decrypt.bin).",
    "artwork_sha256": "e3c574b7776320b806b85bc7e481c6fc14324aa9ca56babb592d1413dcb6d85c",
    "artwork_size": 122510,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/dragon_gun-e3c574b7776320b8.jpg"
