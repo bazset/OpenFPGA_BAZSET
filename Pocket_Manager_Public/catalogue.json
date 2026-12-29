@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "f584d99f7dd1c713a091458f0223ecf593b018df",
+ "revision": "1dbe51881c793f8184f023fae4d0d06528156edd",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -22373,6 +22373,828 @@
    "first_release_at": "2026-12-12T19:07:02+00:00"
   },
   {
+   "id": "technos68k",
+   "title": "Technos 68000 Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1dbe51881c793f8184f023fae4d0d06528156edd/Technos68K/Technos68K_Pocket.zip",
+   "package_sha256": "eafa92b935a4e4b7e273bb1ecbd1c0463fb9a1671c83ff96589144ac7ee7ff07",
+   "package_size": 1443999,
+   "core_ids": [
+    "bazset.Technos68K"
+   ],
+   "platform_ids": [
+    "technos68k"
+   ],
+   "files": [
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Agress - Missile Daisenryaku.json",
+     "sha256": "ecf7e1fb0ad13314bc9701b9cd61660be727ad66c19ecba135a79c12a0582a0a",
+     "size": 251
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Agress - Missile Daisenryaku.mra",
+     "sha256": "280ad4afbb1fcbad3f90d7e80e27f783b270662ee15fe32cb8dbbd18c821f4ae",
+     "size": 985
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Agress - Missile Daisenryaku (English Bootleg).json",
+     "sha256": "a29e8c3f3975c09597cb388db5f71e8b33c64e094783d248e1c069ccab25c3a9",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Agress - Missile Daisenryaku (English Bootleg).mra",
+     "sha256": "b5679f43bfd76a9e8ceeaf5f9903d0b1b6487561fe6af2d649aaf48544e40f96",
+     "size": 1024
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Block Out (Europe And Oceania).json",
+     "sha256": "bc9e203cd04ef63e70a6b2f4f512384ed30bf09d02fc2454bce0474f18130313",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Block Out (Europe And Oceania).mra",
+     "sha256": "53968d48fca36d9bdbbfc7026a9a4c7490b3521f4cc93c58335b9a7da7f85d83",
+     "size": 1073
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Block Out (Japan).json",
+     "sha256": "a73de5e5d95304630cd8226030ee8cb05b2b2a20bdf3ccebde8ead9ccc6a6373",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Block Out (Japan).mra",
+     "sha256": "c5b724a1aa22894488077d7d157bdc3639401b2efe4362e6ed4529d74ff79585",
+     "size": 991
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Block Out (Set 2).json",
+     "sha256": "da3cfb524b3cacc51d091a041f70f88fef6132ba410cf6524545fc597cd42c41",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Block Out (Set 2).mra",
+     "sha256": "1d092cebd268173515b7e29aede15ac14dfee28da0771dccfa589a9444dd84c5",
+     "size": 989
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Double Dragon 3- The Rosetta Stone (Bootleg).json",
+     "sha256": "9599202b123c732c0f7552307aac08f02b69d81b5f01d4b6203a3f16a60f3812",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Double Dragon 3- The Rosetta Stone (Bootleg).mra",
+     "sha256": "6174df41851aa816bb00fe0be60805671c6228f0594f51f82defd47d023a462b",
+     "size": 3625
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Double Dragon 3- The Rosetta Stone (Japan).json",
+     "sha256": "132ad5dd882d6c54ccae5144e28a680159bb8942cfd4489e315a91435578e65c",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Double Dragon 3- The Rosetta Stone (Japan).mra",
+     "sha256": "65bafc08132db8fec6d3307a72db43206af9defba45b70875e995aba09a39ddc",
+     "size": 2407
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Double Dragon 3- The Rosetta Stone (Prototype).json",
+     "sha256": "b036aba2983bf468fb3ab1ce1cf759c65828a18a6b9560b65127e2c4f1e31c06",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Double Dragon 3- The Rosetta Stone (Prototype).mra",
+     "sha256": "599b6a0489e77b8193f6256b3a274dd10750f4eae705e3bdb7b055037dbf2ccb",
+     "size": 4090
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Shadow Force (US, Version 2).json",
+     "sha256": "bae58df3d5e15a8384914434865fab0ec4a518ce9d78ace3a3f72bba081a6ac3",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Shadow Force (US, Version 2).mra",
+     "sha256": "59fcffe1d6dda9682702be7adbf682c3f1d84b0e8694c575c6c42321604abfef",
+     "size": 1757
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Shadow Force - Henshin Ninja (Japan, Version 2).json",
+     "sha256": "db8cf3dd530c373f96a2036c0602cfd05450fe96e9d34113f46ad44ff9decd75",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/Shadow Force - Henshin Ninja (Japan, Version 2).mra",
+     "sha256": "a37cc570a8e2311e7616107dc9091956244ad15f6a1a12586dcc7eba0818c06c",
+     "size": 1778
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (Bootleg Set 1).json",
+     "sha256": "9e099cc33a10e98a4293cbf1ae9ed3abdb320fb3a1e7e1a74d465e727a3c51e1",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (Bootleg Set 1).mra",
+     "sha256": "86c47cc558d903da4a7d7f7959a4adda16788fd25acc5cbfbcaf746d7719fb02",
+     "size": 2435
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (Bootleg Set 2).json",
+     "sha256": "80c8b476e74ba11a8c8600ad7ff93cbafabced8c54d14d75da7cae4f50123920",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (Bootleg Set 2).mra",
+     "sha256": "23f4469532d802b4f30aa79667c01624643c678429619f31530174b447d6cd40",
+     "size": 4053
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (Japan, Rev 2).json",
+     "sha256": "38531acf6ac4cc7015dcdcf857ec9e8974db5379b3f3d155bf15729444573932",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (Japan, Rev 2).mra",
+     "sha256": "82dfcdce4707112c7a237e23cf1c175f552a2b171f4b7a17ad8494e142ad3292",
+     "size": 2499
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (US, Rev 1).json",
+     "sha256": "5b7562a69d98385a18e5495c48b42a6400712fad6d7692b76df5bd38e4bd06dc",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (US, Rev 1).mra",
+     "sha256": "43e43b19716c6772ce49441f84566e6b45a0d6d6404d224554fa47c277e67914",
+     "size": 2508
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (US, Rev 2, Set 2).json",
+     "sha256": "b258eb1511d78627b74ad981cc0785d43d75d623e051c390da99245f33520cfb",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/The Combatribes (US, Rev 2, Set 2).mra",
+     "sha256": "66c838601b65795439c3e84e553c6441b277bba627e31205fa6adf570b1f8abc",
+     "size": 2519
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (Bootleg With 2xYM2203).json",
+     "sha256": "35f8e1d4875d0f8b6f55d97eeb6d5f31ed80d81966a6b5f5d0be946aa57e7574",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (Bootleg With 2xYM2203).mra",
+     "sha256": "dee161c6a5a0ab06d5bec8e3853e7feee87bf3a3b906ffb60e56338465057335",
+     "size": 5983
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (Bootleg).json",
+     "sha256": "7430feb3fcd321b87a959480c22aaf1b9ed825e9383c2bb7df1ad279d1ed5bba",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (Bootleg).mra",
+     "sha256": "08a819c6a40f4d3922ec869b854e5752cdba6eb717d68757d6b11fe6406964b9",
+     "size": 6060
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (Canada).json",
+     "sha256": "d5b852be7830648fa65cdd969dbe8af5d15b66e3eef6659428d1d02fe6060bec",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (Canada).mra",
+     "sha256": "0d6daeaf53907387c937492e00ce10144e0cb821a954a4ef44015d2236b1c448",
+     "size": 2095
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (Japan).json",
+     "sha256": "62dc8de58f21b634ba1fb6ad719c5af34d12426a46a4ee0b68098483107cf500",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (Japan).mra",
+     "sha256": "aa827c53056cd79511740a64a46ead70ede7eeac7d929e215c0102a3d06d24ed",
+     "size": 2110
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (US Revision 4).json",
+     "sha256": "e75f66e33905b7dc6723918cb1440148834dc285e10b934c28db57261e150095",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (US Revision 4).mra",
+     "sha256": "8b6ffa172a2261a480f838f226603737ce3ee29e6ee0986286b44e79a5571a2b",
+     "size": 2100
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (US Revision 6).json",
+     "sha256": "9d22adcf5686ce4e7fdbd5b9eb93af94a564a87f208934e6deb72623de96acc2",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (US Revision 6).mra",
+     "sha256": "f0f8a3db5d1cd1787dffaa61dd1ee7879f03914768fa10f9a6c134cf0cc3f5bd",
+     "size": 2100
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (US Revision 7).json",
+     "sha256": "eb693bc263099f98f05d4e718a7c8a1d8d53262e6dc5b92cd75e95bad3ec5233",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF Superstars (US Revision 7).mra",
+     "sha256": "f6a088e8bbe9fbdf657f6fa2c3f83207df90afcd9d089f1ccd7757d80f9638f0",
+     "size": 2100
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (Japan).json",
+     "sha256": "5e31b2c630b5c6325d0a9e7805e2262ac8e59f9623b7368b472eecf848e63d95",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (Japan).mra",
+     "sha256": "6eeb9b4308ff9c6a175b5dc12d7a06784eaab8ec2a201e5811e12a9f19386709",
+     "size": 2031
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (Korea).json",
+     "sha256": "c7aa4662146e8b702670fd7bff4e289acf061c94d29ab3eaf491ec84c8ddaace",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (Korea).mra",
+     "sha256": "be2783763db39f47601096ea508a91f64db9ca1478c6c70aaf9b72c40e7aeb74",
+     "size": 2031
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (US Bootleg).json",
+     "sha256": "5d677c4b5923cf2ec91c4353da4f2d613ac209c8dc034c45359e7b0247644826",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (US Bootleg).mra",
+     "sha256": "aa05ac5e9fad7c68c36259e2b0dc1273be2fea7db5a68f27f49f5feb3f429b97",
+     "size": 2330
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (US).json",
+     "sha256": "4db6f23b5a0065c6d2164f01385bff1b95ec8a7356c5586aa595740f04221a6a",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (US).mra",
+     "sha256": "76025bb0c9c58461e452b542c72922c3d8b2cf098b66ba3efa0842168706a25d",
+     "size": 2030
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (US, Rev 2).json",
+     "sha256": "b5031a7ecad8b618c09d7f47953fe6ddf2aecf50fdad3ae46c641b6eb27c1d30",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Alternatives/WWF WrestleFest (US, Rev 2).mra",
+     "sha256": "f0068f6324a873a591cab74cbcee9915ab3d1ae0629622f51ae22285a41d1cc7",
+     "size": 2035
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Block Out.json",
+     "sha256": "7586a7e39cd0dac585d717fd9f75815d4911fb4cf77195d4a0b3ce70cc6125aa",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Block Out.mra",
+     "sha256": "54d487d9b773114ff3484b52149b68dc8bbb67bc9fe953c2249b3bd8892d9f18",
+     "size": 982
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Double Dragon 3- The Rosetta Stone.json",
+     "sha256": "23525131bc495d20638b19c672cab4bc34f96ccbb553f6c7e21d2be7d413a828",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Double Dragon 3- The Rosetta Stone.mra",
+     "sha256": "b49b5a1cdd52af4d2b87d32d04c5212041e6713429a7820690f00cd67097fca9",
+     "size": 2386
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Shadow Force.json",
+     "sha256": "7df15961f78d5957947ce2ccd09061e1c22fd158b463289a957e6a87f333275a",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/Shadow Force.mra",
+     "sha256": "69258f6a434fe37b6f96d6301c2403e58ddb18c6191a1ff6378df1711d68cb4e",
+     "size": 1731
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/The Combatribes.json",
+     "sha256": "122aecf10f865a20155ba45c45fb2717fc55ff8fc2ebec7fb5e8e09af7804884",
+     "size": 251
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/The Combatribes.mra",
+     "sha256": "65fae31d22d6529ca015aa70569def4538873d3da04a32cb5bab2230c83580ad",
+     "size": 2481
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/WWF Superstars.json",
+     "sha256": "f1a3ba64f86f3621ace502c11d857e4c961384905ea46ba8fe5836471bbd7aad",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/WWF Superstars.mra",
+     "sha256": "a2b9aad7afea29a7c24a34e97306d59cbb514ffbb6d3f11e9263fa8ff2f9714d",
+     "size": 2073
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/WWF WrestleFest.json",
+     "sha256": "ddbd07d8c06fa242ae43ded04a18655ce3f7485eaf2819ce70e6a7fddfa6e513",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos68k/bazset.Technos68K/WWF WrestleFest.mra",
+     "sha256": "b3845a88e4a0f6cd8289b1c8a2b35062fec9ac1160573f008d4bc6e93c73f60f",
+     "size": 2008
+    },
+    {
+     "path": "Assets/technos68k/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Technos68K/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Technos68K/core.json",
+     "sha256": "2bc1f0efbb697f077ec7a4291c13ba83b0970867acd4f5186c1686b39adbb8bc",
+     "size": 872
+    },
+    {
+     "path": "Cores/bazset.Technos68K/data.json",
+     "sha256": "519f6e7dcbca33f3fc4797732249784963379d16100701a631d6b6c8d14f4611",
+     "size": 557
+    },
+    {
+     "path": "Cores/bazset.Technos68K/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Technos68K/info.txt",
+     "sha256": "a958b604425fbe650c5871e2eba9e377c40ae72d7f9b8289e6b49aea3e3bca06",
+     "size": 142
+    },
+    {
+     "path": "Cores/bazset.Technos68K/input.json",
+     "sha256": "ecd7cfe8a801d714065469824ce4aeaf2ce5c20da0ffdcdd76f30edad91009b8",
+     "size": 1020
+    },
+    {
+     "path": "Cores/bazset.Technos68K/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Technos68K/licenses/LICENSE.txt",
+     "sha256": "32fe60029efb86fe63f4a207fda283b3788f1bae6f20b290413106a7d1fa2a48",
+     "size": 18670
+    },
+    {
+     "path": "Cores/bazset.Technos68K/tk.rbf_r",
+     "sha256": "161a27eca7e3a3446b4d4c2ae5b5d77f85fda682b7e722dcf6d67c6f1bc3533d",
+     "size": 1865352
+    },
+    {
+     "path": "Cores/bazset.Technos68K/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Technos68K/video.json",
+     "sha256": "9563e649b16b0c5841c52f6fb145178f363a75934dc85231ce5f181ebaa765b8",
+     "size": 632
+    },
+    {
+     "path": "Cores/bazset.Technos68K/wwf.rbf_r",
+     "sha256": "a27542052532aeb7653cee0172004632dc758568fb5ca9c1fa1a4eb307f21351",
+     "size": 1493884
+    },
+    {
+     "path": "Platforms/_images/technos68k.bin",
+     "sha256": "e550f1514447c7e40230b48551b02fffcae9a905ce57b32dd7215b345c613547",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/technos68k.json",
+     "sha256": "7ac76298d105a549824cedee8ba9535c63a712a7268c994fecbc4f663a31ab00",
+     "size": 148
+    }
+   ],
+   "adapter": "adapters/by-sha256/5f3dc79e3980ff5692317c03c3f1a2faecd494e160e6ad96bc03365f6015f941/technos68k.exe",
+   "adapter_sha256": "5f3dc79e3980ff5692317c03c3f1a2faecd494e160e6ad96bc03365f6015f941",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Double Dragon 3- The Rosetta Stone",
+     "output": "Assets/technos68k/common/ddragon3.rom",
+     "canonical_output": "Assets/technos68k/common/ddragon3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon3.zip"
+     ],
+     "sha256": "2a0bc46c4be64de2641bfa971d2123aa70a6f182c67ca865f576bfc63b3dfae8",
+     "size": 12583040
+    },
+    {
+     "title": "Double Dragon 3- The Rosetta Stone (Bootleg)",
+     "output": "Assets/technos68k/common/ddragon3b.rom",
+     "canonical_output": "Assets/technos68k/common/ddragon3b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon3b.zip",
+      "ddragon3.zip"
+     ],
+     "sha256": "83145c325489be22b95cbcb41597d311f61fc944b3ee6ee020196cdad694e04c",
+     "size": 12583040
+    },
+    {
+     "title": "Double Dragon 3- The Rosetta Stone (Japan)",
+     "output": "Assets/technos68k/common/ddragon3j.rom",
+     "canonical_output": "Assets/technos68k/common/ddragon3j.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon3j.zip",
+      "ddragon3.zip"
+     ],
+     "sha256": "5c4cb1903b2a0c114fc285b13c67ee0987562783027f7963bb5f559da384bc6d",
+     "size": 12583040
+    },
+    {
+     "title": "Double Dragon 3- The Rosetta Stone (Prototype)",
+     "output": "Assets/technos68k/common/ddragon3p.rom",
+     "canonical_output": "Assets/technos68k/common/ddragon3p.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ddragon3p.zip",
+      "ddragon3.zip"
+     ],
+     "sha256": "b9bad7b19db19d15e463c368ef41e2272bf88a93635e89649c5ddbb04bfcf9ae",
+     "size": 12583040
+    },
+    {
+     "title": "Agress - Missile Daisenryaku",
+     "output": "Assets/technos68k/common/agress.rom",
+     "canonical_output": "Assets/technos68k/common/agress.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "agress.zip"
+     ],
+     "sha256": "0308159da61c03540e09d653109825d61c9061fef2c1c623b58964182e665e02",
+     "size": 1572992
+    },
+    {
+     "title": "Agress - Missile Daisenryaku (English Bootleg)",
+     "output": "Assets/technos68k/common/agressb.rom",
+     "canonical_output": "Assets/technos68k/common/agressb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "agressb.zip",
+      "agress.zip"
+     ],
+     "sha256": "78073550685429ba9f22cccdcc61a3eb5fa1702a221602ca37281b9db4933c07",
+     "size": 1572992
+    },
+    {
+     "title": "Block Out",
+     "output": "Assets/technos68k/common/blockout.rom",
+     "canonical_output": "Assets/technos68k/common/blockout.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blockout.zip"
+     ],
+     "sha256": "b4bb7d4fa1e52777ff233e5ef4ddabcbe916ad605355bf1487c8c546b36e113e",
+     "size": 1572992
+    },
+    {
+     "title": "Block Out (Europe And Oceania)",
+     "output": "Assets/technos68k/common/blockout3.rom",
+     "canonical_output": "Assets/technos68k/common/blockout3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blockout3.zip",
+      "blockout.zip"
+     ],
+     "sha256": "247daef287ba62b856bcfde84a59c44f9637d842aade7f55b82b86bf3cfa2abc",
+     "size": 1572992
+    },
+    {
+     "title": "Block Out (Japan)",
+     "output": "Assets/technos68k/common/blockoutj.rom",
+     "canonical_output": "Assets/technos68k/common/blockoutj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blockoutj.zip",
+      "blockout.zip"
+     ],
+     "sha256": "1124dea7ef00556288e58368ef40b48bbbb1eb3a197d314913b469c47b56d0e6",
+     "size": 1572992
+    },
+    {
+     "title": "Block Out (Set 2)",
+     "output": "Assets/technos68k/common/blockout2.rom",
+     "canonical_output": "Assets/technos68k/common/blockout2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blockout2.zip",
+      "blockout.zip"
+     ],
+     "sha256": "e9742d3b8c50656acb77128d18b617a4586d14e5746c27863fa1f095bbda13d3",
+     "size": 1572992
+    },
+    {
+     "title": "Shadow Force",
+     "output": "Assets/technos68k/common/shadfrce.rom",
+     "canonical_output": "Assets/technos68k/common/shadfrce.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shadfrce.zip"
+     ],
+     "sha256": "47c5797b5ee0cf8db346f368091c32dbc1d4494fe808f09a0f152c88cb3b7ea3",
+     "size": 18874496
+    },
+    {
+     "title": "Shadow Force (US, Version 2)",
+     "output": "Assets/technos68k/common/shadfrceu.rom",
+     "canonical_output": "Assets/technos68k/common/shadfrceu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shadfrceu.zip",
+      "shadfrce.zip"
+     ],
+     "sha256": "424f720c2a6b07f42d8d7f5e64bd6f1087b7bb716cf785d104915fb63faa126a",
+     "size": 18874496
+    },
+    {
+     "title": "Shadow Force - Henshin Ninja (Japan, Version 2)",
+     "output": "Assets/technos68k/common/shadfrcej.rom",
+     "canonical_output": "Assets/technos68k/common/shadfrcej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shadfrcej.zip",
+      "shadfrce.zip"
+     ],
+     "sha256": "7793f02ba9a12ae034b2b504cc41aaf08452bf2e95bd4d7662d7742fb0c0ead9",
+     "size": 18874496
+    },
+    {
+     "title": "The Combatribes",
+     "output": "Assets/technos68k/common/ctribe.rom",
+     "canonical_output": "Assets/technos68k/common/ctribe.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ctribe.zip"
+     ],
+     "sha256": "c1ec50c1d037998eb4ec78c3539a075b8bab9cda2c99147e942bca555869f7fa",
+     "size": 12583040
+    },
+    {
+     "title": "The Combatribes (Bootleg Set 1)",
+     "output": "Assets/technos68k/common/ctribeb.rom",
+     "canonical_output": "Assets/technos68k/common/ctribeb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ctribeb.zip",
+      "ctribe.zip"
+     ],
+     "sha256": "2dc3cd226714129406413c71091bfe8e66190c5514c7fbc1d1497483a8a1a5a4",
+     "size": 12583040
+    },
+    {
+     "title": "The Combatribes (Bootleg Set 2)",
+     "output": "Assets/technos68k/common/ctribeb2.rom",
+     "canonical_output": "Assets/technos68k/common/ctribeb2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ctribeb2.zip",
+      "ctribe.zip"
+     ],
+     "sha256": "9037c5b7f10cf92a6bbc40eb2b55d9cbe0c682a17a7ce0fa6fa61a24110708df",
+     "size": 12583040
+    },
+    {
+     "title": "The Combatribes (Japan, Rev 2)",
+     "output": "Assets/technos68k/common/ctribej.rom",
+     "canonical_output": "Assets/technos68k/common/ctribej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ctribej.zip",
+      "ctribe.zip"
+     ],
+     "sha256": "91bbcf30e7e0d131bdee3f0015a107922a0bc20b887fcfc9a7c744bbcafe5f51",
+     "size": 12583040
+    },
+    {
+     "title": "The Combatribes (US, Rev 1)",
+     "output": "Assets/technos68k/common/ctribeu1.rom",
+     "canonical_output": "Assets/technos68k/common/ctribeu1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ctribeu1.zip",
+      "ctribe.zip"
+     ],
+     "sha256": "20fd9ebc63606c748b7217bfb8dca1dde686275ca1dbdc9149dd2e08eeb5cbe3",
+     "size": 12583040
+    },
+    {
+     "title": "The Combatribes (US, Rev 2, Set 2)",
+     "output": "Assets/technos68k/common/ctribeua.rom",
+     "canonical_output": "Assets/technos68k/common/ctribeua.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ctribeua.zip",
+      "ctribe.zip"
+     ],
+     "sha256": "4517d6ffdc80431fd35484962aaf106b8600fee505314e285d7cec2a16cc5bc9",
+     "size": 12583040
+    },
+    {
+     "title": "WWF Superstars",
+     "output": "Assets/technos68k/common/wwfsstar.rom",
+     "canonical_output": "Assets/technos68k/common/wwfsstar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfsstar.zip"
+     ],
+     "sha256": "ad41642b2a4810646d311b74c4c82677e2e82c83aa4c55e792705f76efec4774",
+     "size": 10485888
+    },
+    {
+     "title": "WWF Superstars (Bootleg With 2xYM2203)",
+     "output": "Assets/technos68k/common/wwfsstarb2.rom",
+     "canonical_output": "Assets/technos68k/common/wwfsstarb2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfsstarb2.zip",
+      "wwfsstar.zip"
+     ],
+     "sha256": "0625833603651d167733e71a906101be9f5161f1b031d167912960922277c21d",
+     "size": 10485888
+    },
+    {
+     "title": "WWF Superstars (Bootleg)",
+     "output": "Assets/technos68k/common/wwfsstarb.rom",
+     "canonical_output": "Assets/technos68k/common/wwfsstarb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfsstarb.zip",
+      "wwfsstar.zip"
+     ],
+     "sha256": "6253a3b3eb555ceed0737263948bd66c87f0130a1900a60cab7aafa618a7b016",
+     "size": 10485888
+    },
+    {
+     "title": "WWF Superstars (Canada)",
+     "output": "Assets/technos68k/common/wwfsstarc.rom",
+     "canonical_output": "Assets/technos68k/common/wwfsstarc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfsstarc.zip",
+      "wwfsstar.zip"
+     ],
+     "sha256": "fe129464e551dbf5b9fb68a09470ee7cdd3612c6861d85871e8713e55af61bec",
+     "size": 10485888
+    },
+    {
+     "title": "WWF Superstars (Japan)",
+     "output": "Assets/technos68k/common/wwfsstarj.rom",
+     "canonical_output": "Assets/technos68k/common/wwfsstarj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfsstarj.zip",
+      "wwfsstar.zip"
+     ],
+     "sha256": "b0f5241737531220caa22c596af1346eec21de53276f71eb0a8152d4509b5d04",
+     "size": 10485888
+    },
+    {
+     "title": "WWF Superstars (US Revision 4)",
+     "output": "Assets/technos68k/common/wwfsstaru4.rom",
+     "canonical_output": "Assets/technos68k/common/wwfsstaru4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfsstaru4.zip",
+      "wwfsstar.zip"
+     ],
+     "sha256": "6253a3b3eb555ceed0737263948bd66c87f0130a1900a60cab7aafa618a7b016",
+     "size": 10485888
+    },
+    {
+     "title": "WWF Superstars (US Revision 6)",
+     "output": "Assets/technos68k/common/wwfsstaru6.rom",
+     "canonical_output": "Assets/technos68k/common/wwfsstaru6.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfsstaru6.zip",
+      "wwfsstar.zip"
+     ],
+     "sha256": "75fb575f0161821c539acdc3c6431aad25b881b4ac00a676d640eeb39d80353f",
+     "size": 10485888
+    },
+    {
+     "title": "WWF Superstars (US Revision 7)",
+     "output": "Assets/technos68k/common/wwfsstaru7.rom",
+     "canonical_output": "Assets/technos68k/common/wwfsstaru7.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfsstaru7.zip",
+      "wwfsstar.zip"
+     ],
+     "sha256": "6eb575532c539808f607aa68e0c332049e31c3c5f834a97172a7eedeaecdfbf2",
+     "size": 10485888
+    },
+    {
+     "title": "WWF WrestleFest",
+     "output": "Assets/technos68k/common/wwfwfest.rom",
+     "canonical_output": "Assets/technos68k/common/wwfwfest.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfwfest.zip"
+     ],
+     "sha256": "54cec4164527b4b5ee988c181e1b876b47238db9047c485eb7917ccca1cb00c1",
+     "size": 16777344
+    },
+    {
+     "title": "WWF WrestleFest (Japan)",
+     "output": "Assets/technos68k/common/wwfwfestj.rom",
+     "canonical_output": "Assets/technos68k/common/wwfwfestj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfwfestj.zip",
+      "wwfwfest.zip"
+     ],
+     "sha256": "86682f3313b9a8c6ac3de8531e3bae5f2f816a482cee72f55beea94ad86f45ea",
+     "size": 16777344
+    },
+    {
+     "title": "WWF WrestleFest (Korea)",
+     "output": "Assets/technos68k/common/wwfwfestk.rom",
+     "canonical_output": "Assets/technos68k/common/wwfwfestk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfwfestk.zip",
+      "wwfwfest.zip"
+     ],
+     "sha256": "bf1aa6ec9b24f83af02279b80dc5ed7bbd511ec098c0b2864a2cebca33138111",
+     "size": 16777344
+    },
+    {
+     "title": "WWF WrestleFest (US Bootleg)",
+     "output": "Assets/technos68k/common/wwfwfestub.rom",
+     "canonical_output": "Assets/technos68k/common/wwfwfestub.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfwfestub.zip",
+      "wwfwfest.zip"
+     ],
+     "sha256": "390741db9791eca3f498a633ed74d18dc113ddc9bc06bc542b77a5905986802f",
+     "size": 16777344
+    },
+    {
+     "title": "WWF WrestleFest (US)",
+     "output": "Assets/technos68k/common/wwfwfestu1.rom",
+     "canonical_output": "Assets/technos68k/common/wwfwfestu1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfwfestu1.zip",
+      "wwfwfest.zip"
+     ],
+     "sha256": "b42e7d86d37de43be2bbeebc7553cd0b9dda661527b48c2ccb715a2e0d770d80",
+     "size": 16777344
+    },
+    {
+     "title": "WWF WrestleFest (US, Rev 2)",
+     "output": "Assets/technos68k/common/wwfwfestu.rom",
+     "canonical_output": "Assets/technos68k/common/wwfwfestu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wwfwfestu.zip",
+      "wwfwfest.zip"
+     ],
+     "sha256": "dd4ba0f91257224580a16cdc392c9118b1cb28dae80a3cdb77276087ba4bad0a",
+     "size": 16777344
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Technos Japan",
+   "description": "Double Dragon 3, The Combatribes, Shadow Force, WWF WrestleFest, WWF Superstars, Block Out and Agress. 33 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "1909d36aafaa008a9ab905641f77f816c76ac8ecb3c5365c9c2950bdcf4d9e00",
+   "artwork_size": 257468,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/technos68k-1909d36aafaa008a.jpg"
+  },
+  {
    "id": "technos6809",
    "title": "Technos 6809",
    "version": "1.0.0",
@@ -26688,7 +27510,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T15:56:12.141144+00:00",
+ "generated_at": "2026-12-29T15:56:53.163041+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
