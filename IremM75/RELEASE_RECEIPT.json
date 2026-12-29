@@ -23,5 +23,9 @@
     "Golden Rule 63 evidence gate (rejects core_select object form)",
     "Pocket screenshots on the game page",
     "Dock and player 2 check"
-  ]
+  ],
+  "public_core_commit": "bf502c8c3a07b6998821300d596074d3ccb9bddd",
+  "manager_adapter_sha256": "c6af5c5e9eb044890b492f92ec41f809a0385686194b7316728f26a4e0970e95",
+  "manager_install_test": "21 of 21 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }

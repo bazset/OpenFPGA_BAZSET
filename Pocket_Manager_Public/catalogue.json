@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "fee4e1312cdffaeb203ecef9b809db50b3b1c5d0",
+ "revision": "bf502c8c3a07b6998821300d596074d3ccb9bddd",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -6930,6 +6930,576 @@
    "artwork_sha256": "c17f93e7a9848eb2715a065b3049aa18dee1a1f74f7137dbcc6f4618fdc72a34",
    "artwork_size": 323126,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m72-c17f93e7a9848eb2.jpg"
+  },
+  {
+   "id": "iremm75",
+   "title": "Irem M75 Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bf502c8c3a07b6998821300d596074d3ccb9bddd/IremM75/IremM75_Pocket.zip",
+   "package_sha256": "6ada02521b7aa79766c8643b00ecf4323714aad58a1ab312b901d9893cde66a3",
+   "package_size": 2313459,
+   "core_ids": [
+    "bazset.IremM75"
+   ],
+   "platform_ids": [
+    "iremm75"
+   ],
+   "files": [
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Buccaneers (Set 2).json",
+     "sha256": "0d5842032996c09ff37472366b177f7b5bd5e4ee7d96024f3c6b3bff8be3e571",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Buccaneers (Set 2).mra",
+     "sha256": "997f379df92f411bd9e9a122986070f15b59fb3b3c20832c40f056e4d0334743",
+     "size": 1718
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Buccaneers (Set 3, Harder).json",
+     "sha256": "5496e1a33bfaa0addba2db01a041f84d2f1e7d582683d580999fa85066f01ce4",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Buccaneers (Set 3, Harder).mra",
+     "sha256": "01eca9fcf23be8a37118a6c29f0b6e2c12d4f8c07cfe053e195dd533e2ae9dab",
+     "size": 1729
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Captain X.json",
+     "sha256": "1bda31654c1682eb766a93905a19c3d2f4737cb0deb43a5000ca88f2c9de642a",
+     "size": 253
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Captain X.mra",
+     "sha256": "a80a638681c87cef4019341e1202e17d6a174de0b1659a3e79ba87884872d3bb",
+     "size": 1631
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Kickle Cubele.json",
+     "sha256": "260812c9a98c1e043f1a91cc5962dcd46fadb2feb331e9c5e2cee1df62d9038d",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Kickle Cubele.mra",
+     "sha256": "4900e3a4bd10ec3f03018c5082c4eb567909c89632b46a672af95d37f0ccd1c3",
+     "size": 1739
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Match It (Bootleg).json",
+     "sha256": "3300801977155b11314d1acd45201df542a9e55af4a1b5aaf7b90e08757cfad8",
+     "size": 253
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Match It (Bootleg).mra",
+     "sha256": "a47b4a1d65d1e4e48ebf2208ee215dad1b2d499e1053d951d594f737856a0efd",
+     "size": 1708
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Shisensho - Joshiryo-Hen (Japan, Set 1).json",
+     "sha256": "d713966d385137024f27ea0ef02029b00d5d817e7b93d5f82c6f42739041896a",
+     "size": 251
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Shisensho - Joshiryo-Hen (Japan, Set 1).mra",
+     "sha256": "e6b5f85489a0a50fb2df6492ba2a0a5a4c4626eb67bc2bd86c3f43a6feaec3b8",
+     "size": 996
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Shisensho - Joshiryo-Hen (Japan, Set 2).json",
+     "sha256": "b091f92e1595ab485e27a6ad1e8250e0786695b39ee0a556ec7234fe6df57637",
+     "size": 252
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Shisensho - Joshiryo-Hen (Japan, Set 2).mra",
+     "sha256": "f0ba4695076405bf763b4cc630d52738ab446604161547046865d490cac673c5",
+     "size": 998
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Sichuan II (Bootleg, Set 1).json",
+     "sha256": "af502f1fe5c8f11cb55ec441018979d9917eeed21b04cd69297499ad5953e337",
+     "size": 253
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Sichuan II (Bootleg, Set 1).mra",
+     "sha256": "4c11f5fa4b0434d8172f33c5d2b8f833669f6ef2e4e54a334a90ee503f965456",
+     "size": 1721
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Sichuan II (Bootleg, Set 2).json",
+     "sha256": "6b320245f86254f26db772c79197ea3bcbd859e19bc3168ff322ccd34fc92b1c",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Sichuan II (Bootleg, Set 2).mra",
+     "sha256": "b83d83c0f090e6269e6b47be58adc0139008dc82e01ab853e0b169d49e88b18d",
+     "size": 1771
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (Bootleg).json",
+     "sha256": "771059e4a807946828fe0001c1e396355c97b057f871a5d7951d7310df90860d",
+     "size": 255
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (Bootleg).mra",
+     "sha256": "4ec136e8fbb2c04b51c2ebabbff0936df5dd6ec04817cf8e323650fe575d62ca",
+     "size": 1593
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (Japan, Rev D).json",
+     "sha256": "4732ef04b41b3233515c5dcffeda13a767bf9d0e84902d94cce3c12f34a5623a",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (Japan, Rev D).mra",
+     "sha256": "8bc07adb785689d6e9782d339df839ed2a7f2f3b798f772f7eb84c455f4dfd74",
+     "size": 1865
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (US).json",
+     "sha256": "dc6dba69919909aeb3efce5ccbf4d8906cd59001e64222a3c44583968fe7e87a",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (US).mra",
+     "sha256": "c4f399167740f313c05e35f3cd0b39acbe6fe8d8e03992ec6bb5123a5f5052ea",
+     "size": 1851
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (US, Rev B).json",
+     "sha256": "cdf442340cd8346596723384cabee267166cb578e639c901061f2fa3202f4f04",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (US, Rev B).mra",
+     "sha256": "c689cf8bbbd548ea45f6a93c969ef99103d2c1915cb5b3806941894d52c37f0f",
+     "size": 1859
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (US, Rev G).json",
+     "sha256": "aca4aafdab6d9cc2040b0dd3423f401c9af833d7c41ecd24aaed546dc114d7bb",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (US, Rev G).mra",
+     "sha256": "2963c0954038475feedc3aa5a0ca9b8eb1e3a413b3dd2c459b3668b49d35fd77",
+     "size": 1881
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (World, Rev A).json",
+     "sha256": "550821b8b2232097c6c9c5f3ef8245d46e9cb17d099783df6a4483778b3fcfb9",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (World, Rev A).mra",
+     "sha256": "4f2a5dde3b4b6d35826b673949599e4ab44f1ce115ab6274f734b7968b5d9c20",
+     "size": 1865
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (World, Rev C).json",
+     "sha256": "0f92506f709777be9d07efe3e31b6064b64fd0a4f16bffab83adb301ab67194e",
+     "size": 254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Alternatives/Vigilante (World, Rev C).mra",
+     "sha256": "9945b9af9477ae9bc5254671652f7bd3136274e46d8b924c3c1bba1069a72d22",
+     "size": 1863
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Bowmen.json",
+     "sha256": "894e1857c0f43e3bb976c68dab741d4218d8bbffedc102dd4c3275d57e50d5df",
+     "size": 251
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Bowmen.mra",
+     "sha256": "2904f7db66b07ff01e334ee9d10b26922bc1ad6c1a7dd2df3d44d19cc09272bc",
+     "size": 1254
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Buccaneers.json",
+     "sha256": "544b2262c3ea38ab57c593325b43c6c00baba38d131dcfb6f18c83ea302f8060",
+     "size": 253
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Buccaneers.mra",
+     "sha256": "96fe07784c5f189369edc234c6855d9dd915f214767ef4f15742d4aa2a414fd8",
+     "size": 1734
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Match It.json",
+     "sha256": "91baccf105dd753ded16c00c9b82387abbfaa3c47da267c5cadf497220deb4ce",
+     "size": 252
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Match It.mra",
+     "sha256": "9287cf0cdaf4636e6dea8b60a89480baacfedf3142c3605e42820c84b78956f9",
+     "size": 955
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Meikyu Jima.json",
+     "sha256": "eb2a377265371d7b27a7fb85825c7fead61601657c071f600a46681b02d4bec4",
+     "size": 253
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Meikyu Jima.mra",
+     "sha256": "8f0839dff484a04d6294ef40014952d63fa44dc423188b8473ab38c6adc19ee8",
+     "size": 1185
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Vigilante.json",
+     "sha256": "d55d10e5147143b954537ed33e01b1b6047f41c9281dce0c0ad541728baa5285",
+     "size": 253
+    },
+    {
+     "path": "Assets/iremm75/bazset.IremM75/Vigilante.mra",
+     "sha256": "afd1536420222b4208be51b791bd2c49ad6c23b1d752f2ca12275a10a4303a3e",
+     "size": 1855
+    },
+    {
+     "path": "Assets/iremm75/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.IremM75/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.IremM75/bowmen.rbf_r",
+     "sha256": "f0079c4e33f1b55cea74c0152ebeb6088759b4b1a79c1eabeff0b5b4a6e96158",
+     "size": 1792624
+    },
+    {
+     "path": "Cores/bazset.IremM75/core.json",
+     "sha256": "b1afa9a4e5afa51099702cc7dbf156e2161f2e51a499021594fc46ef34b1d39a",
+     "size": 1044
+    },
+    {
+     "path": "Cores/bazset.IremM75/data.json",
+     "sha256": "8aa8cbf0903791d486407086167ab839952b45825188279413c6e60cae4647d6",
+     "size": 533
+    },
+    {
+     "path": "Cores/bazset.IremM75/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.IremM75/info.txt",
+     "sha256": "fb607aa62d52c309885d507e5a4b8daecc8fbd9aac2ddf556068e7d9d06a65e3",
+     "size": 123
+    },
+    {
+     "path": "Cores/bazset.IremM75/input.json",
+     "sha256": "457a82aa95e008d5c8b5ef9095a4c9e3d490f18ae2b674ffe55e83073155fae0",
+     "size": 911
+    },
+    {
+     "path": "Cores/bazset.IremM75/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.IremM75/licenses/LICENSE.txt",
+     "sha256": "f80b9919696277d5948cd58f79a6eb7da6f2a56f25202c933bcdc4e8688e74e9",
+     "size": 20053
+    },
+    {
+     "path": "Cores/bazset.IremM75/m75.rbf_r",
+     "sha256": "71312e74af689bc388d28825004b69d24d6cebf5198ae7ebdad274ff2f6e4c56",
+     "size": 1883020
+    },
+    {
+     "path": "Cores/bazset.IremM75/m77.rbf_r",
+     "sha256": "33423227d712f0044d2b7371b4db451d758e6d9db14b286737fd9b16586f4fea",
+     "size": 1756772
+    },
+    {
+     "path": "Cores/bazset.IremM75/m80.rbf_r",
+     "sha256": "c5e9dfba528ebf98467c76801979fd53d4c4ef4e1289b3d0892cde7df4919343",
+     "size": 1747976
+    },
+    {
+     "path": "Cores/bazset.IremM75/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.IremM75/video.json",
+     "sha256": "d953e4c4420d03ca5ec9371cc2f812f698262f639b0b18b746f0af2bd1387a70",
+     "size": 783
+    },
+    {
+     "path": "Platforms/_images/iremm75.bin",
+     "sha256": "720d00bd9c3407bdd8ad3f41af86015b6a0c340a04e98c79ab83cc7c1c2fcc30",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/iremm75.json",
+     "sha256": "0078ea44a4a5a3ecdba6831ce1ef244e31a231921940b8451deba8db496c6a52",
+     "size": 134
+    }
+   ],
+   "adapter": "adapters/by-sha256/c6af5c5e9eb044890b492f92ec41f809a0385686194b7316728f26a4e0970e95/iremm75.exe",
+   "adapter_sha256": "c6af5c5e9eb044890b492f92ec41f809a0385686194b7316728f26a4e0970e95",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Vigilante",
+     "output": "Assets/iremm75/common/vigilant.rom",
+     "canonical_output": "Assets/iremm75/common/vigilant.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vigilant.zip"
+     ],
+     "sha256": "184273358884756791afa635552554f83fd3d2494ab3e7cd09ea3cd81a13b138",
+     "size": 1376384
+    },
+    {
+     "title": "Meikyu Jima",
+     "output": "Assets/iremm75/common/kikcubic.rom",
+     "canonical_output": "Assets/iremm75/common/kikcubic.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kikcubic.zip"
+     ],
+     "sha256": "a6017e1dd324b5e3d04c1650c8a5777238c0e8b73555da3b9e853f74678d23e4",
+     "size": 1179776
+    },
+    {
+     "title": "Match It",
+     "output": "Assets/iremm75/common/matchit.rom",
+     "canonical_output": "Assets/iremm75/common/matchit.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "matchit.zip"
+     ],
+     "sha256": "d60f0b1f9475760f44a156278ab402e0faed7bdf97974af07e5f7058296d943f",
+     "size": 1572992
+    },
+    {
+     "title": "Buccaneers",
+     "output": "Assets/iremm75/common/buccanrs.rom",
+     "canonical_output": "Assets/iremm75/common/buccanrs.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "buccanrs.zip"
+     ],
+     "sha256": "ac726ea28a8f046909ef3e112097f1f0375fc6864e19f5cb72cdaa6602372e82",
+     "size": 1441920
+    },
+    {
+     "title": "Bowmen",
+     "output": "Assets/iremm75/common/bowmen.rom",
+     "canonical_output": "Assets/iremm75/common/bowmen.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bowmen.zip"
+     ],
+     "sha256": "e020f84a9cd2945b4d9a405dc261bd67e904e1632e265d071b0c6db5605b01ea",
+     "size": 2228352
+    },
+    {
+     "title": "Buccaneers (Set 2)",
+     "output": "Assets/iremm75/common/buccanrsa.rom",
+     "canonical_output": "Assets/iremm75/common/buccanrsa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "buccanrsa.zip",
+      "buccanrs.zip"
+     ],
+     "sha256": "7d0dbf9c70a2765ccc5202b4fadf4669fbecdca795929e7b9da111ea98d6c52b",
+     "size": 1441920
+    },
+    {
+     "title": "Buccaneers (Set 3, Harder)",
+     "output": "Assets/iremm75/common/buccanrsb.rom",
+     "canonical_output": "Assets/iremm75/common/buccanrsb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "buccanrsb.zip",
+      "buccanrs.zip"
+     ],
+     "sha256": "3d3ac641d0d3e76c251c1c80d3f5b58bae131968e44246295172491ba0ff1f90",
+     "size": 1441920
+    },
+    {
+     "title": "Captain X",
+     "output": "Assets/iremm75/common/captainx.rom",
+     "canonical_output": "Assets/iremm75/common/captainx.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "captainx.zip",
+      "buccanrs.zip"
+     ],
+     "sha256": "43bc4983d8830bcfe8f3a778d03f33dca6084d507f53d848ebbb2deb0ac82047",
+     "size": 1441920
+    },
+    {
+     "title": "Kickle Cubele",
+     "output": "Assets/iremm75/common/kikcubicb.rom",
+     "canonical_output": "Assets/iremm75/common/kikcubicb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kikcubicb.zip",
+      "kikcubic.zip"
+     ],
+     "sha256": "3c839ee2fa9ea03b468e412365f5e38e85a11cecb5e1f0be7963a5408cff669d",
+     "size": 1179776
+    },
+    {
+     "title": "Match It (Bootleg)",
+     "output": "Assets/iremm75/common/matchitb.rom",
+     "canonical_output": "Assets/iremm75/common/matchitb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "matchitb.zip",
+      "matchit.zip"
+     ],
+     "sha256": "d60f0b1f9475760f44a156278ab402e0faed7bdf97974af07e5f7058296d943f",
+     "size": 1572992
+    },
+    {
+     "title": "Shisensho - Joshiryo-Hen (Japan, Set 1)",
+     "output": "Assets/iremm75/common/shisen.rom",
+     "canonical_output": "Assets/iremm75/common/shisen.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shisen.zip",
+      "matchit.zip"
+     ],
+     "sha256": "244485cffe30092222c290cda051aec445d1f3dac0ccb602086691ef8fc478c2",
+     "size": 1572992
+    },
+    {
+     "title": "Shisensho - Joshiryo-Hen (Japan, Set 2)",
+     "output": "Assets/iremm75/common/shisena.rom",
+     "canonical_output": "Assets/iremm75/common/shisena.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shisena.zip",
+      "matchit.zip"
+     ],
+     "sha256": "24bc51907bcad10d9e6e5ac3a15c66ca3a2797181b0ae9b15284740f5a53efe4",
+     "size": 1572992
+    },
+    {
+     "title": "Sichuan II (Bootleg, Set 1)",
+     "output": "Assets/iremm75/common/sichuan2.rom",
+     "canonical_output": "Assets/iremm75/common/sichuan2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sichuan2.zip",
+      "matchit.zip"
+     ],
+     "sha256": "d41927af168ad26d0bc4b8bcdc6eafb279d367efb1e4be9c012d17563d217275",
+     "size": 1572992
+    },
+    {
+     "title": "Sichuan II (Bootleg, Set 2)",
+     "output": "Assets/iremm75/common/sichuan2a.rom",
+     "canonical_output": "Assets/iremm75/common/sichuan2a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sichuan2a.zip",
+      "matchit.zip"
+     ],
+     "sha256": "341bd202d09a22fd56a08b2e66b4ea0ec0ba4da497f0ba1198a06a8146a953fa",
+     "size": 1572992
+    },
+    {
+     "title": "Vigilante (Bootleg)",
+     "output": "Assets/iremm75/common/vigilantbl.rom",
+     "canonical_output": "Assets/iremm75/common/vigilantbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vigilantbl.zip",
+      "vigilant.zip"
+     ],
+     "sha256": "ed7cc8b92c42c303d75ec18790762bcde6a94793bf48c25f445e5df406ff7dc2",
+     "size": 1376384
+    },
+    {
+     "title": "Vigilante (Japan, Rev D)",
+     "output": "Assets/iremm75/common/vigilantd.rom",
+     "canonical_output": "Assets/iremm75/common/vigilantd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vigilantd.zip",
+      "vigilant.zip"
+     ],
+     "sha256": "a1c7d3f5faa20b678b6e07456ed565505cee3eea38d1f3530ad8e512b86a1d7a",
+     "size": 1376384
+    },
+    {
+     "title": "Vigilante (US)",
+     "output": "Assets/iremm75/common/vigilanto.rom",
+     "canonical_output": "Assets/iremm75/common/vigilanto.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vigilanto.zip",
+      "vigilant.zip"
+     ],
+     "sha256": "8cfcbce72b8e857c7bf1345f0102f3d2c5cdb9cedb6f28c82d9f096424ef0171",
+     "size": 1376384
+    },
+    {
+     "title": "Vigilante (US, Rev B)",
+     "output": "Assets/iremm75/common/vigilantb.rom",
+     "canonical_output": "Assets/iremm75/common/vigilantb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vigilantb.zip",
+      "vigilant.zip"
+     ],
+     "sha256": "c1121b1e0c0b0b62fb062c1730b6921d2b9d4c9c04342b7652f0170de8baac4e",
+     "size": 1376384
+    },
+    {
+     "title": "Vigilante (US, Rev G)",
+     "output": "Assets/iremm75/common/vigilantg.rom",
+     "canonical_output": "Assets/iremm75/common/vigilantg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vigilantg.zip",
+      "vigilant.zip"
+     ],
+     "sha256": "13dc7664958d38be8c7cf58b6c1abffbbebe6113ca1ddad54d1854a6f4f3686f",
+     "size": 1376384
+    },
+    {
+     "title": "Vigilante (World, Rev A)",
+     "output": "Assets/iremm75/common/vigilanta.rom",
+     "canonical_output": "Assets/iremm75/common/vigilanta.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vigilanta.zip",
+      "vigilant.zip"
+     ],
+     "sha256": "636df085e347981bb5d5a8821f971ad42b6496125610010ad0b13b656975cdf3",
+     "size": 1376384
+    },
+    {
+     "title": "Vigilante (World, Rev C)",
+     "output": "Assets/iremm75/common/vigilantc.rom",
+     "canonical_output": "Assets/iremm75/common/vigilantc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vigilantc.zip",
+      "vigilant.zip"
+     ],
+     "sha256": "f89539d53513d94d1c9bea21334a0ed4c81b6edb39263a463ad03bbc7b5afcf0",
+     "size": 1376384
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Irem",
+   "description": "Vigilante, Meikyu Jima, Match It, Buccaneers, Bowmen and more. 21 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "5e533c0752cc2428d15a179daca38ee3baf3933587a0b6206803de0d0a0796c2",
+   "artwork_size": 379331,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/iremm75-5e533c0752cc2428.jpg"
   },
   {
    "id": "krull",
@@ -29075,7 +29645,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T15:59:06.359908+00:00",
+ "generated_at": "2026-12-29T17:48:56.083496+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
