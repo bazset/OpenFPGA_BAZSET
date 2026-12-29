@@ -156,3 +156,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Technos 6502: multicore marquee supplied by the owner, based on the Renegade arcade marquee, with a BAZSET badge.
 - Irem M75 Multicore: platform artwork supplied by the BAZSET owner. Images in `iremm75/` are simulation captures of the Pocket build.
 - PlayChoice-10: multicore marquee supplied by the owner.
+- Konami 82: multicore marquee supplied by the owner.

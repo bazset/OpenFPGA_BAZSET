@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Pooyan (Stern Electronics)</name>
+  <setname>pooyans</setname>
+  <rom index="0" zip="pooyans.zip|pooyan.zip"><part>01 90 00 00 ff ff ff ff 7b ff 80 80 80 00 01 80 11 12 16 13 14 00 00 00 00 00 01 02 05 00 00 00 00 00 09 0a 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 05 00 06 00 00 00 00 00 00 00 00 00 00 00 f0 f0 f0 f0 f1 f2 f4 ff ff ff ff ff ff ff ff ff ff 7b ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="916ae7d7" name="ic22_a4.cpu" />
+        <part crc="8fe38c61" name="ic23_a5.cpu" />
+        <part crc="2660218a" name="ic24_a6.cpu" />
+        <part crc="3d2a10ad" name="ic25_a7.cpu" />
+        <part crc="7433aea9" name="ic13_g10.cpu" />
+        <part crc="87c1789e" name="ic14_g9.cpu" />
+        <part crc="b2d8c121" name="6.9a" />
+        <part crc="1097c2b6" name="5.8a" />
+        <part crc="fbe2b368" name="xx.7a" />
+        <part crc="e1795b3d" name="xx.8a" />
+        <part repeat="0x6000">00</part>
+        <part crc="a06a6d0e" name="pooyan.pr1" />
+        <part crc="8cd4cd60" name="pooyan.pr3" />
+        <part crc="82748c0b" name="pooyan.pr2" />
+    </rom>
+</misterromdescription>

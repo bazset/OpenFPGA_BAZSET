@@ -1,0 +1,18 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Bikkuri Card</name>
+  <setname>bikkuric</setname>
+  <rom index="0" zip="bikkuric.zip"><part>04 90 00 00 ff ff ff ff ff ff 80 80 80 80 00 80 11 12 21 00 00 00 00 00 03 00 01 02 05 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 05 00 06 00 00 00 00 00 00 00 00 00 00 00 f0 f0 f0 f1 f1 f2 f4 ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e8d595ab" name="1.a16" offset="0x0" length="0x2000" />
+        <part crc="e8d595ab" name="1.a16" offset="0x2000" length="0x2000" />
+        <part crc="63fd7d53" name="2.a14" />
+        <part crc="74e8a64b" name="3.d4" offset="0x0" length="0x2000" />
+        <part crc="74e8a64b" name="3.d4" offset="0x2000" length="0x2000" />
+        <part crc="d303942d" name="4.h8" />
+        <part crc="bc438531" name="5.l3" />
+        <part repeat="0x6000">00</part>
+        <part crc="34c91839" name="3.2j" />
+        <part crc="463b2b07" name="2.1h" />
+        <part crc="4bbb2150" name="4.10h" />
+        <part crc="f7b7663e" name="1.2b" />
+    </rom>
+</misterromdescription>

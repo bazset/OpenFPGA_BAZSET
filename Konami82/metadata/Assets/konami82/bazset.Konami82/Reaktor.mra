@@ -1,0 +1,23 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Reaktor</name>
+  <setname>reaktor</setname>
+  <rom index="0" zip="reaktor.zip"><part>1e 90 00 02 ff ff ff bf ef ff 80 80 80 00 01 80 11 12 16 13 14 00 00 00 03 04 01 02 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 0c 00 00 00 00 00 00 00 0b 00 04 0c 00 00 f2 f2 f2 f2 cf cf cf cf f0 f0 f0 af df ff ff ff bf ef ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="8ba956fa" name="prog3.bin" offset="0x0" length="0x2000" />
+        <part crc="8ba956fa" name="prog3.bin" offset="0x2000" length="0x2000" />
+        <part crc="8ba956fa" name="prog3.bin" offset="0x4000" length="0x2000" />
+        <part crc="8ba956fa" name="prog3.bin" offset="0x6000" length="0x2000" />
+        <part crc="d24553fa" name="11c.bin" offset="0x2000" length="0x2000" />
+        <part crc="d0d39e66" name="12c.bin" />
+        <part crc="4d0ab831" name="14c.bin" offset="0x2000" length="0x2000" />
+        <part crc="bf1e608d" name="15c.bin" offset="0x2000" length="0x2000" />
+        <part crc="cb062c3b" name="16h.bin" offset="0x2000" length="0x2000" />
+        <part crc="df83e659" name="15h.bin" offset="0x2000" length="0x2000" />
+        <part crc="5ca53215" name="14h.bin" offset="0x2000" length="0x2000" />
+        <part crc="105a8beb" name="2c.bin" offset="0x2000" length="0x2000" />
+        <part crc="f546a56b" name="c9_d15.bin" />
+        <part repeat="0xA000">00</part>
+        <part crc="d55f30b5" name="361b16.f1" />
+        <part crc="d2ba4d32" name="361b17.b16" />
+        <part crc="053e5861" name="361b18.e15" />
+    </rom>
+</misterromdescription>

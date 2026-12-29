@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**59 released · 1 development / experimental · 60 total**
+**60 released · 1 development / experimental · 61 total**
 
 </div>
 
@@ -51,6 +51,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Irem M62](../Irem_M62/) | Released | 1.0.2 (P014) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip) |
 | [Irem M72](../IremM72/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+1.493 ns worst setup slack); not every set individually verified; high scores are not saved; no DIP switch menu; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM72/IremM72_Pocket.zip) |
 | [Irem M75 Multicore](../IremM75/) | Released | 1.0.0 | Horizontal | Owner-tested; timing passes (+1.249 ns worst setup slack); not every set individually verified; high scores are not saved; games use their default DIP settings; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM75/IremM75_Pocket.zip) |
+| [Konami 82](../Konami82/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.067 ns worst slack); not every set individually verified; Yie Ar Kung-Fu main set (Version J) and Tutankham II are not included yet; high scores are not saved; no DIP switch menu; Dock and players 2 to 4 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Konami82/Konami82_Pocket.zip) |
 | [Krull](../Krull/) | Released | 1.0.0 (P020) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Released | 1.0.1 (P001) | Mixed | Owner-tested P001; 76/76 timing checks passed, minimum slack +0.118 ns; Dock and multiplayer not independently verified. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip) |
 | [Locked 'n Loaded](../Locked_n_Loaded/) | Released | 1.0.0 (L002) | Horizontal | Owner accepted L002 for release; four internal timing corners pass. Detailed two-player, Dock and external-interface checks not independently logged. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Locked_n_Loaded/Locked_n_Loaded_Pocket.zip) |
@@ -131,6 +132,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Irem M62](../Irem_M62/) |ldrun.zip, ldrun2.zip, ldrun3.zip, ldrun4.zip, kungfum.zip, horizon.zip, battroad.zip, kidniki.zip, spelunkr.zip, spelunk2.zip, youjyudn.zip, spartanx.zip, spelunkrj.zip, ldrun3jc.zip, yanchamr.zip | [Guide](../Irem_M62/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Irem M72](../IremM72/) | 49 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM72/BAZSET_IremM72_ROM_Builder.exe) · [MRAs](../IremM72/mra/README.md) | Assets/irem_m72/common/ |
 | [Irem M75 Multicore](../IremM75/) | 21 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM75/BAZSET_IremM75_ROM_Builder.exe) · [MRAs](../IremM75/mra/README.md) | Assets/iremm75/common/ |
+| [Konami 82](../Konami82/) | 86 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Konami82/BAZSET_Konami82_ROM_Builder.exe) - [MRAs](../Konami82/mra/README.md) | Assets/konami82/common/ |
 | [Krull](../Krull/) | krull.zip | [Guide](../Krull/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/BAZSET_Kyugo_ROM_Builder.exe) · [MRAs](../Kyugo_Arcade_Collection/mra/README.md) | Assets/kyugo/common/ |
 | [Locked 'n Loaded](../Locked_n_Loaded/) | `lockloadu.zip` (US; merged parent `lockload.zip` where required) | [Guide](../Locked_n_Loaded/ROM_BUILDER_GUIDE.md) | Windows GUI; LNL1 builder required (MRA raw reference only) |

@@ -1,0 +1,18 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Cotocoto Cottong</name>
+  <setname>cottong</setname>
+  <rom index="0" zip="cottong.zip|locomotn.zip"><part>1c 91 00 00 ff ff f6 ff ff ff 80 80 00 01 80 80 09 00 16 05 03 04 12 11 01 0a 00 0d 0c 0b 14 13 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 03 00 00 00 00 02 00 00 00 00 00 00 f0 f0 91 f4 ff ff ff ff ff ff ff ff ff ff ff ff f6 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="2c256fe6" name="c1" />
+        <part crc="1de5e6a0" name="c2" />
+        <part crc="01f909fe" name="c3" />
+        <part crc="a89eb3e3" name="c4" />
+        <part crc="992d079c" name="c5" />
+        <part crc="0149ef46" name="c6" />
+        <part crc="3d83f6d3" name="c7" />
+        <part crc="323e1937" name="c8" />
+        <part repeat="0x1C000">00</part>
+        <part crc="26f42e6f" name="2.bpr" />
+        <part crc="4aecc0c8" name="3.bpr" />
+        <part crc="21fb583f" name="5.bpr" />
+    </rom>
+</misterromdescription>

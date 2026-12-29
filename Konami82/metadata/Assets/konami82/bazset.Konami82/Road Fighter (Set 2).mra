@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Road Fighter (Set 2)</name>
+  <setname>roadf2</setname>
+  <rom index="0" zip="roadf2.zip|roadf.zip"><part>16 90 00 02 ff ff bf ff 2d ff 80 80 80 00 01 80 11 12 16 13 14 00 00 00 03 04 01 02 05 06 00 00 0b 0c 09 0a 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0a 00 00 00 06 00 00 00 f2 f2 f2 f2 f2 f2 cf cf cf cf 8f ff ff ff ff ff ff 2d ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f5c738e2" name="a14_e26.bin" offset="0x0" length="0x2000" />
+        <part crc="f5c738e2" name="a14_e26.bin" offset="0x2000" length="0x2000" />
+        <part crc="2d82c930" name="a12_d24.bin" />
+        <part crc="fbcfbeb9" name="c14_e22.bin" offset="0x0" length="0x2000" />
+        <part crc="fbcfbeb9" name="c14_e22.bin" offset="0x2000" length="0x2000" />
+        <part crc="5e0cf994" name="c12_d20.bin" />
+        <part crc="16d2bcff" name="j19_e14.bin" offset="0x0" length="0x2000" />
+        <part crc="16d2bcff" name="j19_e14.bin" offset="0x2000" length="0x2000" />
+        <part crc="490685ff" name="g19_e18.bin" offset="0x0" length="0x2000" />
+        <part crc="490685ff" name="g19_e18.bin" offset="0x2000" length="0x2000" />
+        <part crc="c33c927e" name="a17_d10.bin" />
+        <part repeat="0xE000">00</part>
+        <part crc="45d5e352" name="c03_c27.bin" />
+        <part crc="2955e01f" name="j12_c28.bin" />
+        <part crc="5b3b5f2a" name="a09_c29.bin" />
+        <part repeat="0x1FDE0">00</part>
+        <part crc="d8070d30" name="5g" />
+        <part crc="8b661672" name="6g" />
+        <part crc="714929e8" name="8g" />
+        <part crc="0f2c6b94" name="11g" />
+        <part crc="0ad4d796" name="g13_f05.bin" />
+        <part crc="fa42e0ed" name="g15_f06.bin" />
+    </rom>
+</misterromdescription>

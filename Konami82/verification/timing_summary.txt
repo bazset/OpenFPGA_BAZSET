@@ -1,0 +1,3 @@
+k82z80.rbf_r: worst slack +0.100 ns, no negative slack in any reported check
+k82mc1.rbf_r: worst slack +0.067 ns, no negative slack in any reported check
+k82mc2.rbf_r: worst slack +0.120 ns, no negative slack in any reported check

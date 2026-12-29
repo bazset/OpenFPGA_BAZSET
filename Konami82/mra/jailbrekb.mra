@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Jail Break (Bootleg)</name>
+  <setname>jailbrekb</setname>
+  <rom index="0" zip="jailbrekb.zip|jailbrek.zip"><part>18 00 00 00 ff ff ff ff 59 ff 80 80 80 00 01 02 11 12 16 13 14 00 00 00 03 04 01 02 05 06 00 00 0b 0c 09 0a 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 0c 00 00 cf cf cf cf cf cf cf cf f0 f0 f0 f0 df ff ff ff ff 59 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="081d2eea" name="5.f6" offset="0x0" length="0x2000" />
+        <part crc="081d2eea" name="5.f6" offset="0x2000" length="0x2000" />
+        <part crc="081d2eea" name="5.f6" offset="0x4000" length="0x2000" />
+        <part crc="081d2eea" name="5.f6" offset="0x6000" length="0x2000" />
+        <part crc="e34b93b8" name="4.g6" offset="0x0" length="0x2000" />
+        <part crc="e34b93b8" name="4.g6" offset="0x2000" length="0x2000" />
+        <part crc="e34b93b8" name="4.g6" offset="0x4000" length="0x2000" />
+        <part crc="e34b93b8" name="4.g6" offset="0x6000" length="0x2000" />
+        <part crc="bf67a8ff" name="3.h6" offset="0x0" length="0x2000" />
+        <part crc="bf67a8ff" name="3.h6" offset="0x2000" length="0x2000" />
+        <part crc="bf67a8ff" name="3.h6" offset="0x4000" length="0x2000" />
+        <part crc="bf67a8ff" name="3.h6" offset="0x6000" length="0x2000" />
+        <part crc="d91d15e3" name="2.i6" />
+        <part repeat="0x8000">00</part>
+        <part crc="f1909605" name="prom.j2" />
+        <part repeat="0xE0">00</part>
+        <part crc="f70bb122" name="prom.i2" />
+        <part repeat="0x1E0">00</part>
+        <part crc="d4fe5c97" name="prom.d6" />
+        <part crc="0266c7db" name="prom.e6" />
+        <part repeat="0x25B00">00</part>
+        <part crc="df0e8fc7" name="1.k6" />
+    </rom>
+</misterromdescription>

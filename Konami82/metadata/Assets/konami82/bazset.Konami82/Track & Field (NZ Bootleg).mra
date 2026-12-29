@@ -1,0 +1,24 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Track &amp; Field (NZ Bootleg)</name>
+  <setname>trackfldnz</setname>
+  <rom index="0" zip="trackfldnz.zip|trackfld.zip"><part>12 00 04 02 ff ff ff ff 59 ff 80 80 80 00 01 80 11 12 16 13 14 00 00 00 07 06 05 00 0f 0e 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 09 00 0d 00 00 00 00 00 00 00 0c 00 05 0d 00 00 f2 f2 f2 f2 f2 cf cf cf cf f0 f0 f0 af df ff ff ff 59 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="77ea4509" name="gold.7a" />
+        <part crc="a13f3131" name="gold.6a" />
+        <part crc="b0abe171" name="gold.5a" />
+        <part crc="fee9b922" name="gold.4a" />
+        <part crc="ad6dc048" name="gold.2a" />
+        <part crc="82e2185a" name="gold.20a" />
+        <part crc="800ff1f1" name="gold.21a" />
+        <part crc="d9faf183" name="gold.17a" />
+        <part crc="5886c802" name="gold.19a" />
+        <part crc="50075768" name="gold.2k" />
+        <part crc="dda9e29f" name="gold.4k" />
+        <part crc="c2166a5c" name="gold.5k" />
+        <part crc="95bf79b6" name="gold.2d" />
+        <part crc="f546a56b" name="gold.d9" />
+        <part repeat="0x8000">00</part>
+        <part crc="d55f30b5" name="gold.2g" />
+        <part crc="d2ba4d32" name="gold.18d" />
+        <part crc="053e5861" name="gold.4j" />
+    </rom>
+</misterromdescription>

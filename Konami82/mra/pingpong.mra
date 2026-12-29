@@ -1,0 +1,16 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Konami's Ping-Pong</name>
+  <setname>pingpong</setname>
+  <rom index="0" zip="pingpong.zip"><part>11 00 00 00 ff ff ff ff fa ff 00 80 80 01 02 80 00 00 00 14 13 16 12 11 0d 0e 0f 10 05 06 07 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f2 f2 f2 f2 f0 f1 ff ff ff ff ff ff ff ff ff ff ff ff fa ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="18552f8f" name="555_e04.7a" offset="0x0" length="0x2000" />
+        <part crc="18552f8f" name="555_e04.7a" offset="0x2000" length="0x2000" />
+        <part crc="ae5f01e8" name="555_e03.6a" offset="0x0" length="0x2000" />
+        <part crc="ae5f01e8" name="555_e03.6a" offset="0x2000" length="0x2000" />
+        <part crc="33c687e0" name="555_e02.12c" />
+        <part crc="d1d6f090" name="555_e01.7h" />
+        <part repeat="0x18000">00</part>
+        <part crc="3e04f06e" name="555e06.3j" />
+        <part crc="8456046a" name="555e05.5h" />
+        <part crc="09d96b08" name="555e07.11j" />
+    </rom>
+</misterromdescription>

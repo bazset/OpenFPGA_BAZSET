@@ -1,0 +1,19 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Jackler (Bootleg Of Jungler)</name>
+  <setname>jackler</setname>
+  <rom index="0" zip="jackler.zip|jungler.zip"><part>1a 91 00 00 ff ff ff bf ff ff 80 80 80 00 80 80 09 00 16 05 03 04 12 11 01 0a 00 0d 0c 0b 14 13 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 03 00 00 00 00 02 00 00 00 00 00 00 f0 f0 91 f4 ff ff ff ff ff ff ff ff ff ff ff ff bf ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="3fc0d149" name="jackler_j1.r1" />
+        <part crc="5f482c7d" name="jackler_j2.r2" />
+        <part crc="3dcc03da" name="jungr3" />
+        <part crc="f92e9940" name="jungr4" />
+        <part crc="4190c6c0" name="jackler_j5.r9" offset="0x0" length="0x800" />
+        <part crc="5c001c66" name="jackler_j6.r10" />
+        <part repeat="0x800">00</part>
+        <part crc="f86999c3" name="1b" />
+        <part repeat="0x1000">00</part>
+        <part repeat="0x1C000">00</part>
+        <part crc="55a7e6d1" name="18s030.8b" />
+        <part crc="d223f7b8" name="tbp24s10.9d" />
+        <part crc="c59c51b7" name="82s129.10g" />
+    </rom>
+</misterromdescription>

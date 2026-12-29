@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Guttang Gottong (Sega License)</name>
+  <setname>gutangtns</setname>
+  <rom index="0" zip="gutangtns.zip|locomotn.zip"><part>1c 91 00 00 ff ff f6 ff ff ff 80 80 00 01 80 80 09 00 16 05 03 04 12 11 01 0a 00 0d 0c 0b 14 13 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 04 00 00 00 00 03 00 00 00 00 00 00 f0 f0 f0 91 f4 ff ff ff ff ff ff ff ff ff ff ff f6 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e9757395" name="3d_1.bin" />
+        <part crc="11d21d2e" name="3e_2.bin" />
+        <part crc="4d80f895" name="3f_3.bin" />
+        <part crc="aa258ddf" name="3h_4.bin" />
+        <part crc="52aec87e" name="3j_5.bin" />
+        <part repeat="0x1000">00</part>
+        <part crc="5732eda9" name="5l_c1.bin" />
+        <part crc="51c542fd" name="5m_c2.bin" />
+        <part crc="a1105714" name="1b_s1.bin" />
+        <part repeat="0x1000">00</part>
+        <part repeat="0x1A000">00</part>
+        <part crc="75b05da0" name="8b.bpr" />
+        <part crc="aa6cf063" name="9d.bpr" />
+        <part crc="2ef89356" name="10g.bpr" />
+    </rom>
+</misterromdescription>

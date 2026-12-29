@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Tactician (Set 2)</name>
+  <setname>tactcian2</setname>
+  <rom index="0" zip="tactcian2.zip|tactcian.zip"><part>1b 91 00 00 ff ff c0 00 ff ff 80 80 00 01 80 80 09 06 16 05 03 04 12 11 01 0a 0e 0d 0c 0b 14 13 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 04 00 00 00 00 03 00 00 00 00 00 00 f0 f0 f0 91 f4 ff ff ff ff ff ff ff ff ff ff ff c0 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ddf38b75" name="tan1" />
+        <part crc="f065ee2e" name="tan2" />
+        <part crc="2dba64fe" name="tan3" />
+        <part crc="2ba07847" name="tan4" />
+        <part crc="1dae4c61" name="tan5" />
+        <part crc="2b36a18d" name="tan6" />
+        <part crc="5399471f" name="c1" />
+        <part crc="8e8861e8" name="c2" />
+        <part crc="97d145a7" name="tacticia.s2" />
+        <part crc="067f781b" name="tacticia.s1" />
+        <part repeat="0x1A000">00</part>
+        <part crc="b7ef83b7" name="tact6331.002" />
+        <part crc="a92796f2" name="tact6301.003" />
+        <part crc="88b0b511" name="tact6301.004" />
+    </rom>
+</misterromdescription>

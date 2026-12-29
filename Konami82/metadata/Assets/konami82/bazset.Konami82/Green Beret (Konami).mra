@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Green Beret (Konami)</name>
+  <setname>gberet</setname>
+  <rom index="0" zip="gberet.zip"><part>0c 00 00 00 ff ff ff ff 4a ff 80 80 80 00 01 02 11 12 16 13 14 00 00 00 03 04 01 02 05 06 00 00 0b 0c 09 0a 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0e 08 00 00 00 00 00 00 00 00 00 00 00 00 00 cf cf cf cf cf cf cf cf f2 f2 f2 f2 f2 f2 f1 f1 ff 4a ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0f1cb0ca" name="577l06.5e" offset="0x0" length="0x2000" />
+        <part crc="0f1cb0ca" name="577l06.5e" offset="0x2000" length="0x2000" />
+        <part crc="523a8b66" name="577l05.4e" offset="0x0" length="0x2000" />
+        <part crc="523a8b66" name="577l05.4e" offset="0x2000" length="0x2000" />
+        <part crc="883933a4" name="577l08.4f" offset="0x0" length="0x2000" />
+        <part crc="883933a4" name="577l08.4f" offset="0x2000" length="0x2000" />
+        <part crc="ccecda4c" name="577l04.3e" offset="0x0" length="0x2000" />
+        <part crc="ccecda4c" name="577l04.3e" offset="0x2000" length="0x2000" />
+        <part crc="ae29e4ff" name="577l03.10c" offset="0x0" length="0x2000" />
+        <part crc="ae29e4ff" name="577l03.10c" offset="0x2000" length="0x2000" />
+        <part crc="240836a5" name="577l02.8c" offset="0x0" length="0x2000" />
+        <part crc="240836a5" name="577l02.8c" offset="0x2000" length="0x2000" />
+        <part crc="41fa3e1f" name="577l01.7c" offset="0x0" length="0x2000" />
+        <part crc="41fa3e1f" name="577l01.7c" offset="0x2000" length="0x2000" />
+        <part crc="4da7bd1b" name="577l07.3f" offset="0x0" length="0x2000" />
+        <part crc="4da7bd1b" name="577l07.3f" offset="0x2000" length="0x2000" />
+        <part repeat="0x4000">00</part>
+        <part crc="c15e7c80" name="577h09.2f" />
+        <part crc="2a1a992b" name="577h11.6f" />
+        <part crc="e9de1e53" name="577h10.5f" />
+    </rom>
+</misterromdescription>

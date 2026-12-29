@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstreams",
+  "owner_hardware_result": "Owner: T01 test pack, \"this worked perfectly\" on Analogue Pocket (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Konami82/k82mc1.rbf_r": "e53b31031fe2168a9d728f1f3bb0c108169717993fe949a43d4487237c4cf69f",
+    "Cores/bazset.Konami82/k82mc2.rbf_r": "7d56f70d22ccff21775c41d3a82311655224ded84bdaa580ce1059cbce97f21f",
+    "Cores/bazset.Konami82/k82z80.rbf_r": "162d75ff115b2f824448a457259f3f5a996a2edb28aaf458c9b5b28c9d9c67b7"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence folder, title artwork, MRA recipes; ROMs removed",
+  "zip_sha256": "33b0d2f3a9fc49c534edcd47a07afb0951c0db3cf4b8ba6e4fe48ac0bf7363c4",
+  "zip_bytes": 2542525,
+  "builder_sha256": "bdd2c6c57930cd6dc98788862065642144372f99fc1c12e798fe71f32e03473d",
+  "rom_outputs_verified": 86,
+  "mra_sets": 86,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.067,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET (asked on GitHub). Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ]
+}

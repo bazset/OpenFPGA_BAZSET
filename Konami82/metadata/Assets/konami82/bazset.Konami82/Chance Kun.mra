@@ -1,0 +1,21 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Chance Kun</name>
+  <setname>chkun</setname>
+  <rom index="0" zip="chkun.zip"><part>05 90 00 00 ff ff ff 7f ff ff 80 80 80 00 01 80 11 12 21 13 00 00 00 00 08 00 06 07 05 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 05 00 07 00 00 00 00 00 00 00 00 00 00 00 f0 f0 f0 f1 f1 f2 f2 f4 ff ff ff ff ff ff ff ff 7f ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c5879f9b" name="n1.16a" offset="0x0" length="0x2000" />
+        <part crc="c5879f9b" name="n1.16a" offset="0x2000" length="0x2000" />
+        <part crc="80cc55da" name="12.14a" />
+        <part crc="776427c0" name="13.4d" offset="0x0" length="0x2000" />
+        <part crc="776427c0" name="13.4d" offset="0x2000" length="0x2000" />
+        <part crc="0cb76a48" name="14.8h" offset="0x0" length="0x2000" />
+        <part crc="0cb76a48" name="14.8h" offset="0x2000" length="0x2000" />
+        <part crc="1f1463ca" name="15.3l" />
+        <part repeat="0x4000">00</part>
+        <part crc="34c91839" name="3.2j" />
+        <part crc="463b2b07" name="2.1h" />
+        <part crc="4bbb2150" name="4.10h" />
+        <part crc="adfa399a" name="mb7114e.2b" />
+    <part repeat="441792">00</part><part crc="d5ca802d" name="v1.8k" />
+        <part crc="70e902eb" name="v2.9k" />
+    </rom>
+</misterromdescription>

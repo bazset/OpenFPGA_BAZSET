@@ -1,0 +1,23 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Kicker</name>
+  <setname>kicker</setname>
+  <rom index="0" zip="kicker.zip"><part>0e 91 00 00 ff ff ff ff 5a ff 80 80 80 00 01 02 11 12 16 13 14 00 00 00 03 04 01 02 05 06 00 00 0b 0c 09 0a 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 f2 f2 f2 f2 f2 f0 f0 f0 f0 f1 f1 ff ff ff ff ff ff 5a ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="2598dfdd" name="477l03.d9" />
+        <part crc="0cf0351a" name="477l04.d10" offset="0x0" length="0x2000" />
+        <part crc="0cf0351a" name="477l04.d10" offset="0x2000" length="0x2000" />
+        <part crc="654037f8" name="477l05.d11" offset="0x0" length="0x2000" />
+        <part crc="654037f8" name="477l05.d11" offset="0x2000" length="0x2000" />
+        <part crc="b94e645b" name="477k02.h15" offset="0x0" length="0x2000" />
+        <part crc="b94e645b" name="477k02.h15" offset="0x2000" length="0x2000" />
+        <part crc="61bbf797" name="477k01.h14" offset="0x0" length="0x2000" />
+        <part crc="61bbf797" name="477k01.h14" offset="0x2000" length="0x2000" />
+        <part crc="4d156afc" name="477k06.a10" />
+        <part crc="ff6ca5df" name="477k07.a11" />
+        <part repeat="0xC000">00</part>
+        <part crc="b09db4b4" name="477j10.a12" />
+        <part crc="270a2bf3" name="477j11.a13" />
+        <part crc="83e95ea8" name="477j12.a14" />
+        <part crc="aa900724" name="477j09.b8" />
+        <part crc="80009cf5" name="477j08.f16" />
+    </rom>
+</misterromdescription>

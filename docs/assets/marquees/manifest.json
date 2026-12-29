@@ -1011,5 +1011,26 @@
   "packaging_source": "PlayChoice10/artwork/playchoice10.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "konami82",
+  "name": "Konami 82",
+  "kind": "Owner-supplied multicore marquee (Konami 82 Multicore artwork), grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "d7be25f669430d403e2aece12e822915a7d8f76e2d83a9d72a56101b52be699f",
+  "core_directory": "Konami82",
+  "published_package": "Konami82/Konami82_Pocket.zip",
+  "platform_image": "Platforms/_images/konami82.bin",
+  "artwork_bin_sha256": "2a6d8d7551ae994070167f9104b31cbda5b20f79ec1ab59919e990a7b130f6f1",
+  "new_zip_sha256": "33b0d2f3a9fc49c534edcd47a07afb0951c0db3cf4b8ba6e4fe48ac0bf7363c4",
+  "new_zip_bytes": 2542525,
+  "bitstream_sha256": {
+   "Cores/bazset.Konami82/k82mc1.rbf_r": "e53b31031fe2168a9d728f1f3bb0c108169717993fe949a43d4487237c4cf69f",
+   "Cores/bazset.Konami82/k82mc2.rbf_r": "7d56f70d22ccff21775c41d3a82311655224ded84bdaa580ce1059cbce97f21f",
+   "Cores/bazset.Konami82/k82z80.rbf_r": "162d75ff115b2f824448a457259f3f5a996a2edb28aaf458c9b5b28c9d9c67b7"
+  },
+  "packaging_source": "Konami82/artwork/konami82.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

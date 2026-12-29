@@ -1,0 +1,23 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Gyruss</name>
+  <setname>gyruss</setname>
+  <rom index="0" zip="gyruss.zip"><part>08 90 00 00 ff ff ff ff 3b fe 80 80 80 00 01 02 11 12 16 13 14 00 00 00 03 04 01 02 05 00 00 00 0b 0c 09 0a 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 09 00 00 00 00 00 00 07 0a 03 00 00 00 00 00 f2 f2 f2 f2 f0 f0 f0 af af f1 8f 9f ff ff ff ff ff 3b fe ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c949db10" name="gyrussk.6" />
+        <part crc="4f22411a" name="gyrussk.5" />
+        <part crc="47cd1fbc" name="gyrussk.8" />
+        <part crc="8e8d388c" name="gyrussk.7" />
+        <part crc="c673b43d" name="gyrussk.1" />
+        <part crc="a4ec03e4" name="gyrussk.2" />
+        <part crc="27454a98" name="gyrussk.3" />
+        <part crc="f4ae1c17" name="gyrussk.1a" />
+        <part crc="ba498115" name="gyrussk.2a" />
+        <part crc="27d8329b" name="gyrussk.4" />
+        <part crc="822bf27e" name="gyrussk.9" />
+        <part crc="3f9b5dea" name="gyrussk.3a" />
+        <part repeat="0x1000">00</part>
+        <part repeat="0x8000">00</part>
+        <part crc="98782db3" name="gyrussk.pr3" />
+        <part crc="7ed057de" name="gyrussk.pr1" />
+        <part crc="de823a81" name="gyrussk.pr2" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,29 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Jail Break</name>
+  <setname>jailbrek</setname>
+  <rom index="0" zip="jailbrek.zip"><part>18 00 00 00 ff ff ff ff 59 ff 80 80 80 00 01 02 11 12 16 13 14 00 00 00 03 04 01 02 05 06 00 00 0b 0c 09 0a 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 0c 00 00 cf cf cf cf cf cf cf cf f0 f0 f0 f0 df ff ff ff ff 59 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0d269524" name="507j04.3e" offset="0x0" length="0x2000" />
+        <part crc="0d269524" name="507j04.3e" offset="0x2000" length="0x2000" />
+        <part crc="27d4f6f4" name="507j05.4e" offset="0x0" length="0x2000" />
+        <part crc="27d4f6f4" name="507j05.4e" offset="0x2000" length="0x2000" />
+        <part crc="717485cb" name="507j06.5e" offset="0x0" length="0x2000" />
+        <part crc="717485cb" name="507j06.5e" offset="0x2000" length="0x2000" />
+        <part crc="e933086f" name="507j07.3f" offset="0x0" length="0x2000" />
+        <part crc="e933086f" name="507j07.3f" offset="0x2000" length="0x2000" />
+        <part crc="e3b7a226" name="507l08.4f" offset="0x0" length="0x2000" />
+        <part crc="e3b7a226" name="507l08.4f" offset="0x2000" length="0x2000" />
+        <part crc="504f0912" name="507j09.5f" offset="0x0" length="0x2000" />
+        <part crc="504f0912" name="507j09.5f" offset="0x2000" length="0x2000" />
+        <part crc="0c8a3605" name="507l01.8c" offset="0x0" length="0x2000" />
+        <part repeat="0x8000">00</part>
+        <part crc="f1909605" name="507j10.1f" />
+        <part repeat="0xE0">00</part>
+        <part crc="f70bb122" name="507j11.2f" />
+        <part repeat="0x1E0">00</part>
+        <part crc="d4fe5c97" name="507j13.7f" />
+        <part crc="0266c7db" name="507j12.6f" />
+        <part repeat="0x25B00">00</part>
+        <part crc="a0b88dfd" name="507p03.11d" />
+        <part crc="444b7d8e" name="507p02.9d" />
+    </rom>
+</misterromdescription>

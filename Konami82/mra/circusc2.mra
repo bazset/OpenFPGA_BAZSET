@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Circus Charlie (Level Select, Set 2)</name>
+  <setname>circusc2</setname>
+  <rom index="0" zip="circusc2.zip|circusc.zip"><part>09 90 00 00 ff ff ff ff 4b ff 80 80 80 00 01 80 11 12 16 13 14 00 00 00 03 04 00 00 05 00 00 00 0b 0c 00 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 09 0d 0b 00 00 00 00 00 00 0d 00 00 00 00 00 f2 f2 f2 f2 f2 f0 f0 f0 f0 f1 f1 f3 f3 af af ff ff 4b ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="87df9f5e" name="380_w05.3h" />
+        <part crc="c283b887" name="380_q04.4h" />
+        <part crc="e90c0e86" name="380_q03.5h" />
+        <part crc="4d847dc6" name="380_q02.6h" />
+        <part crc="18c20adf" name="380_q01.7h" />
+        <part crc="df0405c6" name="380_j06.11e" />
+        <part crc="23dfe3a6" name="380_j07.12e" />
+        <part crc="3ba95390" name="380_j08.13e" />
+        <part crc="a9fba85a" name="380_j09.14e" />
+        <part crc="56e5b408" name="380_j12.4a" />
+        <part crc="5aca0193" name="380_k13.5a" />
+        <part crc="0532347e" name="380_j10.15e" />
+        <part crc="e1725d24" name="380_j11.16e" />
+        <part crc="607df0fb" name="380_l14.5c" />
+        <part crc="a6ad30e1" name="380_l15.7c" />
+        <part repeat="0x6000">00</part>
+        <part crc="10dd4eaa" name="380_j18.2a" />
+        <part crc="13989357" name="380_j17.7b" />
+        <part crc="c244f2aa" name="380_j16.10c" />
+    </rom>
+</misterromdescription>

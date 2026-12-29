@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Hyper Olympic '84</name>
+  <setname>hpolym84</setname>
+  <rom index="0" zip="hpolym84.zip|hyperspt.zip"><part>15 00 00 02 ff ff ff ff 49 ff 80 80 80 00 01 80 11 12 17 13 14 00 00 00 07 06 05 00 0f 0e 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 00 00 00 00 0c 00 00 00 00 0e 00 00 cf cf cf cf cf cf cf cf f2 f2 f2 f2 8f 8f df ff ff 49 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c72d63be" name="c14" />
+        <part crc="76565608" name="c13" />
+        <part crc="74d2cc69" name="c12" />
+        <part crc="66cbcb4d" name="c11" />
+        <part crc="ed25e669" name="c18" />
+        <part crc="b145b39f" name="c17" />
+        <part crc="d7ff9f2b" name="c16" />
+        <part crc="f3d454e6" name="c15" />
+        <part crc="a6897eac" name="c26" />
+        <part crc="f9bbfe1d" name="330e24.bin" />
+        <part crc="ed9271a0" name="c22" />
+        <part crc="29969b92" name="330e20.bin" />
+        <part crc="3dc1a6ff" name="c10" />
+        <part crc="9b525c3e" name="c09" />
+        <part crc="e8f8ea78" name="c08" />
+        <part repeat="0x6000">00</part>
+        <part crc="bc8a5956" name="c03_c27.bin" />
+        <part crc="2c891d59" name="j12_c28.bin" />
+        <part crc="811a3f3f" name="a09_c29.bin" />
+        <part repeat="0x1FDE0">00</part>
+        <part crc="0c720eeb" name="c01" />
+        <part crc="560258e0" name="c02" />
+        <part crc="9b01c7e6" name="c03" />
+        <part crc="9c5e2934" name="330e04.bin" />
+        <part crc="b105a8cd" name="c05" />
+        <part crc="1a34a849" name="c06" />
+    </rom>
+</misterromdescription>

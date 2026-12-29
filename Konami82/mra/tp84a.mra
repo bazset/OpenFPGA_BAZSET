@@ -1,0 +1,24 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Time Pilot '84 (Set 2)</name>
+  <setname>tp84a</setname>
+  <rom index="0" zip="tp84a.zip|tp84.zip"><part>0a 90 00 00 ff ff ff ff 33 ff 80 80 80 00 01 80 11 12 16 13 14 00 00 00 03 04 01 02 05 06 00 00 0b 0c 09 0a 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 0a 00 00 00 00 00 00 0b 00 00 00 00 00 80 80 80 80 f2 f2 f2 f2 f1 f1 f3 af ff ff ff ff ff 33 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="cd682f30" name="388_e09.12a" />
+        <part crc="888d4bd6" name="388_e10.13a" />
+        <part crc="9a220b39" name="388_e11.14a" />
+        <part crc="fac98397" name="388_e12.15a" />
+        <part crc="605f61c7" name="388_f04.7j" />
+        <part crc="e97d5093" name="388_f05.8j" />
+        <part crc="dbd5333b" name="388_f06.9j" />
+        <part crc="8fbdb4ef" name="388_f07.10j" />
+        <part crc="05c7508f" name="388_h02.2j" />
+        <part crc="498d90b7" name="388_d01.1j" />
+        <part crc="36462ff1" name="388_f08.10d" />
+        <part crc="c44414da" name="388j13.6a" />
+        <part repeat="0xA000">00</part>
+        <part crc="d737eaba" name="388d14.2c" />
+        <part crc="2f6a9a2a" name="388d15.2d" />
+        <part crc="2e21329b" name="388d16.1e" />
+        <part crc="61d2d398" name="388d18.1f" />
+        <part crc="af8f839c" name="388d17.16c" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami82 1.0.0 -->
+  <name>Super Basketball (Version H, Unprotected)</name>
+  <setname>sbasketh</setname>
+  <rom index="0" zip="sbasketh.zip|sbasketb.zip"><part>13 90 02 00 ff ff ff ff 60 ff 80 80 80 00 01 80 11 12 16 13 14 00 00 00 03 04 01 02 05 06 07 00 0b 0c 09 0a 0d 0e 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0b 00 03 00 00 00 00 00 00 00 0d 00 00 0e 00 00 cf cf cf cf cf cf f2 f2 f2 f2 f2 f0 f0 af df ff ff 60 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="cfbbff07" name="405h06.14g" offset="0x0" length="0x2000" />
+        <part crc="cfbbff07" name="405h06.14g" offset="0x2000" length="0x2000" />
+        <part crc="c75901b6" name="405h08.17g" offset="0x0" length="0x2000" />
+        <part crc="c75901b6" name="405h08.17g" offset="0x2000" length="0x2000" />
+        <part crc="95bc5942" name="405h10.20g" offset="0x0" length="0x2000" />
+        <part crc="95bc5942" name="405h10.20g" offset="0x2000" length="0x2000" />
+        <part crc="263ec36b" name="405h05.14j" />
+        <part crc="0a4d7a82" name="405h03.11j" offset="0x0" length="0x2000" />
+        <part crc="0a4d7a82" name="405h03.11j" offset="0x2000" length="0x2000" />
+        <part crc="4f9dd9a0" name="405h01.9j" offset="0x0" length="0x2000" />
+        <part crc="4f9dd9a0" name="405h01.9j" offset="0x2000" length="0x2000" />
+        <part crc="e02c54da" name="405e12.22f" offset="0x0" length="0x2000" />
+        <part crc="e02c54da" name="405e12.22f" offset="0x2000" length="0x2000" />
+        <part crc="1ec7458b" name="405e13.7a" />
+        <part crc="01bb5ce9" name="405e15.11f" />
+        <part repeat="0x4000">00</part>
+        <part crc="b4c36d57" name="405e17.5a" />
+        <part crc="0b7b03b8" name="405e16.4a" />
+        <part crc="9e533bad" name="405e18.6a" />
+        <part crc="8ca6de2f" name="405e20.19d" />
+        <part crc="e0bc782f" name="405e19.16d" />
+    </rom>
+</misterromdescription>
