@@ -5,10 +5,10 @@
   {
    "id": "asuka_and_asuka",
    "title": "Asuka Shoot 'em Up Collection",
-   "version": "1.0.3",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Asuka_and_Asuka/Asuka_Pocket.zip",
-   "package_sha256": "8ed5f5467115d2e326afac6d196e8ed2307f9b2b8be50e46705f72b9848fe03f",
-   "package_size": 798189,
+   "version": "1.0.4",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Asuka_and_Asuka/Asuka_Pocket.zip",
+   "package_sha256": "088b10ac028174b82da60c386ef0537fe80d0404eb22a8066f216c29044d7493",
+   "package_size": 804603,
    "core_ids": [
     "bazset.Asuka"
    ],
@@ -28,13 +28,13 @@
     },
     {
      "path": "Cores/bazset.Asuka/core.json",
-     "sha256": "79b464d2ad4434d22a831057111a9e898213b43238ac3b9dd2a3cebe3e899afa",
+     "sha256": "e382db32fa26c3929bc98ae5730032d9490117b1f07730547b7f36bfeaf9ff3f",
      "size": 777
     },
     {
      "path": "Cores/bazset.Asuka/data.json",
-     "sha256": "4225fbe8788138014ad8b00d37a8d6936deaab398297d14044ba6fe226fa514c",
-     "size": 367
+     "sha256": "8751d9e14e40cbf4190705736a82d4bd50669851d8e76e315803d6ec24ab0a14",
+     "size": 604
     },
     {
      "path": "Cores/bazset.Asuka/icon.bin",
@@ -110,6 +110,61 @@
      "path": "Cores/bazset.Asuka/licenses/jt5205.txt",
      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
      "size": 35823
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Asuka & Asuka (World).json",
+     "sha256": "8bd875b9b7f8d143e9034ecb78e0016ace9117d16395fc844861015f3d65dcfd",
+     "size": 177
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Asuka & Asuka (World).mra",
+     "sha256": "13323e0badebbf04ca6fe6df6f2cc0e88df53a1a66d45c6ef4ce75991f7d5133",
+     "size": 1286
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Earth Joker.json",
+     "sha256": "ed77afc0d84421f85ce3eee20bc98892bb110020ac51d43cb505c37d42707dab",
+     "size": 167
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Earth Joker.mra",
+     "sha256": "1d791f59b17e30832538529a7f94e01187e90ca9bd82b53bd0c0455f4d1ead8c",
+     "size": 1236
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Galmedes.json",
+     "sha256": "47a39558c277c9cf2aa2cd0c961ebb51e45516f6c2d807147be24c51b19a6be5",
+     "size": 164
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Galmedes.mra",
+     "sha256": "193b6ffc63245f8a65e1db69e4cfcf36ebaac10e2b25018d4ffebd486d55847a",
+     "size": 1109
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Asuka & Asuka (Japan).json",
+     "sha256": "20d30749e6a1403b988e571a1a0a1d759b81f8ddc5d49c52de2875bf094d64be",
+     "size": 177
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Asuka & Asuka (Japan).mra",
+     "sha256": "1adef7c5980f5ea1543796b59edcdb6ec4475560634ffe177276841c0f275eeb",
+     "size": 1316
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Maze of Flott (Japan).json",
+     "sha256": "cc9ebb06b4656a9d0e1360bb27ddd8bd9a4d7734f1d853e5710c5a97e43a399f",
+     "size": 169,
+     "named_sha256": "d8fba6f21081f9907209a3b03fff263dd8dc6adeeaea5b16cf85f6acac40a194",
+     "named_size": 177,
+     "named_dependencies": [
+      "Assets/asuka/common/Maze of Flott (Japan).rom"
+     ]
+    },
+    {
+     "path": "Assets/asuka/bazset.Asuka/Maze of Flott (Japan).mra",
+     "sha256": "b6282d5c76a5921fb4f44b5aebcd1d49bbe27e97579a1d0403313f7139a0fd53",
+     "size": 1262
     }
    ],
    "adapter": "adapters/by-sha256/c8023d9771977ea4f5e5a9599092b884f5ac968668f3303e639e1fca6dac426b/asuka_and_asuka.exe",
@@ -307,10 +362,10 @@
   {
    "id": "blood_warrior",
    "title": "Blood Warrior",
-   "version": "0.1.1",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Blood_Warrior/BloodWarrior_Pocket.zip",
-   "package_sha256": "17a447c66d20ee50143e3b368af2426754d4589a19a1bd505a8a57a19abc9739",
-   "package_size": 688471,
+   "version": "0.1.2",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Blood_Warrior/BloodWarrior_Pocket.zip",
+   "package_sha256": "0d5666b8b43a29a884ce8c4f732d715e0ef166d437c12ec59fc358ed2c8bf8ae",
+   "package_size": 691372,
    "core_ids": [
     "bazset.BloodWarrior"
    ],
@@ -335,13 +390,13 @@
     },
     {
      "path": "Cores/bazset.BloodWarrior/core.json",
-     "sha256": "3248256b89a84aa612137e10682ba13402dd001cb0baea82828dd59c3bc8cf49",
+     "sha256": "2e806996a72bbf02c066bb0582f33c55b907d488d1e82d5386bb9bc504a11558",
      "size": 765
     },
     {
      "path": "Cores/bazset.BloodWarrior/data.json",
-     "sha256": "4a4157f382ab75f7f14dc63d6e7efca5f269d87c5fdae16636fe2d9cac3e57b8",
-     "size": 306
+     "sha256": "36d2ee054ea999954f6d70bf571f0aec40aba17fbde645997589c8f9df0476e9",
+     "size": 543
     },
     {
      "path": "Cores/bazset.BloodWarrior/icon.bin",
@@ -397,6 +452,26 @@
      "path": "Assets/bloodwar/common/README.txt",
      "sha256": "090702979e398b39f18b2a954bf322d131d7e52671c97399cdbebf2a6bac8999",
      "size": 169
+    },
+    {
+     "path": "Assets/bloodwar/bazset.BloodWarrior/Blood Warrior (World).json",
+     "sha256": "431587420b1570eedfdc7587b219219f295755a4cd65c2a45f88690937732d04",
+     "size": 177
+    },
+    {
+     "path": "Assets/bloodwar/bazset.BloodWarrior/Blood Warrior (World).mra",
+     "sha256": "adf8725d96427cf62b7ef386ba7a4572534f32aac794c99d1e3c7792104ef4b1",
+     "size": 2476
+    },
+    {
+     "path": "Assets/bloodwar/bazset.BloodWarrior/Oedo Fight (Japan).json",
+     "sha256": "b2eb9026db69be762192f426f6c1babc9a75e8cdd47938817c075e1cbcf7a114",
+     "size": 174
+    },
+    {
+     "path": "Assets/bloodwar/bazset.BloodWarrior/Oedo Fight (Japan).mra",
+     "sha256": "a0c16b160a51e3fee681395f4cf638251c41ec5741cdb4ffac1c3d45a0af9751",
+     "size": 2483
     }
    ],
    "adapter": "adapters/by-sha256/33fb26f6f08a97c9f09d40f29c59abf9fed13ba84516ee7ddfeb0d0d51ceab61/blood_warrior.exe",
@@ -566,10 +641,10 @@
   {
    "id": "bonze_adventure",
    "title": "Bonze Adventure",
-   "version": "1.0.1",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Bonze_Adventure/BonzeAdventure_Pocket.zip",
-   "package_sha256": "d84be3bca621a05d6f99e87ccf893dd04f71d4b2fce4849fe8f249c91b59ae4a",
-   "package_size": 782254,
+   "version": "1.0.2",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Bonze_Adventure/BonzeAdventure_Pocket.zip",
+   "package_sha256": "1586ab35e707ab3517b7021374218d8d0cdfa6f76ae237843d02c1a93ac222ca",
+   "package_size": 783813,
    "core_ids": [
     "bazset.BonzeAdventure"
    ],
@@ -579,13 +654,13 @@
    "files": [
     {
      "path": "Cores/bazset.BonzeAdventure/core.json",
-     "sha256": "872a1232dc787945130d752ffa529721541409b7072881097c6ef61fb23c37c2",
+     "sha256": "020daf546b30ceb522b5d22e23b19b53e5929d99e4d44f0f5c0e01a74d761357",
      "size": 776
     },
     {
      "path": "Cores/bazset.BonzeAdventure/data.json",
-     "sha256": "ebbc697b0253b2af7dd603e7cafceef153a3a30c46885a9557dc3874f42fd58c",
-     "size": 378
+     "sha256": "3c370cbfd581aaa76a58568277d5814d357ba37e81a91074fbdad39da8e1457d",
+     "size": 615
     },
     {
      "path": "Cores/bazset.BonzeAdventure/input.json",
@@ -666,6 +741,26 @@
      "path": "Cores/bazset.BonzeAdventure/licenses/NOTICE.txt",
      "sha256": "70d602d4b1854bf15ef84a10c0c8fc365909ea8c7f4e6111fd0b028b53943329",
      "size": 387
+    },
+    {
+     "path": "Assets/bonzeadv/bazset.BonzeAdventure/Bonze Adventure (World).json",
+     "sha256": "72a326c695e15607d4d8bcc4611c7998ff867847b591bfb78bc07e9e4917d05b",
+     "size": 179
+    },
+    {
+     "path": "Assets/bonzeadv/bazset.BonzeAdventure/Bonze Adventure (World).mra",
+     "sha256": "8720e15b1550ea5b7d9592aa005ecf9f93cd217ef6f25e622f0debef4ba1283b",
+     "size": 1393
+    },
+    {
+     "path": "Assets/bonzeadv/bazset.BonzeAdventure/Jigoku Meguri (Japan).json",
+     "sha256": "a2ee61a3eb70de5274657df045525c0b13922510b7dc1c5ade1da649c2bd064e",
+     "size": 177
+    },
+    {
+     "path": "Assets/bonzeadv/bazset.BonzeAdventure/Jigoku Meguri (Japan).mra",
+     "sha256": "80fb73c36492b531b27493bdab34e8b06fdcb7ad66bc75de466faa48cf629323",
+     "size": 1411
     }
    ],
    "adapter": "adapters/by-sha256/31c8cb1e5de0429a98caa0fd81b54698fff3b2250ab6f9141b52bab37e308d1f/bonze_adventure.exe",
@@ -1278,10 +1373,10 @@
   {
    "id": "cps3",
    "title": "Capcom CPS III",
-   "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/CPS3/CPS3_Pocket.zip",
-   "package_sha256": "22e9d158ca298701db583a8852197e568d74946d80267323e2734ae68b973e31",
-   "package_size": 978291,
+   "version": "1.0.1",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/CPS3/CPS3_Pocket.zip",
+   "package_sha256": "55b8f2c6735971198c5989e704cf378ee0e0ee4451c629dbfe10301f38a586ed",
+   "package_size": 980648,
    "core_ids": [
     "bazset.CPS3"
    ],
@@ -1306,13 +1401,13 @@
     },
     {
      "path": "Cores/bazset.CPS3/core.json",
-     "sha256": "4919c08a9a2e092f8d7ff0ab742607dc1a0ab895604fb47d92e6041cb59abbec",
+     "sha256": "6206240b70690d86d3fa319c4db99f55805e688cc22609336f5accc07b361bd8",
      "size": 753
     },
     {
      "path": "Cores/bazset.CPS3/data.json",
-     "sha256": "f7cbc028145476771c46e142bb7006a1b93442cf96c9e86825a7b53417a842aa",
-     "size": 345
+     "sha256": "52e48e02e88c3c1619d7fa400c47f36d25195a24d67c02ce2860476cf5c72d4b",
+     "size": 563
     },
     {
      "path": "Cores/bazset.CPS3/icon.bin",
@@ -1358,6 +1453,46 @@
      "path": "Cores/bazset.CPS3/licenses/LICENSE.txt",
      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
      "size": 35823
+    },
+    {
+     "path": "Assets/cps3/bazset.CPS3/Street Fighter III - New Generation (Asia 970204, NO CD, BIOS set 1).json",
+     "sha256": "5c0d459e264ea31fd86259ad3d407fff23691812ab9df9263f46aea5e1975225",
+     "size": 224
+    },
+    {
+     "path": "Assets/cps3/bazset.CPS3/Red Earth (Asia 961121, NO CD).json",
+     "sha256": "a03d416850d67ff9b0cd3ca417ebf5e12e53642a55fed3678f52c6b51d09908e",
+     "size": 186
+    },
+    {
+     "path": "Assets/cps3/bazset.CPS3/JoJo's Venture (Asia 990128, NO CD).json",
+     "sha256": "4ab67baaf7e44176c1510480c486c643035037b67da26cf441f289b7ef8bc14d",
+     "size": 191
+    },
+    {
+     "path": "Assets/cps3/bazset.CPS3/Street Fighter III - 2nd Impact (Asia 970930, NO CD).json",
+     "sha256": "b1dff998b6820452d4f6de588609bacce5edaf70b1cb45fc188fc2fef2e26577",
+     "size": 208
+    },
+    {
+     "path": "Assets/cps3/bazset.CPS3/JoJo's Bizarre Adventure (Europe 991015, NO CD).json",
+     "sha256": "d7d05e65940349c35de49be0937c04b1be7a66fcc68ed6beb75f7e70661582c1",
+     "size": 203
+    },
+    {
+     "path": "Assets/cps3/bazset.CPS3/JoJo's Bizarre Adventure (Europe 991015, NO CD).mra",
+     "sha256": "7331c3ed25083004b69c150ccacff1c564ee435fd7f1f0f60438054574ac5e59",
+     "size": 3841
+    },
+    {
+     "path": "Assets/cps3/bazset.CPS3/Street Fighter III - 3rd Strike (Japan 990608, NO CD).json",
+     "sha256": "0634d90f8967de6456fb85a8430f3e00e4940db698147ec43494e1ba87fc2e8d",
+     "size": 209
+    },
+    {
+     "path": "Assets/cps3/bazset.CPS3/Street Fighter III - 3rd Strike (Japan 990608, NO CD).mra",
+     "sha256": "ab55711c33bd7f100a07e8affd031f96edecf6b24a4ff5c15bdd1a57b7b22aa8",
+     "size": 4703
     }
    ],
    "adapter": "adapters/by-sha256/6ef693fe794fb9d677f74859aceb2be855f29fd86054a820d2f0261705477ef2/cps3_100_adapter.exe",
@@ -2918,10 +3053,10 @@
   {
    "id": "fantasia",
    "title": "EXPRO-02 Arcade Collection",
-   "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Fantasia/EXPRO02_Pocket.zip",
-   "package_sha256": "b194768a4bc070f8793f70db55c8de07a627096b5c4a2b76f822c476c480c9a3",
-   "package_size": 929857,
+   "version": "1.0.1",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Fantasia/EXPRO02_Pocket.zip",
+   "package_sha256": "39ff0ffc74395a4b2c20ae8385e1de3f83d7cc1d553f33e3a071dbb3b6823f28",
+   "package_size": 962542,
    "core_ids": [
     "bazset.EXPRO02"
    ],
@@ -3121,13 +3256,13 @@
     },
     {
      "path": "Cores/bazset.EXPRO02/core.json",
-     "sha256": "67ac3039fa360b20b0c1a17840e89a816ba13da750ab4d4fc10dc210bcd4d329",
+     "sha256": "775661952588ba1e6038e4303e213434f41a15261aaf8ce0bf1d0404349b45bf",
      "size": 756
     },
     {
      "path": "Cores/bazset.EXPRO02/data.json",
-     "sha256": "36d39abc43662a65b8e73506dcb5a40b9750834b921fa9e094b37cc22549c5e2",
-     "size": 412
+     "sha256": "47b001b0062e8cae7c4d4e18aa660f0d838d010c72a43682daa265bb3037662c",
+     "size": 649
     },
     {
      "path": "Cores/bazset.EXPRO02/icon.bin",
@@ -3183,6 +3318,516 @@
      "path": "Cores/bazset.EXPRO02/licenses/RELEASE_PROVENANCE.md",
      "sha256": "03ee045e570fc250af97b6369ff28bb534eb37af9f23e820e1c3ef7861dec00e",
      "size": 996
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia (940307 PCB).json",
+     "sha256": "c8f28a10e5cfefd2376e930e3bbf186d770a8f78f3ad1eff79a05d83ddcc2594",
+     "size": 177,
+     "named_sha256": "5a040b5bbf8be70841d75012460743f8642f9fe46d081f008f0d09d3e9616e31",
+     "named_size": 177,
+     "named_dependencies": [
+      "Assets/expro02/common/Fantasia (940307 PCB).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia (940307 PCB).mra",
+     "sha256": "b08094621c73a5c0b10a7b201298dc5314116bbf012707ea7da2b663781a1b37",
+     "size": 1839
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia (940429 PCB, set 1).json",
+     "sha256": "766980378ee0cdeef1972e111c57152ae887fbd72bb6ed128521a93dd8bf3719",
+     "size": 184,
+     "named_sha256": "c00506eb329d17eaba35f93418bb90ecc9a561268fd506e17ffd5633485fc69d",
+     "named_size": 184,
+     "named_dependencies": [
+      "Assets/expro02/common/Fantasia (940429 PCB, set 1).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia (940429 PCB, set 1).mra",
+     "sha256": "5049ab89a56cdd6a5dbeef4efc485b3e56497ea3463b16bd4011fe3147149c5f",
+     "size": 1740
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia (940429 PCB, set 2).json",
+     "sha256": "bbbaed14bb47152ed57fad2c2c304642ace0653e3b4005362d72f0bff6b91687",
+     "size": 184,
+     "named_sha256": "f081b9f80a987ea935e59ec5310752f1a55e6bf40efca23db44fdb882c7b0a94",
+     "named_size": 184,
+     "named_dependencies": [
+      "Assets/expro02/common/Fantasia (940429 PCB, set 2).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia (940429 PCB, set 2).mra",
+     "sha256": "cf299e9f297d07281c1ebebcb6a37474c20399810d7ecc58b11e5762a8c1e6f3",
+     "size": 1763
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia (940803 PCB).json",
+     "sha256": "b3e6ba8e4e0efe7372f76c873051f8b67185479a1241fec204d18e5363c38ec5",
+     "size": 177,
+     "named_sha256": "0bc80e46af167a5c0a6113360833500145f49cf8c113ffa67594ac197715c82d",
+     "named_size": 177,
+     "named_dependencies": [
+      "Assets/expro02/common/Fantasia (940803 PCB).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia (940803 PCB).mra",
+     "sha256": "12d31159fec4d04a946a9ec7ba3fb1a356fbf653893a02e8b5703a614a171a1b",
+     "size": 1504
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia II (1998).json",
+     "sha256": "7005c75e4b809c98de7ed03fa428d6ce2b9bdfb60cc0ea8adb45526b92dd18ee",
+     "size": 174,
+     "named_sha256": "87541f86d01d9c1e70a0022c9271b0772a012a467cc140c991e72ea2365a4a00",
+     "named_size": 174,
+     "named_dependencies": [
+      "Assets/expro02/common/Fantasia II (1998).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia II (1998).mra",
+     "sha256": "6b5b8277c912a8a2278059d46228706d4cf4d9ec64e643a9280763f15cc2a422",
+     "size": 1484
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia II (Explicit).json",
+     "sha256": "fdf93540507c1c3cfc89244326fd867a4508d14ce55a9d7d66e89c60b91c97e1",
+     "size": 178,
+     "named_sha256": "a433ba4e0dcc4c51a71a313bbd0499b43d8f2acfdbe1a478240bcfa2e4dac8d4",
+     "named_size": 178,
+     "named_dependencies": [
+      "Assets/expro02/common/Fantasia II (Explicit).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia II (Explicit).mra",
+     "sha256": "cb28bf72f21663e9a2891121de51fb62159a4984803b2f254c5640005a6feab3",
+     "size": 1470
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia II (Less Explicit).json",
+     "sha256": "e5f3389d00346965e4479fff888554e7d9b0ab71f39328f01f66b30cd5e51ccc",
+     "size": 183,
+     "named_sha256": "10619012fc6e40c6aaabe4e9704dd752fbc89c7e0a52bdcf2ac6c1beea043ed0",
+     "named_size": 183,
+     "named_dependencies": [
+      "Assets/expro02/common/Fantasia II (Less Explicit).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasia II (Less Explicit).mra",
+     "sha256": "fe1451d184e88166196f1a8bacc4ddc05a1a93dc0328a3abeb7cb7d467ce8e51",
+     "size": 1518
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasy '95.json",
+     "sha256": "c23f0244452637598db7ec867111bdcbca201a2aed67ae70c068800d424761d5",
+     "size": 167,
+     "named_sha256": "44138d8b6501b1aa3aa97c46d8b67a19e031e93f4e684bc0a45345df23a8620c",
+     "named_size": 167,
+     "named_dependencies": [
+      "Assets/expro02/common/Fantasy '95.rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Fantasy '95.mra",
+     "sha256": "86bdb1f913b6211e65b04e2e914bd2d27e7accd171844344867175573e716782",
+     "size": 1422
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Hustler (set 1).json",
+     "sha256": "e855076bb124efee0f73730fab4d3b054b9e1191fa0224c1624e8266228e34c7",
+     "size": 176,
+     "named_sha256": "a92feaf573e75040ad7404a61e8747e28008e22d36a436c2d02ac2e932fc329d",
+     "named_size": 176,
+     "named_dependencies": [
+      "Assets/expro02/common/Gals Hustler (set 1).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Hustler (set 1).mra",
+     "sha256": "9ee57ac5aa7a8ab4865bc3a6841cfd8e28fa7ca746a10dd4562feeba628e61c0",
+     "size": 779
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Hustler (set 2).json",
+     "sha256": "43d07515af69b6fc4b0807f294fa618b412016efd7660ca039859c1d43c13a31",
+     "size": 176,
+     "named_sha256": "5be2a874266b6a12755e4a12bce021ed56d6f3df218c502103efdd1b7d35f0df",
+     "named_size": 176,
+     "named_dependencies": [
+      "Assets/expro02/common/Gals Hustler (set 2).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Hustler (set 2).mra",
+     "sha256": "001f108416b99a98b50ad746a0a62538c61463718d7b283989ecb6be28a59bf6",
+     "size": 803
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (Export, EXPRO-02 PCB).json",
+     "sha256": "ac97b5f95bed22089dc08cafc9ecbac0b9eeef0de072d694b5072c5cd6984fc8",
+     "size": 189,
+     "named_sha256": "c154e30fd6149bfe9cea282faf5bc7119df24e9572a280957ebde9563a96baf5",
+     "named_size": 189,
+     "named_dependencies": [
+      "Assets/expro02/common/Gals Panic (Export, EXPRO-02 PCB).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (Export, EXPRO-02 PCB).mra",
+     "sha256": "89fcd7cfc0b9237e2f9320f0b35659b5f5caa585a565ca305a53854830e109cc",
+     "size": 1744
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (Japan, EXPRO-02 PCB).json",
+     "sha256": "34f27faaa3624a54e98bce10dc72975fc25043722cb1214cc7ec0e1def7ba32c",
+     "size": 188,
+     "named_sha256": "6dfbc86b8f4d99e448a158291ef4d34c3e26c90bcaf42b20fe45cd4d4a9572cc",
+     "named_size": 188,
+     "named_dependencies": [
+      "Assets/expro02/common/Gals Panic (Japan, EXPRO-02 PCB).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (Japan, EXPRO-02 PCB).mra",
+     "sha256": "179997517b2ec21e400ee06a86d53580845d6e547edcd350c6466277cdeedbde",
+     "size": 1636
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (Korea, EXPRO-02 PCB).json",
+     "sha256": "7e5d3ca0cde00c7655d6687793ce2f75d2ab43def2aef0c9fc882bafae4f3574",
+     "size": 188,
+     "named_sha256": "8a13d45e7eeb916a2bd182602939dcef2bdeb7d530bf12caa1eacd99482acb26",
+     "named_size": 188,
+     "named_dependencies": [
+      "Assets/expro02/common/Gals Panic (Korea, EXPRO-02 PCB).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (Korea, EXPRO-02 PCB).mra",
+     "sha256": "e967e486f0fd3cfacfad372eb50c7f83e8b2928b99138be7e4ce6ed474e1e21e",
+     "size": 1791
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (Taiwan, EXPRO-02 PCB).json",
+     "sha256": "3f80303d223bfe01882823840465c65dd5eff3efb035a0e3a88eefe4f55c8feb",
+     "size": 189,
+     "named_sha256": "e9c4aecb799d724f5a59037e2551e606a9dcb01a5e871685792bdc089b52106b",
+     "named_size": 189,
+     "named_dependencies": [
+      "Assets/expro02/common/Gals Panic (Taiwan, EXPRO-02 PCB).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (Taiwan, EXPRO-02 PCB).mra",
+     "sha256": "9e5b7d0edb07c58d6cf2a5ea17e10e03cbbaf9c5cce45198f4498e06d2d413f9",
+     "size": 1758
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (US, EXPRO-02 PCB).json",
+     "sha256": "44a4bbac92dd5acb8a74098e53cf9989949a4c27a35ff8f056e9bea55c5fb654",
+     "size": 185,
+     "named_sha256": "c58f0fedced8fae597cf2e34d4fa4aa54a8a907ff0d01beb455f5cf46512281e",
+     "named_size": 185,
+     "named_dependencies": [
+      "Assets/expro02/common/Gals Panic (US, EXPRO-02 PCB).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Gals Panic (US, EXPRO-02 PCB).mra",
+     "sha256": "0d44a985d8fe04581ed10a27bb9c9e3974cf5ec0a07bb28b451146a269b680ed",
+     "size": 1810
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Hot Night.json",
+     "sha256": "c9991119edaa01a7848448c95b7c42157c0e818337cdf20a9f96c172fc25b301",
+     "size": 165,
+     "named_sha256": "d1e015bfedcc014d8de94a8f6cb6c847536a9f9fc23977bef36c9e9f729d7ef8",
+     "named_size": 165,
+     "named_dependencies": [
+      "Assets/expro02/common/Hot Night.rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Hot Night.mra",
+     "sha256": "a2788e237ac91d6e40927b96a0ed901ecad8afb45c2f1908206afa67a2ebad7f",
+     "size": 1571
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss Mister World '96 (Nude).json",
+     "sha256": "bf2fbcb0ccaf3f3f14862b782f6780107f4d1eff51689f34bcf32920a0d2c61d",
+     "size": 184,
+     "named_sha256": "cc2e2eb81f9da297b3afa4898b67ad75d6788189a1c483193c4763df6f5b4eb7",
+     "named_size": 184,
+     "named_dependencies": [
+      "Assets/expro02/common/Miss Mister World '96 (Nude).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss Mister World '96 (Nude).mra",
+     "sha256": "d8946790b1fd4568799c6964b16d1acbdf9459a377cb308d569e6f9adc2790f9",
+     "size": 1347
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 1).json",
+     "sha256": "1894dbd8690bb21722bdc0cf13d154b9b0c53c4e5fcf1e114a245d7173d14009",
+     "size": 198,
+     "named_sha256": "86f3cdaceca54d6dbe267707a94f65647906b56510d818ebad80691415abab1c",
+     "named_size": 198,
+     "named_dependencies": [
+      "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 1).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 1).mra",
+     "sha256": "34edf750b1c9236520ce95b4779de3ae69c279fcfc91a2cd3223977a55b1d73d",
+     "size": 1338
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 2).json",
+     "sha256": "8027fddb3adefc9df6d94aba73277da210cbfa1b3e2c0463147d3957f8e520ce",
+     "size": 198,
+     "named_sha256": "8659d99b842be548810c50108575ab7a7c1dee997ec132938c28930bf0edc1e2",
+     "named_size": 198,
+     "named_dependencies": [
+      "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 2).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 2).mra",
+     "sha256": "2dbb4334b1f7ed476108eeb69a8c4ffde8d709525f50794bf1c52484faf0244f",
+     "size": 1359
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 3).json",
+     "sha256": "b5be130f8ee2582b0498ec740ae1ba4052a388450d73a974f71d57f53893a380",
+     "size": 198,
+     "named_sha256": "3f50ec9d8b2532210d2920c23049a52871cfbe4e2a89376f631de51e4ccceb42",
+     "named_size": 198,
+     "named_dependencies": [
+      "Assets/expro02/common/Miss World '96 (Nude) (C-3000A PCB, set 3).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World '96 (Nude) (C-3000A PCB, set 3).mra",
+     "sha256": "d6e0d74732a0bb009f942c379e9ad898679bd0faed6ca3bfe9dc98b3879f6e8f",
+     "size": 1359
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World '96 (Nude) (C-3000B PCB).json",
+     "sha256": "ccacbc558c7db19efcad368a6a3ec32181f160218447f97e76c532eb3b10c7a7",
+     "size": 191,
+     "named_sha256": "cffb98b4d324114b74f31683c3d5124a80332213eaba0a7184efffd0f13eec16",
+     "named_size": 191,
+     "named_dependencies": [
+      "Assets/expro02/common/Miss World '96 (Nude) (C-3000B PCB).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World '96 (Nude) (C-3000B PCB).mra",
+     "sha256": "bbccf47ce6b140423e6204b020ef9f541a09da75902b906c37ee011fe3b6a793",
+     "size": 1361
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World 2002 (Daigom license).json",
+     "sha256": "1139069968e16d08d78afed2e032f0054e96cf801aef67b37de0d6b085032779",
+     "size": 188,
+     "named_sha256": "95850bc0bc5aadd22ddb730d7f0a3d12a96deb7280c9fdb2dbde93953c306662",
+     "named_size": 188,
+     "named_dependencies": [
+      "Assets/expro02/common/Miss World 2002 (Daigom license).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World 2002 (Daigom license).mra",
+     "sha256": "f181669ed1d55924659dc1cbf45d64c8766151d66205653c0ed3fa7677e8b27e",
+     "size": 989
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World 2002.json",
+     "sha256": "d710aba6cf1e6dc8a57b7b62517317cc31735601abd4056cafe95d22de268d68",
+     "size": 171,
+     "named_sha256": "eea52f29a1bf0d4ce8f05a596c9518fe746dec9f153bccd97df78706eadcd675",
+     "named_size": 171,
+     "named_dependencies": [
+      "Assets/expro02/common/Miss World 2002.rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Miss World 2002.mra",
+     "sha256": "3afd9284673b5b732d115ae4f22b4236f3df48751978dc8fb6c2672118b21605",
+     "size": 984
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/New Fantasia (1994 copyright).json",
+     "sha256": "dd6ef321db8b4f2a210c20c1e389220d00727a73db9465ce2ccd31a6cfb9e44b",
+     "size": 185,
+     "named_sha256": "736e12e48bcc2b82553a567c03b401097aea9d7e3e556810440a68a8e306a160",
+     "named_size": 185,
+     "named_dependencies": [
+      "Assets/expro02/common/New Fantasia (1994 copyright).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/New Fantasia (1994 copyright).mra",
+     "sha256": "d29fe2b66676541b64f8819fb7df079138a6d76e4942f77ca10d0370bd4e0d43",
+     "size": 1435
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/New Fantasia (1995 copyright).json",
+     "sha256": "5a1c2073a5494afb2b34c60493eda3d857f9ef444c9e71c938edd64f55e94185",
+     "size": 185,
+     "named_sha256": "33820e9812cd16ac42e16bf687025737f622dbe9d9885c411f1276d169a81e0c",
+     "named_size": 185,
+     "named_dependencies": [
+      "Assets/expro02/common/New Fantasia (1995 copyright).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/New Fantasia (1995 copyright).mra",
+     "sha256": "de13fab1c057bf35fb9e4ccea89b6ccd5ff648f068738e40df792192e05c021f",
+     "size": 1429
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Pocket Gals V.I.P (set 1).json",
+     "sha256": "a9e363dfd86c7a80570296e22e6593238064911f1f6af87b433c3c6a4a9debf1",
+     "size": 181,
+     "named_sha256": "fffe4c9b32f0aed361bdaca678a9cdc66c75a4db3c126f922bbba6e0f676e295",
+     "named_size": 181,
+     "named_dependencies": [
+      "Assets/expro02/common/Pocket Gals V.I.P (set 1).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Pocket Gals V.I.P (set 1).mra",
+     "sha256": "c9e1d246248d0e028999c8a70b617da8473d2960c29a375addd81a6698bd4039",
+     "size": 1063
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Pocket Gals V.I.P (set 2).json",
+     "sha256": "125d7d579eccf7650a546ee6a9c05ddac5b53d156aad3aa619ec4b9be1864e57",
+     "size": 181,
+     "named_sha256": "85648442d83ffed07f76b35e15557680a9c50a4866a479e7217183cedfb99685",
+     "named_size": 181,
+     "named_dependencies": [
+      "Assets/expro02/common/Pocket Gals V.I.P (set 2).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Pocket Gals V.I.P (set 2).mra",
+     "sha256": "aca8cf4b9d07f594cec37179411e059ce41d6e8f1b184412b0dc62acfd88f210",
+     "size": 856
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Super Miss World.json",
+     "sha256": "249c5dfb0f85be1403380985da44432b1fa900cb7c7febd98db73863c4f15a27",
+     "size": 172,
+     "named_sha256": "6177f0794338d5d0be78faaa2437f7bc885bf09d717fdd6dca8c9b42bf50f634",
+     "named_size": 172,
+     "named_dependencies": [
+      "Assets/expro02/common/Super Miss World.rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Super Miss World.mra",
+     "sha256": "799cf886cc20e6b2b96710c949ec2750f9a47a6e91f9686a8d128839b5a2f5a1",
+     "size": 1339
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Super Model II.json",
+     "sha256": "1d5cd6135bc4db2c3caab4194f5200422b119bc36fe123fefb223f7305b1d64f",
+     "size": 170,
+     "named_sha256": "f02a5d3a589afdb31409c45fc98fe20fdbfd53ad9c4e3766c25fb74a34677697",
+     "named_size": 170,
+     "named_dependencies": [
+      "Assets/expro02/common/Super Model II.rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Super Model II.mra",
+     "sha256": "f0197ec80a9ced19e97e95734979676f905a3e080bc65c6c4de49e71b052f72b",
+     "size": 1544
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Super Model.json",
+     "sha256": "040e9683ca44cfc171937a9414b8b527da29c8c1f824912b47b68268dae85723",
+     "size": 167,
+     "named_sha256": "a27c3c4365c4b6c5fdf444eafb1053e35eef8f4cf62c7ee48a8da5b32098e888",
+     "named_size": 167,
+     "named_dependencies": [
+      "Assets/expro02/common/Super Model.rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Super Model.mra",
+     "sha256": "d2343d97e578ea7888cd054d9cc1ea6a6782a33e3f90512357186c9b185e9487",
+     "size": 1423
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/WOW New Fantasia (Explicit).json",
+     "sha256": "0b4951b9f8ddd2bba87d281b58e1e33731d4621c453735e61eded1058a4bb04a",
+     "size": 183,
+     "named_sha256": "12573c1ca6776501eebe4c2818009622d4faf4d400fc2a0f90aaa16f1cc0d3e3",
+     "named_size": 183,
+     "named_dependencies": [
+      "Assets/expro02/common/WOW New Fantasia (Explicit).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/WOW New Fantasia (Explicit).mra",
+     "sha256": "95909c2531d362847cc2da063e86430196d1d24d6e30899cd0fc33951298a8c1",
+     "size": 1134
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/WOW New Fantasia.json",
+     "sha256": "7dfdc4ea37d279c09a1dcff098276ba317f173dce590a62fcaf4709a198055e7",
+     "size": 172,
+     "named_sha256": "aa6c7aa8f49aa00f4be1589a0429a6f72a3d31dc5654c2da3a788d667af00553",
+     "named_size": 172,
+     "named_dependencies": [
+      "Assets/expro02/common/WOW New Fantasia.rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/WOW New Fantasia.mra",
+     "sha256": "df6256c6f7342d6fec40f1c9826d35e6649ef7f153b335f4a3e7510e3edb4a80",
+     "size": 988
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Zip & Zap (Explicit).json",
+     "sha256": "88916e77c781785dbd4074df328a238858686c4117c5809e1fbc717fd55ee584",
+     "size": 176,
+     "named_sha256": "2b36c57167eafdd535c2c8fbc8954f594b3421d05db841b0be5b24a2cf6a3a5c",
+     "named_size": 176,
+     "named_dependencies": [
+      "Assets/expro02/common/Zip & Zap (Explicit).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Zip & Zap (Explicit).mra",
+     "sha256": "33c5c433a09ea2210aa3ebc31563509da60b696ce42ca13fbf27f971bbc3a563",
+     "size": 1447
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Zip & Zap (Less Explicit).json",
+     "sha256": "3f13fdffcd787a010fde729eed57857f5047db616a92a128fc1f37b2f073be20",
+     "size": 181,
+     "named_sha256": "e73e446ce0eb93d9487b2f4d4e6626e65af7f5b1155bedf12c0a301fd5163bd1",
+     "named_size": 181,
+     "named_dependencies": [
+      "Assets/expro02/common/Zip & Zap (Less Explicit).rom"
+     ]
+    },
+    {
+     "path": "Assets/expro02/bazset.EXPRO02/Zip & Zap (Less Explicit).mra",
+     "sha256": "395a03ee97ccc68d8eb88ba5fab18edb784475d5b9697e28077135510798834e",
+     "size": 1585
     }
    ],
    "adapter": "adapters/by-sha256/427a6ce55e79392329b681a16b6952236582490d6bfce2336985d9a90199455c/expro02.exe",
@@ -3617,10 +4262,10 @@
   {
    "id": "galaxian_hardware",
    "title": "Galaxian Hardware",
-   "version": "1.0.1",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip",
-   "package_sha256": "76a76990882fed3aa8e3ef95c2550499348f5ea58273b4db8846891bb7387aef",
-   "package_size": 435652,
+   "version": "1.0.2",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip",
+   "package_sha256": "2ce83de18889b6f934beef4f4444d1903c05a6eb5bccb7185058427368bee5a4",
+   "package_size": 458798,
    "core_ids": [
     "bazset.GalaxianHardware"
    ],
@@ -3645,13 +4290,13 @@
     },
     {
      "path": "Cores/bazset.GalaxianHardware/core.json",
-     "sha256": "3f95530bbe2a259615334dbb4a30a229d9c74b5100ae6877a5f72db73051b6e6",
+     "sha256": "02295962f9c241be80e9d77b74dfa58d99787c22c99e6d74a4a7cb9423d240b4",
      "size": 798
     },
     {
      "path": "Cores/bazset.GalaxianHardware/data.json",
-     "sha256": "2dcee01cdc8119c1448fcebd079b5d133c9853c31c0447fb01ba5d474a9ada56",
-     "size": 331
+     "sha256": "3faccd50684d9892aceec307936c67a2ad7be75095593a098fd0273d174e4e1a",
+     "size": 566
     },
     {
      "path": "Cores/bazset.GalaxianHardware/icon.bin",
@@ -3702,6 +4347,226 @@
      "path": "Cores/bazset.GalaxianHardware/licenses/T80-LICENSE.txt",
      "sha256": "a73582ee34596b3569c7dbf59bc4e08b06ecda775c9d5c0ac2842278b0a8c167",
      "size": 3959
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Astrians.json",
+     "sha256": "e38f0eb8a867206d477cc2c7416d8e1f57596b48817b34d3803e6c3f140a1f1c",
+     "size": 164
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Astrians.mra",
+     "sha256": "5edc96fb898e57b75ae0c448d91f367545c36dae2d9dfdc27eb14a7558c6f272",
+     "size": 1075
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Azurian Attack.json",
+     "sha256": "ab67cfcc5de15dcd2f95d4011fb9f7062643623b463539428bce7124e8ef93a7",
+     "size": 170
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Azurian Attack.mra",
+     "sha256": "7046f032687bcef04910442159dced84291f0cf65326371300685d98a4f85f4e",
+     "size": 882
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Black Hole.json",
+     "sha256": "f9b517b7fe7d4e94806a1f14c43b9846ece68d4d4fa077960e3fc37b04b81714",
+     "size": 166
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Black Hole.mra",
+     "sha256": "cc4dc7043374414c43a69d539cf15533828eea1e2555c6e329f907c6bb1bba06",
+     "size": 1024
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Catacomb (Experimental).json",
+     "sha256": "4d4b7e00cad65c7234e35277224f3bb5dd9d348a2e7d38b2a9269f4d225a5ce7",
+     "size": 179
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Catacomb (Experimental).mra",
+     "sha256": "805df643719a52c58ce8df1d4b4cec05c0b557c16862acb5b8a6a1441ef3013d",
+     "size": 1043
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Defend The Terra Attack On The Red UFO.json",
+     "sha256": "4938e1ee69587f35cff23dad0403a2a0f16a7cc450ded82a868677e9c69056db",
+     "size": 194
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Defend The Terra Attack On The Red UFO.mra",
+     "sha256": "fbb99b53b613544ab724679c16f5468f99668f40afef069cc98c05f7e9e08c5b",
+     "size": 1191
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Galaxian (Midway).json",
+     "sha256": "f39e3150b1a78f2082ebe67d78f5cb1365ecaa646f3caa601b42a48179c3d45f",
+     "size": 173
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Galaxian (Midway).mra",
+     "sha256": "275f91a4358623942d0f4bb59fdb1d4b8907e5060b49c1b808044c2f57ee0654",
+     "size": 1075
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Galaxian (Namco set 1).json",
+     "sha256": "53428d21c0a0bc2a22519f055e3099b493187ee4d066b6ee78dee6b923066309",
+     "size": 178
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Galaxian (Namco set 1).mra",
+     "sha256": "c922003d7082489a709b4b7dbe241d7a989979f60040d0fec7d51cdd31800d5e",
+     "size": 1048
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Galaxian (Namco set 2).json",
+     "sha256": "e469fcc8e2815e5afb4d6f9a7d54682e91a86fcbc1b9a5dd29d80501887a21fa",
+     "size": 178
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Galaxian (Namco set 2).mra",
+     "sha256": "af048721b3fa4271d009a3b8bbdd9c7c96f2225f26a60534c8068fe92851dc69",
+     "size": 941
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Lucky Today.json",
+     "sha256": "9ba6e757828c17e6618340a90e8b531610f2434fdd6a6c205fd322c7e9f1758e",
+     "size": 167
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Lucky Today.mra",
+     "sha256": "3f24969a2d48067dd28c8741aafe2d188170806853f4701c6500394351d5649e",
+     "size": 881
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Moon Alien.json",
+     "sha256": "acc8314360c4305032c8dcf89c00f639f870f1972291f7f1f3a0d9a17f82c069",
+     "size": 166
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Moon Alien.mra",
+     "sha256": "093bee543349d517ed70963ded2157612c8c2cd51fe2c4458670968ac77f7f7f",
+     "size": 1049
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Moon Alien Part 2.json",
+     "sha256": "d055cb750674521ec4a13fe9562faba3af20dbd556c1f6f2df7fd8167360b986",
+     "size": 173
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Moon Alien Part 2.mra",
+     "sha256": "e4cf4676d60206f7bc57b1372b3d3d0731a3cd31c4a0a2a87331e1ef4d4d743a",
+     "size": 1442
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Moon Cresta.json",
+     "sha256": "c83f3735dd95bc4a29f4be1d0876013279ab58b215ef52c33987578f362562d8",
+     "size": 167
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Moon Quasar.json",
+     "sha256": "e1d31be65f5b1d42d4fc071d323433bbb5432371dc91d79f3014b6744399e753",
+     "size": 167
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Moon Quasar.mra",
+     "sha256": "637cab1b98771935b6a6a5df14fc3d13e06d1b622257ed3ba5b286b902848ec5",
+     "size": 1245
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Orbitron.json",
+     "sha256": "b089748ee35c1c315d52410f6abf1cf97bb4a7de826e393f3b912e271fc2996d",
+     "size": 164
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Orbitron.mra",
+     "sha256": "1c1873d6d3be89d4a4f73e5c6d2f72fdb24d6158eb08612f57597def048bfd63",
+     "size": 1973
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Pisces.json",
+     "sha256": "8d72c8cec55617ecc2fdaed1d032c2f6137ab098ea7f996bdb23c8a29f7b5498",
+     "size": 162
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Pisces.mra",
+     "sha256": "76301092115aee32d4b1a3ae0f3e427b2e6b71e7010bc1d2f72552b59f72a66b",
+     "size": 1199
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Sky Base.json",
+     "sha256": "b216c6b7cffa417a1e245f1ef8027b2edc362b6464f9c78caaf83ab8f8a8ca3d",
+     "size": 164
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Sky Base.mra",
+     "sha256": "b1339b676ec3294c04894c1a7509c32cd24cf3e9268a35b4f23c30c84fe14afb",
+     "size": 1205
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Streaking.json",
+     "sha256": "1917cf961f29e106654cd0dc7451b34148be9c4b7aef15dfcfdec92518b53e3f",
+     "size": 165
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Streaking.mra",
+     "sha256": "f7c1cb054573da6a546916ac3c977a14dcffddd34b70ec2ce36f89a6beb6f676",
+     "size": 1110
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Super Galaxians.json",
+     "sha256": "83c348a4b66427a4e0fa64ebf8e175fb8f400b36a6cf7cf0733c51c2beeaae38",
+     "size": 171
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Super Galaxians.mra",
+     "sha256": "f66420149709bd7c2982d5fdf0f8d8d9691df954ee3c46add470ac7527ee7534",
+     "size": 999
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Swarm.json",
+     "sha256": "b435f14d81f3b03c763185e46fbc8cdba617b1849ad3d0152ead59ffbdb59bcd",
+     "size": 161
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Swarm.mra",
+     "sha256": "722678de1611092a5a1e11e0ce270248335b90d2dd255698099ecc37c13cf79a",
+     "size": 1058
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Triple Draw Poker.json",
+     "sha256": "16ecf1965ab0d0932a4bf310dc6a9db294dda6813487937fac41e2a6a3883282",
+     "size": 173
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Triple Draw Poker.mra",
+     "sha256": "cf3e3aa813380c0037d9da5f479c61fbb221537df5a7b18ae73969e58b300be4",
+     "size": 1048
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/UniWar S.json",
+     "sha256": "f912c39821ae260273d282b726193844f136e436793144ec2a1981d846191b21",
+     "size": 164
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/UniWar S.mra",
+     "sha256": "654a9ab66a735c8cf2bfbbdc545a07f6ed0d0d5f4d4b42d632c35b578181afc3",
+     "size": 1310
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/Victory (Comsoft).json",
+     "sha256": "961a115ebc965ccee6e7d09fb10cfba071c3d5828fb10c7eba9af91a04768025",
+     "size": 173
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/War Of The Bugs Or Monsterous Manouvers In A Mushroom Maze.json",
+     "sha256": "941399fede4a6d0e62ce9c7aacfba09a3d4a3e7bd4db34c2c68d2192e5cda782",
+     "size": 214
+    },
+    {
+     "path": "Assets/galaxianhw/bazset.GalaxianHardware/War Of The Bugs Or Monsterous Manouvers In A Mushroom Maze.mra",
+     "sha256": "66296b15dcf80dc56f5a10eb7e08eb93966f482eb792a3cca828c39d79d9f785",
+     "size": 1112
     }
    ],
    "adapter": "adapters/by-sha256/7b7131188e1d8e2ab1ec930955cf5321f02fc219e74bdee5963022960b1c887d/galaxian_hardware.exe",
@@ -4308,10 +5173,10 @@
   {
    "id": "great_1000_miles_rally_2",
    "title": "Great 1000 Miles Rally 2",
-   "version": "1.0.1",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip",
-   "package_sha256": "bb316b0000408075e6d3d1d8b9c875b3f7acca1dad95b8a175dfabf4827d1a2c",
-   "package_size": 825022,
+   "version": "1.0.2",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0d28c91cba577edc640b737607cfc3239206863e/Great_1000_Miles_Rally_2/Great1000MilesRally2_Pocket.zip",
+   "package_sha256": "a66e4870b21a454e6b452f618d15b6d7fcee7fe07c4435e1a372c659be36ce0e",
+   "package_size": 827497,
    "core_ids": [
     "bazset.Rally2"
    ],
@@ -4346,13 +5211,13 @@
     },
     {
      "path": "Cores/bazset.Rally2/core.json",
-     "sha256": "6f595f4a297098136d31fff714b3956a9cab5c26ebe4ab6bdf58691270550cc3",
+     "sha256": "a232cdabcebb46132ff9ed7dfb047fa62acd80c996fb35d3d62e1b02f7be0f87",
      "size": 798
     },
     {
      "path": "Cores/bazset.Rally2/data.json",
-     "sha256": "d35d6081c78194064d65a70edd54a197c544bb0897a050c604313d61842d528c",
-     "size": 317
+     "sha256": "a4c0d31a94fec7b18196e817e2220d6ad572062fcba133ad487b8028e24927a4",
+     "size": 554
     },
     {
      "path": "Cores/bazset.Rally2/icon.bin",
@@ -4398,6 +5263,26 @@
      "path": "Assets/gtmr2/common/README.txt",
      "sha256": "e37fce32bb1e94b0704de8298834fef1d5b62e14930c8f1353435d28d7347cfc",
      "size": 184
+    },
+    {
+     "path": "Assets/gtmr2/bazset.Rally2/Great 1000 Miles Rally 2.json",
+     "sha256": "84eba6da32c6b5ef9acd1b7fefb01f13dbb5e5eed590a4b09ab42cdfffbe7c7d",
+     "size": 180
+    },
+    {
+     "path": "Assets/gtmr2/bazset.Rally2/Great 1000 Miles Rally 2.mra",
+     "sha256": "a148fb3831a349b42845e58935f770e371b57b79b4e78a2fa66daef7e219a416",
+     "size": 2021
+    },
+    {
+     "path": "Assets/gtmr2/bazset.Rally2/Great 1000 Miles Rally 2 (USA).json",
+     "sha256": "776c1e5f564c32538ed446d3ec9aeb8024b658fb9a28c174e5ab0a09c770bd10",
+     "size": 186
+    },
+    {
+     "path": "Assets/gtmr2/bazset.Rally2/Great 1000 Miles Rally 2 (USA).mra",
+     "sha256": "faba771ca076195a869b074f1c803a24a8f9bde23c45e3b26a6ec6dbd50dacba",
+     "size": 1997
     }
    ],
    "adapter": "adapters/by-sha256/15310cf01f1bf1709f8806e0d2a823ba340d49464280ce9dc799df9a6c8e4956/great_1000_miles_rally_2.exe",
