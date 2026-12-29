@@ -28,6 +28,19 @@ Primal Rage II is the unreleased sequel to Atari's prehistoric fighting game. Th
 
 The current experimental build has been reported working on a real Analogue Pocket: it can boot, play the intro and attract mode, and reach fights. That is a useful milestone, but it does not mean the game is finished or that every match, character, control path or Pocket feature has been verified.
 
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/primrag2"><img src="../docs/assets/references/primal_rage_ii/mame/primrag2.png" alt="Primal Rage II - BIOS — original arcade gameplay screenshot" width="220"></a><br><b>Primal Rage II - BIOS</b><br><a href="https://data.spludlow.co.uk/mame/machine/primrag2">MAME set: primrag2</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
 ## At a glance
 
 | | Details |
