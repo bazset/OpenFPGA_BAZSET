@@ -8,8 +8,8 @@
   },
   "bitstream_unchanged": true,
   "metadata_changes_from_tested_pack": "version, date, link, About text, licence location and note, platform artwork, Pocket MRA recipes; ROMs removed",
-  "zip_sha256": "74dffca21df0848442606db1ad102233bd648bf2e0b2f74188b90b54ac61abcf",
-  "zip_bytes": 1370210,
+  "zip_sha256": "31841b1b32a96e77d081d059b342259a8551a1217ee11c9e5730e445bd4c1547",
+  "zip_bytes": 1386808,
   "builder_sha256": "87c54a04bb9ebe71bdb1ab0c58e544d27159fb59fd753cb8c200027729567307",
   "rom_outputs_verified": 21,
   "mra_sets": 21,
@@ -25,5 +25,6 @@
   "public_core_commit": "f584d99f7dd1c713a091458f0223ecf593b018df",
   "manager_adapter_sha256": "9173ac8a4b91a131d5ebd56bd32e7c8805a95f7fcd5c5aa8867c6563be88af6b",
   "manager_install_test": "21 of 21 sets, isolated card folder, real local ROMs",
-  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "artwork": "Supplied by the BAZSET owner (2026-12-29)"
 }

@@ -915,21 +915,21 @@
  {
   "id": "capcom6809",
   "name": "Capcom 6809 Multicore",
-  "kind": "Original BAZSET lettering marquee, used until owner artwork is supplied, converted to grayscale",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale",
   "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/capcom6809/marquee-color.jpg",
-  "sha256": "28a805b6f673e6204fe079723f64c51355e59062a105616285ae875735eec4b6",
+  "sha256": "308b75b010825565b7159405bea515f91b90521d5e29f6f5692d54cbf3773d8a",
   "core_directory": "Capcom6809",
   "published_package": "Capcom6809/Capcom6809_Pocket.zip",
   "platform_image": "Platforms/_images/capcom6809.bin",
-  "artwork_bin_sha256": "fa9eb66c77f4dbe94680fab3e9cc5d77825eef9436594688c240d630c0d254ce",
-  "new_zip_sha256": "74dffca21df0848442606db1ad102233bd648bf2e0b2f74188b90b54ac61abcf",
-  "new_zip_bytes": 1370210,
+  "artwork_bin_sha256": "c65d7bcfa587c8a6799418d36bae152adcdc392fb037560657b866ae935726ba",
+  "new_zip_sha256": "31841b1b32a96e77d081d059b342259a8551a1217ee11c9e5730e445bd4c1547",
+  "new_zip_bytes": 1386808,
   "bitstream_sha256": {
    "Cores/bazset.Capcom6809/gng.rbf_r": "3a3d5efa16d0dc51ca3cb7b99f9b938030381a754935670a5874b8c364535617",
    "Cores/bazset.Capcom6809/srumbler.rbf_r": "528723b7a910bbd2cd5ebe69d7fb377ff3c328413eaba52503333d4db6a312b7"
   },
   "packaging_source": "Capcom6809/artwork/capcom6809.bin",
-  "owner_approved": false,
+  "owner_approved": true,
   "artwork_round_trip_exact": true
  },
  {

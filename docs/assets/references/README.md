@@ -151,6 +151,6 @@ The game READMEs now include one representative MAME screenshot for every checke
 - **Pocket input audit:** [POCKET_INPUT_MAPPING_AUDIT.tsv](../../POCKET_INPUT_MAPPING_AUDIT.tsv) records the explicit button mappings extracted from each shipped core ZIP. The README tables distinguish these Pocket mappings from original arcade controls; cores with empty custom mappings are labelled instead of guessed.
 - **Qualification:** These are historical MAME screenshots, not captures from the BAZSET Analogue Pocket cores. MAME machine records identify the source set; the stored snapshot itself may have been captured by an earlier MAME version. Game artwork remains the property of its respective rights holders.
 - Namco System 1 Multicore: platform artwork supplied by the BAZSET owner.
-- Capcom 6809 Multicore: original BAZSET lettering marquee. Title-screen reference images in `capcom6809/` are from https://github.com/RodimusFVC/Arcade-Capcom6809_MiSTer (`Useful Information/`).
+- Capcom 6809 Multicore: platform artwork supplied by the BAZSET owner. Title-screen reference images in `capcom6809/` are from https://github.com/RodimusFVC/Arcade-Capcom6809_MiSTer (`Useful Information/`).
 - Technos 68000 Multicore: marquee artwork supplied by the BAZSET owner.
 - Technos 6502: title screens of Super Dodge Ball, Renegade and Mat Mania from RodimusFVC/Arcade-Technos6502_MiSTer.
