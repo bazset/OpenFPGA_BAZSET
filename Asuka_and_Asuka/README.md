@@ -244,3 +244,7 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+## 1.0.4 (29 December 2026)
+
+Each game now has its own entry. Open the core and pick a game from the list. Your existing ROM files still work: keep them in `Assets/asuka/common/`, under the names the ROM Builder gives them.

@@ -217,3 +217,7 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 ## Compatibility update
 
 Compatibility update 1.0.1: Great 1000 Miles Rally 2 (USA). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included. The builder now uses readable game-title filenames; rebuild existing ROMs if desired.
+
+## 1.0.2 (29 December 2026)
+
+Each game now has its own entry. Open the core and pick a game from the list. Your existing ROM files still work: keep them in `Assets/gtmr2/common/`, under the names the ROM Builder gives them.

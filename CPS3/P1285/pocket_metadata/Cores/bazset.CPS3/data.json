@@ -3,6 +3,17 @@
     "magic": "APF_VER_1",
     "data_slots": [
       {
+        "name": "Arcade Game",
+        "id": 100,
+        "required": true,
+        "parameters": "0x113",
+        "extensions": [
+          "json"
+        ],
+        "address": "0x00000000",
+        "nonvolatile": false
+      },
+      {
         "name": "CPS3 ROM",
         "id": 0,
         "required": true,

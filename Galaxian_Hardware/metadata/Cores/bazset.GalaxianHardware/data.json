@@ -4,6 +4,17 @@
     "data_slots": [
       {
         "name": "Arcade Game",
+        "id": 0,
+        "required": true,
+        "parameters": "0x113",
+        "extensions": [
+          "json"
+        ],
+        "address": "0x20000000",
+        "nonvolatile": false
+      },
+      {
+        "name": "Arcade Game",
         "id": 1,
         "required": true,
         "parameters": 8,

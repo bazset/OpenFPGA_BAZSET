@@ -238,3 +238,7 @@ Project-specific attribution, upstream references and licensing notes are in [CR
 **ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).
 
 - [Slop Goblins Discord](https://discord.gg/epjZXhukK) ? community chat.
+
+## 1.0.2 (29 December 2026)
+
+Each game now has its own entry. Open the core and pick a game from the list. Your existing ROM files still work: keep them in `Assets/galaxianhw/common/`, under the names the ROM Builder gives them.

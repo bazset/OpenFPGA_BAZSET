@@ -273,3 +273,7 @@ Follow my arcade builds on [Patreon](https://www.patreon.com/c/bazset) for Quips
 **Happy Gaming!**
 
 </div>
+
+## 1.0.1 (29 December 2026)
+
+Each game now has its own entry. Open the core and pick a game from the list. Your existing ROM files still work: keep them in `Assets/cps3/common/`, under the names the ROM Builder gives them.

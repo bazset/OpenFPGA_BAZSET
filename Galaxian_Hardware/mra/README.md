@@ -42,3 +42,10 @@ Validation: for the original 19 whole-chip recipe sets, synthetic inputs with re
 The following games still require the BAZSET builder because of their data-bit transformations:
 - mooncrst — requires non-MRA data-bit transform or partial-region rearrangement
 - victoryc — requires non-MRA data-bit transform or partial-region rearrangement
+
+## Games without an MRA
+
+No MRA is provided for these. Build the ROM with the ROM Builder.
+
+- Moon Cresta (`Moon Cresta.rom`)
+- Victory (Comsoft) (`Victory (Comsoft).rom`)
