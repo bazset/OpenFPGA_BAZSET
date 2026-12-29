@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-29",
+  "scope": "Artwork only. FPGA bitstreams, versions, metadata, MRAs and builders unchanged.",
+  "artwork": "Owner-supplied multicore marquees",
+  "native_round_trip_exact": true,
+  "packages": [
+    {
+      "platform_id": "nintendovs",
+      "package": "NintendoVS/NintendoVS_Pocket.zip",
+      "old_zip_sha256": "e49354e7a33f8bb8aaa1a51f771acc73f3acb4c43479dcc1b96a81702f6225dd",
+      "new_zip_sha256": "d1785ae5f0b02598c46c5758d57162422d2baa4795aed7df4b6da3be193a3b22",
+      "new_zip_bytes": 906241,
+      "marquee_bin_sha256": "8ff049ba0953efeabf8f13e6ee8e5f0a98c2084a0746572f5ca5ec512d71c8f3",
+      "marquee_png_sha256": "1b8c29bfd5bcadd9d7d299bb8eb9be447d0464d1062fc20d10d795122c3934f0",
+      "color_jpg_sha256": "f6ecdd7f348e0b895a48fdc838419a1b240f830c8970a9c5754ac3e691887006",
+      "only_changed_entry": "Platforms/_images/nintendovs.bin"
+    },
+    {
+      "platform_id": "segas16",
+      "package": "Sega_System_16/SegaSystem16_Pocket.zip",
+      "old_zip_sha256": "89fe3d6a647fddc148930411ea5e351ac168196e07f84c466ad687ec1090d8f5",
+      "new_zip_sha256": "4fc74d1948b6921658ce08eb0fccd6b94a083c26f9dbd9080c1207f8379fcb36",
+      "new_zip_bytes": 1931323,
+      "marquee_bin_sha256": "d5b1cacb0927f384cf8331af4f3228dd205a5a87553511f1a1c407ce940a826f",
+      "marquee_png_sha256": "84d27fd022b297084e9e9b57eae47fb22c87345f0e8d128dbca3a6eb79d80b49",
+      "color_jpg_sha256": "f1db2122709db63dba946321d5d1b922f349b019c86d7651d47493b89a034c15",
+      "only_changed_entry": "Platforms/_images/segas16.bin"
+    },
+    {
+      "platform_id": "irem_m72",
+      "package": "IremM72/IremM72_Pocket.zip",
+      "old_zip_sha256": "7f2ccd3e26c7a3c52dac1d425c81bb92245ed64e1ee30aaa60532a0b8855d9f4",
+      "new_zip_sha256": "71574166e1bf60c14e9b037452108d1ff5fc7ae72ae53f76b7c8b9ec814cf94b",
+      "new_zip_bytes": 1563083,
+      "marquee_bin_sha256": "f4f1db7281f9940b2611795ed3f09f0897526590ee7c05a0fa7253bf43650884",
+      "marquee_png_sha256": "334a98d92720cf67de01cbcd7eefc1ed7d3e0b5f0eba69f065d374dda134dc7c",
+      "color_jpg_sha256": "c371ecd6ab574fe41787fb2a065a49af4b88c96bb729180c0399b2fbdded0e66",
+      "only_changed_entry": "Platforms/_images/irem_m72.bin"
+    },
+    {
+      "platform_id": "namcos1",
+      "package": "NamcoSystem1/NamcoSystem1_Pocket.zip",
+      "old_zip_sha256": "ed4ffe7941ccc0ce2375034f1cd30498e4c96b938f6a83d14c1b78165be5693d",
+      "new_zip_sha256": "cd233bf87bd758d2e9a497b5705e6c9fbf2f3bb0576d684e536c58a21ae045e8",
+      "new_zip_bytes": 1620906,
+      "marquee_bin_sha256": "1488e246dfa52ad2eb7b1bcc7e6da601994fc4b6cd788429a880e3e4a4e257f1",
+      "marquee_png_sha256": "7fff0b6fb25e210f39e130ba2ac9a87c33d432e68d1b6382231baadfb3ea9e76",
+      "color_jpg_sha256": "c1adc9a488f6c934881e991e2a29c3e32b9c3337d43f6acc9a7691c9a3917b37",
+      "only_changed_entry": "Platforms/_images/namcos1.bin"
+    },
+    {
+      "platform_id": "toaplan68k",
+      "package": "Toaplan68K/Toaplan68K_Pocket.zip",
+      "old_zip_sha256": "7f4829cca5bbe7722a811892fe0b7850ce18976c23e0a77e9ed69302b04082d3",
+      "new_zip_sha256": "2dd3aec7b86ea0a27c113a6a11d6291854b00d272506182f2b81db8c1a632e29",
+      "new_zip_bytes": 1431226,
+      "marquee_bin_sha256": "924a1e3b4e10819af45bdf43563c699926c6d4e6a23cf619c424a2ba0aefff89",
+      "marquee_png_sha256": "cc13f0e5b6624e7ac430759dc6f249901a7f3e40e78032833529467aaadb4911",
+      "color_jpg_sha256": "90503c017d805649625d83659e83866ceecb550a713fdb20a1d6adf8c4bd4e0d",
+      "only_changed_entry": "Platforms/_images/toaplan68k.bin"
+    }
+  ]
+}

@@ -1,3 +1,8 @@
+## December 29, 2026 - New marquees for five multicores
+
+- New colour and Pocket grayscale marquees for Nintendo VS. System, Sega System 16, Irem M72, Namco System 1 and Toaplan 68k.
+- Artwork only: core versions and FPGA builds are unchanged.
+
 ## December 29, 2026 - Pocket Manager v0.1.5.5
 
 - New Update all cores button at the top, offline-mode warning, and renamed cores (Gals Panic II) are upgraded with the old folder backed up and removed.
