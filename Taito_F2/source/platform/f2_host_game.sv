@@ -29,7 +29,7 @@ module f2_host_game(
  `include "f2_expected_crc.vh"
  wire crc_ok=valid_stream_crc(game_mode,stream_crc);
  wire crc_error=crc_valid&&!crc_ok;
- wire sys_ok=loaded&&crc_valid&&crc_ok&&!load_error&&!cdc_sys_fault&&!ddr_fault;
+ wire sys_ok=loaded&&crc_valid&&crc_ok&&!load_error&&!cdc_sys_fault; // T01: a bad sprite read no longer resets the game
  (* async_reg="true" *) reg [1:0] run_sync,boot_sync,setup_sync,error_sync;
  always @(posedge clk)begin
   if(sys_reset)run_sync<=0;else run_sync<={run_sync[0],host_run};
@@ -39,7 +39,7 @@ module f2_host_game(
   else begin
    boot_sync<={boot_sync[0],begin_ready};
    setup_sync<={setup_sync[0],sys_ok};
-   error_sync<={error_sync[0],load_error||cdc_sys_fault||ddr_fault||crc_error};
+   error_sync<={error_sync[0],load_error||cdc_sys_fault||crc_error};
    if(boot_sync[1])boot_done<=1;
   end
  end

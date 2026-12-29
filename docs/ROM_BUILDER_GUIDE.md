@@ -193,7 +193,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Solomon's Key](../Solomons_Key/) — 1.0.0 | `solomon.zip` | `Assets/solomon/common/solomon.rom` |
 | [Space Gun](../Space_Gun/) — 1.0.0 | `spacegun.zip` | `Assets/spacegun/common/spacegun.rom` |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) — 1.0.1 | `ikki.zip`<br>`markham.zip`<br>`strnskil.zip`<br>`banbam.zip`<br>`farmer.zip` + `ikki.zip`<br>`guiness.zip` + `strnskil.zip`<br>`pettanp.zip` + `banbam.zip` | `Assets/ikkisunsoft/common/ikki.rom`<br>`Assets/ikkisunsoft/common/markham.rom`<br>`Assets/ikkisunsoft/common/strnskil.rom`<br>`Assets/ikkisunsoft/common/banbam.rom`<br>`Assets/ikkisunsoft/common/farmer.rom`<br>`Assets/ikkisunsoft/common/guiness.rom`<br>`Assets/ikkisunsoft/common/pettanp.rom` |
-| [Taito F2 Arcade Collection](../Taito_F2/) — 1.0.1 | [42 selectable sets — matching archives](../Taito_F2/README.md) | `Assets/taitof2/common/roms/` — use the builder’s exact generated filenames |
+| [Taito F2 Arcade Collection](../Taito_F2/) — 1.0.2 | [42 selectable sets — matching archives](../Taito_F2/README.md) | `Assets/taitof2/common/roms/` — use the builder’s exact generated filenames |
 | [Taito L System](../Taito_L_System/) — 1.0.0 | [35 selectable sets — matching archives](../Taito_L_System/README.md) | `Assets/taitol/bazset.TaitoLSystem/roms/` — use the builder’s exact generated filenames |
 | [The Berlin Wall](../The_Berlin_Wall/) — 1.0.0 | `berlwall.zip` | `Assets/berlwall/common/berlwall.rom` |
 | [Toki](../Toki/) — 0.24.4 | `toki.zip`<br>`juju.zip` + `toki.zip` | `Assets/toki/common/Toki (World).rom`<br>`Assets/toki/common/JuJu Densetsu (Japan).rom` |

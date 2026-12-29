@@ -620,9 +620,9 @@ Seven Sun Electronics arcade titles: Ikki, Markham, Strength &amp; Skill, BanBam
 <strong>Taito · 1988–1993</strong><br>
 <em>Arcade Multi · Horizontal and vertical</em><br>
 <strong>42 selectable ROM sets</strong><br><br>
-42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. Owner-tested P101 is now released.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Taito F2 Arcade Collection 1.0.1"></a><br>
-<sub>Build: 1.0.1 (P101) · Owner-tested P101; timing and fitted sprite audit passed; Dock/multiplayer not separately verified</sub><br><br>
+42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. 1.0.2 fixes the freezes and relaunch black screen and starts all 42 sets (owner-tested).<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.2-238636?style=flat-square" alt="Download Taito F2 Arcade Collection 1.0.2"></a><br>
+<sub>Build: 1.0.2 (P106) · Owner-tested P106; timing passed; Dock/multiplayer not separately verified</sub><br><br>
 <a href="Taito_F2/">Game guide</a> · <a href="Taito_F2/#pocket-setup">Setup</a> · <a href="Taito_F2/#play-controls">Controls</a> · <a href="docs/assets/arcade/taito-f2/marquee-20261212.webp">Artwork</a><br><a href="Taito_F2/#game-and-mame-rom-catalogue">All games &amp; ROM names</a>
 </td>
 </tr>

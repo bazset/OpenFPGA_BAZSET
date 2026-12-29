@@ -6,18 +6,18 @@
         "taitof2"
       ],
       "shortname": "TaitoF2",
-      "description": "Taito F2 Arcade Collection",
+      "description": "Taito F2 Multicore",
       "author": "bazset",
       "url": "https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Taito_F2",
-      "version": "1.0.1",
-      "date_release": "2026-12-13"
+      "version": "1.0.2",
+      "date_release": "2026-12-29"
     },
     "framework": {
       "target_product": "Analogue Pocket",
       "version_required": "1.1",
       "sleep_supported": false,
       "dock": {
-        "supported": false,
+        "supported": true,
         "analog_output": false
       },
       "hardware": {

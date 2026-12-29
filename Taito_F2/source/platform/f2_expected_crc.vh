@@ -26,5 +26,25 @@ begin case({mode,crc})
 40'h1017c70d96: valid_stream_crc=1;
 40'h0805f98d77: valid_stream_crc=1;
 40'h0f268f5038: valid_stream_crc=1;
+40'h01901a507d: valid_stream_crc=1;
+40'h12fba3ff5b: valid_stream_crc=1;
 40'h03981086e1: valid_stream_crc=1;
+// Exact CRC entries for all 25 Japanese MRA variants (15 newly added here).
+40'h002b54f783: valid_stream_crc=1;
+40'h02511be848: valid_stream_crc=1;
+40'h0303cc6b68: valid_stream_crc=1;
+40'h04fbd84104: valid_stream_crc=1;
+40'h068912b9d3: valid_stream_crc=1;
+40'h087c714ebb: valid_stream_crc=1;
+40'h090efb0a8e: valid_stream_crc=1;
+40'h0a35707cfe: valid_stream_crc=1;
+40'h0c374f3144: valid_stream_crc=1;
+40'h0ff5f400ae: valid_stream_crc=1;
+40'h134b5e2f80: valid_stream_crc=1;
+40'h171bf69e52: valid_stream_crc=1;
+40'h1b35d5709b: valid_stream_crc=1;
+40'h1c376ab671: valid_stream_crc=1;
+40'h1e4503696e: valid_stream_crc=1;
+// All modes require an exact mode+CRC allowlist match.
+40'h0cada12322: valid_stream_crc=1;
 default: valid_stream_crc=0; endcase end endfunction

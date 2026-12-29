@@ -1,3 +1,9 @@
+## December 29, 2026 - Taito F2 Arcade Collection 1.0.2
+
+- Fixes the freezes in Metal Black and Thunder Fox and the black screen after Quit Core (issue #7). All 42 sets now start; 1.0.1 refused 16 of them. Owner-tested on Analogue Pocket.
+- Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
+
 ## December 29, 2026 - Mach Breakers 1.0.1
 
 - Fixed the black screen when starting the core again after Quit Core (issue #6). Owner-tested on Analogue Pocket.

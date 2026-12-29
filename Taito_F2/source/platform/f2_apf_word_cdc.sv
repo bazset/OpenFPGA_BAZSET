@@ -53,14 +53,14 @@ module f2_apf_word_cdc #(parameter LG=9, parameter [15:0] ROM_SLOT=16'd1)(
     slot_ack<=1;slot_ok<=admit&&!word_valid&&!finish;
     if(admit&&!word_valid&&!finish)begin
      started<=1;expected<=slot_size;accepted<=0;push(BEGIN,slot_size);
-    end else if(started||word_valid||finish)host_fault<=1;
-   end else if(!host_fault)begin
+    end else if(!finished&&((started&&slot_id==ROM_SLOT)||word_valid))host_fault<=1; // T01
+   end else if(!host_fault&&!finished)begin
     if(word_valid)begin
      if(full||!valid_word||finish)host_fault<=1;
      else begin push(WORD,word_data);accepted<=accepted+count;end
     end else if(finish)begin
-     if(full||!started||finished||accepted!=expected)host_fault<=1;
-     else begin push(END,0);finished<=1;end
+     if(started&&(full||accepted!=expected))host_fault<=1;
+     else if(started)begin push(END,0);finished<=1;end
     end
    end
   end

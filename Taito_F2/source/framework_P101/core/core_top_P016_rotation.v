@@ -313,7 +313,7 @@ core_bridge_cmd icb (
  .bridge_endian_little(bridge_endian_little),.bridge_addr(bridge_addr),
  .bridge_rd(bridge_rd),.bridge_rd_data(cmd_bridge_rd_data),
  .bridge_wr(bridge_wr),.bridge_wr_data(bridge_wr_data),
- .status_boot_done(boot_done),.status_setup_done(setup_done&&!reset_n),.status_running(reset_n&&setup_done&&!error),
+ .status_boot_done(boot_done),.status_setup_done(setup_done&&!error),.status_running(reset_n&&setup_done&&!error),
  .dataslot_requestread(read_req),.dataslot_requestread_id(read_id),
  .dataslot_requestread_ack(read_req),.dataslot_requestread_ok(1'b0),
  .dataslot_requestwrite(slot_req),.dataslot_requestwrite_id(slot_id),.dataslot_requestwrite_size(slot_size),

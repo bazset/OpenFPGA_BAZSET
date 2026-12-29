@@ -1,10 +1,6 @@
 {
   "instance": {
     "magic": "APF_VER_1",
-    "variant_select": {
-      "id": 0,
-      "select": false
-    },
     "data_path": "",
     "data_slots": [
       {
@@ -13,6 +9,10 @@
         "md5": "8b3c36f66e0d8242ba206301e65eb5a3"
       }
     ],
-    "memory_writes": []
+    "memory_writes": [],
+    "core_select": {
+      "id": 0,
+      "select": true
+    }
   }
 }

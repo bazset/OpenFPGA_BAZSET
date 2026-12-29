@@ -47,7 +47,7 @@ module f2_workram_bridge(
     end
     state<=DONE;
    end
-   DONE:if(!active)state<=IDLE;
+   DONE:if(!active||ds_n==2'b11)state<=IDLE; // T01: TAS keeps AS low; DS high ends the read half
    default:state<=IDLE;
   endcase
  end

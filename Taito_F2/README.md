@@ -8,9 +8,9 @@
 
 ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-16803c?style=for-the-badge)
 
-**Released · 1.0.1 (P101) · Arcade Multi · 42 selectable arcade sets**
+**Released · 1.0.2 (P106) · Arcade Multi · 42 selectable arcade sets**
 
-[![Download core](https://img.shields.io/badge/DOWNLOAD-1.0.1-16803c?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) [![Windows ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows-2563eb?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe)
+[![Download core](https://img.shields.io/badge/DOWNLOAD-1.0.2-16803c?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) [![Windows ROM Builder](https://img.shields.io/badge/ROM_BUILDER-Windows-2563eb?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe)
 
 [Beginner ROM Builder tutorial](../docs/ROM_BUILDER_GUIDE.md)
 
@@ -38,7 +38,7 @@ Taito's late-1980s and early-1990s arcade family covers a wonderfully varied ran
 | Catalogue | 42 selectable sets (26 primary MAME 0.277 sets and 16 curated variants), 25 distinct hardware modes |
 | Original display | Mixed horizontal and vertical (three CCW titles) |
 | ROM input | Your own matching MAME ZIPs, listed below |
-| Current status | Released; owner-approved P101 hardware test |
+| Current status | Released 1.0.2; owner-approved P106 hardware test |
 | Public downloads | [ROM-free core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Windows ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/BAZSET_Taito_F2_ROM_Builder.exe) |
 
 <!-- BAZSET_MAME_SCREENSHOTS_START -->
@@ -163,6 +163,15 @@ This table is transcribed from the input.json inside the shipped [Taito_F2_Pocke
 
 *Source: the linked MAME machine records in the [set-by-set metadata audit](../docs/MAME_METADATA_AUDIT.tsv).*
 
+
+## Release notes — 1.0.2 (P106)
+
+- Fixes [issue #7](https://github.com/bazset/OpenFPGA_BAZSET/issues/7): freezes in Metal Black and Thunder Fox, and a black screen when starting the core again after Quit Core. Owner-tested on Analogue Pocket on December 29, 2026.
+- All 42 sets now start. The 1.0.1 core accepted only 26 and refused the 16 Japan and extra sets (including Majestic Twelve and Hat Trick Hero USA) with "core not ready to boot".
+- A sprite read outside the ROM window no longer stops the game, a memory fault no longer resets it, and a lost work-RAM write after TAS is fixed. The Thunder Fox freeze cause was not isolated in simulation; the owner reports it is gone.
+- Menu: Display Modes added; the core is now named "Taito F2 Multicore" on the Pocket.
+- Update: copy the new core files over the old ones. Your ROMs, the ROM Builder and your Settings folder stay as they are; you do not need to rebuild any ROM.
+- Timing passed (+0.104 ns worst slack). The ZIP holds the exact owner-tested bitstream. Dock is enabled but untested. See [P106 verification](verification/README.md).
 
 ## Release notes — 1.0.1 (P101)
 
@@ -317,4 +326,4 @@ Original games and imagery: Taito and their respective rights holders. The colou
 
 ## Compatibility update
 
-Compatibility update 1.0.1: Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.
+Compatibility update 1.0.1 (ROM Builder and MRA only; the 1.0.1 bitstream could not start these sets, fixed in 1.0.2): Cameltry (Japan), Dino Rex (Japan), Don Doko Don (Japan), Drift Out (Japan), Euro Champ '92 (Japan), Final Blow (Japan), Hat Trick Hero (USA), Runark (Japan), Gun & Frontier (Japan), Mizubaku Daibouken (Japan), Mega Blast (Japan), Metal Black (Japan), PuLiRuLa (Japan), Majestic Twelve (Japan), The Ninja Kids (Japan), Thunder Fox (Japan). Existing FPGA bitstream unchanged. New ROMs are produced by the included Windows builder from your own MAME archives. No game ROMs included.

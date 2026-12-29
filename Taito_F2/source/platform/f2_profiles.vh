@@ -1,4 +1,4 @@
-// Generated from audited upstream MRA descriptors. No game data.
+// Generated from audited upstream MRA descriptors, including all 25 Japanese variants. No game data.
 function [8:0] profile_mask(input [7:0] mode);
 begin case(mode)
 8'd0: profile_mask=9'h03f;
@@ -26,6 +26,8 @@ begin case(mode)
 8'd25: profile_mask=9'h11f;
 8'd26: profile_mask=9'h11f;
 8'd27: profile_mask=9'h05d;
+8'd28: profile_mask=9'h09d;
+8'd30: profile_mask=9'h09d;
 default: profile_mask=0; endcase end endfunction
 function [23:0] profile_size(input [7:0] mode,input [3:0] region);
 begin case({mode,region})
@@ -164,4 +166,14 @@ begin case({mode,region})
 12'h1b3: profile_size=24'd65536;
 12'h1b4: profile_size=24'd524288;
 12'h1b6: profile_size=24'd524288;
+12'h1c0: profile_size=24'd1048576;
+12'h1c2: profile_size=24'd2097152;
+12'h1c3: profile_size=24'd65536;
+12'h1c4: profile_size=24'd1048576;
+12'h1c7: profile_size=24'd1048576;
+12'h1e0: profile_size=24'd524288;
+12'h1e2: profile_size=24'd2097152;
+12'h1e3: profile_size=24'd65536;
+12'h1e4: profile_size=24'd1048576;
+12'h1e7: profile_size=24'd1048576;
 default: profile_size=0; endcase end endfunction
