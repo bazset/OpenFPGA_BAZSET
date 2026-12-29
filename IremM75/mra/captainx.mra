@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Captain X</name>
+  <setname>captainx</setname>
+  <rom index="0" zip="captainx.zip|buccanrs.zip">
+    <part>04 00 00 00 ff ff ff ff 7f ff 00 80 80 01 02 80 00 00 00 00 11 00 14 13 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 7f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="1a80f2ba" name="11.bin" offset="0x0" length="0x8000" />
+        <part crc="eb65f8c3" name="1.bin" />
+        <part crc="87303ba8" name="12.bin" />
+        <part crc="33b737f9" name="68705r3" />
+        <part repeat="0x17000">00</part>
+        <part crc="36ee1dac" name="2.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="95e3c517" name="7.bin" />
+        <part crc="fe2377ab" name="8.bin" />
+        <part crc="ebe12ed8" name="3.bin" offset="0x0" length="0x10000" />
+        <part crc="4fe3bf97" name="4.bin" />
+        <part crc="ebe12ed8" name="3.bin" offset="0x10000" length="0x10000" />
+        <part repeat="0x10000">00</part>
+        <part crc="078aef7f" name="6.bin" offset="0x0" length="0x10000" />
+        <part crc="f650fa90" name="5.bin" />
+        <part crc="078aef7f" name="6.bin" offset="0x10000" length="0x10000" />
+        <part repeat="0x10000">00</part>
+        <part crc="2d383ff8" name="10.bin" />
+        <part crc="0c6188fb" name="9.bin" />
+    </rom>
+</misterromdescription>

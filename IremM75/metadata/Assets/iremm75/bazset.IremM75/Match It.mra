@@ -1,0 +1,15 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Match It</name>
+  <setname>matchit</setname>
+  <rom index="0" zip="matchit.zip">
+    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="c7190125" name="sis_a-27-i.ic27" />
+        <part crc="51b0a26c" name="sis_a-22-.ic22" />
+        <part repeat="0x10000">00</part>
+        <part crc="80448f72" name="sd.ic14" />
+        <part crc="e19276a9" name="c2l.ic51" />
+        <part crc="e1dc099e" name="c2h.ic50" />
+        <part crc="10fde9fb" name="c0l.ic53" />
+    </rom>
+</misterromdescription>

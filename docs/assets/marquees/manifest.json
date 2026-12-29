@@ -970,5 +970,27 @@
   "packaging_source": "Technos6502/artwork/technos6502.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "iremm75",
+  "name": "Irem M75 Multicore",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/iremm75/marquee-color.jpg",
+  "sha256": "ceb91ba44b208a68df7d50ca123a13e597bbba422d22d41ffe439da0d247bad6",
+  "core_directory": "IremM75",
+  "published_package": "IremM75/IremM75_Pocket.zip",
+  "platform_image": "Platforms/_images/iremm75.bin",
+  "artwork_bin_sha256": "720d00bd9c3407bdd8ad3f41af86015b6a0c340a04e98c79ab83cc7c1c2fcc30",
+  "new_zip_sha256": "6ada02521b7aa79766c8643b00ecf4323714aad58a1ab312b901d9893cde66a3",
+  "new_zip_bytes": 2313459,
+  "bitstream_sha256": {
+   "Cores/bazset.IremM75/m75.rbf_r": "71312e74af689bc388d28825004b69d24d6cebf5198ae7ebdad274ff2f6e4c56",
+   "Cores/bazset.IremM75/bowmen.rbf_r": "f0079c4e33f1b55cea74c0152ebeb6088759b4b1a79c1eabeff0b5b4a6e96158",
+   "Cores/bazset.IremM75/m77.rbf_r": "33423227d712f0044d2b7371b4db451d758e6d9db14b286737fd9b16586f4fea",
+   "Cores/bazset.IremM75/m80.rbf_r": "c5e9dfba528ebf98467c76801979fd53d4c4ef4e1289b3d0892cde7df4919343"
+  },
+  "packaging_source": "IremM75/artwork/iremm75.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

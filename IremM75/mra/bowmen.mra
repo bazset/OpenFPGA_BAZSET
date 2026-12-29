@@ -1,0 +1,21 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Bowmen</name>
+  <setname>bowmen</setname>
+  <rom index="0" zip="bowmen.zip">
+    <part>05 00 00 00 ff ff ff ff ff ff 00 80 80 01 02 80 00 00 00 00 11 00 14 13 04 03 02 01 00 06 07 05 0c 0b 0a 09 12 0e 0f 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="e8dcabb6" name="4_27256.bin" />
+        <part crc="477a5756" name="2_27c512.bin" />
+        <part crc="9c8af1eb" name="3_27c512.bin" />
+        <part repeat="0x18000">00</part>
+        <part crc="456c478b" name="1_27c512.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="782b0b7f" name="8_27c512.bin" />
+        <part crc="449720ea" name="7_27c512.bin" />
+        <part crc="8cf4e040" name="10_27c512.bin" />
+        <part crc="3c06fdf7" name="9_27c512.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="5bac2567" name="5_27c040.bin" />
+        <part crc="35b3b7bc" name="6_27c4001.bin" />
+    </rom>
+</misterromdescription>

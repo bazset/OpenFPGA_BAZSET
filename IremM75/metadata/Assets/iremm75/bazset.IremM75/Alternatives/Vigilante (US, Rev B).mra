@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Vigilante (US, Rev B)</name>
+  <setname>vigilantb</setname>
+  <rom index="0" zip="vigilantb.zip|vigilant.zip">
+    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="05350c2a" name="vg_a-8h-b.ic55" />
+        <part crc="10582b2d" name="vg_a-5j-.ic37" />
+        <part crc="7f95799b" name="vg_a-8l-.ic57" />
+        <part repeat="0x18000">00</part>
+        <part crc="9b85101d" name="vg_a-4d-.ic26" />
+        <part repeat="0x30000">00</part>
+        <part crc="ee7a6c2f" name="613.ic34" offset="0x0" length="0x10000" />
+        <part crc="6422e8ba" name="614.ic35" offset="0x0" length="0x10000" />
+        <part crc="fbe9552d" name="616.ic62" offset="0x0" length="0x10000" />
+        <part crc="ae09d5c0" name="615.ic61" offset="0x0" length="0x10000" />
+        <part crc="fbe9552d" name="616.ic62" offset="0x10000" length="0x10000" />
+        <part crc="ae09d5c0" name="615.ic61" offset="0x10000" length="0x10000" />
+        <part crc="afb77461" name="618.ic64" offset="0x0" length="0x10000" />
+        <part crc="5065cd35" name="617.ic63" offset="0x0" length="0x10000" />
+        <part crc="afb77461" name="618.ic64" offset="0x10000" length="0x10000" />
+        <part crc="5065cd35" name="617.ic63" offset="0x10000" length="0x10000" />
+        <part crc="9e2f8759" name="619.ic2" />
+        <part crc="85057c81" name="612.ic4" offset="0x0" length="0x10000" />
+    </rom>
+</misterromdescription>

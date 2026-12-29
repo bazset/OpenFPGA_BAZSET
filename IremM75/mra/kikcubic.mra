@@ -1,0 +1,19 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Meikyu Jima</name>
+  <setname>kikcubic</setname>
+  <rom index="0" zip="kikcubic.zip">
+    <part>02 05 00 00 ff ff ff ff d5 ff 80 80 80 00 01 80 04 03 02 01 00 06 00 05 13 14 00 00 11 12 17 00 0c 0b 0a 09 00 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff d5 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="9cef394a" name="mqj_a-p0-.ic4" />
+        <part crc="bbcf3582" name="mqj_a-sp-.ic34" />
+        <part crc="d9bcf4cd" name="mqj_a-b0-.ic37" />
+        <part crc="54a0abe1" name="mqj_a-b1-.ic38" />
+        <part repeat="0x8000">00</part>
+        <part crc="54762956" name="mqj_a-v0-.ic31" />
+        <part repeat="0x30000">00</part>
+        <part crc="975585c5" name="mqj_a-c0-.ic71" />
+        <part crc="49d9936d" name="mqj_a-c1-.ic72" />
+        <part crc="7fb0c58f" name="mqj_a-00-.ic97" />
+        <part crc="3a189205" name="mqj_a-10-.ic95" />
+    </rom>
+</misterromdescription>

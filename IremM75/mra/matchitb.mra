@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Match It (Bootleg)</name>
+  <setname>matchitb</setname>
+  <rom index="0" zip="matchitb.zip|matchit.zip">
+    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="299815f7" name="2.11d" />
+        <part crc="0350f6e2" name="3.11c" />
+        <part crc="51b0a26c" name="1.2c" />
+        <part repeat="0x10000">00</part>
+        <part crc="92f0093d" name="2.7b" />
+        <part crc="116a049c" name="3.6c" />
+        <part crc="6840692b" name="4.7c" />
+        <part crc="92ffe22a" name="5.9c" />
+        <part crc="1c0e221c" name="4.3j" />
+        <part crc="8a7d8284" name="5.4j" />
+        <part crc="48e1d043" name="8.1l" />
+        <part crc="3feff3f2" name="9.2l" />
+        <part crc="b76a517d" name="10.3l" />
+        <part crc="8ff5ee7a" name="11.5l" />
+        <part crc="64e5d837" name="12.6l" />
+        <part crc="02c1b2c4" name="13.7l" />
+        <part crc="f5a8370e" name="14.8l" />
+        <part crc="7a9b7671" name="15.10l" />
+        <part crc="7fb396ad" name="16.11l" />
+        <part crc="fb83c652" name="17.12l" />
+        <part crc="d8b689e9" name="18.13l" />
+        <part crc="e6611947" name="19.14l" />
+        <part crc="473b349a" name="6.5j" />
+        <part crc="d9a60285" name="7.6j" />
+    </rom>
+</misterromdescription>

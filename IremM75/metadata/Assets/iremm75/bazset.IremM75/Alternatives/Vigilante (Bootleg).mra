@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Vigilante (Bootleg)</name>
+  <setname>vigilantbl</setname>
+  <rom index="0" zip="vigilantbl.zip|vigilant.zip">
+    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="9dcca081" name="g07_c03.bin" />
+        <part crc="10582b2d" name="g05_c02.bin" />
+        <part crc="e0159105" name="j07_c04.bin" />
+        <part repeat="0x18000">00</part>
+        <part crc="9b85101d" name="d04_c01.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="01579d20" name="f05_c08.bin" />
+        <part crc="4f5872f0" name="h05_c09.bin" />
+        <part crc="10af8eb2" name="n07_c12.bin" />
+        <part crc="9576f304" name="k07_c10.bin" />
+        <part crc="b1d9d4dc" name="o07_c13.bin" />
+        <part crc="4598be4a" name="l07_c11.bin" />
+        <part crc="f5425e42" name="t07_c16.bin" />
+        <part crc="cb50a17c" name="p07_c14.bin" />
+        <part crc="959ba3c7" name="v07_c17.bin" />
+        <part crc="7f2e91c5" name="s07_c15.bin" />
+        <part crc="81b1ee5c" name="d01_c05.bin" />
+        <part crc="d0d33673" name="e01_c06.bin" />
+        <part crc="aae81695" name="f01_c07.bin" />
+    </rom>
+</misterromdescription>

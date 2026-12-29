@@ -1,0 +1,235 @@
+{
+ "game": "Irem M75 Multicore",
+ "publisher": "Irem and others",
+ "core_version": "1.0.0",
+ "mame_version": "0.289",
+ "asset_directory": "Assets/iremm75/common",
+ "variants": [
+  {
+   "title": "Vigilante",
+   "output": "vigilant.rom",
+   "archives": [
+    "vigilant.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"vigilant.zip\">\n    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"0d4e6866\" name=\"vg_a-8h-e.ic55\" />\n        <part crc=\"10582b2d\" name=\"vg_a-5j-.ic37\" />\n        <part crc=\"690d812f\" name=\"vg_a-8l-a.ic57\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"9b85101d\" name=\"vg_a-4d-.ic26\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"01579d20\" name=\"vg_b-4f-.ic34\" />\n        <part crc=\"4f5872f0\" name=\"vg_b-4j-.ic35\" />\n        <part crc=\"fbe9552d\" name=\"vg_b-6l-.ic62\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"vg_b-6k-.ic61\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"vg_b-6l-.ic62\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"vg_b-6k-.ic61\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"vg_b-6p-.ic64\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"vg_b-6n-.ic63\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"vg_b-6p-.ic64\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"vg_b-6n-.ic63\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"81b1ee5c\" name=\"vg_b-1d-.ic2\" />\n        <part crc=\"d0d33673\" name=\"vg_b-1f-.ic3\" />\n        <part crc=\"aae81695\" name=\"vg_b-1h-.ic4\" />\n    </rom>",
+   "size": 1376384,
+   "sha256": "184273358884756791afa635552554f83fd3d2494ab3e7cd09ea3cd81a13b138"
+  },
+  {
+   "title": "Meikyu Jima",
+   "output": "kikcubic.rom",
+   "archives": [
+    "kikcubic.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"kikcubic.zip\">\n    <part>02 05 00 00 ff ff ff ff d5 ff 80 80 80 00 01 80 04 03 02 01 00 06 00 05 13 14 00 00 11 12 17 00 0c 0b 0a 09 00 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff d5 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"9cef394a\" name=\"mqj_a-p0-.ic4\" />\n        <part crc=\"bbcf3582\" name=\"mqj_a-sp-.ic34\" />\n        <part crc=\"d9bcf4cd\" name=\"mqj_a-b0-.ic37\" />\n        <part crc=\"54a0abe1\" name=\"mqj_a-b1-.ic38\" />\n        <part repeat=\"0x8000\">00</part>\n        <part crc=\"54762956\" name=\"mqj_a-v0-.ic31\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"975585c5\" name=\"mqj_a-c0-.ic71\" />\n        <part crc=\"49d9936d\" name=\"mqj_a-c1-.ic72\" />\n        <part crc=\"7fb0c58f\" name=\"mqj_a-00-.ic97\" />\n        <part crc=\"3a189205\" name=\"mqj_a-10-.ic95\" />\n    </rom>",
+   "size": 1179776,
+   "sha256": "a6017e1dd324b5e3d04c1650c8a5777238c0e8b73555da3b9e853f74678d23e4"
+  },
+  {
+   "title": "Match It",
+   "output": "matchit.rom",
+   "archives": [
+    "matchit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"matchit.zip\">\n    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"c7190125\" name=\"sis_a-27-i.ic27\" />\n        <part crc=\"51b0a26c\" name=\"sis_a-22-.ic22\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"80448f72\" name=\"sd.ic14\" />\n        <part crc=\"e19276a9\" name=\"c2l.ic51\" />\n        <part crc=\"e1dc099e\" name=\"c2h.ic50\" />\n        <part crc=\"10fde9fb\" name=\"c0l.ic53\" />\n    </rom>",
+   "size": 1572992,
+   "sha256": "d60f0b1f9475760f44a156278ab402e0faed7bdf97974af07e5f7058296d943f"
+  },
+  {
+   "title": "Buccaneers",
+   "output": "buccanrs.rom",
+   "archives": [
+    "buccanrs.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"buccanrs.zip\">\n    <part>03 00 00 00 ff ff ff ff 7f ff 00 80 80 01 02 80 00 00 00 00 11 00 14 13 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 7f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"bf1d7e6f\" name=\"bc-011_k-163.u58\" offset=\"0x0\" length=\"0x8000\" />\n        <part crc=\"eb65f8c3\" name=\"bc-001_k-0161.u128\" />\n        <part crc=\"87303ba8\" name=\"bc-012_k-163.u25\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"36ee1dac\" name=\"bc-002_k-0161.u74\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"95e3c517\" name=\"bc-003_k-0161.u212\" />\n        <part crc=\"fe2377ab\" name=\"bc-004_k-0161.u189\" />\n        <part crc=\"16dc435f\" name=\"bc-005_k-0161.u113\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"4fe3bf97\" name=\"bc-006_k-161.u80\" />\n        <part crc=\"16dc435f\" name=\"bc-005_k-0161.u113\" offset=\"0x10000\" length=\"0x10000\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"078aef7f\" name=\"bc-008_k-161.u52\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"f650fa90\" name=\"bc-007_k-161.u70\" />\n        <part crc=\"078aef7f\" name=\"bc-008_k-161.u52\" offset=\"0x10000\" length=\"0x10000\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"2d383ff8\" name=\"bc-010_k-163.u27\" />\n        <part crc=\"0c6188fb\" name=\"bc-009_k-163.u49\" />\n    </rom>",
+   "size": 1441920,
+   "sha256": "ac726ea28a8f046909ef3e112097f1f0375fc6864e19f5cb72cdaa6602372e82"
+  },
+  {
+   "title": "Bowmen",
+   "output": "bowmen.rom",
+   "archives": [
+    "bowmen.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"bowmen.zip\">\n    <part>05 00 00 00 ff ff ff ff ff ff 00 80 80 01 02 80 00 00 00 00 11 00 14 13 04 03 02 01 00 06 07 05 0c 0b 0a 09 12 0e 0f 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"e8dcabb6\" name=\"4_27256.bin\" />\n        <part crc=\"477a5756\" name=\"2_27c512.bin\" />\n        <part crc=\"9c8af1eb\" name=\"3_27c512.bin\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"456c478b\" name=\"1_27c512.bin\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"782b0b7f\" name=\"8_27c512.bin\" />\n        <part crc=\"449720ea\" name=\"7_27c512.bin\" />\n        <part crc=\"8cf4e040\" name=\"10_27c512.bin\" />\n        <part crc=\"3c06fdf7\" name=\"9_27c512.bin\" />\n        <part repeat=\"0x60000\">00</part>\n        <part crc=\"5bac2567\" name=\"5_27c040.bin\" />\n        <part crc=\"35b3b7bc\" name=\"6_27c4001.bin\" />\n    </rom>",
+   "size": 2228352,
+   "sha256": "e020f84a9cd2945b4d9a405dc261bd67e904e1632e265d071b0c6db5605b01ea"
+  },
+  {
+   "title": "Buccaneers (Set 2)",
+   "output": "buccanrsa.rom",
+   "archives": [
+    "buccanrsa.zip",
+    "buccanrs.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"buccanrsa.zip|buccanrs.zip\">\n    <part>03 00 00 00 ff ff ff ff 7f ff 00 80 80 01 02 80 13 14 00 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 7f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"6b657ef1\" name=\"bc-011\" />\n        <part crc=\"eb65f8c3\" name=\"bc-001_k-0161.u128\" />\n        <part crc=\"87303ba8\" name=\"bc-012_k-163.u25\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"36ee1dac\" name=\"bc-002_k-0161.u74\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"95e3c517\" name=\"bc-003_k-0161.u212\" />\n        <part crc=\"fe2377ab\" name=\"bc-004_k-0161.u189\" />\n        <part crc=\"16dc435f\" name=\"bc-005_k-0161.u113\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"4fe3bf97\" name=\"bc-006_k-161.u80\" />\n        <part crc=\"16dc435f\" name=\"bc-005_k-0161.u113\" offset=\"0x10000\" length=\"0x10000\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"078aef7f\" name=\"bc-008_k-161.u52\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"f650fa90\" name=\"bc-007_k-161.u70\" />\n        <part crc=\"078aef7f\" name=\"bc-008_k-161.u52\" offset=\"0x10000\" length=\"0x10000\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"2d383ff8\" name=\"bc-010_k-163.u27\" />\n        <part crc=\"0c6188fb\" name=\"bc-009_k-163.u49\" />\n    </rom>",
+   "size": 1441920,
+   "sha256": "7d0dbf9c70a2765ccc5202b4fadf4669fbecdca795929e7b9da111ea98d6c52b"
+  },
+  {
+   "title": "Buccaneers (Set 3, Harder)",
+   "output": "buccanrsb.rom",
+   "archives": [
+    "buccanrsb.zip",
+    "buccanrs.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"buccanrsb.zip|buccanrs.zip\">\n    <part>03 00 00 00 ff ff ff ff 7f ff 00 80 80 01 02 80 00 00 00 00 11 00 14 13 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 7f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"dcad3a8b\" name=\"rr_du.u58\" />\n        <part crc=\"eb65f8c3\" name=\"bc-001_k-0161.u128\" />\n        <part crc=\"87303ba8\" name=\"bc-012_k-163.u25\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"36ee1dac\" name=\"bc-002_k-0161.u74\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"95e3c517\" name=\"bc-003_k-0161.u212\" />\n        <part crc=\"fe2377ab\" name=\"bc-004_k-0161.u189\" />\n        <part crc=\"16dc435f\" name=\"bc-005_k-0161.u113\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"4fe3bf97\" name=\"bc-006_k-161.u80\" />\n        <part crc=\"16dc435f\" name=\"bc-005_k-0161.u113\" offset=\"0x10000\" length=\"0x10000\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"078aef7f\" name=\"bc-008_k-161.u52\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"f650fa90\" name=\"bc-007_k-161.u70\" />\n        <part crc=\"078aef7f\" name=\"bc-008_k-161.u52\" offset=\"0x10000\" length=\"0x10000\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"2d383ff8\" name=\"bc-010_k-163.u27\" />\n        <part crc=\"0c6188fb\" name=\"bc-009_k-163.u49\" />\n    </rom>",
+   "size": 1441920,
+   "sha256": "3d3ac641d0d3e76c251c1c80d3f5b58bae131968e44246295172491ba0ff1f90"
+  },
+  {
+   "title": "Captain X",
+   "output": "captainx.rom",
+   "archives": [
+    "captainx.zip",
+    "buccanrs.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"captainx.zip|buccanrs.zip\">\n    <part>04 00 00 00 ff ff ff ff 7f ff 00 80 80 01 02 80 00 00 00 00 11 00 14 13 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 7f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"1a80f2ba\" name=\"11.bin\" offset=\"0x0\" length=\"0x8000\" />\n        <part crc=\"eb65f8c3\" name=\"1.bin\" />\n        <part crc=\"87303ba8\" name=\"12.bin\" />\n        <part crc=\"33b737f9\" name=\"68705r3\" />\n        <part repeat=\"0x17000\">00</part>\n        <part crc=\"36ee1dac\" name=\"2.bin\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"95e3c517\" name=\"7.bin\" />\n        <part crc=\"fe2377ab\" name=\"8.bin\" />\n        <part crc=\"ebe12ed8\" name=\"3.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"4fe3bf97\" name=\"4.bin\" />\n        <part crc=\"ebe12ed8\" name=\"3.bin\" offset=\"0x10000\" length=\"0x10000\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"078aef7f\" name=\"6.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"f650fa90\" name=\"5.bin\" />\n        <part crc=\"078aef7f\" name=\"6.bin\" offset=\"0x10000\" length=\"0x10000\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"2d383ff8\" name=\"10.bin\" />\n        <part crc=\"0c6188fb\" name=\"9.bin\" />\n    </rom>",
+   "size": 1441920,
+   "sha256": "43bc4983d8830bcfe8f3a778d03f33dca6084d507f53d848ebbb2deb0ac82047"
+  },
+  {
+   "title": "Kickle Cubele",
+   "output": "kikcubicb.rom",
+   "archives": [
+    "kikcubicb.zip",
+    "kikcubic.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"kikcubicb.zip|kikcubic.zip\">\n    <part>02 05 00 00 ff ff ff ff d5 ff 80 80 80 00 01 80 04 03 02 01 00 06 00 05 13 14 00 00 11 12 17 00 0c 0b 0a 09 00 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff d5 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"d3a589ba\" name=\"1.bin\" />\n        <part crc=\"bbcf3582\" name=\"2.bin\" />\n        <part crc=\"9ae1e1a6\" name=\"4.bin\" />\n        <part crc=\"a5a6bffd\" name=\"5.bin\" offset=\"0x0\" length=\"0x8000\" />\n        <part crc=\"a5a6bffd\" name=\"5.bin\" offset=\"0x0\" length=\"0x8000\" />\n        <part repeat=\"0x8000\">00</part>\n        <part crc=\"54762956\" name=\"3.bin\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"1788d51a\" name=\"7.bin\" />\n        <part crc=\"49d9936d\" name=\"6.bin\" />\n        <part crc=\"0f0cac92\" name=\"11.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"7d3822a8\" name=\"10.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"0f0cac92\" name=\"11.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"7d3822a8\" name=\"10.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"56fb4fa3\" name=\"9.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"947dbd4e\" name=\"8.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"56fb4fa3\" name=\"9.bin\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"947dbd4e\" name=\"8.bin\" offset=\"0x0\" length=\"0x10000\" />\n    </rom>",
+   "size": 1179776,
+   "sha256": "3c839ee2fa9ea03b468e412365f5e38e85a11cecb5e1f0be7963a5408cff669d"
+  },
+  {
+   "title": "Match It (Bootleg)",
+   "output": "matchitb.rom",
+   "archives": [
+    "matchitb.zip",
+    "matchit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"matchitb.zip|matchit.zip\">\n    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"299815f7\" name=\"2.11d\" />\n        <part crc=\"0350f6e2\" name=\"3.11c\" />\n        <part crc=\"51b0a26c\" name=\"1.2c\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"92f0093d\" name=\"2.7b\" />\n        <part crc=\"116a049c\" name=\"3.6c\" />\n        <part crc=\"6840692b\" name=\"4.7c\" />\n        <part crc=\"92ffe22a\" name=\"5.9c\" />\n        <part crc=\"1c0e221c\" name=\"4.3j\" />\n        <part crc=\"8a7d8284\" name=\"5.4j\" />\n        <part crc=\"48e1d043\" name=\"8.1l\" />\n        <part crc=\"3feff3f2\" name=\"9.2l\" />\n        <part crc=\"b76a517d\" name=\"10.3l\" />\n        <part crc=\"8ff5ee7a\" name=\"11.5l\" />\n        <part crc=\"64e5d837\" name=\"12.6l\" />\n        <part crc=\"02c1b2c4\" name=\"13.7l\" />\n        <part crc=\"f5a8370e\" name=\"14.8l\" />\n        <part crc=\"7a9b7671\" name=\"15.10l\" />\n        <part crc=\"7fb396ad\" name=\"16.11l\" />\n        <part crc=\"fb83c652\" name=\"17.12l\" />\n        <part crc=\"d8b689e9\" name=\"18.13l\" />\n        <part crc=\"e6611947\" name=\"19.14l\" />\n        <part crc=\"473b349a\" name=\"6.5j\" />\n        <part crc=\"d9a60285\" name=\"7.6j\" />\n    </rom>",
+   "size": 1572992,
+   "sha256": "d60f0b1f9475760f44a156278ab402e0faed7bdf97974af07e5f7058296d943f"
+  },
+  {
+   "title": "Shisensho - Joshiryo-Hen (Japan, Set 1)",
+   "output": "shisen.rom",
+   "archives": [
+    "shisen.zip",
+    "matchit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"shisen.zip|matchit.zip\">\n    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"feaf8b13\" name=\"sis_a-27-d.ic27\" />\n        <part crc=\"51b0a26c\" name=\"sis_a-22-.ic22\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"80448f72\" name=\"sd.ic14\" />\n        <part crc=\"e19276a9\" name=\"c2l.ic51\" />\n        <part crc=\"e1dc099e\" name=\"c2h.ic50\" />\n        <part crc=\"10fde9fb\" name=\"c0l.ic53\" />\n    </rom>",
+   "size": 1572992,
+   "sha256": "244485cffe30092222c290cda051aec445d1f3dac0ccb602086691ef8fc478c2"
+  },
+  {
+   "title": "Shisensho - Joshiryo-Hen (Japan, Set 2)",
+   "output": "shisena.rom",
+   "archives": [
+    "shisena.zip",
+    "matchit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"shisena.zip|matchit.zip\">\n    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"de2ecf05\" name=\"sis_a-27-a.ic27\" />\n        <part crc=\"51b0a26c\" name=\"sis_a-22-.ic22\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"80448f72\" name=\"sd.ic14\" />\n        <part crc=\"e19276a9\" name=\"c2l.ic51\" />\n        <part crc=\"e1dc099e\" name=\"c2h.ic50\" />\n        <part crc=\"10fde9fb\" name=\"c0l.ic53\" />\n    </rom>",
+   "size": 1572992,
+   "sha256": "24bc51907bcad10d9e6e5ac3a15c66ca3a2797181b0ae9b15284740f5a53efe4"
+  },
+  {
+   "title": "Sichuan II (Bootleg, Set 1)",
+   "output": "sichuan2.rom",
+   "archives": [
+    "sichuan2.zip",
+    "matchit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"sichuan2.zip|matchit.zip\">\n    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"98a2459b\" name=\"6.11d\" />\n        <part crc=\"0350f6e2\" name=\"7.11c\" />\n        <part crc=\"51b0a26c\" name=\"1.2c\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"92f0093d\" name=\"2.7b\" />\n        <part crc=\"116a049c\" name=\"3.6c\" />\n        <part crc=\"6840692b\" name=\"4.7c\" />\n        <part crc=\"92ffe22a\" name=\"5.9c\" />\n        <part crc=\"1c0e221c\" name=\"8.3j\" />\n        <part crc=\"8a7d8284\" name=\"9.4j\" />\n        <part crc=\"48e1d043\" name=\"12.1l\" />\n        <part crc=\"3feff3f2\" name=\"13.2l\" />\n        <part crc=\"b76a517d\" name=\"14.3l\" />\n        <part crc=\"8ff5ee7a\" name=\"15.5l\" />\n        <part crc=\"64e5d837\" name=\"16.6l\" />\n        <part crc=\"02c1b2c4\" name=\"17.7l\" />\n        <part crc=\"f5a8370e\" name=\"18.8l\" />\n        <part crc=\"7a9b7671\" name=\"19.10l\" />\n        <part crc=\"7fb396ad\" name=\"20.11l\" />\n        <part crc=\"fb83c652\" name=\"21.12l\" />\n        <part crc=\"d8b689e9\" name=\"22.13l\" />\n        <part crc=\"e6611947\" name=\"23.14l\" />\n        <part crc=\"473b349a\" name=\"11.5j\" />\n        <part crc=\"d9a60285\" name=\"10.6j\" />\n    </rom>",
+   "size": 1572992,
+   "sha256": "d41927af168ad26d0bc4b8bcdc6eafb279d367efb1e4be9c012d17563d217275"
+  },
+  {
+   "title": "Sichuan II (Bootleg, Set 2)",
+   "output": "sichuan2a.rom",
+   "archives": [
+    "sichuan2a.zip",
+    "matchit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"sichuan2a.zip|matchit.zip\">\n    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"f8ac05ef\" name=\"ic06.a6\" />\n        <part crc=\"0350f6e2\" name=\"ic07.03\" />\n        <part crc=\"51b0a26c\" name=\"ic01.01\" />\n        <part repeat=\"0x10000\">00</part>\n        <part crc=\"92f0093d\" name=\"ic02.02\" />\n        <part crc=\"116a049c\" name=\"ic03.03\" />\n        <part crc=\"6840692b\" name=\"ic04.04\" />\n        <part crc=\"92ffe22a\" name=\"ic05.05\" />\n        <part crc=\"1c0e221c\" name=\"ic08.04\" />\n        <part crc=\"8a7d8284\" name=\"ic09.05\" />\n        <part crc=\"48e1d043\" name=\"ic12.08\" />\n        <part crc=\"3feff3f2\" name=\"ic13.09\" />\n        <part crc=\"b76a517d\" name=\"ic14.10\" />\n        <part crc=\"8ff5ee7a\" name=\"ic15.11\" />\n        <part crc=\"64e5d837\" name=\"ic16.12\" />\n        <part crc=\"02c1b2c4\" name=\"ic17.13\" />\n        <part crc=\"f5a8370e\" name=\"ic18.14\" />\n        <part crc=\"7a9b7671\" name=\"ic19.15\" />\n        <part crc=\"7fb396ad\" name=\"ic20.16\" />\n        <part crc=\"fb83c652\" name=\"ic21.17\" />\n        <part crc=\"d8b689e9\" name=\"ic22.18\" />\n        <part crc=\"e6611947\" name=\"ic23.19\" />\n        <part crc=\"473b349a\" name=\"ic10.06\" />\n        <part crc=\"d9a60285\" name=\"ic11.07\" />\n    </rom>",
+   "size": 1572992,
+   "sha256": "341bd202d09a22fd56a08b2e66b4ea0ec0ba4da497f0ba1198a06a8146a953fa"
+  },
+  {
+   "title": "Vigilante (Bootleg)",
+   "output": "vigilantbl.rom",
+   "archives": [
+    "vigilantbl.zip",
+    "vigilant.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"vigilantbl.zip|vigilant.zip\">\n    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"9dcca081\" name=\"g07_c03.bin\" />\n        <part crc=\"10582b2d\" name=\"g05_c02.bin\" />\n        <part crc=\"e0159105\" name=\"j07_c04.bin\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"9b85101d\" name=\"d04_c01.bin\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"01579d20\" name=\"f05_c08.bin\" />\n        <part crc=\"4f5872f0\" name=\"h05_c09.bin\" />\n        <part crc=\"10af8eb2\" name=\"n07_c12.bin\" />\n        <part crc=\"9576f304\" name=\"k07_c10.bin\" />\n        <part crc=\"b1d9d4dc\" name=\"o07_c13.bin\" />\n        <part crc=\"4598be4a\" name=\"l07_c11.bin\" />\n        <part crc=\"f5425e42\" name=\"t07_c16.bin\" />\n        <part crc=\"cb50a17c\" name=\"p07_c14.bin\" />\n        <part crc=\"959ba3c7\" name=\"v07_c17.bin\" />\n        <part crc=\"7f2e91c5\" name=\"s07_c15.bin\" />\n        <part crc=\"81b1ee5c\" name=\"d01_c05.bin\" />\n        <part crc=\"d0d33673\" name=\"e01_c06.bin\" />\n        <part crc=\"aae81695\" name=\"f01_c07.bin\" />\n    </rom>",
+   "size": 1376384,
+   "sha256": "ed7cc8b92c42c303d75ec18790762bcde6a94793bf48c25f445e5df406ff7dc2"
+  },
+  {
+   "title": "Vigilante (Japan, Rev D)",
+   "output": "vigilantd.rom",
+   "archives": [
+    "vigilantd.zip",
+    "vigilant.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"vigilantd.zip|vigilant.zip\">\n    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"ba848713\" name=\"vg_a-8h-d.ic55\" />\n        <part crc=\"10582b2d\" name=\"vg_a-5j-d.ic37\" />\n        <part crc=\"3b12b1d8\" name=\"vg_a-8l-d.ic57\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"9b85101d\" name=\"vg_a-4d-d.ic26\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"ee7a6c2f\" name=\"613.ic34\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"6422e8ba\" name=\"614.ic35\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"9e2f8759\" name=\"619.ic2\" />\n        <part crc=\"85057c81\" name=\"612.ic4\" offset=\"0x0\" length=\"0x10000\" />\n    </rom>",
+   "size": 1376384,
+   "sha256": "a1c7d3f5faa20b678b6e07456ed565505cee3eea38d1f3530ad8e512b86a1d7a"
+  },
+  {
+   "title": "Vigilante (US)",
+   "output": "vigilanto.rom",
+   "archives": [
+    "vigilanto.zip",
+    "vigilant.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"vigilanto.zip|vigilant.zip\">\n    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"8d15109e\" name=\"vg_a-8h-.ic55\" />\n        <part crc=\"10582b2d\" name=\"vg_a-5j-.ic37\" />\n        <part crc=\"7f95799b\" name=\"vg_a-8l-.ic57\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"9b85101d\" name=\"vg_a-4d-.ic26\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"ee7a6c2f\" name=\"613.ic34\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"6422e8ba\" name=\"614.ic35\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"9e2f8759\" name=\"619.ic2\" />\n        <part crc=\"85057c81\" name=\"612.ic4\" offset=\"0x0\" length=\"0x10000\" />\n    </rom>",
+   "size": 1376384,
+   "sha256": "8cfcbce72b8e857c7bf1345f0102f3d2c5cdb9cedb6f28c82d9f096424ef0171"
+  },
+  {
+   "title": "Vigilante (US, Rev B)",
+   "output": "vigilantb.rom",
+   "archives": [
+    "vigilantb.zip",
+    "vigilant.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"vigilantb.zip|vigilant.zip\">\n    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"05350c2a\" name=\"vg_a-8h-b.ic55\" />\n        <part crc=\"10582b2d\" name=\"vg_a-5j-.ic37\" />\n        <part crc=\"7f95799b\" name=\"vg_a-8l-.ic57\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"9b85101d\" name=\"vg_a-4d-.ic26\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"ee7a6c2f\" name=\"613.ic34\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"6422e8ba\" name=\"614.ic35\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"9e2f8759\" name=\"619.ic2\" />\n        <part crc=\"85057c81\" name=\"612.ic4\" offset=\"0x0\" length=\"0x10000\" />\n    </rom>",
+   "size": 1376384,
+   "sha256": "c1121b1e0c0b0b62fb062c1730b6921d2b9d4c9c04342b7652f0170de8baac4e"
+  },
+  {
+   "title": "Vigilante (US, Rev G)",
+   "output": "vigilantg.rom",
+   "archives": [
+    "vigilantg.zip",
+    "vigilant.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"vigilantg.zip|vigilant.zip\">\n    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"9444c04e\" name=\"vg_a-8h-g.ic55\" />\n        <part crc=\"10582b2d\" name=\"vg_a-5j-.ic37\" />\n        <part crc=\"7f95799b\" name=\"vg_a-8l-.ic57\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"9b85101d\" name=\"vg_a-4d-.ic26\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"01579d20\" name=\"vg_b-4f-.ic34\" />\n        <part crc=\"4f5872f0\" name=\"vg_b-4j-.ic35\" />\n        <part crc=\"fbe9552d\" name=\"vg_b-6l-.ic62\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"vg_b-6k-.ic61\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"vg_b-6l-.ic62\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"vg_b-6k-.ic61\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"vg_b-6p-.ic64\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"vg_b-6n-.ic63\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"vg_b-6p-.ic64\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"vg_b-6n-.ic63\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"81b1ee5c\" name=\"vg_b-1d-.ic2\" />\n        <part crc=\"d0d33673\" name=\"vg_b-1f-.ic3\" />\n        <part crc=\"aae81695\" name=\"vg_b-1h-.ic4\" />\n    </rom>",
+   "size": 1376384,
+   "sha256": "13dc7664958d38be8c7cf58b6c1abffbbebe6113ca1ddad54d1854a6f4f3686f"
+  },
+  {
+   "title": "Vigilante (World, Rev A)",
+   "output": "vigilanta.rom",
+   "archives": [
+    "vigilanta.zip",
+    "vigilant.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"vigilanta.zip|vigilant.zip\">\n    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"97df1454\" name=\"vg_a-8h-a.ic55\" />\n        <part crc=\"10582b2d\" name=\"vg_a-5j-a.ic37\" />\n        <part crc=\"690d812f\" name=\"vg_a-8l-a.ic57\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"9b85101d\" name=\"vg_a-4d-a.ic26\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"ee7a6c2f\" name=\"613.ic34\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"6422e8ba\" name=\"614.ic35\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"9e2f8759\" name=\"619.ic2\" />\n        <part crc=\"85057c81\" name=\"612.ic4\" offset=\"0x0\" length=\"0x10000\" />\n    </rom>",
+   "size": 1376384,
+   "sha256": "636df085e347981bb5d5a8821f971ad42b6496125610010ad0b13b656975cdf3"
+  },
+  {
+   "title": "Vigilante (World, Rev C)",
+   "output": "vigilantc.rom",
+   "archives": [
+    "vigilantc.zip",
+    "vigilant.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"vigilantc.zip|vigilant.zip\">\n    <part>01 00 00 00 ff ff ff ff fd ff 80 80 80 00 01 80 13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05 0c 0b 0a 09 12 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"d72682e8\" name=\"vg_a-8h-c.ic55\" />\n        <part crc=\"10582b2d\" name=\"vg_a-5j-.ic37\" />\n        <part crc=\"690d812f\" name=\"vg_a-8l-a.ic57\" />\n        <part repeat=\"0x18000\">00</part>\n        <part crc=\"9b85101d\" name=\"vg_a-4d-.ic26\" />\n        <part repeat=\"0x30000\">00</part>\n        <part crc=\"ee7a6c2f\" name=\"613.ic34\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"6422e8ba\" name=\"614.ic35\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"fbe9552d\" name=\"616.ic62\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"ae09d5c0\" name=\"615.ic61\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x0\" length=\"0x10000\" />\n        <part crc=\"afb77461\" name=\"618.ic64\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"5065cd35\" name=\"617.ic63\" offset=\"0x10000\" length=\"0x10000\" />\n        <part crc=\"9e2f8759\" name=\"619.ic2\" />\n        <part crc=\"85057c81\" name=\"612.ic4\" offset=\"0x0\" length=\"0x10000\" />\n    </rom>",
+   "size": 1376384,
+   "sha256": "f89539d53513d94d1c9bea21334a0ed4c81b6edb39263a463ad03bbc7b5afcf0"
+  }
+ ]
+}

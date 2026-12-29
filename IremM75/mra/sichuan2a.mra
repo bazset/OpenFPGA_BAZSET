@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Sichuan II (Bootleg, Set 2)</name>
+  <setname>sichuan2a</setname>
+  <rom index="0" zip="sichuan2a.zip|matchit.zip">
+    <part>06 00 00 00 ff ff ff ff f9 ff 80 80 80 00 01 80 01 02 03 04 05 06 07 00 09 0a 0b 0c 0d 0e 0f 00 11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff f9 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="f8ac05ef" name="ic06.a6" />
+        <part crc="0350f6e2" name="ic07.03" />
+        <part crc="51b0a26c" name="ic01.01" />
+        <part repeat="0x10000">00</part>
+        <part crc="92f0093d" name="ic02.02" />
+        <part crc="116a049c" name="ic03.03" />
+        <part crc="6840692b" name="ic04.04" />
+        <part crc="92ffe22a" name="ic05.05" />
+        <part crc="1c0e221c" name="ic08.04" />
+        <part crc="8a7d8284" name="ic09.05" />
+        <part crc="48e1d043" name="ic12.08" />
+        <part crc="3feff3f2" name="ic13.09" />
+        <part crc="b76a517d" name="ic14.10" />
+        <part crc="8ff5ee7a" name="ic15.11" />
+        <part crc="64e5d837" name="ic16.12" />
+        <part crc="02c1b2c4" name="ic17.13" />
+        <part crc="f5a8370e" name="ic18.14" />
+        <part crc="7a9b7671" name="ic19.15" />
+        <part crc="7fb396ad" name="ic20.16" />
+        <part crc="fb83c652" name="ic21.17" />
+        <part crc="d8b689e9" name="ic22.18" />
+        <part crc="e6611947" name="ic23.19" />
+        <part crc="473b349a" name="ic10.06" />
+        <part crc="d9a60285" name="ic11.07" />
+    </rom>
+</misterromdescription>

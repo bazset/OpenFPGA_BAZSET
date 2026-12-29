@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstreams",
+  "owner_hardware_result": "Owner: T01 test pack works perfectly on Analogue Pocket (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.IremM75/m75.rbf_r": "71312e74af689bc388d28825004b69d24d6cebf5198ae7ebdad274ff2f6e4c56",
+    "Cores/bazset.IremM75/bowmen.rbf_r": "f0079c4e33f1b55cea74c0152ebeb6088759b4b1a79c1eabeff0b5b4a6e96158",
+    "Cores/bazset.IremM75/m77.rbf_r": "33423227d712f0044d2b7371b4db451d758e6d9db14b286737fd9b16586f4fea",
+    "Cores/bazset.IremM75/m80.rbf_r": "c5e9dfba528ebf98467c76801979fd53d4c4ef4e1289b3d0892cde7df4919343"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence location and note, platform artwork, Pocket MRA recipes; ROMs removed",
+  "zip_sha256": "6ada02521b7aa79766c8643b00ecf4323714aad58a1ab312b901d9893cde66a3",
+  "zip_bytes": 2313459,
+  "builder_sha256": "0e1bab810635331dc8d4832b3c8d8b73f3833a78a0d2ae13a7302c34436b002b",
+  "rom_outputs_verified": 21,
+  "mra_sets": 21,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 1.249,
+  "permissions": "Core by Rodimus; permission for RodimusFVC cores confirmed by BAZSET. Notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate (rejects core_select object form)",
+    "Pocket screenshots on the game page",
+    "Dock and player 2 check"
+  ]
+}

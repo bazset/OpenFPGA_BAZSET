@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET IremM75 1.0.0 -->
+  <name>Kickle Cubele</name>
+  <setname>kikcubicb</setname>
+  <rom index="0" zip="kikcubicb.zip|kikcubic.zip">
+    <part>02 05 00 00 ff ff ff ff d5 ff 80 80 80 00 01 80 04 03 02 01 00 06 00 05 13 14 00 00 11 12 17 00 0c 0b 0a 09 00 0e 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff d5 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="d3a589ba" name="1.bin" />
+        <part crc="bbcf3582" name="2.bin" />
+        <part crc="9ae1e1a6" name="4.bin" />
+        <part crc="a5a6bffd" name="5.bin" offset="0x0" length="0x8000" />
+        <part crc="a5a6bffd" name="5.bin" offset="0x0" length="0x8000" />
+        <part repeat="0x8000">00</part>
+        <part crc="54762956" name="3.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="1788d51a" name="7.bin" />
+        <part crc="49d9936d" name="6.bin" />
+        <part crc="0f0cac92" name="11.bin" offset="0x0" length="0x10000" />
+        <part crc="7d3822a8" name="10.bin" offset="0x0" length="0x10000" />
+        <part crc="0f0cac92" name="11.bin" offset="0x0" length="0x10000" />
+        <part crc="7d3822a8" name="10.bin" offset="0x0" length="0x10000" />
+        <part crc="56fb4fa3" name="9.bin" offset="0x0" length="0x10000" />
+        <part crc="947dbd4e" name="8.bin" offset="0x0" length="0x10000" />
+        <part crc="56fb4fa3" name="9.bin" offset="0x0" length="0x10000" />
+        <part crc="947dbd4e" name="8.bin" offset="0x0" length="0x10000" />
+    </rom>
+</misterromdescription>

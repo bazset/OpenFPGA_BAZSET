@@ -1,0 +1,4 @@
+m75.rbf_r: worst setup slack +2.763 ns, no negative slack in any reported check
+bowmen.rbf_r: worst setup slack +2.953 ns, no negative slack in any reported check
+m77.rbf_r: worst setup slack +1.264 ns, no negative slack in any reported check
+m80.rbf_r: worst setup slack +1.249 ns, no negative slack in any reported check
