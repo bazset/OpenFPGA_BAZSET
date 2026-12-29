@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstreams",
+  "owner_hardware_result": "Owner tested the T01 pack on Analogue Pocket and reported that it works perfectly (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Technos68K/tk.rbf_r": "161a27eca7e3a3446b4d4c2ae5b5d77f85fda682b7e722dcf6d67c6f1bc3533d",
+    "Cores/bazset.Technos68K/wwf.rbf_r": "a27542052532aeb7653cee0172004632dc758568fb5ca9c1fa1a4eb307f21351"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, owner artwork, licence note, MRA recipes; ROMs removed",
+  "zip_sha256": "eafa92b935a4e4b7e273bb1ecbd1c0463fb9a1671c83ff96589144ac7ee7ff07",
+  "zip_bytes": 1443999,
+  "builder_sha256": "9463ea947d44859b71c9cd9e7d89eee3f291d1d058f64bfba650dd1d18fda464",
+  "rom_outputs_verified": 33,
+  "mra_sets": 33,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator 0.7.0 exit 0",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 1.127,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET. Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "Dock and players 3/4 hardware check",
+    "per-set hardware check"
+  ]
+}

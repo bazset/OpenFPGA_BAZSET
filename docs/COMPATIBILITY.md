@@ -29,6 +29,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 <!-- catalogue:status:released -->
 | Core | Status | Published version | Original display | Multiplayer notes | Download |
 | --- | --- | --- | --- | --- | --- |
+| [Technos 68000 Multicore](../Technos68K/) | Released | 1.0.0 | Horizontal | Owner-tested; timing passes (+1.127 ns worst setup slack); not every set individually verified; Dock and players 3 and 4 not verified; high scores are not saved; no DIP switch menu | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos68K/Technos68K_Pocket.zip) |
 | [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) | 🟢 Released | 1.0.3 (P011) | Vertical | Four owner-tested game families, five selectable sets; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) |
 | [B.Rap Boys](../B_Rap_Boys/) | 🟢 Released | M15 (0.1.1-m15) | Horizontal | Three-player mapping documented; external controllers not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip) |
 | [Blood Warrior](../Blood_Warrior/) | 🟢 Released | R16 (0.1.1) | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip) |
@@ -105,6 +106,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 <!-- catalogue:rom:released -->
 | Core | Input archive | Control reference | ROM Builder |
 | --- | --- | --- | --- |
+| [Technos 68000 Multicore](../Technos68K/) | 33 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos68K/BAZSET_Technos68K_ROM_Builder.exe) &middot; [MRAs](../Technos68K/mra/README.md) | Assets/technos68k/common/ |
 | [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) |asuka.zip, earthjkr.zip, galmedes.zip, asukaj.zip, mofflott.zip | [Guide](../Asuka_and_Asuka/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [B.Rap Boys](../B_Rap_Boys/) | `brapboys.zip (World)` | [Guide](../B_Rap_Boys/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Blood Warrior](../Blood_Warrior/) | `bloodwar.zip`, `oedfight.zip` (parent `bloodwar.zip` if needed) | [Guide](../Blood_Warrior/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |

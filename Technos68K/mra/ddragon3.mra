@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>Double Dragon 3- The Rosetta Stone</name>
+  <setname>ddragon3</setname>
+  <rom index="0" zip="ddragon3.zip"><part>03 00 00 00 ff ff ff ff ff ff 7f ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 43 42 40 41 44 45 46 55 00 00 00 00 00 00 00 00 11 12 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ad50e92c" name="30a15-0.ic79" />
+        <part repeat="0x60000">00</part>
+        <part crc="f42fe016" name="30a14-0.ic78" />
+        <part repeat="0x40000">00</part>
+        <part crc="1e974d9b" name="30a13-0.ic43" />
+        <part repeat="0x30000">00</part>
+        <part crc="c3ad40f3" name="30j-8.ic73" />
+        <part repeat="0x40000">00</part>
+        <interleave input="8" output="16">
+      <part crc="9bf1538e" name="30j-6.ic5" offset="0x0" length="0x40000" map="01" />
+      <part crc="89d58d32" name="30j-7.ic4" offset="0x0" length="0x40000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="0f74ea1c" name="30j-4.ic7" offset="0x0" length="0x40000" map="01" />
+      <part crc="8f671a62" name="30j-5.ic6" offset="0x0" length="0x40000" map="10" />
+      </interleave>
+    <part repeat="0x500000">00</part>
+        <interleave input="8" output="32">
+      <part crc="b3151871" name="30j-3.ic9" offset="0x0" length="0x80000" map="0001" />
+      <part crc="41c6fb08" name="30j-2.ic11" offset="0x0" length="0x80000" map="0010" />
+      <part crc="67a6f114" name="30j-1.ic13" offset="0x0" length="0x80000" map="0100" />
+      <part crc="f15dafbe" name="30j-0.ic15" offset="0x0" length="0x80000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="20d64bea" name="30a12-0.ic8" offset="0x0" length="0x10000" map="0001" />
+      <part crc="785d71b0" name="30a11-0.ic10" offset="0x0" length="0x10000" map="0010" />
+      <part crc="15e43d12" name="30a10-0.ic12" offset="0x0" length="0x10000" map="0100" />
+      <part crc="5a47e7a4" name="30a9-0.ic14" offset="0x0" length="0x10000" map="1000" />
+      </interleave>
+    <part repeat="0x1C0000">00</part>
+    </rom>
+</misterromdescription>

@@ -1,0 +1,2 @@
+tk.rbf_r: worst setup slack +1.127 ns, no negative slack in any reported check
+wwf.rbf_r: worst setup slack +1.844 ns, no negative slack in any reported check

@@ -1,0 +1,56 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>Double Dragon 3- The Rosetta Stone (Bootleg)</name>
+  <setname>ddragon3b</setname>
+  <rom index="0" zip="ddragon3b.zip|ddragon3.zip"><part>04 00 00 00 ff ff ff ff ff ff 7f ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 43 42 40 41 44 45 46 55 00 00 00 00 00 00 00 00 11 12 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="bc05763b" name="dd3.03" />
+        <part repeat="0x60000">00</part>
+        <part crc="68321d8b" name="dd3.01" />
+        <part crc="38d9ae75" name="dd3.02" />
+        <part repeat="0x40000">00</part>
+        <part crc="1e974d9b" name="dd3.06" />
+        <part repeat="0x30000">00</part>
+        <part crc="3af21dbe" name="dd3.j7" />
+        <part crc="c28b53cd" name="dd3.j8" />
+        <part repeat="0x40000">00</part>
+        <interleave input="8" output="16">
+      <part crc="9bf1538e" name="dd3.e" offset="0x0" length="0x40000" map="01" />
+      <part crc="89d58d32" name="dd3.f" offset="0x0" length="0x40000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="0f74ea1c" name="dd3.a" offset="0x0" length="0x40000" map="01" />
+      <part crc="8f671a62" name="dd3.b" offset="0x0" length="0x40000" map="10" />
+      </interleave>
+    <part repeat="0x500000">00</part>
+        <interleave input="8" output="32">
+      <part crc="726c49b7" name="dd3.3e" offset="0x0" length="0x20000" map="0001" />
+      <part crc="8c71eb06" name="dd3.2e" offset="0x0" length="0x20000" map="0010" />
+      <part crc="04420cc8" name="dd3.1e" offset="0x0" length="0x20000" map="0100" />
+      <part crc="894734b3" name="dd3.0e" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="37a1c335" name="dd3.3d" offset="0x0" length="0x20000" map="0001" />
+      <part crc="3e134be9" name="dd3.2d" offset="0x0" length="0x20000" map="0010" />
+      <part crc="33f97b2f" name="dd3.1d" offset="0x0" length="0x20000" map="0100" />
+      <part crc="cd504584" name="dd3.0d" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="2bcfe63c" name="dd3.3c" offset="0x0" length="0x20000" map="0001" />
+      <part crc="b4115ef0" name="dd3.2c" offset="0x0" length="0x20000" map="0010" />
+      <part crc="0f9a8f2a" name="dd3.1c" offset="0x0" length="0x20000" map="0100" />
+      <part crc="38e8a9ad" name="dd3.0c" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="b864cf17" name="dd3.3b" offset="0x0" length="0x20000" map="0001" />
+      <part crc="4639333d" name="dd3.2b" offset="0x0" length="0x20000" map="0010" />
+      <part crc="15c91772" name="dd3.1b" offset="0x0" length="0x20000" map="0100" />
+      <part crc="80c1cb74" name="dd3.0b" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="20d64bea" name="dd3.3a" offset="0x0" length="0x10000" map="0001" />
+      <part crc="785d71b0" name="dd3.2a" offset="0x0" length="0x10000" map="0010" />
+      <part crc="15e43d12" name="dd3.1a" offset="0x0" length="0x10000" map="0100" />
+      <part crc="5a47e7a4" name="dd3.0a" offset="0x0" length="0x10000" map="1000" />
+      </interleave>
+    <part repeat="0x1C0000">00</part>
+    </rom>
+</misterromdescription>

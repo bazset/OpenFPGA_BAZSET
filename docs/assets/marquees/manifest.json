@@ -931,5 +931,25 @@
   "packaging_source": "Capcom6809/artwork/capcom6809.bin",
   "owner_approved": false,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "technos68k",
+  "name": "Technos 68000 Multicore",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/technos68k/marquee-color.jpg",
+  "sha256": "c52e6bf2383ab45ba4f8f0b1e19f0d58ce91c5626c7c2b08e32c832254c459b3",
+  "core_directory": "Technos68K",
+  "published_package": "Technos68K/Technos68K_Pocket.zip",
+  "platform_image": "Platforms/_images/technos68k.bin",
+  "artwork_bin_sha256": "e550f1514447c7e40230b48551b02fffcae9a905ce57b32dd7215b345c613547",
+  "new_zip_sha256": "eafa92b935a4e4b7e273bb1ecbd1c0463fb9a1671c83ff96589144ac7ee7ff07",
+  "new_zip_bytes": 1443999,
+  "bitstream_sha256": {
+   "Cores/bazset.Technos68K/tk.rbf_r": "161a27eca7e3a3446b4d4c2ae5b5d77f85fda682b7e722dcf6d67c6f1bc3533d",
+   "Cores/bazset.Technos68K/wwf.rbf_r": "a27542052532aeb7653cee0172004632dc758568fb5ca9c1fa1a4eb307f21351"
+  },
+  "packaging_source": "Technos68K/artwork/technos68k.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

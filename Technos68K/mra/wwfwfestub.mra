@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>WWF WrestleFest (US Bootleg)</name>
+  <setname>wwfwfestub</setname>
+  <rom index="0" zip="wwfwfestub.zip|wwfwfest.zip"><part>07 00 00 00 ff ff ff ff ff ef ff ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 00 13 0c 0b 09 0a 0d 0e 00 14 43 42 40 41 44 45 00 55 4b 4a 48 49 4c 4d 00 56 11 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ea73369c" name="3" />
+        <part repeat="0x40000">00</part>
+        <part crc="632bb3a4" name="2" />
+        <part repeat="0x40000">00</part>
+        <part crc="d9e8cda2" name="1" />
+        <part repeat="0x10000">00</part>
+        <part crc="520ef575" name="4" />
+        <part crc="6c522edb" name="wf_73a.rom" />
+        <part repeat="0x40000">00</part>
+        <interleave input="8" output="16">
+      <part crc="101f0136" name="7" offset="0x0" length="0x20000" map="01" />
+      <part crc="7b2ecba7" name="8" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="35e4d6eb" name="5" offset="0x0" length="0x20000" map="01" />
+      <part crc="a054a5b2" name="6" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <part repeat="0x580000">00</part>
+        <interleave input="8" output="32">
+      <part crc="e395cf1d" name="wf_09.rom" offset="0x0" length="0x100000" map="0001" />
+      <part crc="2ce545e8" name="wf_11.rom" offset="0x0" length="0x100000" map="0010" />
+      <part crc="79956cf8" name="wf_12.rom" offset="0x0" length="0x100000" map="0100" />
+      <part crc="dd387289" name="wf_15.rom" offset="0x0" length="0x100000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="b5a97465" name="wf_08.rom" offset="0x0" length="0x100000" map="0001" />
+      <part crc="00edb66a" name="wf_10.rom" offset="0x0" length="0x100000" map="0010" />
+      <part crc="74d774c3" name="wf_13.rom" offset="0x0" length="0x100000" map="0100" />
+      <part crc="44abe127" name="wf_14.rom" offset="0x0" length="0x100000" map="1000" />
+      </interleave>
+    </rom>
+</misterromdescription>

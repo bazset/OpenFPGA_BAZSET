@@ -152,3 +152,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - **Qualification:** These are historical MAME screenshots, not captures from the BAZSET Analogue Pocket cores. MAME machine records identify the source set; the stored snapshot itself may have been captured by an earlier MAME version. Game artwork remains the property of its respective rights holders.
 - Namco System 1 Multicore: platform artwork supplied by the BAZSET owner.
 - Capcom 6809 Multicore: original BAZSET lettering marquee. Title-screen reference images in `capcom6809/` are from https://github.com/RodimusFVC/Arcade-Capcom6809_MiSTer (`Useful Information/`).
+- Technos 68000 Multicore: marquee artwork supplied by the BAZSET owner.

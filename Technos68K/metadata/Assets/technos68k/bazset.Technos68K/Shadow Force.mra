@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>Shadow Force</name>
+  <setname>shadfrce</setname>
+  <rom index="0" zip="shadfrce.zip"><part>0a 00 00 00 ff ff ff ff ff fe ff ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 12 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fe ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="00985361" name="32a13-010.26" />
+        <part crc="3dc3a84a" name="32j15-01.14" />
+        <part crc="0c041e08" name="32a12-011.34" />
+        <part crc="ea03ca25" name="32a14-010.33" />
+        <part crc="65daf475" name="32j10-0.42" />
+        <part repeat="0x10000">00</part>
+        <part crc="7252d993" name="32j11-0.55" />
+        <part crc="16001e81" name="32j9-0.76" />
+        <part repeat="0x40000">00</part>
+        <part crc="f1cca740" name="32j1-0.4" />
+        <part crc="5fac3e01" name="32j2-0.5" />
+        <part crc="d297925e" name="32j3-0.6" />
+        <part repeat="0x300000">00</part>
+        <interleave input="8" output="32">
+            <part crc="1ebea5b6" name="32j4-0.12" offset="0x0" length="0x200000" map="0001" />
+            <part crc="600026b5" name="32j5-0.13" offset="0x0" length="0x200000" map="0010" />
+            <part crc="6cde8ebe" name="32j6-0.24" offset="0x0" length="0x200000" map="0100" />
+            <part crc="bcb37922" name="32j7-0.25" offset="0x0" length="0x200000" map="1000" />
+        </interleave>
+        <part crc="201bebf6" name="32j8-0.32" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,14 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>Block Out (Europe And Oceania)</name>
+  <setname>blockout3</setname>
+  <rom index="0" zip="blockout3.zip|blockout.zip"><part>08 00 00 00 ff ff ff ff ff ff ff ff 80 80 80 80 80 00 01 80 04 03 01 02 08 06 07 13 0c 0b 09 0a 10 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 12 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="36fc13a0" name="blockout-1-27c010-ic81.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="48916a07" name="blockout-2-27c010-ic91.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="3ea01f78" name="blockout-3-27256-ic73.bin" />
+        <part repeat="0x38000">00</part>
+        <part crc="15c5a99d" name="blockout-4-27c010-ic78.bin" />
+        <part repeat="0x20000">00</part>
+    </rom>
+</misterromdescription>

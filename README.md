@@ -10,7 +10,7 @@
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-56-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-57-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**55 public releases · 1 development / experimental projects · 56 total**
+**56 public releases · 1 development / experimental projects · 57 total**
 
 **525 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
@@ -589,6 +589,17 @@ Seven Sun Electronics arcade titles: Ikki, Markham, Strength &amp; Skill, BanBam
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_L_System/Taito_L_System_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Taito L System 1.0.0"></a><br>
 <sub>Build: 1.0.0 (P005) · Owner-tested; formal timing closure outstanding; Dock/multiplayer not independently verified</sub><br><br>
 <a href="Taito_L_System/">Game guide</a> · <a href="Taito_L_System/#pocket-setup">Setup</a> · <a href="Taito_L_System/#play-controls">Controls</a> · <a href="docs/assets/arcade/taitol-bazset.webp">Artwork</a>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="Technos68K/"><img src="docs/assets/arcade/technos68k/marquee-color.jpg" alt="Technos 68000 Multicore marquee" width="480"></a><br>
+<h3><a href="Technos68K/">Technos 68000 Multicore</a></h3>
+<strong>Technos Japan &middot; 1989-1993</strong><br>
+<em>Arcade Multi &middot; Action</em><br>
+<strong>33 sets</strong><br><br>
+Double Dragon 3, The Combatribes, Shadow Force, WWF WrestleFest, WWF Superstars, Block Out and Agress: seven Technos 68000 games in one Arcade Multi core. Owner-tested on Analogue Pocket.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos68K/Technos68K_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Technos 68000 Multicore 1.0.0"></a><br>
+<sub>1.0.0 &middot; Owner-tested</sub><br><br>
+<a href="Technos68K/">Game guide</a> &middot; <a href="Technos68K/#pocket-setup">Setup</a> &middot; <a href="Technos68K/#play-controls">Controls</a> &middot; <a href="Technos68K/mra/README.md">MRAs</a> &middot; <a href="docs/assets/arcade/technos68k/marquee-color.jpg">Artwork</a>
 </td>
 <td align="center" valign="top" width="50%">
 <a href="Technos6809/"><img src="docs/assets/arcade/technos6809/marquee-color.jpg" alt="Technos 6809 marquee" width="480"></a><br>

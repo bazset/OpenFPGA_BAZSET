@@ -1,0 +1,63 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>Double Dragon 3- The Rosetta Stone (Prototype)</name>
+  <setname>ddragon3p</setname>
+  <rom index="0" zip="ddragon3p.zip|ddragon3.zip"><part>03 00 00 00 ff ff ff ff ff ff 7f ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 43 42 40 41 44 45 46 55 00 00 00 00 00 00 00 00 11 12 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ad50e92c" name="30a15-0.ic79" />
+        <part repeat="0x60000">00</part>
+        <part crc="f42fe016" name="30a14-0.ic80" />
+        <part repeat="0x40000">00</part>
+        <part crc="1e974d9b" name="30a13-0.ic43" />
+        <part repeat="0x30000">00</part>
+        <part crc="3af21dbe" name="2.ic73" />
+        <part crc="c28b53cd" name="3.ic74" />
+        <part repeat="0x40000">00</part>
+        <interleave input="8" output="16">
+      <part crc="72fe2b16" name="30.ic13" offset="0x0" length="0x20000" map="01" />
+      <part crc="b036a27b" name="14.ic45" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="ab48a0c8" name="31.ic14" offset="0x0" length="0x20000" map="01" />
+      <part crc="24d0bf41" name="15.ic46" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="902744b9" name="21.ic25" offset="0x0" length="0x20000" map="01" />
+      <part crc="0768fedd" name="23.ic29" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="5b142d4d" name="22.ic26" offset="0x0" length="0x20000" map="01" />
+      <part crc="ec9db18a" name="24.ic30" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <part repeat="0x500000">00</part>
+        <interleave input="8" output="32">
+      <part crc="726c49b7" name="9.ic39" offset="0x0" length="0x20000" map="0001" />
+      <part crc="8c71eb06" name="4.ic33" offset="0x0" length="0x20000" map="0010" />
+      <part crc="04420cc8" name="16.ic19" offset="0x0" length="0x20000" map="0100" />
+      <part crc="894734b3" name="25.ic3" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="37a1c335" name="10.ic40" offset="0x0" length="0x20000" map="0001" />
+      <part crc="3e134be9" name="5.ic34" offset="0x0" length="0x20000" map="0010" />
+      <part crc="33f97b2f" name="17.ic20" offset="0x0" length="0x20000" map="0100" />
+      <part crc="cd504584" name="26.ic4" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="2bcfe63c" name="11.ic41" offset="0x0" length="0x20000" map="0001" />
+      <part crc="b4115ef0" name="6.ic35" offset="0x0" length="0x20000" map="0010" />
+      <part crc="0f9a8f2a" name="18.ic21" offset="0x0" length="0x20000" map="0100" />
+      <part crc="38e8a9ad" name="27.ic5" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="b864cf17" name="12.ic42" offset="0x0" length="0x20000" map="0001" />
+      <part crc="4639333d" name="7.ic36" offset="0x0" length="0x20000" map="0010" />
+      <part crc="15c91772" name="19.ic22" offset="0x0" length="0x20000" map="0100" />
+      <part crc="80c1cb74" name="28.ic6" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="91da004c" name="30a12-0.ic43" offset="0x0" length="0x20000" map="0001" />
+      <part crc="5f419232" name="30a11-0.ic37" offset="0x0" length="0x20000" map="0010" />
+      <part crc="12f641ba" name="30a10-0.ic23" offset="0x0" length="0x20000" map="0100" />
+      <part crc="9199a77b" name="30a9-0.ic7" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <part repeat="0x180000">00</part>
+    </rom>
+</misterromdescription>

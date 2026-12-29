@@ -3,6 +3,12 @@
 - New Update all cores button at the top, offline-mode warning, and renamed cores (Gals Panic II) are upgraded with the old folder backed up and removed.
 - [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.5).
 
+## December 29, 2026 - Technos 68000 Multicore 1.0.0
+
+- Released Technos 68000 Multicore 1.0.0 (Arcade Multi): 7 games, 33 sets, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 33 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos68K/Technos68K_Pocket.zip) &middot; [Game guide](../Technos68K/README.md)
+
 ## December 29, 2026 - Capcom 6809 Multicore 1.0.0
 
 - Released Capcom 6809 Multicore 1.0.0 (Arcade Multi), 21 sets, owner-tested on Analogue Pocket.

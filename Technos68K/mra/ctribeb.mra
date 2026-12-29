@@ -1,0 +1,37 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>The Combatribes (Bootleg Set 1)</name>
+  <setname>ctribeb</setname>
+  <rom index="0" zip="ctribeb.zip|ctribe.zip"><part>05 00 00 01 ff ff ff ff f7 ff ff ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 43 42 40 41 44 45 46 55 00 00 00 00 00 00 00 00 11 12 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="2ece8681" name="ct_ep3.rom" />
+        <part repeat="0x60000">00</part>
+        <part crc="9cfa997f" name="ct_ep1.rom" />
+        <part crc="8c2c6dbd" name="ct_ep2.rom" />
+        <part repeat="0x50000">00</part>
+        <part crc="4346de13" name="ct_ep4.rom" />
+        <part repeat="0x38000">00</part>
+        <part crc="9963a6be" name="ct_mr8.rom" />
+        <part repeat="0x80000">00</part>
+        <interleave input="8" output="16">
+      <part crc="617530fc" name="ct_mr6.rom" offset="0x0" length="0x40000" map="01" />
+      <part crc="a8b773f1" name="ct_mr7.rom" offset="0x0" length="0x40000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="b84fda09" name="ct_mr4.rom" offset="0x0" length="0x40000" map="01" />
+      <part crc="cef0a821" name="ct_mr5.rom" offset="0x0" length="0x40000" map="10" />
+      </interleave>
+    <part repeat="0x500000">00</part>
+        <interleave input="8" output="32">
+      <part crc="1ac2a461" name="ct_mr3.rom" offset="0x0" length="0x80000" map="0001" />
+      <part crc="8c796707" name="ct_mr2.rom" offset="0x0" length="0x80000" map="0010" />
+      <part crc="1c9badbd" name="ct_mr1.rom" offset="0x0" length="0x80000" map="0100" />
+      <part crc="ba73c49e" name="ct_mr0.rom" offset="0x0" length="0x80000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="972faddb" name="ct_ep5.rom" offset="0x0" length="0x10000" map="0001" />
+      <part crc="eb3ab374" name="ct_ep6.rom" offset="0x0" length="0x10000" map="0010" />
+      <part crc="c602ac97" name="ct_ep7.rom" offset="0x0" length="0x10000" map="0100" />
+      <part crc="4da1d8e5" name="ct_ep8.rom" offset="0x0" length="0x10000" map="1000" />
+      </interleave>
+    <part repeat="0x1C0000">00</part>
+    </rom>
+</misterromdescription>

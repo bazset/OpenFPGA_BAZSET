@@ -1,0 +1,14 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>Agress - Missile Daisenryaku (English Bootleg)</name>
+  <setname>agressb</setname>
+  <rom index="0" zip="agressb.zip|agress.zip"><part>09 00 00 00 ff ff ff ff ff ff ff ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 12 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="a1875175" name="palco1.ic81" />
+        <part repeat="0x60000">00</part>
+        <part crc="ab3182c3" name="palco2.ic91" />
+        <part repeat="0x60000">00</part>
+        <part crc="2a21c97d" name="palco3.ic73" />
+        <part repeat="0x38000">00</part>
+        <part crc="9dfd9cfe" name="palco4.ic78" />
+        <part repeat="0x20000">00</part>
+    </rom>
+</misterromdescription>

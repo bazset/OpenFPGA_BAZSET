@@ -1,0 +1,14 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>Block Out (Japan)</name>
+  <setname>blockoutj</setname>
+  <rom index="0" zip="blockoutj.zip|blockout.zip"><part>08 00 00 00 ff ff ff ff ff ff ff ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 12 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e16cf065" name="2.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="950b28a3" name="1.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="3ea01f78" name="bo29e3-0.bin" />
+        <part repeat="0x38000">00</part>
+        <part crc="15c5a99d" name="bo29e2-0.bin" />
+        <part repeat="0x20000">00</part>
+    </rom>
+</misterromdescription>

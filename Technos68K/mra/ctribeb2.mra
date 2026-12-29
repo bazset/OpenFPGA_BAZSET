@@ -1,0 +1,64 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos68K 1.0.0 -->
+  <name>The Combatribes (Bootleg Set 2)</name>
+  <setname>ctribeb2</setname>
+  <rom index="0" zip="ctribeb2.zip|ctribe.zip"><part>05 00 00 00 ff ff ff ff f7 ff ff ff 80 80 80 80 80 00 01 80 04 03 01 02 05 06 07 13 0c 0b 09 0a 0d 0e 0f 14 43 42 40 41 44 45 46 55 00 00 00 00 00 00 00 00 11 12 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="2ece8681" name="3.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="9cfa997f" name="1.bin" />
+        <part crc="8c2c6dbd" name="2.bin" />
+        <part repeat="0x50000">00</part>
+        <part crc="0101df2d" name="6.bin" />
+        <part repeat="0x30000">00</part>
+        <part crc="f92a7f4a" name="5.bin" />
+        <part crc="1a3a0b39" name="4.bin" />
+        <part repeat="0x80000">00</part>
+        <interleave input="8" output="16">
+      <part crc="617530fc" name="8.bin" offset="0x0" length="0x20000" map="01" />
+      <part crc="a8b773f1" name="7.bin" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="753a4f53" name="10.bin" offset="0x0" length="0x20000" map="01" />
+      <part crc="2719d7ce" name="9.bin" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="b84fda09" name="12.bin" offset="0x0" length="0x20000" map="01" />
+      <part crc="cef0a821" name="11.bin" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="a69ab4f3" name="14.bin" offset="0x0" length="0x20000" map="01" />
+      <part crc="59e01fe1" name="13.bin" offset="0x0" length="0x20000" map="10" />
+      </interleave>
+    <part repeat="0x500000">00</part>
+        <interleave input="8" output="32">
+      <part crc="5b498f0e" name="34.bin" offset="0x0" length="0x20000" map="0001" />
+      <part crc="479ae8ea" name="29.bin" offset="0x0" length="0x20000" map="0010" />
+      <part crc="d60bbff0" name="24.bin" offset="0x0" length="0x20000" map="0100" />
+      <part crc="8d22736a" name="19.bin" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="14d79049" name="33.bin" offset="0x0" length="0x20000" map="0001" />
+      <part crc="95598bbf" name="28.bin" offset="0x0" length="0x20000" map="0010" />
+      <part crc="d9595c47" name="23.bin" offset="0x0" length="0x20000" map="0100" />
+      <part crc="0f157822" name="18.bin" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="9631ea23" name="32.bin" offset="0x0" length="0x20000" map="0001" />
+      <part crc="4a3d006d" name="27.bin" offset="0x0" length="0x20000" map="0010" />
+      <part crc="5a19a911" name="22.bin" offset="0x0" length="0x20000" map="0100" />
+      <part crc="7f48c824" name="17.bin" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="0ca8d3b9" name="31.bin" offset="0x0" length="0x20000" map="0001" />
+      <part crc="aa34a3cb" name="26.bin" offset="0x0" length="0x20000" map="0010" />
+      <part crc="071360f9" name="21.bin" offset="0x0" length="0x20000" map="0100" />
+      <part crc="cd1e9bd5" name="16.bin" offset="0x0" length="0x20000" map="1000" />
+      </interleave>
+    <interleave input="8" output="32">
+      <part crc="972faddb" name="30.bin" offset="0x0" length="0x10000" map="0001" />
+      <part crc="eb3ab374" name="25.bin" offset="0x0" length="0x10000" map="0010" />
+      <part crc="c602ac97" name="20.bin" offset="0x0" length="0x10000" map="0100" />
+      <part crc="4da1d8e5" name="15.bin" offset="0x0" length="0x10000" map="1000" />
+      </interleave>
+    <part repeat="0x1C0000">00</part>
+    </rom>
+</misterromdescription>
