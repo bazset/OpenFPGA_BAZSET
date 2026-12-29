@@ -146,6 +146,8 @@ Original MiSTer arcade FPGA design by RodimusFVC (commit 3428e82bb60ac967f814cad
 
 [FPGA source and build instructions](BUILD.md) · [Notices](NOTICE.txt) · [Release receipt](RELEASE_RECEIPT.json) · [Compatibility](../docs/COMPATIBILITY.md)
 
+**Support RodimusFVC:** this core uses his work. If you enjoy it, you can [tip him on Ko-fi](https://ko-fi.com/rodimusfvc).
+
 ## Follow BAZSET
 
 [Patreon](https://www.patreon.com/c/bazset) · [Slop Goblins Discord](https://discord.gg/epjZXhukK) · [X](https://x.com/bazset_)

@@ -228,6 +228,8 @@ One tested bitstream, only 4,026 ALMs (21.8% of Pocket capacity); 60 RAM blocks 
 
 Project-specific attribution, upstream references and licensing notes are in [CREDITS.txt](CREDITS.txt). The retained source tree and upstream notices are available in [source/](source/). Preserve the original license notices when using or redistributing the code.
 
+**Support RodimusFVC:** this core uses his work. If you enjoy it, you can [tip him on Ko-fi](https://ko-fi.com/rodimusfvc).
+
 ## Follow BAZSET
 
 [Patreon](https://www.patreon.com/c/bazset) · [X](https://x.com/bazset_) · [Arcade collection](https://bazset.github.io/OpenFPGA_BAZSET/)

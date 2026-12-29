@@ -514,6 +514,8 @@ Arcade hardware HDL by [RodimusFVC](https://github.com/RodimusFVC/Arcade-Pacman_
 
 [Build instructions](BUILD.md) Â· [Notices](NOTICE.txt) Â· [Release receipt](RELEASE_RECEIPT.json) Â· [Compatibility](../docs/COMPATIBILITY.md)
 
+**Support RodimusFVC:** this core uses his work. If you enjoy it, you can [tip him on Ko-fi](https://ko-fi.com/rodimusfvc).
+
 ## Follow BAZSET
 
 [Patreon](https://www.patreon.com/c/bazset) Â· [Slop Goblins Discord](https://discord.gg/epjZXhukK) Â· [X](https://x.com/bazset_)

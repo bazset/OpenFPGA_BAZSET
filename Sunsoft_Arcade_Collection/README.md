@@ -221,6 +221,8 @@ P004 simulation qualification: 560 native frames, 150 hot-reload frames, six bri
 
 ---
 
+**Support RodimusFVC:** this core uses his work. If you enjoy it, you can [tip him on Ko-fi](https://ko-fi.com/rodimusfvc).
+
 <div align="center">
 
 ## Follow BAZSET

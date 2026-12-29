@@ -123,6 +123,8 @@ The games and their artwork belong to their respective owners. This project is n
 
 [Build instructions](BUILD.md) - [Release receipt](RELEASE_RECEIPT.json) - [Compatibility](../docs/COMPATIBILITY.md)
 
+**Support RodimusFVC:** this core uses his work. If you enjoy it, you can [tip him on Ko-fi](https://ko-fi.com/rodimusfvc).
+
 <div align="center">
 
 ## Follow BAZSET

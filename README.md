@@ -824,6 +824,10 @@ Individual upstream licenses and notices apply to their respective components. S
 
 ---
 
+## Support RodimusFVC
+
+Many cores in this collection are built on arcade and chip cores by **RodimusFVC**. You can [tip him on Ko-fi](https://ko-fi.com/rodimusfvc).
+
 <div align="center">
 
 ## Follow BAZSET

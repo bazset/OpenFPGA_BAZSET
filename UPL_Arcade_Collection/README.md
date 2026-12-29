@@ -256,6 +256,8 @@ Artwork and game images belong to their respective rights holders; reference scr
 
 Project-specific attribution, upstream references and licensing notes are in [CREDITS.txt](CREDITS.txt). The retained source tree and upstream notices are available in [source/](source/). Preserve the original license notices when using or redistributing the code.
 
+**Support RodimusFVC:** this core uses his work. If you enjoy it, you can [tip him on Ko-fi](https://ko-fi.com/rodimusfvc).
+
 ## Follow BAZSET
 
 - [Patreon](https://www.patreon.com/c/bazset) ? interaction, Quips and upcoming previews.

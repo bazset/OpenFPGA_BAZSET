@@ -368,6 +368,8 @@ The games and their artwork remain the property of their respective rights holde
 
 ---
 
+**Support RodimusFVC:** this core uses his work. If you enjoy it, you can [tip him on Ko-fi](https://ko-fi.com/rodimusfvc).
+
 <div align="center">
 
 ## Follow BAZSET
