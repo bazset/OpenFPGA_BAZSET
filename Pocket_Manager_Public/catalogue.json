@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "a795258fc35539b5db52ad4f4306a07a3871fdae",
+ "revision": "f584d99f7dd1c713a091458f0223ecf593b018df",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -713,6 +713,567 @@
    "artwork_size": 95774,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/bonze_adventure-43fcf45cd87c838a.jpg",
    "first_release_at": "2026-12-10T21:25:47+00:00"
+  },
+  {
+   "id": "capcom6809",
+   "title": "Capcom 6809 Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/f584d99f7dd1c713a091458f0223ecf593b018df/Capcom6809/Capcom6809_Pocket.zip",
+   "package_sha256": "74dffca21df0848442606db1ad102233bd648bf2e0b2f74188b90b54ac61abcf",
+   "package_size": 1370210,
+   "core_ids": [
+    "bazset.Capcom6809"
+   ],
+   "platform_ids": [
+    "capcom6809"
+   ],
+   "files": [
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (Bootleg With Cross).json",
+     "sha256": "7881f4f9adb3c516777cd6182b31d850bc26018a46fd911fd2f9549ae5e9e469",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (Bootleg With Cross).mra",
+     "sha256": "6cde30b6be41822b36fbffa297bce92fada5117d3f0559a82ffb7e069b12ffd1",
+     "size": 1734
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (Bootleg).json",
+     "sha256": "8038f4ed5c0d5c6c5c8a4ef7c190c03a4d0cfa63d790dfd7c07d5f0ebadf9692",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (Bootleg).mra",
+     "sha256": "e3322a5d962b954ce4504bbbecfb1631ece68db3338c8deae15cd14478b291bc",
+     "size": 1612
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (Italian Bootleg, Harder).json",
+     "sha256": "2125198d8331dbd3973c6420dcdfaf09a7027e634d88b34efdd22d8e3ad5facc",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (Italian Bootleg, Harder).mra",
+     "sha256": "53e5b5c7d304ecfdf6bd74abe3fa01767159ddc03a94217bce07efb1015851a3",
+     "size": 1675
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (Prototype).json",
+     "sha256": "c495cafb69e5bd670b541b6d5ef4c31f67c71c4f2b0b7c5a0141f04c0f665fe5",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (Prototype).mra",
+     "sha256": "e4f4411f52c3f930cb4c272888c2672925774e04ec3c64745f831b6dffbeb2d3",
+     "size": 1682
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (US).json",
+     "sha256": "ffad779f95617ebd97e2405ab6b23773bbf39144b2652febcde19c99c00d51d2",
+     "size": 249
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (US).mra",
+     "sha256": "a94e54fb2950c4ed92c3204868f772d1c913a23e69eb3cfda56c62901fec821b",
+     "size": 1656
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (World Set 2).json",
+     "sha256": "8785c31b8fad85c414434e5c866013cb68e94534d87d8fb2d269682585758b1b",
+     "size": 249
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (World Set 2).mra",
+     "sha256": "8eee4af6876bfe1dcac7b1acd4db7e3c594b0b65fd91547f2138c65f8a30d2e5",
+     "size": 1645
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (World Set 3).json",
+     "sha256": "610d29d4cca4c56204d8456bb2c2df5371b4ac6f7cb0605e1503643e99a5d3a0",
+     "size": 249
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (World Set 3).mra",
+     "sha256": "86d03d60a158290b6cdd76bd3ac3bc383d890eee2d772c97d814c7ebda94e3bd",
+     "size": 1669
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (World Set 4).json",
+     "sha256": "281393c5f2abd35b99b14d7516fa762447ddc5f4967be5ec403a85e597f7a656",
+     "size": 249
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Ghosts'n Goblins (World Set 4).mra",
+     "sha256": "0e37fa8e9d77b1bd16f523fc2e4ae65b7b62f7e7ae5162b81eb42feab541b90b",
+     "size": 1761
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision A).json",
+     "sha256": "107264fcd250a55bb516087bea257967ab8c5869b3bf30725b28923951a85798",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision A).mra",
+     "sha256": "9be5b669d15ab8158397aed6bf1e6b65c6baad65784e08b9e27e9d74ccadb340",
+     "size": 1674
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision B Bootleg).json",
+     "sha256": "5698dc7476434e93d0f2c88336afe8e254eaecbf428afddd81a6564ae2090c2a",
+     "size": 256
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision B Bootleg).mra",
+     "sha256": "cee9226a5186e6dcd612fe5c11e3a87854044e007bf01d56f8698241076fe193",
+     "size": 1684
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision B).json",
+     "sha256": "75929561301e26857c3f2a1ba0fb2cd7c434ba74aa52a4c3d0c17bf8dd99c7ac",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision B).mra",
+     "sha256": "ad13ca55d8a695961e31707b4c692dcf280a2b2fb2707f277ea80b91b991f3a3",
+     "size": 1676
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision C).json",
+     "sha256": "05c38941fdb2b7563d4e91426527e6e4e4642bdedc09182938d7a8a4973f0fe9",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision C).mra",
+     "sha256": "8d5400ef6b424c7e5e03230e6c045d593a701c3e473894f9ee771ed9275d1b33",
+     "size": 1683
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision G).json",
+     "sha256": "441cdbbea29a9082124c169017345e9af8b09eb32a8f15a754b4ccfa9ce10954",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Makaimura (Japan Revision G).mra",
+     "sha256": "b869fec3fd3cff19c1c8cf25e2771a066214ef0125c7a1cf70a82993340a0481",
+     "size": 1683
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Rush & Crash (Japan).json",
+     "sha256": "32d98925fc2644df4dc1035d0be84c288f1bb1568da8dac058a38c829e13bc10",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Rush & Crash (Japan).mra",
+     "sha256": "c8b7ae0985d56fbb6c5e481671508d61df65c04f835efdf5bdc879db95fe5241",
+     "size": 2124
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Son Son (Japan).json",
+     "sha256": "75e9e97c289d6ba22652f2666a39a9a1a98d02df5f717a6af932803ac23caf77",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/Son Son (Japan).mra",
+     "sha256": "ca8ff8e5f660320b4c65773a20eb8ab495895dfabc1b54f19cc6a2d914fe5f30",
+     "size": 1702
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/The Speed Rumbler (Set 2).json",
+     "sha256": "1feec653d2ca3dc1bc113863e969b75fd6e69e86ef0089a38266cf3d5e1debc9",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/The Speed Rumbler (Set 2).mra",
+     "sha256": "05699eddfa86a28cc3958cc42589d04c715afb7b473e1eef5e87dd98270b0397",
+     "size": 2127
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/The Speed Rumbler (Set 3).json",
+     "sha256": "7fe9b14b81e1a8a85f1a803e814335d49f8ac4be153e733ebaab960995248ab0",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Alternatives/The Speed Rumbler (Set 3).mra",
+     "sha256": "545bbb2782d821f037f1aca7b84ddf35be5ce79e0700d299b71d6d0a2a0dcaee",
+     "size": 2127
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Diamond Run.json",
+     "sha256": "984df18cbcf6a2a5ec3daa5811c2f07db601df230c846310f18aac375f83c7ef",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Diamond Run.mra",
+     "sha256": "56dac6780a4dbe85fadaa89c716f5d3576c6e744af0750eca1314d7b46c15063",
+     "size": 1342
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Ghosts'n Goblins.json",
+     "sha256": "71d30a816681194717496b01ed4f469b43064ce78e9f296d4ac97ec2ee8e7f7c",
+     "size": 248
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Ghosts'n Goblins.mra",
+     "sha256": "fd5a0a8835a60ac39d10b7210ef4d14436e714cd4c53e6ecff31174aa51a7292",
+     "size": 1645
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Son Son.json",
+     "sha256": "a120d2c40aa131777c5861cb312bb78ae832acaf82e2111962800e44d91cde02",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/Son Son.mra",
+     "sha256": "f48cffb294d055b3757703a3241b35fecb6b4ed79dc33c1a7a89295652b4075b",
+     "size": 1537
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/The Speed Rumbler.json",
+     "sha256": "935e024769e89eebf0a0d03d9d07d5e3981a4b11b6b672fcfecb2bd47a40fb1c",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcom6809/bazset.Capcom6809/The Speed Rumbler.mra",
+     "sha256": "9288c2fb5a3724007f5d10ce467d60120adf050e4182b2090bfe9c6677a62b2b",
+     "size": 2104
+    },
+    {
+     "path": "Assets/capcom6809/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/core.json",
+     "sha256": "54594652dccba2ede69fe9eb8bc48e7d0a44a0c708be723b81564d499f3e5b89",
+     "size": 882
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/data.json",
+     "sha256": "9da288a0c31df6c7ff6dc87b33ecf2713b840970289371f66cd17a7f63e2b773",
+     "size": 532
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/gng.rbf_r",
+     "sha256": "3a3d5efa16d0dc51ca3cb7b99f9b938030381a754935670a5874b8c364535617",
+     "size": 1683988
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/info.txt",
+     "sha256": "175447ba238e89c406127ba6bbeefa527ac734ef40b1b868a25da2357cdc2e8f",
+     "size": 128
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/input.json",
+     "sha256": "1205a1046547aa0d922c11ad22792966672234de085454bc010b17425fb17d3f",
+     "size": 802
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/licenses/LICENSE.txt",
+     "sha256": "af47208bf05c694efa436ed8740fba5054950e5b7057796b8accebd3f28864b7",
+     "size": 13733
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/srumbler.rbf_r",
+     "sha256": "528723b7a910bbd2cd5ebe69d7fb377ff3c328413eaba52503333d4db6a312b7",
+     "size": 1654896
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Capcom6809/video.json",
+     "sha256": "c41c228a7adf4daf0c3cfa57b6b7146e2b03686af4d951903b6764a1a706c325",
+     "size": 785
+    },
+    {
+     "path": "Platforms/_images/capcom6809.bin",
+     "sha256": "fa9eb66c77f4dbe94680fab3e9cc5d77825eef9436594688c240d630c0d254ce",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/capcom6809.json",
+     "sha256": "2a0ba0ef9e55a8d8281b4ae2d23eed5a1c1b675aabb9723560fd178f2a37bf72",
+     "size": 139
+    }
+   ],
+   "adapter": "adapters/by-sha256/9173ac8a4b91a131d5ebd56bd32e7c8805a95f7fcd5c5aa8867c6563be88af6b/capcom6809.exe",
+   "adapter_sha256": "9173ac8a4b91a131d5ebd56bd32e7c8805a95f7fcd5c5aa8867c6563be88af6b",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Ghosts'n Goblins",
+     "output": "Assets/capcom6809/common/gng.rom",
+     "canonical_output": "Assets/capcom6809/common/gng.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gng.zip"
+     ],
+     "sha256": "68d3f5a9a3e67173504f3c9c537819f5437e8dbbb54fa17959a23f2848af39c3",
+     "size": 376960
+    },
+    {
+     "title": "Diamond Run",
+     "output": "Assets/capcom6809/common/diamrun.rom",
+     "canonical_output": "Assets/capcom6809/common/diamrun.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "diamrun.zip"
+     ],
+     "sha256": "97d90a57e772928be1c65afe3f1bc215f5815f31c5ae48fc3d7f303622bbd32a",
+     "size": 327808
+    },
+    {
+     "title": "Son Son",
+     "output": "Assets/capcom6809/common/sonson.rom",
+     "canonical_output": "Assets/capcom6809/common/sonson.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sonson.zip"
+     ],
+     "sha256": "c8dec71c45108ecb1771aa6b517cef3cfb948176572914ef919cc9b5865646fb",
+     "size": 213120
+    },
+    {
+     "title": "The Speed Rumbler",
+     "output": "Assets/capcom6809/common/srumbler.rom",
+     "canonical_output": "Assets/capcom6809/common/srumbler.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "srumbler.zip"
+     ],
+     "sha256": "f6e8acbf01e77351435a3e9a2c2737730e869fb46a77fa5bc50531b96199209d",
+     "size": 934016
+    },
+    {
+     "title": "Ghosts'n Goblins (Bootleg With Cross)",
+     "output": "Assets/capcom6809/common/gngbl.rom",
+     "canonical_output": "Assets/capcom6809/common/gngbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gngbl.zip",
+      "gng.zip"
+     ],
+     "sha256": "837a8cc3ceb063e6c894ce4c61aa8d929259924b445994b1ee0cc0ccc4d49207",
+     "size": 376960
+    },
+    {
+     "title": "Ghosts'n Goblins (Bootleg)",
+     "output": "Assets/capcom6809/common/gngbla.rom",
+     "canonical_output": "Assets/capcom6809/common/gngbla.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gngbla.zip",
+      "gng.zip"
+     ],
+     "sha256": "e19315d3857951392e6378e1b71dc51a7e2c7e550542ab748e965ea7d99c4a3a",
+     "size": 376960
+    },
+    {
+     "title": "Ghosts'n Goblins (Italian Bootleg, Harder)",
+     "output": "Assets/capcom6809/common/gngblita.rom",
+     "canonical_output": "Assets/capcom6809/common/gngblita.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gngblita.zip",
+      "gng.zip"
+     ],
+     "sha256": "49caff179c8bec838a2ec27a0b135223348f4158c00b9ec8109a5775860b33c7",
+     "size": 376960
+    },
+    {
+     "title": "Ghosts'n Goblins (Prototype)",
+     "output": "Assets/capcom6809/common/gngprot.rom",
+     "canonical_output": "Assets/capcom6809/common/gngprot.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gngprot.zip",
+      "gng.zip"
+     ],
+     "sha256": "4b6bce8b0c78b7a649f578faeef776d324faba6cf13c8e211408a1fffd2fb5fa",
+     "size": 376960
+    },
+    {
+     "title": "Ghosts'n Goblins (US)",
+     "output": "Assets/capcom6809/common/gngt.rom",
+     "canonical_output": "Assets/capcom6809/common/gngt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gngt.zip",
+      "gng.zip"
+     ],
+     "sha256": "9a0fe5de54007e481174a215bc6b8e8eef2d1123c8d2a307ad515b72c51488f4",
+     "size": 376960
+    },
+    {
+     "title": "Ghosts'n Goblins (World Set 2)",
+     "output": "Assets/capcom6809/common/gnga.rom",
+     "canonical_output": "Assets/capcom6809/common/gnga.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gnga.zip",
+      "gng.zip"
+     ],
+     "sha256": "4ec3f1e5cef7a0362f7c6bcdf5ee0f536cc8829ff48aabd77e503f01dab66820",
+     "size": 376960
+    },
+    {
+     "title": "Ghosts'n Goblins (World Set 3)",
+     "output": "Assets/capcom6809/common/gngb.rom",
+     "canonical_output": "Assets/capcom6809/common/gngb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gngb.zip",
+      "gng.zip"
+     ],
+     "sha256": "a90331db6a59ecf81a1fd9d08218194584518e37b7f32f7b33382e17c9374df9",
+     "size": 376960
+    },
+    {
+     "title": "Ghosts'n Goblins (World Set 4)",
+     "output": "Assets/capcom6809/common/gngc.rom",
+     "canonical_output": "Assets/capcom6809/common/gngc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gngc.zip",
+      "gng.zip"
+     ],
+     "sha256": "12c61c0c11500d367270436928674a8230d2dee7707a031ac2c6501dff7786ee",
+     "size": 376960
+    },
+    {
+     "title": "Makaimura (Japan Revision A)",
+     "output": "Assets/capcom6809/common/makaimur.rom",
+     "canonical_output": "Assets/capcom6809/common/makaimur.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "makaimur.zip",
+      "gng.zip"
+     ],
+     "sha256": "a80ea0a8e4f88561bd9b2ffdad989be6552ded729332ca9b2d7e5e0718f59121",
+     "size": 376960
+    },
+    {
+     "title": "Makaimura (Japan Revision B Bootleg)",
+     "output": "Assets/capcom6809/common/makaimurbbl.rom",
+     "canonical_output": "Assets/capcom6809/common/makaimurbbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "makaimurbbl.zip",
+      "gng.zip"
+     ],
+     "sha256": "d9f59bd1171cd87617c262b449879ae9eeb8311b054b830450d689b58fd69e96",
+     "size": 376960
+    },
+    {
+     "title": "Makaimura (Japan Revision B)",
+     "output": "Assets/capcom6809/common/makaimurb.rom",
+     "canonical_output": "Assets/capcom6809/common/makaimurb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "makaimurb.zip",
+      "gng.zip"
+     ],
+     "sha256": "cdaf33eba3cd8fc02e6a48d218f168af56603d7c69729ebf1e06f0888f225dcc",
+     "size": 376960
+    },
+    {
+     "title": "Makaimura (Japan Revision C)",
+     "output": "Assets/capcom6809/common/makaimurc.rom",
+     "canonical_output": "Assets/capcom6809/common/makaimurc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "makaimurc.zip",
+      "gng.zip"
+     ],
+     "sha256": "5286eb03cd7fa3e364ec1d590444953d0eab96daedcb2cd0b9a80cf7b6b62b45",
+     "size": 376960
+    },
+    {
+     "title": "Makaimura (Japan Revision G)",
+     "output": "Assets/capcom6809/common/makaimurg.rom",
+     "canonical_output": "Assets/capcom6809/common/makaimurg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "makaimurg.zip",
+      "gng.zip"
+     ],
+     "sha256": "e51d1e534f9f2a16b41d90660d2739bc590a3feb6de4e8fb6eaf9a8a6c097216",
+     "size": 376960
+    },
+    {
+     "title": "Rush & Crash (Japan)",
+     "output": "Assets/capcom6809/common/rushcrsh.rom",
+     "canonical_output": "Assets/capcom6809/common/rushcrsh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rushcrsh.zip",
+      "srumbler.zip"
+     ],
+     "sha256": "885d641c2d51731e8f11ed064991286321c048e47b3e3e21e35a6f40de769839",
+     "size": 934016
+    },
+    {
+     "title": "Son Son (Japan)",
+     "output": "Assets/capcom6809/common/sonsonj.rom",
+     "canonical_output": "Assets/capcom6809/common/sonsonj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sonsonj.zip",
+      "sonson.zip"
+     ],
+     "sha256": "cf3b0cdf8146176c62d6d9b590becef20b5366752f5e6687699ebdd377175c85",
+     "size": 213120
+    },
+    {
+     "title": "The Speed Rumbler (Set 2)",
+     "output": "Assets/capcom6809/common/srumbler2.rom",
+     "canonical_output": "Assets/capcom6809/common/srumbler2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "srumbler2.zip",
+      "srumbler.zip"
+     ],
+     "sha256": "ee8cb37ceb0486a17e09175245b1921748f4bb3a976ef7b5a1d727ad85a53376",
+     "size": 934016
+    },
+    {
+     "title": "The Speed Rumbler (Set 3)",
+     "output": "Assets/capcom6809/common/srumbler3.rom",
+     "canonical_output": "Assets/capcom6809/common/srumbler3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "srumbler3.zip",
+      "srumbler.zip"
+     ],
+     "sha256": "69f10c1c88e39b8bfff66beae3cafeb161710af20b68c28a8a40272c0952cea4",
+     "size": 934016
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Capcom",
+   "description": "Ghosts'n Goblins, Son Son, The Speed Rumbler and Diamond Run. 21 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "aad17d9260a3a0aaba923eb6bb1d4e07a698d325eab227349bda4a300dddbb83",
+   "artwork_size": 196079,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/capcom6809-aad17d9260a3a0aa.jpg"
   },
   {
    "id": "cps3",
@@ -26127,7 +26688,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T14:26:44.346432+00:00",
+ "generated_at": "2026-12-29T15:56:12.141144+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
