@@ -195,6 +195,9 @@ Use jumps to reposition before throwing bombs; the arcade flyer also advertises 
 
 Kaneko, 1994 | BAZSET Pocket B02 (v1.0.1)
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_PackNBangBang_Pocket_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 ### Download and install

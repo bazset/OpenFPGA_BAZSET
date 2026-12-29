@@ -188,6 +188,9 @@ Sources: [MAME Markham-family driver](https://github.com/mamedev/mame/blob/mame0
 
 Dock and multiplayer have not been separately qualified.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_IkkiSunsoft_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 

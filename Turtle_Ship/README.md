@@ -177,6 +177,9 @@ Learn the ordinary fire and special weapon controls before a run; save Super Thu
 
 The arcade game uses an eight-way directional control and three action buttons. The checked-in Pocket input definition has no explicit custom button mappings; consult the Pocket's controller settings rather than assuming a fixed mapping.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_TurtleShip_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

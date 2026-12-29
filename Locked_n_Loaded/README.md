@@ -140,6 +140,9 @@ This table is transcribed from the input.json inside the shipped [Locked_n_Loade
 
 Menu options: Aim speed (1–10, Normal 5), Arcade Test Mode, and Shot flash (On/Off). Two-player Pocket/Dock operation has not been independently verified. No physical light-gun accessory compatibility is promised.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Locked_n_Loaded_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

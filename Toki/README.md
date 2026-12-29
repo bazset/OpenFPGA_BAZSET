@@ -223,6 +223,9 @@ Look for the helmet and jumping power-ups in the original arcade game; use firin
 | START | Start |
 | SELECT | Coin |
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](tools/rom_builder/BAZSET_Toki_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

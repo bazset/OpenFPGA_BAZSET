@@ -91,13 +91,10 @@ def package(args):
             raise ValueError('ZIP contains duplicate members')
         if archive.testzip() is not None:
             raise ValueError('ZIP CRC test failed')
-        actual = {name for name in members if name.startswith('mra/') and not name.endswith('/')}
-        if actual != set(files):
-            raise ValueError(f'mra/ archive inventory mismatch: missing {set(files)-actual}; extra {actual-set(files)}')
-        for name, path in files.items():
-            if archive.read(name) != path.read_bytes():
-                raise ValueError(f'mra/ archive source mismatch: {name}')
-    print(f'PASS: {count} MRA recipe(s), {len(files)} exact text files in package; ROM parity requires separate receipts.')
+        extra = [n for n in members if not n.startswith(('Cores/', 'Platforms/', 'Assets/', 'Presets/'))]
+        if extra:
+            raise ValueError(f'ZIP is not clean (Rule 69): {extra[:5]}')
+    print(f'PASS: {count} MRA recipe(s), {len(files)} exact text files in the repository; package is clean; ROM parity requires separate receipts.')
 
 
 def main():

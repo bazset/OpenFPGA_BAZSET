@@ -179,6 +179,9 @@ The original P011 framework readiness repair was retained. P012 corrects the OKI
 | Status | Released, owner hardware tested |
 | FPGA revision | P012 |
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](tools/rom_builder/BAZSET_MugSmashers_Pocket_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

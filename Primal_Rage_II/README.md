@@ -154,6 +154,9 @@ chdman extracthd -i primrag2.chd -o primrag2.vhd
 
 **Important:** this CHD-to-VHD conversion is a suggested route and has not been tested by BAZSET. Verify the resulting raw image with the size and SHA-256 above.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_PrimalRageII_ROM_Builder.exe) and run it on your PC.
+
 ## 📥 Installation and building the Pocket files
 
 ### Option 1 — BAZSET Pocket Manager

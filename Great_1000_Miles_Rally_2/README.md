@@ -170,6 +170,9 @@ Watch the corner indicators, brake early for tight bends, and accelerate on the 
 
 <img src="../docs/assets/controls-great_1000_miles_rally_2.svg" alt="Pocket Rally 2 control guide" width="600">
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Rally2_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

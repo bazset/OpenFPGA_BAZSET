@@ -158,6 +158,9 @@ Use the pistol and kick to clear enemies and work through temple rooms.
 | Select | Coin |
 | R | Pause / resume |
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_MysteriousStones_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

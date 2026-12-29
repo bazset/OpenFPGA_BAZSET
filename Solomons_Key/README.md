@@ -189,6 +189,9 @@ Plan the route to the key and exit before committing to a jump. Use blocks to cr
 
 Multiplayer, Dock, pause and score saving are not independently qualified.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_SolomonsKey_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

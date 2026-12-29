@@ -222,6 +222,9 @@ This table is transcribed from the input.json inside the shipped [Toaplan68K_Poc
 | L | Player 2 start / Bet |
 | R | Pause |
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Toaplan68K_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

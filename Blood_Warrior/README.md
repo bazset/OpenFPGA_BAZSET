@@ -198,6 +198,9 @@ Learn each fighter's weak and strong punch/kick buttons before experimenting wit
 
 BAZSET openFPGA core. Public R16 is based on the hardware-tested R14 graphics fix, with the game-derived Toybox descriptor tables removed from FPGA initialization. R16 also shortens the SDRAM arbitration path while preserving its cycle timing. R16 reads descriptors directly from the user's own original MCU ROM. The original ROM layout and checksum are unchanged. R16 passed FPGA timing, package validation, and a successful hands-on Analogue Pocket test by BAZSET.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_BloodWarrior_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 ### Install

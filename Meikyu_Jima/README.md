@@ -192,6 +192,9 @@ Dock, external controllers, alternate-player behavior and pause have not been fu
 
 [Release receipt](RELEASE_RECEIPT.json) · [Corresponding source and build instructions](source/)
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](Meikyu_Jima_ROM_Builder.zip) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 ## 📥 ROM Builder & installation

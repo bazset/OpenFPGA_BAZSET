@@ -128,10 +128,10 @@ def sync(site, root, compat, manifests):
                 ("Build",d["build"]),("Original display",d["orientation"]),
                 ("ROM catalogue",count_label),("Arcade publisher / year",g["studio"]),
                 ("Genre",g["genre"])]
-        builder_text=("Windows GUI included in the core ZIP" if released else
-                      "Preview builder included" if pkg else "No public ROM Builder")
+        builder_text=("Separate download (not in the core ZIP)" if released else
+                      "Separate preview builder" if pkg else "No public ROM Builder")
         if ident=="gorf" and released:
-            builder_text="Windows GUI included; Python fallback"
+            builder_text="Separate download; Python fallback"
         fields.append(("ROM Builder",builder_text))
         facts="".join(f"<div><dt>{ESC(k)}</dt><dd>{ESC(v)}"+(f": <code>{ESC(builder_code)}</code>" if k=="ROM Builder" and builder_code else "")+"</dd></div>" for k,v in fields)
         facts+=f'<div class="wide"><dt>Qualification and limitations</dt><dd>{ESC(d["qualification"])}</dd></div>'

@@ -18,7 +18,7 @@
 - A compatible SD card and a way to read it on your computer.
 - The BAZSET Pocket core ZIP for the game you want to play.
 - Your own lawfully obtained, complete arcade ROM ZIP for that game.
-- A Windows PC for the included Windows ROM Builder. B.Rap Boys also has a portable Python option for macOS and Linux (native macOS GUI testing is outstanding).
+- A Windows PC for the game's Windows ROM Builder (a separate download). B.Rap Boys also has a portable Python option for macOS and Linux (native macOS GUI testing is outstanding).
 
 > **You do not need Quartus, an FPGA development toolkit, or an installation of MAME to use a precompiled core.** The BAZSET ROM Builder checks and prepares your own ROMs; it does not provide or download arcade game ROMs.
 
@@ -30,7 +30,7 @@ Open the [arcade catalogue](../README.md) and choose an available game. Click it
 
 Extract the ZIP on your computer. Copy the `Cores`, `Platforms` and `Assets` folders to the **root of your Pocket SD card**, merging folders where necessary. Preserve any existing ROMs and saves. Copy other included installation folders (such as `Presets`) if present.
 
-Keep the ROM Builder program on your computer. It is not an Analogue Pocket app.
+**The ROM Builder is not in the Pocket ZIP.** Download it separately from the game's GitHub page and keep it on your computer. It is not an Analogue Pocket app.
 
 ### Pocket menu artwork
 
@@ -76,7 +76,7 @@ For releases with a `mra/` folder, an independent standalone MRA converter can a
 
 ## 2️⃣ Run the BAZSET ROM Builder
 
-Find the included ROM Builder executable in the extracted package and double-click it.
+Download the game's ROM Builder from its GitHub page. If it is a ZIP, extract all of it first. Then double-click the builder.
 
 <img src="assets/rom-builder-quickstart.svg" alt="Illustrated guide showing the game version, ZIP selector, SD root, and verify button" width="900">
 
@@ -197,11 +197,11 @@ Regional sets may also need their parent ZIP (shown with `+`); merged sets may c
 
 **Version notes:** B.Rap Boys M14 and M15 use different ROM formats. Rebuild the asset with the matching M15 builder; keep your previous asset backed up. Blood Warrior R14 and R16 use the same verified ROM format. Turtle Ship variants have separate output names.
 
-**Primal Rage II experimental (0.83.0-experimental):** Put primrag2.zip, coh1000w.zip and primrag2.vhd in one folder, run the included builder and choose your SD card. See [what you need and known issues](../Primal_Rage_II/README.md).
+**Primal Rage II experimental (0.83.0-experimental):** Put primrag2.zip, coh1000w.zip and primrag2.vhd in one folder, run its separately downloaded builder and choose your SD card. See [what you need and known issues](../Primal_Rage_II/README.md).
 
-**Gals Panic II 1.0.1:** Use the matching included ROM Builder with your own regional MAME archives. Build to a normal folder, leave direct installation unchecked, and copy the generated .rom to Assets/gp2_bazset/common/. See [known issues and installation](../Gals_Panic_II/).
+**Gals Panic II 1.0.1:** Use the matching ROM Builder (separate download) with your own regional MAME archives. Build to a normal folder, leave direct installation unchecked, and copy the generated .rom to Assets/gp2_bazset/common/. See [known issues and installation](../Gals_Panic_II/).
 
-**[Capcom CPS III 1.0.0](../CPS3/)** covers all six games. Use the public Pocket Manager, or `PC Tools/BAZSET_CPS3_ROM_Builder.exe` inside the download, with your own MAME 0.289 ZIPs. If you built 2nd Impact for the 0.1240.0 preview, build it again. The builder replaces that older file for you and leaves any other different file alone.
+**[Capcom CPS III 1.0.0](../CPS3/)** covers all six games. Use the public Pocket Manager, or the separate [CPS III ROM Builder](../CPS3/BAZSET_CPS3_ROM_Builder.exe), with your own MAME 0.289 ZIPs. If you built 2nd Impact for the 0.1240.0 preview, build it again. The builder replaces that older file for you and leaves any other different file alone.
 
 **Galaxian Hardware (released 1.0.1):** [23 selectable sets](../Galaxian_Hardware/#games). Run the supplied Windows GUI, select your own MAME ZIP directory and write output into `Assets/galaxianhw/common/`. See the [complete setup and list](../Galaxian_Hardware/).
 
@@ -215,7 +215,7 @@ Regional sets may also need their parent ZIP (shown with `+`); merged sets may c
 | ROM built, but the game isn't listed | Check that the package's `Cores` and `Platforms` folders are at the SD root, not inside an extra ZIP folder. |
 | Core opens, but can't find the ROM | Check the exact `.rom` filename and relative `Assets/.../common` path from the table. |
 | Already have an older ROM | Check the version notes first. If the format changed, keep a backup, then use the new matching builder. |
-| Builder doesn't start | Extract the whole ZIP before running the executable. Use the game-specific builder and the supported platform. Check the supplied instructions. |
+| Builder doesn't start | If the builder download is a ZIP, extract all of it before running it. Use the game-specific builder and the supported platform. Check the supplied instructions. |
 | Need help | [Open an issue](https://github.com/bazset/OpenFPGA_BAZSET/issues) if you have a reproducible issue. Include the game/core version, your Pocket firmware and the exact error message. Never attach ROMs or private data. |
 
 ## ❓ FAQ

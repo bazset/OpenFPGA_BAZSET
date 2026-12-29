@@ -164,6 +164,9 @@ Use the four independent attack buttons to shoot in a direction without changing
 | Start | Start |
 | Pocket menu | Pause |
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Krull_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

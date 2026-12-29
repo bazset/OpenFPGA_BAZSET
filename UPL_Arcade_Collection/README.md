@@ -220,6 +220,9 @@ Omega Fighter uses vertical orientation; other families use horizontal. Dock and
 
 <a name="guide-install"></a>
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_UPL_ROM_Builder.exe) and run it on your PC.
+
 ## Pocket setup
 
 1. Download [the ROM-free ZIP](UPL_Arcade_Collection_Pocket.zip). Extract and merge the Cores, Assets and Platforms folders into the SD root.

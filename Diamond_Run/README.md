@@ -166,6 +166,9 @@ Dock controllers, alternate-player operation and other configuration options are
 - All 120 internal timing checks passed; minimum slack +0.118 ns.
 - No known gameplay issue reported in the owner test. Dock, alternate-player operation and exhaustive parity not independently verified. [Known issues](KNOWN_ISSUES.md) • [Release receipt](RELEASE_RECEIPT.json).
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](Diamond_Run_ROM_Builder.zip) and run it on your PC.
+
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 

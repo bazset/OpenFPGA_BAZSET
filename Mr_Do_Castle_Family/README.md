@@ -167,6 +167,9 @@ This port preserves the original Universal board RTL including its T80-compatibl
 - Start: start; Select: insert coin; R: toggle pause (remappable).
 - Indoor/American Soccer: D-pad left stick, A/B/X/Y right stick.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_DoCastle_Family_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 ### Install

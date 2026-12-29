@@ -148,6 +148,9 @@ Source: [MAME 0.289 Astrocade driver](https://github.com/mamedev/mame/blob/mame0
 
 The input matrix also maps the second controller's corresponding inputs; the owner has not independently qualified a full two-player or Dock test.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Wizard_of_Wor_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

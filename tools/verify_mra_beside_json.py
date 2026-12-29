@@ -5,7 +5,8 @@ import sys,re,zipfile,json,os
 bad=0
 for z in sys.argv[1:]:
     zf=zipfile.ZipFile(z); n=set(zf.namelist())
-    readme=zf.read('mra/README.md').decode('utf-8','replace').lower() if 'mra/README.md' in n else ''
+    doc=os.path.join(os.path.dirname(z) or '.','mra','README.md')
+    readme=open(doc,encoding='utf-8',errors='replace').read().lower() if os.path.isfile(doc) else ''
     js=[x for x in n if re.match(r'Assets/[^/]+/(?!common/)[^/]+/[^/]+\.json$',x)]
     miss=sorted(j for j in js if j[:-5]+'.mra' not in n)
     def stems(j):

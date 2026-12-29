@@ -44,7 +44,7 @@ Take the wheel of an undercover police car and chase suspects across winding, tr
 | Original arcade players | One |
 | ROM input | `chasehq.zip` (World) |
 | Pocket hardware status | Owner-tested |
-| ROM Builder | Windows GUI, included in the ZIP |
+| ROM Builder | Windows GUI, separate download |
 
 [Compatibility dashboard](../docs/COMPATIBILITY.md) &middot; [What's new](../docs/WHATS_NEW.md) &middot; [Arcade website](https://bazset.github.io/OpenFPGA_BAZSET/#chase_hq)
 
@@ -164,6 +164,9 @@ You can change any button in the Pocket's own **Controls** menu. Opening the Poc
 | Chase H.Q. (World) | chasehq.zip | chasehq.rom | 8650752 |
 
 Other versions of the game are not supported in this release.
+
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_ChaseHQ_ROM_Builder.exe) and run it on your PC.
 
 <a name="pocket-setup"></a>
 

@@ -625,6 +625,9 @@ Per-title input labels have been staged. Daioh uses six actions, Magical Speed u
 
 P069R passed all 128 timing checks (worst setup +0.120 ns, worst hold +0.015 ns). The owner tested the private build on Pocket and reported it works perfectly. The release preserves that exact bitstream. All 27 ROM builder/manager outputs match the tested ROM checksums. Dock and exhaustive every-game gameplay qualification are not independently established.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Seta_68K_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 

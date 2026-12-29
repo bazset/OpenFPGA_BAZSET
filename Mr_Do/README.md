@@ -165,6 +165,9 @@ Collect cherries in groups, use your power ball when an enemy blocks a tunnel, a
 | Start | Start |
 | L | Pause (mappable) |
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_MrDo_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 

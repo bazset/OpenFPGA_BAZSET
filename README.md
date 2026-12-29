@@ -188,7 +188,7 @@ Dive through single-screen underwater stages, grab every pearl and stay away fro
 <em>Arcade shooter | Horizontal</em><br>
 <strong>Released | 1.0.0 (Q205)</strong><br><br>
 Enter a magical world in Data East’s fantasy gun game. Owner-tested Pocket release; internal timing closed.<br><br>
-<strong>&#9888;&#65039; REQUIRES A MAME 0.290 OR NEWER DRAGON GUN ROM SET</strong><br><br>
+<strong>&#9888;&#65039; REQUIRES A MAME 0.290 OR NEWER DRAGON GUN ROM SET</strong> (0.290 is not officially out yet)<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-238636?style=flat-square" alt="Released"><br>
 <sub>1.0.0 | Owner-tested | Timing closed</sub><br><br>
 <a href="Dragon_Gun/Dragon_Gun_Pocket.zip">Download ZIP</a> | <a href="Dragon_Gun/">Game guide</a> · <a href="Dragon_Gun/#pocket-setup">Availability</a> · <a href="Dragon_Gun/#play-controls">Control notes</a> · <a href="docs/assets/references/dragon_gun/dragon-gun-original-north-american-promotional-f-d6d88b78.webp">Artwork</a>

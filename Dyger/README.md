@@ -109,6 +109,9 @@ See the [shared Turtle Ship hardware guide](../Turtle_Ship/README.md) for the do
 
 <a name="guide-install"></a>
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Dyger_ROM_Builder.exe) and run it on your PC.
+
 ## Pocket setup and installation
 
 1. Extract the ROM-free ZIP at the Pocket SD root. Run the [Windows ROM Builder](BAZSET_Dyger_ROM_Builder.exe) with your own dyger.zip and turtship.zip; the Turtle Ship parent supplies substitute PROMs when needed. A complete standalone or merged archive containing all required chips is also accepted. Select the SD root; output is `Assets/dyger/common/dyger.rom` (967,200 bytes). Chip CRC, size, SHA-256 and conflict-safe saving are verified. No game ROMs included.

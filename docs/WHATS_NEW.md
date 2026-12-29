@@ -160,7 +160,7 @@
 ## December 16, 2026 - Dragon Gun 1.0.0
 
 - [Dragon Gun](../Dragon_Gun/) - exact owner-tested Q205 build, four-corner internal timing pass, Windows builder, greyscale Pocket marquee and builder-input MRA. No ROMs included.
-- **Important:** Dragon Gun needs a `dragngun` ROM set from **MAME 0.290 or newer**. Older sets lack `dvi_decrypt.bin`.
+- **Important:** Dragon Gun needs a `dragngun` ROM set from **MAME 0.290 or newer**. Older sets lack `dvi_decrypt.bin`. MAME 0.290 is not officially released yet (as of December 29, 2026).
 
 <div align="center">
 

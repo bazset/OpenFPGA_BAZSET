@@ -38,17 +38,9 @@ for core in sorted(os.listdir(repo)):
                 if hit: adds[j[:-5]+'.mra']=hit
                 else: report['exceptions'].append((core,os.path.basename(j),stems))
         adds={k:v for k,v in adds.items() if k not in names}
-        # Rule 67: mra/ dir at zip root must equal the repo mra/ dir exactly
-        mdir=cd+'/mra'; mfiles={}
-        if os.path.isfile(mdir+'/README.md'):
-            for root,_,fs in os.walk(mdir):
-                for f in fs:
-                    p=os.path.join(root,f); mfiles['mra/'+os.path.relpath(p,mdir).replace(os.sep,'/')]=p
-        stale=[n for n in names if n.startswith('mra/') and not n.endswith('/') and (n not in mfiles or zf.read(n)!=open(mfiles[n],'rb').read())]
-        newm={k:v for k,v in mfiles.items() if k not in names or k in stale}
-        if mfiles and not stale and not newm and not adds: continue
-        if not adds and not newm and not stale: continue
-        allm=dict(adds); allm.update(newm)
+        # Rule 69: clean core ZIPs. Root mra/ stays in the repository, never in the ZIP.
+        if not adds: continue
+        stale=[]; newm={}
         old=sha(zp)
         report['zips'][zp]={'core':core,'adds':len(adds),'mradir':len(newm),'old':old,'json':len(js)}
         if not apply: continue

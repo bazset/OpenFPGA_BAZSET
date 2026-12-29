@@ -182,6 +182,9 @@ Use both attack and jump as you move through crowds. Select the correct World RO
 
 Kaneko, 1992 | Analogue Pocket | M15 (0.1.0-m15) full public release
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](B_Rap_Boys_ROM_Builder.zip) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 ### Download

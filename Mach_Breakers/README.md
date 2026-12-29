@@ -145,6 +145,9 @@ The game uses only the three buttons, not the D-pad. The core settings menu on t
 
 `namcoc75.zip` holds the C75 chip's internal ROM. MAME keeps it in a separate device archive, so put both files in the same folder. Other versions of the game are not supported in this release.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_MachBreakers_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

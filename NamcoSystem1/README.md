@@ -297,6 +297,9 @@ Split/clone sets need the parent archive listed in the table as well. For exact 
 
 </details>
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_NamcoSystem1_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

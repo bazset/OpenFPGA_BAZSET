@@ -262,6 +262,9 @@ Actions, analog conversion and multi-player layouts vary by game. Per-title inpu
 
 <a name="guide-install"></a>
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Taito_F2_ROM_Builder.exe) and run it on your PC.
+
 ## Pocket setup
 
 **Released.** Download the [ROM-free core ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) and included Windows GUI ROM Builder. Supply your own lawful matching game archives, run the builder and install the generated assets. Read the [standard ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) for the installation process. No game ROMs are distributed here.

@@ -269,6 +269,9 @@ Original arcade features are not a claim of Pocket feature qualification.
 
 Button names come from the core's packaged `input.json`. DIP switch settings are available as raw SWA/SWB bytes in the core settings menu.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_EXPRO02_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>
@@ -304,7 +307,7 @@ Prefer MRA tools? See the [MRA + EXP2 guide](mra/README.md): the MRA output must
 | FPGA source | [source/](source/) |
 | Build notes | [BUILD.md](BUILD.md) |
 | Release provenance | [RELEASE_PROVENANCE.md](RELEASE_PROVENANCE.md) |
-| ROM Builder source | Included in the release ZIP under `ROM_BUILDER_SOURCE/` |
+| ROM Builder source | In this repository under `ROM_BUILDER_SOURCE/` |
 | Required ROM asset | `Assets/expro02/common/<Game>.bin` — 11,534,352 bytes (EXP2 container) |
 
 ### Building from source

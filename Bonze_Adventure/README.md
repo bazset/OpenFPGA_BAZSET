@@ -172,6 +172,9 @@ Motorola 68000, Zilog Z80 and Yamaha YM2610 audio.
 
 ![Bonze Adventure controller guide](../docs/assets/controls-bonze_adventure.svg)
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](tools/rom_builder/BAZSET_BonzeAdventure_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

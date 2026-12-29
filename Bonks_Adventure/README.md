@@ -187,6 +187,9 @@ Use your head butt to manage enemies and make good use of the short stages; coll
 
 Both controller mappings exist in the core; multiplayer on Pocket has not been independently confirmed.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_BonksAdventure_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

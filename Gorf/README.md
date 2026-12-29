@@ -195,6 +195,9 @@ Original arcade: joystick and trigger. Pocket controls: D-pad moves, A or B fire
 
 The public release retains the exact FPGA bitstream confirmed on Pocket. See [release checksums](RELEASE_SHA256.json) and [build instructions](BUILD.md). Independent speech RTL is included; no game ROM, Votrax chip ROM, or phoneme data is distributed.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](Gorf_ROM_Builder.zip) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

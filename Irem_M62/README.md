@@ -215,6 +215,9 @@ Lode Runner: dig strategically and plan an escape route. Kung-Fu Master: alterna
 
 Kung-Fu Master: kick/punch; Kid Niki: fire/jump. Other game actions follow their original controls. Dock and multiplayer are not independently qualified.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Irem_M62_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 

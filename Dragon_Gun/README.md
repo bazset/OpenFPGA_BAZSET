@@ -23,7 +23,7 @@
 
 > [!IMPORTANT]
 > **REQUIRES A MAME 0.290 OR NEWER DRAGON GUN ROM SET.**
-> Your `dragngun.zip` must contain `dvi_decrypt.bin` (1,024 bytes, CRC32 `2d049a30`). Sets from MAME 0.289 or older do not have it, and the ROM Builder will stop with a "Missing authenticated dvi_decrypt.bin" error. No ROMs are included.
+> Your `dragngun.zip` must contain `dvi_decrypt.bin` (1,024 bytes, CRC32 `2d049a30`). Sets from MAME 0.289 or older do not have it, and the ROM Builder will stop with a "Missing authenticated dvi_decrypt.bin" error. MAME 0.290 is not officially released yet (as of December 29, 2026). No ROMs are included.
 
 **ROM generation:** [MRA recipes and compatibility notes](mra/README.md) (the existing ROM Builder remains available where applicable).
 
@@ -175,6 +175,9 @@ Q205 closes the four internal timing corners (setup +0.055 ns, hold +0.109 ns); 
 
 [Build notes](BUILD.md) | [Exact source](source/) | [Timing evidence](evidence/release_timing_gate.json) | [Third-party notices](THIRD_PARTY_NOTICES.txt). No game ROMs are distributed.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Dragon_Gun_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>
@@ -183,7 +186,7 @@ Q205 closes the four internal timing corners (setup +0.055 ns, hold +0.109 ns); 
 
 > [!IMPORTANT]
 > **REQUIRES A MAME 0.290 OR NEWER DRAGON GUN ROM SET.**
-> Your `dragngun.zip` must contain `dvi_decrypt.bin` (1,024 bytes, CRC32 `2d049a30`). Sets from MAME 0.289 or older do not have it, and the ROM Builder will stop with a "Missing authenticated dvi_decrypt.bin" error. No ROMs are included.
+> Your `dragngun.zip` must contain `dvi_decrypt.bin` (1,024 bytes, CRC32 `2d049a30`). Sets from MAME 0.289 or older do not have it, and the ROM Builder will stop with a "Missing authenticated dvi_decrypt.bin" error. MAME 0.290 is not officially released yet (as of December 29, 2026). No ROMs are included.
 
 1. Download [Dragon_Gun_Pocket.zip](Dragon_Gun_Pocket.zip) and extract Cores, Platforms, and Assets to your SD card root.
 2. Use the [Windows ROM Builder](BAZSET_Dragon_Gun_ROM_Builder.exe) and your own local archives; supply the authenticated DVI lookup from a local archive or separate file.

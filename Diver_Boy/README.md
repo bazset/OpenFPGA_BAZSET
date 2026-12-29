@@ -144,6 +144,9 @@ The core settings menu on the Pocket has **Lives**, **Difficulty**, **Coinage**,
 
 The archive needs all 11 chips from the MAME `diverboy` set. The builder checks each chip's CRC.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_DiverBoy_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

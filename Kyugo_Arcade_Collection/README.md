@@ -133,6 +133,9 @@ Persistent high scores and custom DIP UI are not implemented in P001. Change gam
 
 <a name="guide-install"></a>
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Kyugo_ROM_Builder.exe) and run it on your PC.
+
 ## Pocket setup
 
 1. Download the ROM-free ZIP and extract its SD-root folders to your Analogue Pocket SD card.

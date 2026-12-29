@@ -338,6 +338,9 @@ The actual B01 instance catalogue contains 59 game/version profiles (57 standard
 
 Per-game controls and DIP options use the supplied APF instances. The seven optional Monster Land cheats are beta, off by default, and nonpersistent; the supported cheat instance is `wbmlvcd`, not `wbmlvc`. Other games do not expose the cheat menu. Jukebox, replays and high-score extras are omitted. Special controls and multiplayer are not fully tested.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](Sega_System_1_2_ROM_Builder.zip) and run it on your PC.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>

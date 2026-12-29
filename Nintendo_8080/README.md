@@ -190,6 +190,9 @@ Reference: [MAME Nintendo 8080 driver](https://github.com/mamedev/mame/blob/mame
 | L | Start 2P where applicable |
 | R | Mappable pause |
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Nintendo8080_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 

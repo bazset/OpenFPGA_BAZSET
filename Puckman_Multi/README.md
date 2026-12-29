@@ -312,6 +312,9 @@ This table is transcribed from the input.json inside the shipped [Puckman_Multi_
 
 <a name="guide-install"></a>
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_PuckmanMulti_ROM_Builder.exe) and run it on your PC.
+
 ## Pocket setup
 
 1. Download the ROM-free ZIP and extract it to the root of your Pocket SD card.

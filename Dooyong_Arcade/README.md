@@ -250,6 +250,9 @@ Source: [upstream board/game table](https://github.com/shmupfan/Arcade-Dooyong_M
 
 Game-specific actions vary. Dock, multiplayer and reset-free switching have not been independently verified.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Dooyong_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 

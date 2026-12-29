@@ -15,3 +15,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify release-first alphabetical catalogues and compatibility
         run: python3 tools/sort_arcade_catalogue.py --check
+      - name: Verify Pocket ZIPs contain only SD card files
+        run: python3 tools/verify_clean_zip.py

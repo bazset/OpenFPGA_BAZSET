@@ -203,6 +203,9 @@ Watch for diving enemies breaking formation in Galaxian. Time shots to avoid inc
 
 <a name="guide-install"></a>
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](Galaxian_Hardware_ROM_Builder.zip) and run it on your PC.
+
 ## Pocket setup
 
 1. Extract the [ROM-free ZIP](Galaxian_Hardware_Pocket.zip) to the root of your microSD card.

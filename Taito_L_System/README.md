@@ -281,6 +281,9 @@ Source: [upstream implementation and board notes](https://github.com/decoryah/Ar
 
 Game-specific controls may vary. Dock and multiplayer are not independently verified.
 
+> [!NOTE]
+> **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Taito_L_System_ROM_Builder.exe) and run it on your PC.
+
 <a name="pocket-setup"></a>
 <a name="guide-install"></a>
 
