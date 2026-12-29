@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "2914e7293901f821ba3594295d2399a08f2ee6e3",
+ "revision": "8802c2c992e7c0bcf7cfe94b6c421f224c616ea0",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -3267,11 +3267,12 @@
   {
    "id": "gals_panic_ii",
    "title": "Gals Panic II",
-   "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/2914e7293901f821ba3594295d2399a08f2ee6e3/Gals_Panic_II/GalsPanicII_Pocket.zip",
-   "package_sha256": "9cc76104b66e920d33e05e8d96d986f905d2316ecb0ec5755964ca220e1f33b3",
-   "package_size": 11871018,
+   "version": "1.0.1",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/8802c2c992e7c0bcf7cfe94b6c421f224c616ea0/Gals_Panic_II/GalsPanicII_Pocket.zip",
+   "package_sha256": "ba2d7673780aea5e30b81db55bf7fa349561b385cf9b77b4254f7ab954a29fad",
+   "package_size": 11871128,
    "core_ids": [
+    "bazset.GalsPanicII",
     "bazset.gp2test"
    ],
    "platform_ids": [
@@ -3284,52 +3285,52 @@
      "size": 118
     },
     {
-     "path": "Cores/bazset.gp2test/audio.json",
+     "path": "Cores/bazset.GalsPanicII/audio.json",
      "sha256": "5d3d74f35364df9be2096196a8e9ebf89c9d7685adffc0f33e48812dc17e2cf1",
      "size": 51
     },
     {
-     "path": "Cores/bazset.gp2test/bitstream.rbf_r",
+     "path": "Cores/bazset.GalsPanicII/bitstream.rbf_r",
      "sha256": "64b6d960948af2db548076c104f95f1a8c0ff85074a5178ea8c7e03b1d770d37",
      "size": 1953668
     },
     {
-     "path": "Cores/bazset.gp2test/core.json",
-     "sha256": "a33224acc031d5d1f586499768806762ad954a837344a8c54eff7e73bfcfb97c",
-     "size": 762
+     "path": "Cores/bazset.GalsPanicII/core.json",
+     "sha256": "ad4efd503752ea3733080c3ef442a9d50d9b2d32e496eb3ad10c9bf15649e217",
+     "size": 766
     },
     {
-     "path": "Cores/bazset.gp2test/data.json",
+     "path": "Cores/bazset.GalsPanicII/data.json",
      "sha256": "924548e5445b359db96909e43b1813d5f01e240b146883837e455a1e85585807",
      "size": 598
     },
     {
-     "path": "Cores/bazset.gp2test/icon.bin",
+     "path": "Cores/bazset.GalsPanicII/icon.bin",
      "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
      "size": 2592
     },
     {
-     "path": "Cores/bazset.gp2test/info.txt",
+     "path": "Cores/bazset.GalsPanicII/info.txt",
      "sha256": "c09d72e5182383677913ead6281920079a177cff22c333d6ecc03b17b45eb342",
      "size": 217
     },
     {
-     "path": "Cores/bazset.gp2test/input.json",
+     "path": "Cores/bazset.GalsPanicII/input.json",
      "sha256": "495b907b5b0a9f492ca9b9fac2a0e9a0cefa080608903bfd18f12192b8c32543",
      "size": 1836
     },
     {
-     "path": "Cores/bazset.gp2test/interact.json",
+     "path": "Cores/bazset.GalsPanicII/interact.json",
      "sha256": "9a5498ff033ebf754a57823ca1f8e8acebb13631d13901c627abcbfa6a4a1be1",
      "size": 97
     },
     {
-     "path": "Cores/bazset.gp2test/variants.json",
+     "path": "Cores/bazset.GalsPanicII/variants.json",
      "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
      "size": 79
     },
     {
-     "path": "Cores/bazset.gp2test/video.json",
+     "path": "Cores/bazset.GalsPanicII/video.json",
      "sha256": "ef6c86e34fca9951566165e5e52cc454f009b7f736aca998b921c3722e2e7ff9",
      "size": 226
     },
@@ -3340,8 +3341,8 @@
     },
     {
      "path": "Platforms/gp2_bazset.json",
-     "sha256": "63d47b20178aceec4a9f2d3c244b7802e6db71358187cc95351b5a5ac2a6fd90",
-     "size": 133
+     "sha256": "dedff41d0c44da34943732d21eecf4bf3b2ce9dce4db5c388b69d1c3999a509a",
+     "size": 126
     }
    ],
    "adapter": "adapters/by-sha256/21d4fa94f3d5eea208b375afa300e908d05077807a8ce435d1c12f9536060da0/gp2_adapter.exe",
@@ -3399,7 +3400,7 @@
      "legacy_outputs": []
     }
    ],
-   "release_date": "2026-12-25",
+   "release_date": "2026-12-29",
    "studio": "Kaneko",
    "description": "Released with known issues: percentage can be wrong, some backgrounds fail to load, crashes are possible. Adult-themed original game.",
    "artwork_sha256": "981cc3b659deb504ca164f3f7cc15fd6c8e96fd725d9e31d76a24711c456582f",
@@ -25383,7 +25384,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-25T21:46:33.220380+00:00",
+ "generated_at": "2026-12-29T14:09:59.870996+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
