@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "1dbe51881c793f8184f023fae4d0d06528156edd",
+ "revision": "94564f210d2fdca680afbf9f2a7cf138812d1bf9",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -22373,6 +22373,666 @@
    "first_release_at": "2026-12-12T19:07:02+00:00"
   },
   {
+   "id": "technos6502",
+   "title": "Technos 6502",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/94564f210d2fdca680afbf9f2a7cf138812d1bf9/Technos6502/Technos6502_Pocket.zip",
+   "package_sha256": "dc636577c91d6db6295ff214beb3ed249dcb305b1ddff12b6531239162bdfe46",
+   "package_size": 968926,
+   "core_ids": [
+    "bazset.Technos6502"
+   ],
+   "platform_ids": [
+    "technos6502"
+   ],
+   "files": [
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Acrobatic Dog-Fight (USA).json",
+     "sha256": "3c60c55a1cf1be8868ff15eac5a2aaca609997d0acb9eb746074e8a412f3bc6b",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Acrobatic Dog-Fight (USA).mra",
+     "sha256": "4312f4ca924c21a87023bbc1d50a86d7a90d3bf4ea433b211d748c9cd0dca8f6",
+     "size": 1735
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Acrobatic Dog-Fight.json",
+     "sha256": "e5cd2137352744e57ec8223930b005c7c85f79958124220754c7d6390651737c",
+     "size": 251
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Acrobatic Dog-Fight.mra",
+     "sha256": "e3cd8438693a8e77978f35581cc9599aba490d790748a3e4594ca80f9f8b0cce",
+     "size": 1708
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Bogey Manor.json",
+     "sha256": "1f6e579c989f7cac19cae83afe7fce3cc6c6db98ee3d5b87c74b5fa334d134a7",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Bogey Manor.mra",
+     "sha256": "00c9fe6105179496120b9e744e9380259b901e4caf39334b8567c131b2375c47",
+     "size": 1839
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/But-Ten Ohara's Suit-Cha Luck-A Dog-Fight (Japan).json",
+     "sha256": "f9e643e02425c902724967f086c0aa81427341c9bebdc110a8b53b7b3cadcf62",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/But-Ten Ohara's Suit-Cha Luck-A Dog-Fight (Japan).mra",
+     "sha256": "92ea58600a5651fdcc99b5ea7be26155c7e56d6769fe2be49094628decc3313b",
+     "size": 1747
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Exciting Hour.json",
+     "sha256": "7fcda5ef9deed8ec2d3cdf22f35c6d95bec5a1a2e777ce7ae53aed40e921e773",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Exciting Hour.mra",
+     "sha256": "c7e653d023d97402568b599a4cab09993eb4465f89be6426acbcf6167ead2490",
+     "size": 2330
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mania Challenge (Set 2).json",
+     "sha256": "25a4e4c590243102f0f39e8052fcbdce75457d2e8c15eb9ce18c40486a8e2789",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mania Challenge (Set 2).mra",
+     "sha256": "4dec3059872d77699a65c8d4c80fdfee4c36d70ecbb3ebe2b0cba4c23f0eda7a",
+     "size": 2588
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mania Challenge.json",
+     "sha256": "2b863306f339b68e0f1ee12e5f92a0be82803223da05ccaa59808bf4f2fd7e89",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mania Challenge.mra",
+     "sha256": "71f6953d6ae8db39c61f2ab2c3f1df212524d8dc907383cad61643388203a12d",
+     "size": 2572
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mat Mania.json",
+     "sha256": "16d9336ac5c6f0b571f707e4fd3c5e3bedbe3dabb19d5cb74b6322ce80a8f76c",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mat Mania.mra",
+     "sha256": "c8eaf9f811726dd0fa6615d9ef4330df4d28f4d0ab330290164ff4b7f4364b3f",
+     "size": 2331
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mysterious Stones- Dr. John's Adventure.json",
+     "sha256": "319feba597ce75c316e7c2da40e222d596afed602153be3f04da07b51bf89f96",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mysterious Stones- Dr. John's Adventure.mra",
+     "sha256": "fcc93b294d58eae5215d1df6856bdc12983c249bb5ecf679e6218095d370a743",
+     "size": 1538
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mysterious Stones- Dr. Kick In Adventure (Itisa PCB).json",
+     "sha256": "ccf01b84061063e534857a9e2b44ca520c92a9683b4810e1a62b90f4da49d8f9",
+     "size": 255
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mysterious Stones- Dr. Kick In Adventure (Itisa PCB).mra",
+     "sha256": "80c6df3231155f8a17066ad69b150ff7ddcc46a3c8d27050cc88b9e192558e85",
+     "size": 1582
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mysterious Stones- Dr. Kick In Adventure.json",
+     "sha256": "cf79ca8fa319d10480ef5b18ae96ff0641539e13c402b78084cc92f067ef60db",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Mysterious Stones- Dr. Kick In Adventure.mra",
+     "sha256": "3535806cc53e37281f2fef5238e3396bc5eb3efe5fbdf3cc462ce7b30faa9393",
+     "size": 1632
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Nekketsu Kouha Kunio-Kun (Japan Bootleg).json",
+     "sha256": "6e8fc93fc1d485f4b1124150d91b4869c6a2418c03643e0e370f570aadbccca4",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Nekketsu Kouha Kunio-Kun (Japan Bootleg).mra",
+     "sha256": "2a4be5083f97a60bf68023bf1069d00c2c9807af08dbbf51f42a3162b863443f",
+     "size": 2049
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Nekketsu Kouha Kunio-Kun (Japan).json",
+     "sha256": "76602cc1788df7fcaab4580a9b0e937e1182d2f617d7671bc79494394e3055b5",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Nekketsu Kouha Kunio-Kun (Japan).mra",
+     "sha256": "91832e04949f79ec5e56aadcb3ca28d6127ec101b8bf95732181bc2097b4e126",
+     "size": 2126
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Nekketsu Koukou Dodgeball Bu (Japan).json",
+     "sha256": "6665459ecc2b7990d26ef60ab5c335261d006480c69851fdadd0a34be6792417",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Nekketsu Koukou Dodgeball Bu (Japan).mra",
+     "sha256": "c8f85b61a564bb451d7c4d9d7fac41de9f3b50c7acb50ce48db456201ccbfcb3",
+     "size": 1475
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Nekketsu Koukou Dodgeball Bu (Japan, Bootleg).json",
+     "sha256": "631a5109093598f80f68fc8a49dec2f9817b4fabb00500b6be031a4bfab2f39a",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Nekketsu Koukou Dodgeball Bu (Japan, Bootleg).mra",
+     "sha256": "a4dd3da1df8fee952246a6bb03276cc0236cb70acb207c4257bf527147714a4b",
+     "size": 1786
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Renegade (US Bootleg).json",
+     "sha256": "fdff8f738f9cc527e23de771056bbc8da3c17230c9f9d62a940b5e0f2002c716",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Renegade (US Bootleg).mra",
+     "sha256": "1c02eeab38dd8183638d0b0fe2773db6e5489ad38d4810b295d03e9a54792e98",
+     "size": 1970
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Renegade.json",
+     "sha256": "78dbd6b0dbd3e93f5d28b0505d345b48e198e789605ff473bdce3885060ea844",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Renegade.mra",
+     "sha256": "c10d89f26ae4abab0d5458bfae5b00697fa502523d6f9f8340bf38edd43350ad",
+     "size": 2034
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Super Dodge Ball.json",
+     "sha256": "a0f98a9da8f9d132ae8b64b8c79d688f00242e773ef4a7844caa1c8cbf954473",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Super Dodge Ball.mra",
+     "sha256": "ba6a34ffcb13d170b8527302907bfb8c47c545cd2872a55e083b881202dc3ffd",
+     "size": 1434
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Syusse Oozumou.json",
+     "sha256": "e60ef4e00da10f54b91b78285b454f0beb71fb4979173c665dcd876be7382492",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Syusse Oozumou.mra",
+     "sha256": "63c486d3ac738cceb7cbd36c127a44df96a145e5d2fea1c3e29adc3a607c12b9",
+     "size": 2423
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Tag Team Wrestling.json",
+     "sha256": "23d186f40e92de61c11e1364d69515bc4df5ae071c06932885a54d113ebd3185",
+     "size": 252
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/Tag Team Wrestling.mra",
+     "sha256": "f77f4111c227496ef86e624134adb4d359fba63232e46865625df16c86a7edd0",
+     "size": 1690
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/The Big Pro Wrestling! (Set 2).json",
+     "sha256": "ffb9614b41f24117f6b16abc10b5c632a072d419b6b02427be0233a810758096",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/The Big Pro Wrestling! (Set 2).mra",
+     "sha256": "fc7658c892918062dc3d62b3db033d90a1f799c95b10af9fdebc1767af8e7199",
+     "size": 1720
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/The Big Pro Wrestling!.json",
+     "sha256": "6f4aa8cd6f1ce44f7749bc7c92d10ecc5e2cd4491847966993d1c943ddb0908c",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/The Big Pro Wrestling!.mra",
+     "sha256": "4651ea84c641c70b7c498db6491d4dfa710a91562fd1b774420b17cd9d5b3475",
+     "size": 1642
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/U.S. Championship V'ball (Bootleg Of Japan Set).json",
+     "sha256": "a3cab02cf943860acbdfbd677e4effe0120731c0ac92cd32584bd0faba7cf437",
+     "size": 254
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/U.S. Championship V'ball (Bootleg Of Japan Set).mra",
+     "sha256": "1d931b7ac904d7181c870c37d1d12c4b7b7445260c32a9adf4b40f3ffe252bc9",
+     "size": 1844
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/U.S. Championship V'ball (Bootleg Of US Set).json",
+     "sha256": "23a18f825a70ae08fa6964543f3973ec7784b36ee58abc2539bac26df2b75f7d",
+     "size": 251
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/U.S. Championship V'ball (Bootleg Of US Set).mra",
+     "sha256": "977ed0a45bd85c42a22eceb8364b5835ef670dc355938549d7d1679551c2631b",
+     "size": 1661
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/U.S. Championship V'ball (Japan).json",
+     "sha256": "e37a7eb7cc2f4162365229150f54ab095e9bb038a0b4c009ee0822cc6b92c9f7",
+     "size": 253
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/U.S. Championship V'ball (Japan).mra",
+     "sha256": "6f7ee5612757d94c4976cc50d0daf21fd66136270a10d7e7339a0d6148d0c9c1",
+     "size": 1324
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/U.S. Championship V'ball.json",
+     "sha256": "e4da78514d2512e1f180d7d5341bef356b587c04f58a703a13c24d6f9b4d5b1d",
+     "size": 250
+    },
+    {
+     "path": "Assets/technos6502/bazset.Technos6502/U.S. Championship V'ball.mra",
+     "sha256": "810f45bd96f6822950d049f4202666f2fa13df77a0d253e0c8aa9b9d311fcbc4",
+     "size": 1298
+    },
+    {
+     "path": "Assets/technos6502/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Technos6502/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Technos6502/core.json",
+     "sha256": "d6071b91688e78bc2d9bcd48124838d085071154e79262039cb1faaededc7af3",
+     "size": 791
+    },
+    {
+     "path": "Cores/bazset.Technos6502/data.json",
+     "sha256": "ad2411fa44574a5dc98f581d8e1d00ef026fa2470ad76fd941842107f640280d",
+     "size": 533
+    },
+    {
+     "path": "Cores/bazset.Technos6502/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Technos6502/info.txt",
+     "sha256": "af7c67ff7c50bd456ab123bf8d1bcbe7f1e29ef6c91c1530ce503a0758f57538",
+     "size": 131
+    },
+    {
+     "path": "Cores/bazset.Technos6502/input.json",
+     "sha256": "4bd3efdfe4b60897c3ba693101070f5f5f3d44a98f706ed4f3d95d5b4249073b",
+     "size": 913
+    },
+    {
+     "path": "Cores/bazset.Technos6502/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Technos6502/licenses/LICENSE.txt",
+     "sha256": "a00a2c37c9be7c15133f47e56914ad957a9e15c79372344a05ba917410acfef8",
+     "size": 28902
+    },
+    {
+     "path": "Cores/bazset.Technos6502/t6502.rbf_r",
+     "sha256": "124e1052873621ed8bdbcf3dfbf256c2b622ad6f1345342a0555609fab09a980",
+     "size": 2133300
+    },
+    {
+     "path": "Cores/bazset.Technos6502/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Technos6502/video.json",
+     "sha256": "b06df940c624f4c6bf362785d47eca80892c36d56c42e4051610cfd59ac75853",
+     "size": 786
+    },
+    {
+     "path": "Platforms/_images/technos6502.bin",
+     "sha256": "ebc4427eb9ac11651dbf639a58a0a3192dcee42da0cd1b2ee319d6bbfd7755cd",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/technos6502.json",
+     "sha256": "4d1eb5ec03fce84df23d5afd67bf6fe6a7f745f31bfa3fa91c3d11f0ee26bc8a",
+     "size": 147
+    }
+   ],
+   "adapter": "adapters/by-sha256/15593b79e03ad0b6cbceb302ac063368967ab4fbef8bcbfd1677b9f8c026b928/technos6502.exe",
+   "adapter_sha256": "15593b79e03ad0b6cbceb302ac063368967ab4fbef8bcbfd1677b9f8c026b928",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Renegade",
+     "output": "Assets/technos6502/common/renegade.rom",
+     "canonical_output": "Assets/technos6502/common/renegade.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "renegade.zip"
+     ],
+     "sha256": "dc82fbb9c193227b3c8c2c46bc0ff5b87e253a3bf73ca6aef9b812a2564be121",
+     "size": 1671296
+    },
+    {
+     "title": "Acrobatic Dog-Fight",
+     "output": "Assets/technos6502/common/dogfgt.rom",
+     "canonical_output": "Assets/technos6502/common/dogfgt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dogfgt.zip"
+     ],
+     "sha256": "45c79541463db9843ffb488110d8db1edb65fbba5d77899b5c4c033eb571b587",
+     "size": 221376
+    },
+    {
+     "title": "Acrobatic Dog-Fight (USA)",
+     "output": "Assets/technos6502/common/dogfgtu.rom",
+     "canonical_output": "Assets/technos6502/common/dogfgtu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dogfgtu.zip",
+      "dogfgt.zip"
+     ],
+     "sha256": "b53f4ebed1d45a30af1776cfa9008607403a12c9d3456e1c3e3561fd78dcfd99",
+     "size": 221376
+    },
+    {
+     "title": "Bogey Manor",
+     "output": "Assets/technos6502/common/bogeyman.rom",
+     "canonical_output": "Assets/technos6502/common/bogeyman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bogeyman.zip"
+     ],
+     "sha256": "17fe256836945954e7a0bad1d6e35c45b17436580a5cf27a0f074770cb452399",
+     "size": 221824
+    },
+    {
+     "title": "But-Ten Ohara's Suit-Cha Luck-A Dog-Fight (Japan)",
+     "output": "Assets/technos6502/common/dogfgtj.rom",
+     "canonical_output": "Assets/technos6502/common/dogfgtj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dogfgtj.zip",
+      "dogfgt.zip"
+     ],
+     "sha256": "e7ca195c807ee7942fa3fe4a2381565d989afd4a5f676d3d41b5757fbc81c35b",
+     "size": 221376
+    },
+    {
+     "title": "Exciting Hour",
+     "output": "Assets/technos6502/common/excthour.rom",
+     "canonical_output": "Assets/technos6502/common/excthour.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "excthour.zip",
+      "matmania.zip"
+     ],
+     "sha256": "ab3a19f94c1d3c654a76e62cede55dd652af7c5b6272ebfc77c75c5ee170d305",
+     "size": 606336
+    },
+    {
+     "title": "Mania Challenge",
+     "output": "Assets/technos6502/common/maniach.rom",
+     "canonical_output": "Assets/technos6502/common/maniach.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "maniach.zip"
+     ],
+     "sha256": "20a06381f5d458bdd0555437e9b0905ac0524b8bc2eeb647dcb48456f099daf9",
+     "size": 606336
+    },
+    {
+     "title": "Mania Challenge (Set 2)",
+     "output": "Assets/technos6502/common/maniach2.rom",
+     "canonical_output": "Assets/technos6502/common/maniach2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "maniach2.zip",
+      "maniach.zip"
+     ],
+     "sha256": "41aabd8575bf211e24152f006e0421175edb6332c201a74aa6d1e8f1bb540cb6",
+     "size": 606336
+    },
+    {
+     "title": "Mat Mania",
+     "output": "Assets/technos6502/common/matmania.rom",
+     "canonical_output": "Assets/technos6502/common/matmania.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "matmania.zip"
+     ],
+     "sha256": "2aaf90ae1afab3c7daeb431df88c3b8125c5d73b2514cc4c706fa5e8d28b2286",
+     "size": 606336
+    },
+    {
+     "title": "Mysterious Stones- Dr. John's Adventure",
+     "output": "Assets/technos6502/common/mystston.rom",
+     "canonical_output": "Assets/technos6502/common/mystston.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mystston.zip"
+     ],
+     "sha256": "1524b4815986619c5acac357185b7873edb21d05c6be1174c4821b159633d161",
+     "size": 221344
+    },
+    {
+     "title": "Mysterious Stones- Dr. Kick In Adventure",
+     "output": "Assets/technos6502/common/myststono.rom",
+     "canonical_output": "Assets/technos6502/common/myststono.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "myststono.zip",
+      "mystston.zip"
+     ],
+     "sha256": "54f294ef16bfbc94a32d78a74f90c2a7d3944d99b12cf0dfdc2b22451e5264e9",
+     "size": 221344
+    },
+    {
+     "title": "Mysterious Stones- Dr. Kick In Adventure (Itisa PCB)",
+     "output": "Assets/technos6502/common/myststonoi.rom",
+     "canonical_output": "Assets/technos6502/common/myststonoi.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "myststonoi.zip",
+      "mystston.zip"
+     ],
+     "sha256": "b3fa1478d9228a93d5b4ffc902a5718cbd70a31be79aeafc1fa3352ac648a277",
+     "size": 221344
+    },
+    {
+     "title": "Nekketsu Kouha Kunio-Kun (Japan Bootleg)",
+     "output": "Assets/technos6502/common/kuniokunb.rom",
+     "canonical_output": "Assets/technos6502/common/kuniokunb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kuniokunb.zip",
+      "renegade.zip"
+     ],
+     "sha256": "c9ae0b9ab1dcc1f6269c6c6d37f3ef0a2f0ad32dbe623dd0f7454655a3790306",
+     "size": 1671296
+    },
+    {
+     "title": "Nekketsu Kouha Kunio-Kun (Japan)",
+     "output": "Assets/technos6502/common/kuniokun.rom",
+     "canonical_output": "Assets/technos6502/common/kuniokun.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kuniokun.zip",
+      "renegade.zip"
+     ],
+     "sha256": "35e67feb61731b1d3280409da6e8c29ada4aa024335e44e51be615285d3068ee",
+     "size": 1671296
+    },
+    {
+     "title": "Nekketsu Koukou Dodgeball Bu (Japan)",
+     "output": "Assets/technos6502/common/nkdodge.rom",
+     "canonical_output": "Assets/technos6502/common/nkdodge.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nkdodge.zip",
+      "spdodgeb.zip"
+     ],
+     "sha256": "5a3afb51c1e6479825e18952e74fe0630b69d14acdae719f6864c68744f208c8",
+     "size": 1704064
+    },
+    {
+     "title": "Nekketsu Koukou Dodgeball Bu (Japan, Bootleg)",
+     "output": "Assets/technos6502/common/nkdodgeb.rom",
+     "canonical_output": "Assets/technos6502/common/nkdodgeb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nkdodgeb.zip",
+      "spdodgeb.zip"
+     ],
+     "sha256": "5a3afb51c1e6479825e18952e74fe0630b69d14acdae719f6864c68744f208c8",
+     "size": 1704064
+    },
+    {
+     "title": "Renegade (US Bootleg)",
+     "output": "Assets/technos6502/common/renegadeb.rom",
+     "canonical_output": "Assets/technos6502/common/renegadeb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "renegadeb.zip",
+      "renegade.zip"
+     ],
+     "sha256": "dd5b0f5c1beee10e41e9df625b810d20a51039f6643e81a7f5fc5e35cfe6d32f",
+     "size": 1671296
+    },
+    {
+     "title": "Super Dodge Ball",
+     "output": "Assets/technos6502/common/spdodgeb.rom",
+     "canonical_output": "Assets/technos6502/common/spdodgeb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spdodgeb.zip"
+     ],
+     "sha256": "4c18e3c9aeb76f832d9450c88bdcb2d2be7a5dad322969fe4a6ca8ad298c4f15",
+     "size": 1704064
+    },
+    {
+     "title": "Syusse Oozumou",
+     "output": "Assets/technos6502/common/ssozumo.rom",
+     "canonical_output": "Assets/technos6502/common/ssozumo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ssozumo.zip"
+     ],
+     "sha256": "22a5c77189b09c2b34b86de577069ef6da62debe49ab93ed416cc713c66c44d4",
+     "size": 385152
+    },
+    {
+     "title": "Tag Team Wrestling",
+     "output": "Assets/technos6502/common/tagteam.rom",
+     "canonical_output": "Assets/technos6502/common/tagteam.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tagteam.zip",
+      "bigprowr.zip"
+     ],
+     "sha256": "af35845f9cf60a970c92904e2a42ce9159a4010ac63a1fce305afd50065ae9b3",
+     "size": 221376
+    },
+    {
+     "title": "The Big Pro Wrestling!",
+     "output": "Assets/technos6502/common/bigprowr.rom",
+     "canonical_output": "Assets/technos6502/common/bigprowr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bigprowr.zip"
+     ],
+     "sha256": "872f9643ac9ac421b3ba85ab27326ce581cd129d645f52201534ee20eb58137a",
+     "size": 221376
+    },
+    {
+     "title": "The Big Pro Wrestling! (Set 2)",
+     "output": "Assets/technos6502/common/bigprowra.rom",
+     "canonical_output": "Assets/technos6502/common/bigprowra.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bigprowra.zip",
+      "bigprowr.zip"
+     ],
+     "sha256": "c760acfb191452e7d1416014b94cdba4d518993fc644c4ee9ce85a9d7d3e0c56",
+     "size": 221376
+    },
+    {
+     "title": "U.S. Championship V'ball",
+     "output": "Assets/technos6502/common/vball.rom",
+     "canonical_output": "Assets/technos6502/common/vball.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vball.zip"
+     ],
+     "sha256": "b384a8851c65a4e8063be27c6d9f995bf8243efef76b40d384008f16c7e9baf7",
+     "size": 1704064
+    },
+    {
+     "title": "U.S. Championship V'ball (Bootleg Of Japan Set)",
+     "output": "Assets/technos6502/common/vball2pjb.rom",
+     "canonical_output": "Assets/technos6502/common/vball2pjb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vball2pjb.zip",
+      "vball.zip"
+     ],
+     "sha256": "0c580f97c46b3835f06739cd432a65712f2a66978870b3f071916f4051db0af3",
+     "size": 1671296
+    },
+    {
+     "title": "U.S. Championship V'ball (Bootleg Of US Set)",
+     "output": "Assets/technos6502/common/vballb.rom",
+     "canonical_output": "Assets/technos6502/common/vballb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vballb.zip",
+      "vball.zip"
+     ],
+     "sha256": "3530c0560a3e36091827ba4a0a5dca36412094bb33dc5d9843fbbdc1ab232bbd",
+     "size": 1704064
+    },
+    {
+     "title": "U.S. Championship V'ball (Japan)",
+     "output": "Assets/technos6502/common/vball2pj.rom",
+     "canonical_output": "Assets/technos6502/common/vball2pj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vball2pj.zip",
+      "vball.zip"
+     ],
+     "sha256": "d9cf9046ce95ff2cdc8de3e70132455a6e771d55273bfd159a8815126a538f13",
+     "size": 1704064
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Technos Japan",
+   "description": "Renegade, Super Dodge Ball, V'Ball, Mat Mania and more. 26 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "cce5f5fded33ceaea0e3b1eb858ddcd6b28d6e4798f244cfeeb2d3aac32c5db0",
+   "artwork_size": 155722,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/technos6502-cce5f5fded33ceae.jpg"
+  },
+  {
    "id": "technos68k",
    "title": "Technos 68000 Multicore",
    "version": "1.0.0",
@@ -27510,7 +28170,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T15:56:53.163041+00:00",
+ "generated_at": "2026-12-29T15:57:55.390900+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
