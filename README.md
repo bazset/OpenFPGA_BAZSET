@@ -237,8 +237,8 @@ Gals Panic, Fantasia, Fantasy '95, Miss World, Super Model, Zip &amp; Zap and mo
 <em>Territory puzzle · Vertical</em><br>
 <strong>4 selectable ROM sets</strong><br><br>
 Released with known issues: the percentage counter can be wrong, some backgrounds fail to load and crashes are possible.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-2ea44f?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-2ea44f?style=flat-square" alt="Download 1.0.0"></a><br>
-<sub>1.0.0 · Released with known issues</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-2ea44f?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-2ea44f?style=flat-square" alt="Download 1.0.1"></a><br>
+<sub>1.0.1 · Released with known issues</sub><br><br>
 <a href="Gals_Panic_II/">Game guide</a> · <a href="Gals_Panic_II/#pocket-setup">Availability</a> · <a href="Gals_Panic_II/#play-controls">Control notes</a> · <a href="docs/assets/gals-panic-ii-flyer.webp">Artwork</a><br><a href="Gals_Panic_II/#preview-issues">Known issues</a>
 </td>
 </tr>

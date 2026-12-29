@@ -5,12 +5,12 @@
       "platform_ids": [
         "gp2_bazset"
       ],
-      "shortname": "gp2test",
+      "shortname": "GalsPanicII",
       "description": "Gals Panic II",
       "author": "bazset",
       "url": "https://github.com/bazset/OpenFPGA_BAZSET",
-      "version": "1.0.0",
-      "date_release": "2026-12-25"
+      "version": "1.0.1",
+      "date_release": "2026-12-29"
     },
     "framework": {
       "target_product": "Analogue Pocket",

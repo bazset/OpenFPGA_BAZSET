@@ -157,20 +157,20 @@ Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/inp
 Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	R	pad_trig_r	Pause
 Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	Start	pad_btn_start	Start
 Galaxian_Hardware	Galaxian_Hardware_Pocket.zip	Cores/bazset.GalaxianHardware/input.json	2	Select	pad_btn_select	Coin
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	A	pad_btn_a	Button 1
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	B	pad_btn_b	Button 2
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	X	pad_btn_x	Button 3
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	L	pad_trig_l	Pause
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	R	pad_trig_r	Service
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	Start	pad_btn_start	Start
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	1	Select	pad_btn_select	Coin
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	A	pad_btn_a	Button 1
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	B	pad_btn_b	Button 2
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	X	pad_btn_x	Button 3
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	L	pad_trig_l	Pause
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	R	pad_trig_r	Service
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	Start	pad_btn_start	Start
-Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.gp2test/input.json	2	Select	pad_btn_select	Coin
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	1	A	pad_btn_a	Button 1
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	1	B	pad_btn_b	Button 2
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	1	X	pad_btn_x	Button 3
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	1	L	pad_trig_l	Pause
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	1	R	pad_trig_r	Service
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	1	Start	pad_btn_start	Start
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	1	Select	pad_btn_select	Coin
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	2	A	pad_btn_a	Button 1
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	2	B	pad_btn_b	Button 2
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	2	X	pad_btn_x	Button 3
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	2	L	pad_trig_l	Pause
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	2	R	pad_trig_r	Service
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	2	Start	pad_btn_start	Start
+Gals_Panic_II	GalsPanicII_Pocket.zip	Cores/bazset.GalsPanicII/input.json	2	Select	pad_btn_select	Coin
 Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	1	A	pad_btn_a	Fire
 Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	1	B	pad_btn_b	Fire (alternate)
 Gorf	Gorf_Pocket.zip	Cores/bazset.Gorf/input.json	1	Start	pad_btn_start	Start

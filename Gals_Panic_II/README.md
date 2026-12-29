@@ -10,15 +10,15 @@
 
 **KANEKO • 1993 • ANALOGUE POCKET**
 
-![Core](https://img.shields.io/badge/CORE-1.0.0-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-2ea44f?style=for-the-badge)
+![Core](https://img.shields.io/badge/CORE-1.0.1-8b5cf6?style=for-the-badge) ![Platform](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![Status](https://img.shields.io/badge/STATUS-RELEASED-2ea44f?style=for-the-badge)
 
-**Version 1.0.0 - Adult themes - Released with known issues**
+**Version 1.0.1 - Adult themes - Released with known issues**
 
-**Pocket Library:** listed as [bazset.gp2test](https://github.com/openfpga-library/analogue-pocket/blob/main/_data/cores/bazset.gp2test.yml).
+**Pocket Library:** update to the new core name requested.
 
 The percentage counter can be wrong, some backgrounds fail to load and crashes are possible. [Read the known issues](#preview-issues) before downloading.
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_ZIP_1.0.0-2ea44f?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) [![ROM Builder](https://img.shields.io/badge/DOWNLOAD-ROM_Builder-f5bc2b?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/BAZSET_GP2_Pocket_ROM_Builder_P024_Memguard_InstallSafe.exe) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Pocket_ZIP_1.0.1-2ea44f?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) [![ROM Builder](https://img.shields.io/badge/DOWNLOAD-ROM_Builder-f5bc2b?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/BAZSET_GP2_Pocket_ROM_Builder_P024_Memguard_InstallSafe.exe) [![How to install](https://img.shields.io/badge/START_HERE-ROM_Builder_Tutorial-f5bc2b?style=for-the-badge)](../docs/ROM_BUILDER_GUIDE.md)
 
 [FPGA source](source/) • [Build instructions](BUILD.md) • [All BAZSET cores](../)
 
@@ -35,7 +35,7 @@ The percentage counter can be wrong, some backgrounds fail to load and crashes a
 
 [Trivia](#guide-history) · [Tips](#guide-tips) · [Hardware](#guide-board) · [Controls](#guide-buttons) · [Setup](#guide-install) · [Credits](#guide-source) · [Website](https://bazset.github.io/OpenFPGA_BAZSET/#gals_panic_ii) · [Compatibility](../docs/COMPATIBILITY.md)
 
-**Released - 1.0.0 (build P029) - Vertical**
+**Released - 1.0.1 (build P029) - Vertical**
 
 See the [known issues](#preview-issues).
 
@@ -91,7 +91,7 @@ This table is transcribed from the input.json inside the shipped [GalsPanicII_Po
 | Start | Start | Start |
 | Select | Coin | Coin |
 
-*Packaged definition: Cores/bazset.gp2test/input.json. Original arcade controls are documented separately in the MAME reference table above.*
+*Packaged definition: Cores/bazset.GalsPanicII/input.json. Original arcade controls are documented separately in the MAME reference table above.*
 
 <!-- BAZSET_POCKET_INPUT_END -->
 
@@ -108,7 +108,7 @@ These have not been fixed yet:
 
 Back up your SD card before playing. [Report reproducible bugs](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml).
 
-| Pocket guide | Territory puzzle · 1.0.0 |
+| Pocket guide | Territory puzzle · 1.0.1 |
 | :--- | :--- |
 | Original display | Vertical |
 | Multiplayer | Not fully qualified |
@@ -182,9 +182,9 @@ Move along the existing boundary to stay out of danger. When you see an opening,
 | Original display | 320 × 240 native raster, 90° vertical, 60 Hz |
 | Original cabinet | JAMMA; 8-way joystick; up to 2 simultaneous players |
 | Pocket port | BAZSET |
-| Core | 1.0.0 (build P029) |
-| Status | Released 1.0.0, with known issues |
-| Core folder | bazset.gp2test |
+| Core | 1.0.1 (build P029) |
+| Status | Released 1.0.1, with known issues |
+| Core folder | bazset.GalsPanicII |
 | Asset folder | Assets/gp2_bazset/common/ |
 
 Source for original hardware: [MAME's Gals Panic II driver by Luca Elia](https://github.com/mamedev/mame/blob/master/src/mame/kaneko/galpani2.cpp). Original arcade details do not imply Pocket qualification. Pocket multiplayer and variant support are not fully qualified.
@@ -214,6 +214,8 @@ The core configuration maps these buttons (in-game semantics can vary by version
 
 ## Installation and ROM Builder
 
+Updating from an earlier version? Delete the old `Cores/bazset.gp2test` folder from your SD card.
+
 1. Download the [Pocket ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip).
 2. Extract the **Cores**, **Platforms** and **Assets** folders to the root of your Pocket SD card.
 3. Run the included Windows ROM Builder with your own lawful MAME archives. Choose the regional sets you possess and a normal output folder. **Leave direct SD installation unchecked:** the automated install mode does not support this core.
@@ -222,7 +224,7 @@ The core configuration maps these buttons (in-game semantics can vary by version
 
 The builder supports Asia, English, Special Edition and Quiz output. Support in the builder does not establish each game variant has passed real-hardware validation.
 
-**No copyrighted game ROM files are supplied.** A separate [ROM Builder ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_ROM_Builder.zip) and [builder source](tools/rom_builder/) are also available.
+**No copyrighted game ROM files are supplied.** [Builder source](tools/rom_builder/) is also available.
 
 <a name="guide-source"></a>
 

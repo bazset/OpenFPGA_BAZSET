@@ -1,7 +1,7 @@
 {
   "candidate": "P029",
   "original_archive_sha256": "4d2a5a751d624b9d2a650481e648ca2e4c7166c09e22585c085e0557dc165778",
-  "public_archive_sha256": "9cc76104b66e920d33e05e8d96d986f905d2316ecb0ec5755964ca220e1f33b3",
+  "public_archive_sha256": "ba2d7673780aea5e30b81db55bf7fa349561b385cf9b77b4254f7ab954a29fad",
   "pocket_rbf_sha256": "64b6d960948af2db548076c104f95f1a8c0ff85074a5178ea8c7e03b1d770d37",
   "strict_sta_pass": false,
   "worst_setup_slack_ns": -0.764,
@@ -40,5 +40,11 @@
     ],
     "public_core_commit": "2914e7293901f821ba3594295d2399a08f2ee6e3",
     "manager_install_test": "4 of 4"
+  },
+  "release_1_0_1": {
+    "date": "2026-12-29",
+    "zip_sha256": "ba2d7673780aea5e30b81db55bf7fa349561b385cf9b77b4254f7ab954a29fad",
+    "bitstream_unchanged": true,
+    "change": "core renamed bazset.gp2test to bazset.GalsPanicII; menu name no longer says Test; old preview builder ZIP removed; renamed package not separately hardware tested"
   }
 }

@@ -4,7 +4,7 @@
   <setname>gp2se</setname>
   <year>1993</year>
   <manufacturer>Kaneko</manufacturer>
-  <rbf>bazset.gp2test</rbf>
+  <rbf>bazset.GalsPanicII</rbf>
   <remark>Analogue Pocket ROM recipe (ROM file builder only). Happy Gaming!</remark>
   <rom index="0" zip="gp2se.zip" md5="None">
     <part>BA 41 02 A8 00 00 00 00</part>

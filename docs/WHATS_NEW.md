@@ -1,3 +1,8 @@
+## December 29, 2026 - Gals Panic II 1.0.1
+
+- The Pocket menu now says Gals Panic II (no more "Test"); the core folder is bazset.GalsPanicII.
+- Updating: delete the old Cores/bazset.gp2test folder. FPGA build unchanged; known issues remain.
+
 ## December 24, 2026 - Pocket Manager v0.1.5.4
 
 - The manager no longer launches PowerShell, to reduce antivirus triggers. It is still unsigned, so some warnings may remain.

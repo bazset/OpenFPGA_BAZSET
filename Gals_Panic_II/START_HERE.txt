@@ -1,6 +1,8 @@
-BAZSET Gals Panic II 1.0.0
+BAZSET Gals Panic II 1.0.1
 
 Extract Cores, Platforms and Assets to the SD root. Run the included ROM Builder with your own MAME ZIPs, build to a normal folder and copy the .rom files to Assets/gp2_bazset/common/. MRA recipes are in mra/.
+
+Updating from an earlier version? Delete the old Cores/bazset.gp2test folder.
 
 KNOWN ISSUES
 - The completion percentage shown can be wrong.
