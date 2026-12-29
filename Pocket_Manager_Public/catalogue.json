@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "5daea96203615b844fa0bbd0da8a65052d9b674e",
+ "revision": "e045b0ad2930269ad6aacc3b6081000b8b25ec7c",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -7500,6 +7500,1978 @@
    "artwork_sha256": "5e533c0752cc2428d15a179daca38ee3baf3933587a0b6206803de0d0a0796c2",
    "artwork_size": 379331,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/iremm75-5e533c0752cc2428.jpg"
+  },
+  {
+   "id": "konami82",
+   "title": "Konami 82",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/e045b0ad2930269ad6aacc3b6081000b8b25ec7c/Konami82/Konami82_Pocket.zip",
+   "package_sha256": "33b0d2f3a9fc49c534edcd47a07afb0951c0db3cf4b8ba6e4fe48ac0bf7363c4",
+   "package_size": 2542525,
+   "core_ids": [
+    "bazset.Konami82"
+   ],
+   "platform_ids": [
+    "konami82"
+   ],
+   "files": [
+    {
+     "path": "Assets/konami82/bazset.Konami82/Bikkuri Card.json",
+     "sha256": "dbe80e5683c4aaefe31effa2ecd5232d642dcc8fa2d2f2c302f40a8909decc5f",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Bikkuri Card.mra",
+     "sha256": "461eac3f4d910e78b88e9386a8b11f92377626a4e1d23f4469ac2d8dbebb9331",
+     "size": 1261
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Chance Kun.json",
+     "sha256": "a59cf52241757f15f3dc0e7aa8f5f2447e4a9c900da06bfbb5add1cd32f83c08",
+     "size": 250
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Chance Kun.mra",
+     "sha256": "d46b6f1904c4f0f63e8900b21a677640489a756d58a4e616adefcb6568282c99",
+     "size": 1489
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (Centuri).json",
+     "sha256": "c0367f7cf65fecf39350c76bdd7eaa1091c6ac336633ce18b1dc1792aecc4bcd",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (Centuri).mra",
+     "sha256": "2eb300a0eb8a5c95661d7e8488bf6855aa8cfe01c933ec5fead56de30e432f86",
+     "size": 1582
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (Centuri, Earlier).json",
+     "sha256": "54aee732fea80e40ca1f900d479eb738942977c0686d220c30ce1774eb5766f8",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (Centuri, Earlier).mra",
+     "sha256": "55f3aec0678ff429c3460a3013f8f4983a2e7072a4527d973aef2787e6829d60",
+     "size": 1591
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (Level Select, Set 2).json",
+     "sha256": "ed8539dbb44fb7236173456210692e3cedf0fdff27b0e8c783b6a705560c2e20",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (Level Select, Set 2).mra",
+     "sha256": "489d5da4e2b26d39434988d997ea12870262a6b031f2cbf95cfb33fc6093e076",
+     "size": 1594
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (Level Select, Set 3).json",
+     "sha256": "492a386ed97f231cb23ee8346569793f323633315d72bdbd1ae009ba8456e750",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (Level Select, Set 3).mra",
+     "sha256": "52f92472ee86812965e98d851c32124f0b6daf04541772f711bf909685b8b63c",
+     "size": 1594
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (No Level Select).json",
+     "sha256": "bbe35df76970879395b91f8cb725c5c888c4d47207a83a556b330eb5c834f472",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie (No Level Select).mra",
+     "sha256": "82676ed31729d5a41dbf477b5f2e9d63d3421fa5ae5b204d2aef290a4b6a7f00",
+     "size": 1590
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie.json",
+     "sha256": "511a3d205c7d5382453c0f744a96f35efe0799146dd3e0dc288c8402eec8d6ab",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Circus Charlie.mra",
+     "sha256": "d657deea9d5d4edcb1f8f7e187908d8221df3e05eeacdf810875a237b7584d23",
+     "size": 1558
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Cotocoto Cottong.json",
+     "sha256": "f53f93514ac43d54b10799977acf01794cf3165798f1dee5b1ec497f1215c9b5",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Cotocoto Cottong.mra",
+     "sha256": "43db857831f45248380f63e7dbdbcc1ac7e3b94fcf7509fb572c9574d60fa051",
+     "size": 1138
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Finalizer - Super Transformation (Set 2).json",
+     "sha256": "b60e6e385c1f4cd8c452677f87775471e786deea8df2445b80f502b15c0bff7e",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Finalizer - Super Transformation (Set 2).mra",
+     "sha256": "5c2872db1f9515032aa07102aa46f95988caf5eab023b85d6e3cf962ca081ec4",
+     "size": 2195
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Finalizer - Super Transformation.json",
+     "sha256": "7903d928439c888de8af4fc13e3b07b939ead2193f3f079a4d2d9e4930c339d2",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Finalizer - Super Transformation.mra",
+     "sha256": "57a43a91d8bbe965d04fc55ee9b5bf8baab60565cc51bc52901b4ae0db30e4ce",
+     "size": 2187
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Green Beret (Konami).json",
+     "sha256": "949874b752a7002012a1f4a0edf863b8456fd0a661e4e70b6eb0af2a19e76dda",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Green Beret (Konami).mra",
+     "sha256": "800e4118d58c1d5bdd4ed86609ed99bb565675d6343c1b9fcbf20ff39ede1681",
+     "size": 2076
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Guttang Gottong (Sega License).json",
+     "sha256": "7f5c8113ced18303ab4bfd6c7c22de1f60547d613ab3e77e779f1245006886cf",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Guttang Gottong (Sega License).mra",
+     "sha256": "4415ee521e8a6d020efb1af103855ceafd425a8a2d9910880574e93bedb97de4",
+     "size": 1291
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Guttang Gottong.json",
+     "sha256": "61ac558f8404762406294ef59e39acd46d359ffa44edf2ac9727404f079e99b5",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Guttang Gottong.mra",
+     "sha256": "7b4b54520ff27631185c643e6d8b430034a2cae981c55a4b87c4222a2311a975",
+     "size": 1212
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Gyruss (Bootleg).json",
+     "sha256": "3499317b29a20025c3b99d4b29fbfab5b711342ec53ad0b40e425c2367050ef4",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Gyruss (Bootleg).mra",
+     "sha256": "3cc7bcc3c47a7d5314324dee145334541554b1042f87ca01715a011a041a193e",
+     "size": 1400
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Gyruss (Centuri).json",
+     "sha256": "c5232c5d1a95cef8658b44d5227991c7f4a7e2a601ce992a555bd609974a12ff",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Gyruss (Centuri).mra",
+     "sha256": "276acd8f674c1ab2d5f639def1a3fdad1312dd8bcb43735c284095516b5e8ff0",
+     "size": 1435
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Gyruss.json",
+     "sha256": "ee257a545565f326b57fe63022aa5e2f54e430358f0305717afccf222ae03534",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Gyruss.mra",
+     "sha256": "e28ae21a0a1459577e6ddfa65eaeb8e9dab9ec3db67b7907b09cfc8047762781",
+     "size": 1425
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Hyper Olympic '84.json",
+     "sha256": "dec7fbaa752c28ea930779a063971bb0eb9a2315152eb422c1451dde90472e5c",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Hyper Olympic '84.mra",
+     "sha256": "e07de6339c9f70f9125e217cb6c51d7f08d9f8bf44905abcc30d7f89aafae6aa",
+     "size": 1787
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Hyper Olympic (Bugfixed).json",
+     "sha256": "591a08924fbcb6cd753456c781247e77ac8697aa2b4622e8132458397f096e7c",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Hyper Olympic (Bugfixed).mra",
+     "sha256": "54ae34cd2beec4f094fa7884f794e358579b831d5945b9a71e5fa5125bf0fce3",
+     "size": 1545
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Hyper Olympic.json",
+     "sha256": "3980fdadcd9f66e64ab4d876d7f2de23f91843fa07346ddb1c1f0ddf4d0fd9c0",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Hyper Olympic.mra",
+     "sha256": "10fc557d28edcba462bd3e515de0fdde4e42143989e99e56b02177dd778d09a2",
+     "size": 1526
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Hyper Sports.json",
+     "sha256": "2558e520abde779dc3336f7bd8f572daad5ea0f697f2721489dfc7de620ef608",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Hyper Sports.mra",
+     "sha256": "e64508953b8bcf1807d85de487766d7d77558fa83626b15d2a6621e49777d1a4",
+     "size": 1748
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jackler (Bootleg Of Jungler).json",
+     "sha256": "9b35d185e97127e6a25057b9e0074ee64580098d49fec1c2f021d9c0dad24a42",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jackler (Bootleg Of Jungler).mra",
+     "sha256": "ffc6db0f022caeb34eea7687c54a92fab7d3d8f96ee9269cf5a5da8839d7c2b4",
+     "size": 1282
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jail Break (Bootleg).json",
+     "sha256": "0196e49b584afe2bdee23112ebf56dba8692bad6cb1a73dceca0d8ad1fb02579",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jail Break (Bootleg).mra",
+     "sha256": "02f6c1063f9adc53589c6e460ed51e06237b56bbc0d4ff1ae9b1ebeed6a00a5e",
+     "size": 1971
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jail Break.json",
+     "sha256": "9f7a5a7e0a6158a9d276bc68303f28e3009eea6e04d357dd8095e7f028aeb83b",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jail Break.mra",
+     "sha256": "400dd0c60c2ec8a2a9d7d5664def586ad63eb1889cd0529069785d40cf68e428",
+     "size": 2094
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jungler (Olympia).json",
+     "sha256": "8b11b68dcf9a78da671382dcb1979b7836cda8826601f61311e9200fba532460",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jungler (Olympia).mra",
+     "sha256": "5d6b0127b26648e5cd5f8347c79609f509369cee0292ceef14e2bd7326b0e133",
+     "size": 1286
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jungler (Stern Electronics).json",
+     "sha256": "2345c43b032632084aa42d86555042b9d1fb7efb23d141613fd295f1f1e65840",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jungler (Stern Electronics).mra",
+     "sha256": "c8db4fdfc9e5e29f0d8bc2073859753615639ca3efdbfa5e0cb3617d808c3023",
+     "size": 1203
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jungler.json",
+     "sha256": "3c0c69e31c52d086a69631da3876b6642bb98d07921992226a2c38f98beed2fb",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Jungler.mra",
+     "sha256": "493512f9bf25b50a5eabaa115fd31da00f442c840e6bb5be1efa9cb49e683c9e",
+     "size": 1185
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Juno First (Gottlieb).json",
+     "sha256": "61f72abeaae838168dcdbf3d73f593449b2db18f395fcf8c25dbeb68b6eaf4c8",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Juno First (Gottlieb).mra",
+     "sha256": "a8bac064b8957e0ea432f773ceca2a7b37c06b72a5ee273230ec710aefbec7c6",
+     "size": 1485
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Juno First.json",
+     "sha256": "a3dab951f5b847fab9d7a024a53d83c13d0b925941a75bc407e62b1303457dfa",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Juno First.mra",
+     "sha256": "d1183fbe6cbb6326f6330b52d1f779cb08806ad6e3a644f7e64230121876fa5c",
+     "size": 1471
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Kicker.json",
+     "sha256": "614637f20ef3dacca015196a040c684533df093971506763f771ffaffdbf84af",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Kicker.mra",
+     "sha256": "ab4ad7c7f26440dad3cefa3922e365c9cae8d46415937af1bd450510bf71ba0f",
+     "size": 1683
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Konami's Ping-Pong.json",
+     "sha256": "81e776b0610e66fbb20f10d88775c7bc3b56d6ba48a87966d5292a23c429acab",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Konami's Ping-Pong.mra",
+     "sha256": "d481a39e83a2a6e970886dd331225518032b67fea8601a61bc8bcad87407d813",
+     "size": 1229
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Loco-Motion.json",
+     "sha256": "f767ea6e458c625b97d1c715c3d6027e0b581f024b42ed4d08e116d27962408d",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Loco-Motion.mra",
+     "sha256": "622dc2ed5e396afd4cd0d7d6d90986c3018017c9f35bdcab8c8903543e367b17",
+     "size": 1241
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Manhattan 24 Bunsyo (Japan).json",
+     "sha256": "6a9d7b787ef05a22a364579facec699648fe3d92d23dfb6fd4d8b3b13bb68f93",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Manhattan 24 Bunsyo (Japan).mra",
+     "sha256": "02ad9bf241e69fc9cca4d364e9922ff16359cb1cb2d9d59a4e984a7b0aa3e871",
+     "size": 2127
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Unknown Version 1).json",
+     "sha256": "0f2976a728265eb27d2c3052b1d270d6f5417ff635ea86d4c0dd4ff860272ed2",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Unknown Version 1).mra",
+     "sha256": "55fb14e1246579703567203165646d7e4aa8678e1e46d76cac1a415fb48c4deb",
+     "size": 1527
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Unknown Version 2).json",
+     "sha256": "2fc54d1b521d2ba53b6c044f74b1df1ba2e2b7f9d9984d55e16b11dd616ffb8a",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Unknown Version 2).mra",
+     "sha256": "67a9710a7250def6c0dee44dd821749560b36bf17635ebeb523331db1deb2c8e",
+     "size": 1488
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Version H).json",
+     "sha256": "a0a0f373ed3a9db6e252f2c14c1ac9da52695171ea30197cc97bcedf3880bd06",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Version H).mra",
+     "sha256": "9b60a9d141f78d303e71ccb54b1a88a3ef4264f2e04850babf94bcb3e8d22ad0",
+     "size": 1510
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Version I).json",
+     "sha256": "eb99802dc7444a5e4dc15345e9729a15a9509c48fa4392841dcd647bff300131",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Version I).mra",
+     "sha256": "dbc0fec5001ef8aff8e8e91d7e7cd83531d3f99de88b560225843a39f69ce216",
+     "size": 1510
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Version J).json",
+     "sha256": "49ca86e99e4fa3ef879b32199448ea8f602faf319ad26deecc4f72db2c6386dd",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone (Version J).mra",
+     "sha256": "4acd43a184b06e1756e287f1c6b5e49a9b3cfdb53bf7cb8d4b95e84e671c02d3",
+     "size": 1510
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone.json",
+     "sha256": "92e61de9e9cb7fbf1925a6777786b9c26942a9aafaa653298784c2217adbd2c4",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mega Zone.mra",
+     "sha256": "205bc8a599dc8eea02aabe19e3643172e5f0ac6cd420f4ad7ef0a47233b82758",
+     "size": 1483
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mikie (High School Graffiti).json",
+     "sha256": "2853332f2870b12da6eadff59b0b0fb27414fe78580ab1ad0db0edf2c2e83bf4",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mikie (High School Graffiti).mra",
+     "sha256": "84913b60942a4b641388aeccfc41e602e432410ff228b94ce33d06ee9e753db7",
+     "size": 2074
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mikie.json",
+     "sha256": "4a753cabc9232d399d06408b05327e7f8ea369be46540a9f7d4605e8c158c79f",
+     "size": 250
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mikie.mra",
+     "sha256": "c9d44f733c6b940e36ea77e6b6cf23681a0e76fbbb3043cbb5d6f67043e5d6a8",
+     "size": 2037
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mr. Goemon.json",
+     "sha256": "2d10607decd64ca2b968d29c620e21487714cfac1857e01d81d9a1f472f12787",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Mr. Goemon.mra",
+     "sha256": "f12feb04636f10c721f534e32785997a5a707c44844560db1017d396b63556de",
+     "size": 2206
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Pandora's Palace.json",
+     "sha256": "5c27dead2dd4487ac4b406bee24203d0d50d611b06dfd646c2cb01ee08c23d49",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Pandora's Palace.mra",
+     "sha256": "5d7b0002b15133acde2f5943ea3d317d389dfa2bd19039b1b62b9365b2ee55a0",
+     "size": 1496
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Pootan.json",
+     "sha256": "a1eab8f5244f924166cc9f8ebbb12b4c423ea4dda821facfbeb1064990c97f2d",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Pootan.mra",
+     "sha256": "0df335e1b801f2496a9dff60df6e41acf018b65c57ad98afd532e45eb31b0f2b",
+     "size": 1284
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Pooyan (Stern Electronics).json",
+     "sha256": "00372a6901b2160bbc659a15aacb0aad2235aa9e9dd33fbca5d6569c4b46bc71",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Pooyan (Stern Electronics).mra",
+     "sha256": "c723209bd9edc8333ba3dbc91c4add68bb4f423708846ab3f3538023df7dab28",
+     "size": 1309
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Pooyan.json",
+     "sha256": "47cb827b5499289dd27a7a3bdcba2603e08ea943dd84bd7f6f27590c85ee13a1",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Pooyan.mra",
+     "sha256": "a38a6235e9b11ede0b23cbfdca0a831dd3fe56cfabd45e9a6ed5e308edbf996d",
+     "size": 1234
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Power Surge.json",
+     "sha256": "00b664a9b0559adc32e3e147e60dc6e8f7235974f9360eae5abb9e380705f147",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Power Surge.mra",
+     "sha256": "3870850a8dd89ea28d74069ca21e21d48017c3806eb15972dd834abfc4e2a6e2",
+     "size": 1184
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Reaktor.json",
+     "sha256": "f624470fa3db343021800a84ae57886895cd0ffafd814460dd4d9c3b578c5ce6",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Reaktor.mra",
+     "sha256": "9660992cd42fab79a56cf859274aec37cfbdaecbbe95ea5b36ef182a44a37c84",
+     "size": 1763
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Road Fighter (Bootleg GX330 Conversion).json",
+     "sha256": "677b4ae15c70b8790d831a2a8998505a3bd519780fb97128b3b20fab8b97b65f",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Road Fighter (Bootleg GX330 Conversion).mra",
+     "sha256": "c4f4b87f4eca5a9deb4a11db9d33ab118afabc97bc206edd4d5adbd8736f9b5d",
+     "size": 1530
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Road Fighter (Set 2).json",
+     "sha256": "b8b038a2db6b828b6b117f614cd6018e8c9066bfaa70bdac19b280d0daf77199",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Road Fighter (Set 2).mra",
+     "sha256": "56f782ac57bcbeaaa2757ce6c2dff19c4c3f889e2e7797e0576d3f9c9bd1e62f",
+     "size": 1935
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Road Fighter (Set 3, Unencrypted).json",
+     "sha256": "62a26bdce1d7758f45fb6c29822557a7abbe9efec011d32a32fc8e2b9d2bd85f",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Road Fighter (Set 3, Unencrypted).mra",
+     "sha256": "5506f25839940db7825d83bafef06e5470b12009376210c9780af4da4c6ee4ac",
+     "size": 1829
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Road Fighter.json",
+     "sha256": "df166840909a221df39a222e24869cb817a8a01763514da686c623b0b5ca877a",
+     "size": 250
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Road Fighter.mra",
+     "sha256": "1d927b18399c60fc3d4fdc297040da753fe1eb9e194c91aa319c8916a3176d24",
+     "size": 1950
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Roc'n Rope (Kosuka).json",
+     "sha256": "41501942b939213ea38eb997f34ea6aa4e15ca60b91c35751d1d921919168da8",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Roc'n Rope (Kosuka).mra",
+     "sha256": "355ee8314677465ab1f16bcb09913292284d3f8657964b6260d338a745e6bd90",
+     "size": 1484
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Roc'n Rope.json",
+     "sha256": "41fb8cb37350f46dbc58d1c670a76a80b2de2e6a397cb466934a985a9f137a80",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Roc'n Rope.mra",
+     "sha256": "329463fda440618c23cf5a712fb3ecf682a37ab447ac7b3401bfaab5c493ad58",
+     "size": 1444
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Ropeman (Bootleg Of Roc'n Rope).json",
+     "sha256": "eeb522c8d280f3596d9abdef79f31b8b9fc50b5c04ca6eafe06939f0028b83de",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Ropeman (Bootleg Of Roc'n Rope).mra",
+     "sha256": "4451d81e8edc8fd60c4d0eefa0bde0e52b2347ccbf97fe0c6fb8800abd6439a1",
+     "size": 1410
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Rush'n Attack (US).json",
+     "sha256": "b818790037493a64358d6ddabf4b06f9ccba1eee781d4e4d0b8ecba4636aee69",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Rush'n Attack (US).mra",
+     "sha256": "9005ad5add8b8fc69b79c4ecb2ee0d481e10ceeb1f15196e8aeeb877d1951b60",
+     "size": 2089
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Savanna (Bootleg Of Jungler).json",
+     "sha256": "96e5f164c102359e89b3574b3a4e33dd4993480604edf33a332f1c0b0dc1876b",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Savanna (Bootleg Of Jungler).mra",
+     "sha256": "fc1e09eb2b6b468a2a39e90aadfe445f225af6126e551ada2f09633fbfbdad8d",
+     "size": 1226
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Shao-Lin's Road (Set 1).json",
+     "sha256": "8fe0a98ccba3ef2291a67aba0836019ad8d855d1cceb7afbce3e3fce453ea1d8",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Shao-Lin's Road (Set 1).mra",
+     "sha256": "c0069bebb9c179f1013d8110b4ae30883649de903381a87555c230bc90114786",
+     "size": 1715
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Shao-Lin's Road (Set 2).json",
+     "sha256": "a5815ac8020ae01827b0a05743a0a5484d113a5baaf169b4afee2583671be4c1",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Shao-Lin's Road (Set 2).mra",
+     "sha256": "f17a9d3878aa4f285e8ae504cce86bf6ca1c8d1bd4de8ad0f30850744c8741e8",
+     "size": 1650
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Shin-Ip Sawon - Seok Dol-I (Korea).json",
+     "sha256": "b38e5d4426d75544d5132afb54e0561db0c9fe2b30bb8beb8ce5e48fa339bc35",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Shin-Ip Sawon - Seok Dol-I (Korea).mra",
+     "sha256": "975736470edea8e0fa29c5994a94f12d774f82ce43c63bae9edc43f3f3658257",
+     "size": 2078
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Shinnyuu Shain Tooru-Kun (Japan).json",
+     "sha256": "579a974f7db73b968dea7b4d05f11212915cd76a8b588291b73818d05c33894d",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Shinnyuu Shain Tooru-Kun (Japan).mra",
+     "sha256": "77853f81f3ce93c923c5fa4d8190b814154eec02daf9cd792951c7266724727d",
+     "size": 2076
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Space Pilot (Set 1).json",
+     "sha256": "fc20ac1e73a3d31e90cbdd693a540d682515f3babe6ca199623996b54224c7c2",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Space Pilot (Set 1).mra",
+     "sha256": "12a5bc4f1d4278905cd319b9a53ef93052f2a5dce188e3b6dea52d57bd305e1e",
+     "size": 1212
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Space Pilot (Set 2).json",
+     "sha256": "cce1e51a84bedeb61951171d42990c0ef06c8abfe461560037b815da45dabbea",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Space Pilot (Set 2).mra",
+     "sha256": "917c6da0144985a1101621d165a0dfa4a4d5926344f484dc0926d28cf6fa76a6",
+     "size": 1200
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Super Basketball (Version E, Encrypted).json",
+     "sha256": "4f8438b049042afa697cc8c4070e08b69021fd33b9738084e3077c0f649750f9",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Super Basketball (Version E, Encrypted).mra",
+     "sha256": "c772326c069be8117a7acccc35c885c55d7fb33055c05b70bbf2fe950636999f",
+     "size": 1747
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Super Basketball (Version G, Encrypted).json",
+     "sha256": "f6105294d9e1a721c3bcf89046ba2bdb71d1d8f9ba59e1e083adeaf01a8a6b10",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Super Basketball (Version G, Encrypted).mra",
+     "sha256": "e4f3bc0d527a1798534e149d38c433b134a61ebeb9264f5f26360135287b62f1",
+     "size": 1747
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Super Basketball (Version H, Unprotected).json",
+     "sha256": "0da19f8718f52bbf6ee796b75d0a205709da36b505482031c7be6932e9ede7b8",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Super Basketball (Version H, Unprotected).mra",
+     "sha256": "20f9926acf5e0cdb8635d3d4278377ce25e5673b580f589701fd315694e64ff5",
+     "size": 2053
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Super Basketball.json",
+     "sha256": "43396a482703e02bf0200e54beb4e52295db630b595eff53eec652e619b8aa66",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Super Basketball.mra",
+     "sha256": "1ec9768ef1f8ac5a4712d812300cd506f36d9ce607fb2245cea7fd9b12346e6a",
+     "size": 2015
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tactician (Set 2).json",
+     "sha256": "d4c620b4030be8b23fc96a45d88e4f7856a65cf9e4652467f83d2b8b53e852f9",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tactician (Set 2).mra",
+     "sha256": "ee4b208a26a5b855beae7ff4992a5192cc15149e4da85e75526a3b2e7deeb6c0",
+     "size": 1278
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tactician.json",
+     "sha256": "471a24bd50cea61d5b5e753f4d7021dcf3d2d3714dda7d9e4d46814d9b696176",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tactician.mra",
+     "sha256": "18e2af3eca6ff395705ae58913d35302cea272b323db9e9aea2dc27b74dd43c5",
+     "size": 1321
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot '84 (Set 2).json",
+     "sha256": "c632501dd00afecfe0dbf0287ac360c8ca17ea66d13b3d4068f2656118c971e3",
+     "size": 250
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot '84 (Set 2).mra",
+     "sha256": "a9c933b1185d01c6fe9b2509ffb137833f20014d5735f65c2fb99a403823c1a0",
+     "size": 1515
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot '84 (Set 3).json",
+     "sha256": "cba84c087a052f30820e5e5ea171cacaf3ea24f00f91f691d3e7358c58006a33",
+     "size": 250
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot '84 (Set 3).mra",
+     "sha256": "233e5a586c4f2493f6a2b10197f2e1b8a78043b1aa47c0da1ba285768e60dac8",
+     "size": 1810
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot '84.json",
+     "sha256": "3988ef66652d04d9b834fc09a3519f245f929932dcddcec7a988937105ca98f5",
+     "size": 249
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot '84.mra",
+     "sha256": "d0e915b3d790fb2ff4c98350a00ede56dd10a79d531059120f15bbdbc60cb104",
+     "size": 1494
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot (Atari).json",
+     "sha256": "cbff2a76713fc93f85e8e2660f1445ab6237d7c4ef96a76e9d467eee9c1f7206",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot (Atari).mra",
+     "sha256": "6e5bdf2f7d144960b4bc8d10d0ddf299db06e85120bc3e15d988b4f67f95ebe0",
+     "size": 1229
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot (Centuri).json",
+     "sha256": "9f7e7ce91efe0662b1d473befc4d37b18527ffd313fb6dc3c3a93915ed05e038",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot (Centuri).mra",
+     "sha256": "d626967327c881ca5459e7b9681ddd881e8d76b6fac6e3e979a1d800bbdeca94",
+     "size": 1216
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot.json",
+     "sha256": "0bfa93674eeb3a6691d05aa3f38d807fdf717537e5a79966aa19a96a00d46704",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Time Pilot.mra",
+     "sha256": "22a57c60d94e8d9ebf7c37a54bc124ecabdc9295c6fd9d9b71ddd332411e3a5d",
+     "size": 1189
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Track & Field (Centuri).json",
+     "sha256": "c5cea1a1c809699584f1c1c2368c05880d8bbbadedb145f51f04c8979cedd1f9",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Track & Field (Centuri).mra",
+     "sha256": "5f94229a880dff4909b38ec07a9f16eab1dccb289df0157e8f8c0a0ce9aa3f80",
+     "size": 1517
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Track & Field (Centuri, Unencrypted).json",
+     "sha256": "a2d5504a9d61da2a5e0a45cb893f418a9075a27922d3ca1d94675ee96d8b7f91",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Track & Field (Centuri, Unencrypted).mra",
+     "sha256": "b89d3eecfe128f2a18945462eaf50ff375cc4192d08a4005ec5746db5fefed72",
+     "size": 1550
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Track & Field (NZ Bootleg).json",
+     "sha256": "f647bb00515236a6bd829b15aab6dc76c3bd61ceb546a35d5195fde6913abc13",
+     "size": 255
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Track & Field (NZ Bootleg).mra",
+     "sha256": "7a8c87b33459165fa2a024f7d7f0f88eb53bfe7fc573bbfac69331a8ee876c70",
+     "size": 1490
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Track & Field.json",
+     "sha256": "8e8a0b1f29b17c4e882d2d66c1e5f3b6a817c5140b946b0071007fc13a3de3e8",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Track & Field.mra",
+     "sha256": "5c2d02d1c8f499f3f8f1b1fb2959e1dfb2d33ce7e63e0023bd47b18b67ae8761",
+     "size": 1517
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tutankham (Bootleg).json",
+     "sha256": "66ce0dda80830b3ffbad93b8d15c20b05bf6fb35d79151dd3c6a4f1b026fa6be",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tutankham (Bootleg).mra",
+     "sha256": "b2f4cc939fe406d929252e8d3c9c84a981f77054ee76a0f9c968cf77948d01b4",
+     "size": 1446
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tutankham (Stern Electronics).json",
+     "sha256": "6739ce7b5b74fbac46a43b14c3cd9690ef3fbf1be1aecc848e69c484cd59b76b",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tutankham (Stern Electronics).mra",
+     "sha256": "0c3fbc84102515eeeaa62d06a1d4469571675f26d706682c1acd849d5f54229b",
+     "size": 1448
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tutankham.json",
+     "sha256": "993563ad6240c4d7a0ac999819a7934379192f8546a06eec279e94c58b219112",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Tutankham.mra",
+     "sha256": "5d1890c834458dc2d5b13a382db1aa183c1d98f0964f613ca58b177133f21293",
+     "size": 1413
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Venus (Bootleg Of Gyruss).json",
+     "sha256": "741cdf9a3d84e2697a6e4b5dd5e64c9059fa8317d78e2ea6c70028dce7362654",
+     "size": 250
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Venus (Bootleg Of Gyruss).mra",
+     "sha256": "0aec591214efc8ed0091904492b97f6b840d034e10192e1528be6cc085bf760e",
+     "size": 1432
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Yie Ar Kung-Fu (Bootleg GX361 Conversion).json",
+     "sha256": "5dbd56fd31743b31ab1ca9141ef188f3c290fd5bd35f42e83f2a3b814d9670b2",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Yie Ar Kung-Fu (Bootleg GX361 Conversion).mra",
+     "sha256": "ab2a38bd593b05e7bede08e8a738d1d6818b1a4bb636ba9c6ca744c597d79637",
+     "size": 1751
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Yie Ar Kung-Fu (Version G).json",
+     "sha256": "76af41f8c31d01f0a0f09440f7f8a9dcd38e71021dbe7b562cd8b5076b6c186f",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Yie Ar Kung-Fu (Version G).mra",
+     "sha256": "1e8e69a7565322e8206ae13c375b53c386edce98c05361f6f5825ef26cf05e98",
+     "size": 1846
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Yie Ar Kung-Fu (Version I).json",
+     "sha256": "fae43ef6cd257486bbac491a8289c76cab948a2469d5e3d43192284617ee815c",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami82/bazset.Konami82/Yie Ar Kung-Fu (Version I).mra",
+     "sha256": "b96cfa55e0c799549498d1f9ca86131ded8b0a55c9db5df9580e67b0c9fe35df",
+     "size": 1846
+    },
+    {
+     "path": "Assets/konami82/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Konami82/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Konami82/core.json",
+     "sha256": "ecb98169abb8c7f3dba4ea69d5a3c38fdb6fa065f1a4603c8a373e67dee71ea0",
+     "size": 971
+    },
+    {
+     "path": "Cores/bazset.Konami82/data.json",
+     "sha256": "a9adff13718688963cbb9c2865e20ed94a1d8ce6ea5d6e5c5521ac7e55020acc",
+     "size": 532
+    },
+    {
+     "path": "Cores/bazset.Konami82/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Konami82/info.txt",
+     "sha256": "b6b2fe3bcc7f5117591fa14c0c8d4c01e55e6eccdd62e44c3de12ce1b0e73c24",
+     "size": 132
+    },
+    {
+     "path": "Cores/bazset.Konami82/input.json",
+     "sha256": "f3af7f401f635dcd731fa8726ea1c76aa09e7239b5a1421e8e9af3ebb7e26a2c",
+     "size": 1023
+    },
+    {
+     "path": "Cores/bazset.Konami82/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Konami82/k82mc1.rbf_r",
+     "sha256": "e53b31031fe2168a9d728f1f3bb0c108169717993fe949a43d4487237c4cf69f",
+     "size": 1743736
+    },
+    {
+     "path": "Cores/bazset.Konami82/k82mc2.rbf_r",
+     "sha256": "7d56f70d22ccff21775c41d3a82311655224ded84bdaa580ce1059cbce97f21f",
+     "size": 1719840
+    },
+    {
+     "path": "Cores/bazset.Konami82/k82z80.rbf_r",
+     "sha256": "162d75ff115b2f824448a457259f3f5a996a2edb28aaf458c9b5b28c9d9c67b7",
+     "size": 1834840
+    },
+    {
+     "path": "Cores/bazset.Konami82/licenses/LICENSE.txt",
+     "sha256": "056026cd8660b349130e6bc845c56b0098bf6bdd4ff3b1a49ca1c39e2f2c1f49",
+     "size": 21438
+    },
+    {
+     "path": "Cores/bazset.Konami82/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Konami82/video.json",
+     "sha256": "85addf0dfc668cdb4ce96c39d537b7cf311615ba9f34d33f8344c4b9aba7b48b",
+     "size": 1242
+    },
+    {
+     "path": "Platforms/_images/konami82.bin",
+     "sha256": "2a6d8d7551ae994070167f9104b31cbda5b20f79ec1ab59919e990a7b130f6f1",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/konami82.json",
+     "sha256": "8c0cb7c91638420b285c31e8ab928a33273a236cdb646168185ca80d82f19da5",
+     "size": 137
+    }
+   ],
+   "adapter": "adapters/by-sha256/ad7922d665e49220257b2c60deec2b6d5015255db6d38a879506d25a341e4adb/konami82.exe",
+   "adapter_sha256": "ad7922d665e49220257b2c60deec2b6d5015255db6d38a879506d25a341e4adb",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Bikkuri Card",
+     "output": "Assets/konami82/common/bikkuric.rom",
+     "canonical_output": "Assets/konami82/common/bikkuric.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bikkuric.zip"
+     ],
+     "sha256": "cce759589a6bc0214bdeb8a5adb683981a71c3d2e08959fa6c72ee625674c6ba",
+     "size": 82624
+    },
+    {
+     "title": "Chance Kun",
+     "output": "Assets/konami82/common/chkun.rom",
+     "canonical_output": "Assets/konami82/common/chkun.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "chkun.zip"
+     ],
+     "sha256": "bb3c0d36900d50b5bf836de6852cdc553d4b71d52df8c23d77157c595dcf38e6",
+     "size": 655488
+    },
+    {
+     "title": "Circus Charlie (Centuri)",
+     "output": "Assets/konami82/common/circuscc.rom",
+     "canonical_output": "Assets/konami82/common/circuscc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "circuscc.zip",
+      "circusc.zip"
+     ],
+     "sha256": "27b07b5a54f6999601d719e350faf39204aa5cba775baf4465b618f5f2a76c5d",
+     "size": 148128
+    },
+    {
+     "title": "Circus Charlie (Centuri, Earlier)",
+     "output": "Assets/konami82/common/circusce.rom",
+     "canonical_output": "Assets/konami82/common/circusce.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "circusce.zip",
+      "circusc.zip"
+     ],
+     "sha256": "980b81fce0f46661f331291bf99cc21be724cfc42e29ee13e776c1bad6d07ed0",
+     "size": 148128
+    },
+    {
+     "title": "Circus Charlie (Level Select, Set 2)",
+     "output": "Assets/konami82/common/circusc2.rom",
+     "canonical_output": "Assets/konami82/common/circusc2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "circusc2.zip",
+      "circusc.zip"
+     ],
+     "sha256": "5dff57fb4e7e0084f3f6499003433edd4ed34ad045ebbe49b89d41db13a7d628",
+     "size": 148128
+    },
+    {
+     "title": "Circus Charlie (Level Select, Set 3)",
+     "output": "Assets/konami82/common/circusc3.rom",
+     "canonical_output": "Assets/konami82/common/circusc3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "circusc3.zip",
+      "circusc.zip"
+     ],
+     "sha256": "5d361de71f315e886b4834b82b6341e8e6ca5fb8d27705f26cb002cc68110938",
+     "size": 148128
+    },
+    {
+     "title": "Circus Charlie (No Level Select)",
+     "output": "Assets/konami82/common/circusc4.rom",
+     "canonical_output": "Assets/konami82/common/circusc4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "circusc4.zip",
+      "circusc.zip"
+     ],
+     "sha256": "242f8b1fb0592eb986dc0386cc0f0c393b79dee7e795e30768eb8a3a47b23db2",
+     "size": 148128
+    },
+    {
+     "title": "Circus Charlie",
+     "output": "Assets/konami82/common/circusc.rom",
+     "canonical_output": "Assets/konami82/common/circusc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "circusc.zip"
+     ],
+     "sha256": "ddef99a10eb30de58ca541fca702ba4e85e7e815d38c2f4db8895c6adb1170bc",
+     "size": 148128
+    },
+    {
+     "title": "Cotocoto Cottong",
+     "output": "Assets/konami82/common/cottong.rom",
+     "canonical_output": "Assets/konami82/common/cottong.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cottong.zip",
+      "locomotn.zip"
+     ],
+     "sha256": "402b13c96fda1fb8431ce1073116727746ef577c7ed4440b2b4d0d59fb29a2ed",
+     "size": 148128
+    },
+    {
+     "title": "Finalizer - Super Transformation (Set 2)",
+     "output": "Assets/konami82/common/finalizra.rom",
+     "canonical_output": "Assets/konami82/common/finalizra.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "finalizra.zip",
+      "finalizr.zip"
+     ],
+     "sha256": "a460248612e4674cde2a23b685eedb63292b3d3a6e83bd991ac0ee92bb2f2762",
+     "size": 327808
+    },
+    {
+     "title": "Finalizer - Super Transformation",
+     "output": "Assets/konami82/common/finalizr.rom",
+     "canonical_output": "Assets/konami82/common/finalizr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "finalizr.zip"
+     ],
+     "sha256": "ba61cd8605eb572ea34e72f3093975b986070d8115b5b732c037628029876562",
+     "size": 327808
+    },
+    {
+     "title": "Green Beret (Konami)",
+     "output": "Assets/konami82/common/gberet.rom",
+     "canonical_output": "Assets/konami82/common/gberet.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gberet.zip"
+     ],
+     "sha256": "f01e42326c6f9a4d115eca5a399256d5b524eb533e5f77bb5e9c0bdb2f5eaa88",
+     "size": 148128
+    },
+    {
+     "title": "Guttang Gottong (Sega License)",
+     "output": "Assets/konami82/common/gutangtns.rom",
+     "canonical_output": "Assets/konami82/common/gutangtns.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gutangtns.zip",
+      "locomotn.zip"
+     ],
+     "sha256": "159d1edecdb6e1dde650153822e39d99ed6c621a442ce5950c78e7e72ca774f4",
+     "size": 148128
+    },
+    {
+     "title": "Guttang Gottong",
+     "output": "Assets/konami82/common/gutangtn.rom",
+     "canonical_output": "Assets/konami82/common/gutangtn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gutangtn.zip",
+      "locomotn.zip"
+     ],
+     "sha256": "cc929770a87d671c98d8d4a36a9c7e82a0c0b03999a28bf7cbd48132aafd4979",
+     "size": 148128
+    },
+    {
+     "title": "Gyruss (Bootleg)",
+     "output": "Assets/konami82/common/gyrussb.rom",
+     "canonical_output": "Assets/konami82/common/gyrussb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gyrussb.zip",
+      "gyruss.zip"
+     ],
+     "sha256": "8bae0f7f383162320ee4ccda7371e23c3e4a89bee7d1db2d70cb5b47e9a23657",
+     "size": 131744
+    },
+    {
+     "title": "Gyruss (Centuri)",
+     "output": "Assets/konami82/common/gyrussce.rom",
+     "canonical_output": "Assets/konami82/common/gyrussce.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gyrussce.zip",
+      "gyruss.zip"
+     ],
+     "sha256": "62a80e47d7f38fdffe429f442108517bca7fbc682c4058261b886548994087c7",
+     "size": 131744
+    },
+    {
+     "title": "Gyruss",
+     "output": "Assets/konami82/common/gyruss.rom",
+     "canonical_output": "Assets/konami82/common/gyruss.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gyruss.zip"
+     ],
+     "sha256": "565ff82ad3308d5990f261ebef43703302f0799d3367a2f994d4d5beaebc60eb",
+     "size": 131744
+    },
+    {
+     "title": "Hyper Olympic '84",
+     "output": "Assets/konami82/common/hpolym84.rom",
+     "canonical_output": "Assets/konami82/common/hpolym84.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hpolym84.zip",
+      "hyperspt.zip"
+     ],
+     "sha256": "9f58915e9996317bcba7620a0d4985eff48b779aecc1a5fa900b4710d2397ae7",
+     "size": 327808
+    },
+    {
+     "title": "Hyper Olympic (Bugfixed)",
+     "output": "Assets/konami82/common/hyprolyma.rom",
+     "canonical_output": "Assets/konami82/common/hyprolyma.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hyprolyma.zip",
+      "trackfld.zip"
+     ],
+     "sha256": "4066686f29c6354ec8c0f292c525bb528369a0b2e13174347ea795b0e390da8e",
+     "size": 148128
+    },
+    {
+     "title": "Hyper Olympic",
+     "output": "Assets/konami82/common/hyprolym.rom",
+     "canonical_output": "Assets/konami82/common/hyprolym.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hyprolym.zip",
+      "trackfld.zip"
+     ],
+     "sha256": "85bcb72961dce88378adf4eca769a123897e685b478103d52770c0d53f0715f9",
+     "size": 148128
+    },
+    {
+     "title": "Hyper Sports",
+     "output": "Assets/konami82/common/hyperspt.rom",
+     "canonical_output": "Assets/konami82/common/hyperspt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hyperspt.zip"
+     ],
+     "sha256": "cfd7c4820ede4f46ce972e785ed67432e7bb478ce709f10c2f82ff633338b5ff",
+     "size": 327808
+    },
+    {
+     "title": "Jackler (Bootleg Of Jungler)",
+     "output": "Assets/konami82/common/jackler.rom",
+     "canonical_output": "Assets/konami82/common/jackler.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jackler.zip",
+      "jungler.zip"
+     ],
+     "sha256": "829dcc7d9422ae26326f98fbb191c7f33a590181ce5c23f2da37c299b58107c8",
+     "size": 148128
+    },
+    {
+     "title": "Jail Break (Bootleg)",
+     "output": "Assets/konami82/common/jailbrekb.rom",
+     "canonical_output": "Assets/konami82/common/jailbrekb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jailbrekb.zip",
+      "jailbrek.zip"
+     ],
+     "sha256": "183791a1e1ed7b9d7b43dfc4ab6e4fb243d0db0d5d38b08d432d0c248b46c201",
+     "size": 327808
+    },
+    {
+     "title": "Jail Break",
+     "output": "Assets/konami82/common/jailbrek.rom",
+     "canonical_output": "Assets/konami82/common/jailbrek.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jailbrek.zip"
+     ],
+     "sha256": "183791a1e1ed7b9d7b43dfc4ab6e4fb243d0db0d5d38b08d432d0c248b46c201",
+     "size": 327808
+    },
+    {
+     "title": "Jungler (Olympia)",
+     "output": "Assets/konami82/common/junglero.rom",
+     "canonical_output": "Assets/konami82/common/junglero.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "junglero.zip",
+      "jungler.zip"
+     ],
+     "sha256": "0aa2e441358b3a59b09591db20e095cc45acc2b42f5ec76bf9e276a385dcca2b",
+     "size": 148128
+    },
+    {
+     "title": "Jungler (Stern Electronics)",
+     "output": "Assets/konami82/common/junglers.rom",
+     "canonical_output": "Assets/konami82/common/junglers.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "junglers.zip",
+      "jungler.zip"
+     ],
+     "sha256": "3acb3793333bc2601d7facbf9f187f09899cbb7a53e80a4abf7399d05478044c",
+     "size": 148128
+    },
+    {
+     "title": "Jungler",
+     "output": "Assets/konami82/common/jungler.rom",
+     "canonical_output": "Assets/konami82/common/jungler.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jungler.zip"
+     ],
+     "sha256": "0aa2e441358b3a59b09591db20e095cc45acc2b42f5ec76bf9e276a385dcca2b",
+     "size": 148128
+    },
+    {
+     "title": "Juno First (Gottlieb)",
+     "output": "Assets/konami82/common/junofrstg.rom",
+     "canonical_output": "Assets/konami82/common/junofrstg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "junofrstg.zip",
+      "junofrst.zip"
+     ],
+     "sha256": "4d29e7a6240a627ca8d3791c5a297efb50ffff652ab6d9ff7349dab840191a12",
+     "size": 114816
+    },
+    {
+     "title": "Juno First",
+     "output": "Assets/konami82/common/junofrst.rom",
+     "canonical_output": "Assets/konami82/common/junofrst.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "junofrst.zip"
+     ],
+     "sha256": "dd31b8e2aebfca0e90c68219a997e9c30a3130d3800eee959d5190879e6023b1",
+     "size": 114816
+    },
+    {
+     "title": "Kicker",
+     "output": "Assets/konami82/common/kicker.rom",
+     "canonical_output": "Assets/konami82/common/kicker.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kicker.zip"
+     ],
+     "sha256": "aa0a24f66ca8bd15915ff630509b3c350a613fca4888e9506a53c6093c26d9a3",
+     "size": 140672
+    },
+    {
+     "title": "Konami's Ping-Pong",
+     "output": "Assets/konami82/common/pingpong.rom",
+     "canonical_output": "Assets/konami82/common/pingpong.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pingpong.zip"
+     ],
+     "sha256": "b879d7923d8cfd3044e6688231f16d6fb314a3a93d1b114d3e3e021c875adfb2",
+     "size": 148128
+    },
+    {
+     "title": "Loco-Motion",
+     "output": "Assets/konami82/common/locomotn.rom",
+     "canonical_output": "Assets/konami82/common/locomotn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "locomotn.zip"
+     ],
+     "sha256": "b3a4b002c2493d922075fb532ce65f1e3f7cf6796977722e0415eb6496094786",
+     "size": 148128
+    },
+    {
+     "title": "Manhattan 24 Bunsyo (Japan)",
+     "output": "Assets/konami82/common/manhatan.rom",
+     "canonical_output": "Assets/konami82/common/manhatan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "manhatan.zip",
+      "jailbrek.zip"
+     ],
+     "sha256": "89343311e4d4b106fe726d9bdc6e641a7b45bc805ab86ac6964af45f55cee7e3",
+     "size": 327808
+    },
+    {
+     "title": "Mega Zone (Unknown Version 1)",
+     "output": "Assets/konami82/common/megazonea.rom",
+     "canonical_output": "Assets/konami82/common/megazonea.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "megazonea.zip",
+      "megazone.zip"
+     ],
+     "sha256": "80091aadb6cc67582fe0e9e2d4893c42806623c0e063e60a7712ee7b36fc69e5",
+     "size": 148128
+    },
+    {
+     "title": "Mega Zone (Unknown Version 2)",
+     "output": "Assets/konami82/common/megazoneb.rom",
+     "canonical_output": "Assets/konami82/common/megazoneb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "megazoneb.zip",
+      "megazone.zip"
+     ],
+     "sha256": "13bc1d621290df3f68ca835dfe59396c03fb8b35393141c550e05eda798d72e5",
+     "size": 148128
+    },
+    {
+     "title": "Mega Zone (Version H)",
+     "output": "Assets/konami82/common/megazoneh.rom",
+     "canonical_output": "Assets/konami82/common/megazoneh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "megazoneh.zip",
+      "megazone.zip"
+     ],
+     "sha256": "d1cd4c9e1b0074eeec7a082ccbc2153568433510247cee97fdf4f5326ee29dc9",
+     "size": 148128
+    },
+    {
+     "title": "Mega Zone (Version I)",
+     "output": "Assets/konami82/common/megazonei.rom",
+     "canonical_output": "Assets/konami82/common/megazonei.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "megazonei.zip",
+      "megazone.zip"
+     ],
+     "sha256": "db0ded2f3962b48d4e440c637b3418c976c8237b1e7ca8de2940206b5ae69e83",
+     "size": 148128
+    },
+    {
+     "title": "Mega Zone (Version J)",
+     "output": "Assets/konami82/common/megazonej.rom",
+     "canonical_output": "Assets/konami82/common/megazonej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "megazonej.zip",
+      "megazone.zip"
+     ],
+     "sha256": "8c5b8421c55a4d906485e618ed76ed0a426060617f9b8dbdb8f1351cfa3bfdf7",
+     "size": 148128
+    },
+    {
+     "title": "Mega Zone",
+     "output": "Assets/konami82/common/megazone.rom",
+     "canonical_output": "Assets/konami82/common/megazone.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "megazone.zip"
+     ],
+     "sha256": "12233327a56434509469f468f08d936613faeee181068a3cfeffc78d3302ee3a",
+     "size": 148128
+    },
+    {
+     "title": "Mikie (High School Graffiti)",
+     "output": "Assets/konami82/common/mikiehs.rom",
+     "canonical_output": "Assets/konami82/common/mikiehs.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mikiehs.zip",
+      "mikie.zip"
+     ],
+     "sha256": "9a2c826dc5245672d956291689c34d8235774654a3759b7e2c3b3808715480cd",
+     "size": 140672
+    },
+    {
+     "title": "Mikie",
+     "output": "Assets/konami82/common/mikie.rom",
+     "canonical_output": "Assets/konami82/common/mikie.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mikie.zip"
+     ],
+     "sha256": "4c2a8ad15d5fba0a2920b8335ad1ff1fab7cf71a06f1625a39d1bcd1d725316d",
+     "size": 140672
+    },
+    {
+     "title": "Mr. Goemon",
+     "output": "Assets/konami82/common/mrgoemon.rom",
+     "canonical_output": "Assets/konami82/common/mrgoemon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mrgoemon.zip"
+     ],
+     "sha256": "ff77a3a68034fd91cb4f4f868daffc399da956b2aceed299336e619eb644fe08",
+     "size": 327808
+    },
+    {
+     "title": "Pandora's Palace",
+     "output": "Assets/konami82/common/pandoras.rom",
+     "canonical_output": "Assets/konami82/common/pandoras.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pandoras.zip"
+     ],
+     "sha256": "a68b692897b4c03c8c5f34c19f018ce2d07a34962e220896a22d5e231a85e277",
+     "size": 148128
+    },
+    {
+     "title": "Pootan",
+     "output": "Assets/konami82/common/pootan.rom",
+     "canonical_output": "Assets/konami82/common/pootan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pootan.zip",
+      "pooyan.zip"
+     ],
+     "sha256": "bca38a8d44dab2807447aac68f39a652585951f5a61602911ff134db7000f306",
+     "size": 82592
+    },
+    {
+     "title": "Pooyan (Stern Electronics)",
+     "output": "Assets/konami82/common/pooyans.rom",
+     "canonical_output": "Assets/konami82/common/pooyans.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pooyans.zip",
+      "pooyan.zip"
+     ],
+     "sha256": "dc1db436ead380aad2a8144982405037cd7b76c774aafb08859642e4684dd183",
+     "size": 82592
+    },
+    {
+     "title": "Pooyan",
+     "output": "Assets/konami82/common/pooyan.rom",
+     "canonical_output": "Assets/konami82/common/pooyan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pooyan.zip"
+     ],
+     "sha256": "cd765d96935d37b5ad43e6282a6de44e0ae1a76223bdff1c6fb829887469e827",
+     "size": 82592
+    },
+    {
+     "title": "Power Surge",
+     "output": "Assets/konami82/common/psurge.rom",
+     "canonical_output": "Assets/konami82/common/psurge.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "psurge.zip"
+     ],
+     "sha256": "cd32d528cfbe65099169766087b96478a819cc332f7bc1393b18f8460e4225d6",
+     "size": 82624
+    },
+    {
+     "title": "Reaktor",
+     "output": "Assets/konami82/common/reaktor.rom",
+     "canonical_output": "Assets/konami82/common/reaktor.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "reaktor.zip"
+     ],
+     "sha256": "2492f5428b496961992b748cad774dfcd3c5b9e3c91f09735dc22c7f72d14843",
+     "size": 148128
+    },
+    {
+     "title": "Road Fighter (Bootleg GX330 Conversion)",
+     "output": "Assets/konami82/common/roadfh.rom",
+     "canonical_output": "Assets/konami82/common/roadfh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadfh.zip",
+      "roadf.zip"
+     ],
+     "sha256": "646e1753e7113ac9cffbbf6545354b7584a535b164d004064612f51f801dec3d",
+     "size": 327808
+    },
+    {
+     "title": "Road Fighter (Set 2)",
+     "output": "Assets/konami82/common/roadf2.rom",
+     "canonical_output": "Assets/konami82/common/roadf2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadf2.zip",
+      "roadf.zip"
+     ],
+     "sha256": "c846b6a336446ce2c2bc970259104da8554e2baec18eb3aac6861729d1174042",
+     "size": 327808
+    },
+    {
+     "title": "Road Fighter (Set 3, Unencrypted)",
+     "output": "Assets/konami82/common/roadfu.rom",
+     "canonical_output": "Assets/konami82/common/roadfu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadfu.zip",
+      "roadf.zip"
+     ],
+     "sha256": "8a29bfea8b423fbcc01d8db7ba84af29863501a181ce54aaeedc09eb680da480",
+     "size": 327808
+    },
+    {
+     "title": "Road Fighter",
+     "output": "Assets/konami82/common/roadf.rom",
+     "canonical_output": "Assets/konami82/common/roadf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadf.zip"
+     ],
+     "sha256": "e95ddbdbd69c8c70a9c215cdf38d3929f851a05c664157d06dfe315c714f20bb",
+     "size": 327808
+    },
+    {
+     "title": "Roc'n Rope (Kosuka)",
+     "output": "Assets/konami82/common/rocnropek.rom",
+     "canonical_output": "Assets/konami82/common/rocnropek.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rocnropek.zip",
+      "rocnrope.zip"
+     ],
+     "sha256": "8a5dd09c0f6dc08d476a203cde6c1bdff13f1e3e621476710f5d01bedbcaf0f2",
+     "size": 131744
+    },
+    {
+     "title": "Roc'n Rope",
+     "output": "Assets/konami82/common/rocnrope.rom",
+     "canonical_output": "Assets/konami82/common/rocnrope.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rocnrope.zip"
+     ],
+     "sha256": "cfdf980ff85b09e6a3a407c0a02fa37676caade8bb3d01594e0cc4c61d5b0a64",
+     "size": 131744
+    },
+    {
+     "title": "Ropeman (Bootleg Of Roc'n Rope)",
+     "output": "Assets/konami82/common/ropeman.rom",
+     "canonical_output": "Assets/konami82/common/ropeman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ropeman.zip",
+      "rocnrope.zip"
+     ],
+     "sha256": "b6addb08647481d3a3184428026cc1bd2f6a15883831b40629cad854a7abbcdf",
+     "size": 131744
+    },
+    {
+     "title": "Rush'n Attack (US)",
+     "output": "Assets/konami82/common/rushatck.rom",
+     "canonical_output": "Assets/konami82/common/rushatck.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rushatck.zip",
+      "gberet.zip"
+     ],
+     "sha256": "7b9ed462f09742e6aa47ec0fccbde35aee37efce5000822c5749cc8f0a9fa5fe",
+     "size": 148128
+    },
+    {
+     "title": "Savanna (Bootleg Of Jungler)",
+     "output": "Assets/konami82/common/savanna.rom",
+     "canonical_output": "Assets/konami82/common/savanna.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "savanna.zip",
+      "jungler.zip"
+     ],
+     "sha256": "151802c16974365de1de141c9f256bfc884b0fe4d35fc05e167625805470be37",
+     "size": 148128
+    },
+    {
+     "title": "Shao-Lin's Road (Set 1)",
+     "output": "Assets/konami82/common/shaolins.rom",
+     "canonical_output": "Assets/konami82/common/shaolins.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shaolins.zip",
+      "kicker.zip"
+     ],
+     "sha256": "63d32ce14ccfb112dd0aa0900bdb5ff4b1b7d8525292064c6fbe19e52d3f3a1a",
+     "size": 140672
+    },
+    {
+     "title": "Shao-Lin's Road (Set 2)",
+     "output": "Assets/konami82/common/shaolinb.rom",
+     "canonical_output": "Assets/konami82/common/shaolinb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shaolinb.zip",
+      "kicker.zip"
+     ],
+     "sha256": "2c8516f72405e89227e22a76761586f1baca263ae1366e54f9c0057241ac8d1c",
+     "size": 140672
+    },
+    {
+     "title": "Shin-Ip Sawon - Seok Dol-I (Korea)",
+     "output": "Assets/konami82/common/mikiek.rom",
+     "canonical_output": "Assets/konami82/common/mikiek.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mikiek.zip",
+      "mikie.zip"
+     ],
+     "sha256": "7fd805bfa906827af85a9b5b9a2a4cbe2489af82fa6bfa6ad249ba7b9f9fe909",
+     "size": 140672
+    },
+    {
+     "title": "Shinnyuu Shain Tooru-Kun (Japan)",
+     "output": "Assets/konami82/common/mikiej.rom",
+     "canonical_output": "Assets/konami82/common/mikiej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mikiej.zip",
+      "mikie.zip"
+     ],
+     "sha256": "b5061995b0bcb10a24627efd4171c75f8ac010981af2648e8ac8788e75904258",
+     "size": 140672
+    },
+    {
+     "title": "Space Pilot (Set 1)",
+     "output": "Assets/konami82/common/spaceplt.rom",
+     "canonical_output": "Assets/konami82/common/spaceplt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spaceplt.zip",
+      "timeplt.zip"
+     ],
+     "sha256": "75b9f401656f4fcb1e7dbb9e2a1b8be1aed5b883212f22540989e2a1f1c14219",
+     "size": 82624
+    },
+    {
+     "title": "Space Pilot (Set 2)",
+     "output": "Assets/konami82/common/spaceplta.rom",
+     "canonical_output": "Assets/konami82/common/spaceplta.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spaceplta.zip",
+      "timeplt.zip"
+     ],
+     "sha256": "8eba1dcb977d0055eb46ee602b0446d714c77a928fe496f1205c3394f4956a4f",
+     "size": 82624
+    },
+    {
+     "title": "Super Basketball (Version E, Encrypted)",
+     "output": "Assets/konami82/common/sbaskete.rom",
+     "canonical_output": "Assets/konami82/common/sbaskete.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sbaskete.zip",
+      "sbasketb.zip"
+     ],
+     "sha256": "974ed558019db95db9ce6d1e7335ad947c6f1d80d99dedfae846dd09f3e2fcf3",
+     "size": 140672
+    },
+    {
+     "title": "Super Basketball (Version G, Encrypted)",
+     "output": "Assets/konami82/common/sbasketg.rom",
+     "canonical_output": "Assets/konami82/common/sbasketg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sbasketg.zip",
+      "sbasketb.zip"
+     ],
+     "sha256": "a2f7408e00712aca6c19f44db6b37cca3fe9a9d4e168e20c3afda7916e7b131a",
+     "size": 140672
+    },
+    {
+     "title": "Super Basketball (Version H, Unprotected)",
+     "output": "Assets/konami82/common/sbasketh.rom",
+     "canonical_output": "Assets/konami82/common/sbasketh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sbasketh.zip",
+      "sbasketb.zip"
+     ],
+     "sha256": "92e0ca755502a5c9ee8c1347cc5afeddff59306ca55832989ac11521e6f5f929",
+     "size": 140672
+    },
+    {
+     "title": "Super Basketball",
+     "output": "Assets/konami82/common/sbasketb.rom",
+     "canonical_output": "Assets/konami82/common/sbasketb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sbasketb.zip"
+     ],
+     "sha256": "a2f7408e00712aca6c19f44db6b37cca3fe9a9d4e168e20c3afda7916e7b131a",
+     "size": 140672
+    },
+    {
+     "title": "Tactician (Set 2)",
+     "output": "Assets/konami82/common/tactcian2.rom",
+     "canonical_output": "Assets/konami82/common/tactcian2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tactcian2.zip",
+      "tactcian.zip"
+     ],
+     "sha256": "f8b49a53004c845dd3fb8eb95d6001e97043f75fa097491a6b479677f2377a54",
+     "size": 148128
+    },
+    {
+     "title": "Tactician",
+     "output": "Assets/konami82/common/tactcian.rom",
+     "canonical_output": "Assets/konami82/common/tactcian.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tactcian.zip"
+     ],
+     "sha256": "2cdce15f74714b7c3584db44b2cca80546fd76784779722cf390c75635bf75c6",
+     "size": 148128
+    },
+    {
+     "title": "Time Pilot '84 (Set 2)",
+     "output": "Assets/konami82/common/tp84a.rom",
+     "canonical_output": "Assets/konami82/common/tp84a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tp84a.zip",
+      "tp84.zip"
+     ],
+     "sha256": "3628af1444f2106672d811300df8d6b9091d9da48fe34274885f7f752e0d8809",
+     "size": 140672
+    },
+    {
+     "title": "Time Pilot '84 (Set 3)",
+     "output": "Assets/konami82/common/tp84b.rom",
+     "canonical_output": "Assets/konami82/common/tp84b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tp84b.zip",
+      "tp84.zip"
+     ],
+     "sha256": "3d5e9c420d2ca4983a15a07bf4c56ab23ff1e80c2163b20fd37900a3a4e1ee37",
+     "size": 140672
+    },
+    {
+     "title": "Time Pilot '84",
+     "output": "Assets/konami82/common/tp84.rom",
+     "canonical_output": "Assets/konami82/common/tp84.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tp84.zip"
+     ],
+     "sha256": "d06db0634278ab102c65743128d867d3c2b3ff2c9937f925fe0993231fe6d140",
+     "size": 140672
+    },
+    {
+     "title": "Time Pilot (Atari)",
+     "output": "Assets/konami82/common/timeplta.rom",
+     "canonical_output": "Assets/konami82/common/timeplta.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "timeplta.zip",
+      "timeplt.zip"
+     ],
+     "sha256": "9ea3572060d347fefe5ba5cfdc67efb4d655be4ae60647929ffad7d866427134",
+     "size": 82624
+    },
+    {
+     "title": "Time Pilot (Centuri)",
+     "output": "Assets/konami82/common/timepltc.rom",
+     "canonical_output": "Assets/konami82/common/timepltc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "timepltc.zip",
+      "timeplt.zip"
+     ],
+     "sha256": "617d9dcf414f1e23d3f1bcd8dff1dbfaa6b3dd858fc9c63ef5b7f2d561f7be47",
+     "size": 82624
+    },
+    {
+     "title": "Time Pilot",
+     "output": "Assets/konami82/common/timeplt.rom",
+     "canonical_output": "Assets/konami82/common/timeplt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "timeplt.zip"
+     ],
+     "sha256": "83c423fe733706b12e4d05f09fd241e30747f0882f3957bc25e9a109cdde5b9a",
+     "size": 82624
+    },
+    {
+     "title": "Track & Field (Centuri)",
+     "output": "Assets/konami82/common/trackfldc.rom",
+     "canonical_output": "Assets/konami82/common/trackfldc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trackfldc.zip",
+      "trackfld.zip"
+     ],
+     "sha256": "e163599a580a25a1f3dddbf56835e1507815173329d0d7befcff998a7143c45a",
+     "size": 148128
+    },
+    {
+     "title": "Track & Field (Centuri, Unencrypted)",
+     "output": "Assets/konami82/common/trackfldu.rom",
+     "canonical_output": "Assets/konami82/common/trackfldu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trackfldu.zip",
+      "trackfld.zip"
+     ],
+     "sha256": "7b9e3e816597f59755a4b46ff99320f77fffccccbcf393094ff85cc612a2f021",
+     "size": 148128
+    },
+    {
+     "title": "Track & Field (NZ Bootleg)",
+     "output": "Assets/konami82/common/trackfldnz.rom",
+     "canonical_output": "Assets/konami82/common/trackfldnz.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trackfldnz.zip",
+      "trackfld.zip"
+     ],
+     "sha256": "2dac05eca7af1771df197c08c9f4c22d0ee80346c070c14ab8523f01642d641e",
+     "size": 148128
+    },
+    {
+     "title": "Track & Field",
+     "output": "Assets/konami82/common/trackfld.rom",
+     "canonical_output": "Assets/konami82/common/trackfld.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trackfld.zip"
+     ],
+     "sha256": "09cf3a761b452ea9ddaca999fd563056320df08137160892581f7e765f0bdfaa",
+     "size": 148128
+    },
+    {
+     "title": "Tutankham (Bootleg)",
+     "output": "Assets/konami82/common/tutankhmb.rom",
+     "canonical_output": "Assets/konami82/common/tutankhmb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tutankhmb.zip",
+      "tutankhm.zip"
+     ],
+     "sha256": "e3ccc187cce50a9df9969286654390fbf50a4338772fea9d3cd809421c1fd8b6",
+     "size": 73856
+    },
+    {
+     "title": "Tutankham (Stern Electronics)",
+     "output": "Assets/konami82/common/tutankhms.rom",
+     "canonical_output": "Assets/konami82/common/tutankhms.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tutankhms.zip",
+      "tutankhm.zip"
+     ],
+     "sha256": "fb27d522c4db805b53ee9b82c662104f5dd4f2cd299dd0dc3471f01016fad63f",
+     "size": 73856
+    },
+    {
+     "title": "Tutankham",
+     "output": "Assets/konami82/common/tutankhm.rom",
+     "canonical_output": "Assets/konami82/common/tutankhm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tutankhm.zip"
+     ],
+     "sha256": "7efe17506b96eb80492ef745cbc2e9951f641b7ff0bc52d7d572ebad2c89bfb1",
+     "size": 73856
+    },
+    {
+     "title": "Venus (Bootleg Of Gyruss)",
+     "output": "Assets/konami82/common/venus.rom",
+     "canonical_output": "Assets/konami82/common/venus.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "venus.zip",
+      "gyruss.zip"
+     ],
+     "sha256": "e2adf457bb2c6867f8d76a2b6aed0b90d69f5d7010ecf25a580eabd10675619c",
+     "size": 131744
+    },
+    {
+     "title": "Yie Ar Kung-Fu (Bootleg GX361 Conversion)",
+     "output": "Assets/konami82/common/yieartf.rom",
+     "canonical_output": "Assets/konami82/common/yieartf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "yieartf.zip",
+      "yiear.zip"
+     ],
+     "sha256": "cc0dea9fe011fe28dea88d56bacfa84a7fa3e19cbd94cd16777eca8b0be2b615",
+     "size": 148128
+    },
+    {
+     "title": "Yie Ar Kung-Fu (Version G)",
+     "output": "Assets/konami82/common/yiearg.rom",
+     "canonical_output": "Assets/konami82/common/yiearg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "yiearg.zip",
+      "yiear.zip"
+     ],
+     "sha256": "f9bd64ba0a361813fb05b28b7427657bc7c69318e14088d20cafadb187957024",
+     "size": 147616
+    },
+    {
+     "title": "Yie Ar Kung-Fu (Version I)",
+     "output": "Assets/konami82/common/yieari.rom",
+     "canonical_output": "Assets/konami82/common/yieari.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "yieari.zip",
+      "yiear.zip"
+     ],
+     "sha256": "6a0112d31a3ffb1aa0acbceeed73928bf6007d997bf5e606a34599f8a334a12e",
+     "size": 147616
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Konami",
+   "description": "Time Pilot, Gyruss, Track & Field, Green Beret and more. 86 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "e16785d20e6ee50f3d3c2073063a5d69ee798babe19234cd7bdb7197c68cdc19",
+   "artwork_size": 316233,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/konami82-e16785d20e6ee50f.jpg"
   },
   {
    "id": "krull",
@@ -30977,7 +32949,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T20:35:04.432733+00:00",
+ "generated_at": "2026-12-29T20:44:57.866848+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
