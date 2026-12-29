@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "6cdc83c901903d5cfe9ebde3b92692da4fe286f6",
+ "revision": "0089264d913643cbf50b0220636f4d73a643094c",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -25348,10 +25348,10 @@
   {
    "id": "taito_f2",
    "title": "Taito F2",
-   "version": "1.0.1",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Taito_F2/Taito_F2_Pocket.zip",
-   "package_sha256": "0ef59799d93fa527af3434f21606bebe7278abef316ca3e9214d7654a2c3e7a0",
-   "package_size": 1040339,
+   "version": "1.0.2",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/0089264d913643cbf50b0220636f4d73a643094c/Taito_F2/Taito_F2_Pocket.zip",
+   "package_sha256": "2a17071f8e443cf20b8ccbe2c41e234ec66e055c14585503ed8a91fee55cbaab",
+   "package_size": 1044361,
    "core_ids": [
     "bazset.TaitoF2"
    ],
@@ -25361,260 +25361,340 @@
    "files": [
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Ah Eikou no Koshien (Japan) [koshien].json",
-     "sha256": "d862e9b8b27a7f8612f29d0ac021478152772ea996c2202b88f8cd8aee8dca5e",
-     "size": 331,
-     "named_sha256": "cb622d42df116fd194beec0d8dfea4d5bfef4892414ca2d968d4f7d44d7c0d07",
-     "named_size": 351,
+     "sha256": "37af97d59729de814ac4accdcc7b55e86ba6b486345dfd71a35b7dac2810f5c6",
+     "size": 309,
+     "named_sha256": "5e26583b66b1cd627782561e24bff7edad3350e6b16c502fd279daf5a86e4519",
+     "named_size": 329,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Ah Eikou no Koshien (Japan).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Cameltry (Japan).json",
+     "sha256": "c982da1bb23990ac5952856253d0b7bb8f43a32736777c642348e9fa6883cc31",
+     "size": 318
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Cameltry (World, YM2610) [cameltry].json",
-     "sha256": "3e5cf998a3c7619fdda182cd7c0aa32111ce6a8228bc01579c9b37aeaa709a59",
-     "size": 332,
-     "named_sha256": "2f0cf93307b4167c212b11fa8727ad0efa555f655f78fd4bdfa7051944d1506b",
-     "named_size": 348,
+     "sha256": "bf533ab5d21eea734cac3ce9d0e75a7bf618cd16bb0d03936ac9f4227d2304ea",
+     "size": 310,
+     "named_sha256": "105f10d6b853fdc8d35aa368427d5911e0a545cab1400fee3b465e19e3af7810",
+     "named_size": 326,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Cameltry (World, YM2610).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Crayon Shinchan Orato Asobo (Japan) [qcrayon2].json",
-     "sha256": "0a6581d74d1abb54f33654dd83551e0c0c0cf3e3f209963a20c7a0bda2d207ce",
-     "size": 332,
-     "named_sha256": "f10dedaf5200b56c2ed36de24a00099adef3bb2bb5dbc788e5f0e02cec694221",
-     "named_size": 359,
+     "sha256": "032f97f5550489d36b4dd3173da04eba88fa45cf56f568f856c0b855a500338d",
+     "size": 310,
+     "named_sha256": "af6cccf1b212e281d3f65b5a68e20411eed9aa2971a439c8562ffdffb1205e0f",
+     "named_size": 337,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Crayon Shinchan Orato Asobo (Japan).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Dead Connection (World) [deadconx].json",
-     "sha256": "826cb797c00ee3524df65af2e2c5482bd9d5a53d8b15325ea22fa7a22c9baf81",
-     "size": 332,
-     "named_sha256": "7ec362cf27109be8892f1a47ff5a6e52a48853eab5b927c46e75d5220d3759bd",
-     "named_size": 347,
+     "sha256": "c0acd218c7dd66586ea443bef6680453025cef0f65bca98635a845dbc5cedc37",
+     "size": 310,
+     "named_sha256": "8efa2a10e3309f4c6c05879a91d74c13092a572d0117f47e9bcc2bcc37309a2c",
+     "named_size": 325,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Dead Connection (World).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Dino Rex (Japan).json",
+     "sha256": "4b538c78d96064ec97d403c9df7ee84611cbd83283b8aafec3f9ce8f5d61dc32",
+     "size": 318
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Dino Rex (World) [dinorex].json",
-     "sha256": "4ef2e9e1442f787a5f14a677b4759936db0378c7818598857e530fe421e76e4a",
-     "size": 331,
-     "named_sha256": "3e1f0c0ca1aec79a3e51c3523ca0e8340f4e793dad65f658e1d446e9aefd274a",
-     "named_size": 340,
+     "sha256": "32023e4915a75b313399807196b278e352230f298725c577a99088b413781367",
+     "size": 309,
+     "named_sha256": "63902d30ef1f074e44e40745e60657f10c5caa11efc6986bac97ab4731e28fab",
+     "named_size": 318,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Dino Rex (World).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Don Doko Don (Japan).json",
+     "sha256": "eac6fff7dfbe5de7aa945fc3276f54d95fdeb374e812f9b50be50e8d11c44566",
+     "size": 322
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Don Doko Don (World, rev 1) [dondokod].json",
-     "sha256": "843c6e07ea50d43cca5d16dffdd03d2d4bf87d47a0764cebae99b01b1ba699cf",
-     "size": 332,
-     "named_sha256": "2cb287c7e846d2310d620af768ca9b346cbbbc6566c7c62a2a2dc540f6613a51",
-     "named_size": 351,
+     "sha256": "a618d54b15c95cf5a31eaa826847b7e4fb14aa06e00ac7653b88220a6229d543",
+     "size": 310,
+     "named_sha256": "639cce3e26bb0bd3e88e1924ba1e6929552e4a2f216f3daa4260a9fd9d0d6786",
+     "named_size": 329,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Don Doko Don (World, rev 1).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Drift Out (Europe) [driftout].json",
-     "sha256": "1d75461b9e9f65b645ff7bb52f8ec3eb8dd6a1e854953817fc02bb91e5241783",
-     "size": 332,
-     "named_sha256": "871d6d04868739680b40db1e8671e8c7f20b13e8116db5a99c3b40a1ee5a7a4d",
-     "named_size": 342,
+     "sha256": "d3383f91cbfa78619483430d93223f49a64f8f8b63883edba55edad1f796fc03",
+     "size": 310,
+     "named_sha256": "497fcb1d775555d24bc82ed01e9efd86440a571cdb3bfb2a4998dfeb27f087f9",
+     "named_size": 320,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Drift Out (Europe).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Drift Out (Japan).json",
+     "sha256": "ba89068dc460b938141eba4214440f7255da1c61bf7d7aa82bf6736d2309128f",
+     "size": 319
+    },
+    {
+     "path": "Assets/taitof2/bazset.TaitoF2/Euro Champ '92 (Japan).json",
+     "sha256": "77f5056377ff1ee35ca06bc90e53e51768975c29d74216be22a1dc9a857ad140",
+     "size": 324
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Euro Champ '92 (World) [euroch92].json",
-     "sha256": "55b87a7a8ab8b864215617357d28cca1878cb01b6720262baf8ac9d3b5c5c793",
-     "size": 332,
-     "named_sha256": "5f8427a90eb121589dc58585df22e89c77bce5ca8d57f360165df1bc779c2b95",
-     "named_size": 346,
+     "sha256": "761f0890fd6415bd566c20236757e462f4101a762f8e4ce4e071a66dfb19fc40",
+     "size": 310,
+     "named_sha256": "dd057d4ddbc928168dd9fc6a259fe16081425724f1b2b5fbb5ca5f87de13c6e7",
+     "named_size": 324,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Euro Champ '92 (World).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Final Blow (Japan).json",
+     "sha256": "9df03d3ea43dc415fd6729fac8e32deadcc241d87ab45e079582b34e874252be",
+     "size": 320
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Final Blow (World) [finalb].json",
-     "sha256": "bc521c1c5c200193fc8f2ba3c5877c0e7a13c2904a4bb1f9f7d3a10f57a973b9",
-     "size": 330,
-     "named_sha256": "42aee81861935aa67d62fecdc2fad3211af69fb538db6fec0bf4e092d9fbcd49",
-     "named_size": 342,
+     "sha256": "19563955b82ffb909a9007a9f5c238b2230181f938cf016db701e2a1a3112da2",
+     "size": 308,
+     "named_sha256": "aea7027514abfe0ef38551fa1f5af93f5152f0dc1002ead0fe542167c76628c5",
+     "named_size": 320,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Final Blow (World).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Football Champ - Euro Football Champ (World) [footchmp].json",
-     "sha256": "41486d11a1cf3b6e6054bb4fd04fb8fd01ad2e7c424972595c2e084ed0d84238",
-     "size": 332,
-     "named_sha256": "86d3f33026b639f30cb160acd57803e33ae94ddc2fd31b493944c685b357b6cf",
-     "named_size": 368,
+     "sha256": "ce63443e08368df4716163a64daf1e5adecc9bda41964a9dc0da040db3aaa958",
+     "size": 310,
+     "named_sha256": "55300c15cc6263694284ba44ada9fa93dd29eb5ee76ec14647f0fda0f6efb932",
+     "named_size": 346,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Football Champ - Euro Football Champ (World).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Growl (World, Rev 1) [growl].json",
-     "sha256": "bfcf79b25861d645d1dc50ef2936ecaa79bc3172d7ff6dbfc84aaa3fda91d4ae",
-     "size": 329,
-     "named_sha256": "79d139ffb8126918725b327cd0bda78e9b2468de726524756a4a4fa563019f45",
-     "named_size": 344,
+     "sha256": "ffd49b1eb10476da20a5517d8ecb2eea59e8327c9cd6d9b0f7e18ea36e2647cc",
+     "size": 307,
+     "named_sha256": "ff37d2487738eb7c4d679a12e9cd299686ed66165419ebbc514d0cb00f4bc942",
+     "named_size": 322,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Growl (World, Rev 1).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Gun & Frontier (Japan).json",
+     "sha256": "8b7a62c6086e199c519b3bcd310e0bf8cd7802e3c9210e6e2fe0655a1c999a38",
+     "size": 324
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Gun & Frontier (World) [gunfront].json",
-     "sha256": "9fd44bd895003f5697ad96ff5c690e5a52ac77ff1901064cde27b35e91572929",
-     "size": 332,
-     "named_sha256": "5b561d62b5cb355b4a1c11c47ba4782b25ecba48416c49574fe59b438994175f",
-     "named_size": 346,
+     "sha256": "b4d7a86a7f8627d319ddd9c0a75e4e52fb7d64c1731349ed9eb0908aacff3fe8",
+     "size": 310,
+     "named_sha256": "3e6dbdcfb792225a358e754cd087533e5ac893672c10e5ce5a422dc2e93f400e",
+     "named_size": 324,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Gun & Frontier (World).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Hat Trick Hero (USA).json",
+     "sha256": "2a4bcb74fd77d2bf2a3d1957fc969140a34874bea195381ecfa5ee49dbad00ea",
+     "size": 322
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Liquid Kids (World) [liquidk].json",
-     "sha256": "3b0e719d1e01dbae1346877f267b537860180bb677c28fb8a03cd24c3a3b6cb9",
-     "size": 331,
-     "named_sha256": "aed424f719b654eefa001b5f0cb784d8cce8d6cfcebf11247bebb3c6232cca9e",
-     "named_size": 343,
+     "sha256": "52988d829e4272e60a5aaf021902a9005586c47a96d45a528b73108dc9f49031",
+     "size": 309,
+     "named_sha256": "9a68c8faec16ec41c7cf512eedac32fef22636c602e612436a3c040a2b43369a",
+     "named_size": 321,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Liquid Kids (World).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Majestic Twelve (Japan).json",
+     "sha256": "c0f726b682db30cc5673c287a660ca1874275b2de0e44dccc6d9afd8e0077003",
+     "size": 325
+    },
+    {
+     "path": "Assets/taitof2/bazset.TaitoF2/Mega Blast (Japan).json",
+     "sha256": "605aa35286681fd14ff7d234103e5e8e490941f4c86ab9a5dc71caa4a1b0a6d8",
+     "size": 320
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Mega Blast (World) [megablst].json",
-     "sha256": "200f8a7efd6ddc2c4b050e8762708ad9e088253088dff0542e7bcaccf17b8d15",
-     "size": 332,
-     "named_sha256": "960e21927601ab710a3a060fb4df136cb30782f7620ec3a458170047eb47ff00",
-     "named_size": 342,
+     "sha256": "2623d18cea632de40384f0534b5fb85f8ca3df147bde09786241dd3d19af631e",
+     "size": 310,
+     "named_sha256": "97256bc8e7212bc33f28c5ec553c7266733113b66ffc0582c3ab1e8b55ec57de",
+     "named_size": 320,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Mega Blast (World).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Metal Black (Japan).json",
+     "sha256": "094f363cca937d3f25ca37041b9b6d95c586f20ff3f73bf014e9f21a26605ddd",
+     "size": 321
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Metal Black (World) [metalb].json",
-     "sha256": "be29e1387884daf1e0b69da8f22a2dd28fbeef344552978a29f507c7ee3987c5",
-     "size": 330,
-     "named_sha256": "5c8811541786f3e428b872d310bdb84dfc2152ab0e0913a9f38bdb1885fcc789",
-     "named_size": 343,
+     "sha256": "99a2c0fbe3980863c3f0e8f0ef51e389f55c0460a89951b0a499975d4632d8cc",
+     "size": 308,
+     "named_sha256": "0e01a1f11ca3b4325bbab5ba80fe7abaf79b7dfbe8f8f2a63a95888e2230359f",
+     "named_size": 321,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Metal Black (World).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Mizubaku Daibouken (Japan).json",
+     "sha256": "7aede0de6d88a94fae72e50ab7ddc63837b54f073432149f140cabc3e0d795f6",
+     "size": 328
+    },
+    {
+     "path": "Assets/taitof2/bazset.TaitoF2/PuLiRuLa (Japan).json",
+     "sha256": "15650f8b381befefc669cc46818c74c560c870d7cb572784fdb03bba42f3fee8",
+     "size": 318
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/PuLiRuLa (World, dual PCB) [pulirula].json",
-     "sha256": "40b54df0c94623b8d815e27ac8a542d5eb3b8045540cb28447fe93622749bc8b",
-     "size": 332,
-     "named_sha256": "07f7b8d17970141d362252f2d732398b6aeb9fa776ffc8f5208d8a9079503879",
-     "named_size": 350,
+     "sha256": "0877ecc3c088765efc56a59111dbb29d9140a5e2325f87125e1b1d8998a010c9",
+     "size": 310,
+     "named_sha256": "151b169459e55de7ee4ac9476f55b6ba21870e3c4fb5f75a259b00f12e24d01c",
+     "named_size": 328,
      "named_dependencies": [
       "Assets/taitof2/common/roms/PuLiRuLa (World, dual PCB).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Quiz Chikyu Bouei Gun (Japan) [qzchikyu].json",
-     "sha256": "f6cbbb0b81b7a8bd64d5745920bf07b800db2748c81b65b766734039cc96c9fe",
-     "size": 332,
-     "named_sha256": "95fe6cf82bb0f4f78b26af9d8f1e61f390a7f51682cb3cfd33d871ffdede9b42",
-     "named_size": 353,
+     "sha256": "d1a1c2e84c78b1a028ff24f795fb5926575ef1e7812050eda34078ef141f4214",
+     "size": 310,
+     "named_sha256": "bf4301f07b67c5ecee79b48c7a84afb03026b4bed16522f4bfbfb6edc6156e7d",
+     "named_size": 331,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Quiz Chikyu Bouei Gun (Japan).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Quiz Crayon Shinchan (Japan) [qcrayon].json",
-     "sha256": "cdcc16d049ad56f404217a0516d0b35c3aaf5e2838bd7e56dcb5ba00999b38be",
-     "size": 331,
-     "named_sha256": "aa3320b2f53dae2a5e25fd30682b546244c03670c44697052728c321b603430f",
-     "named_size": 352,
+     "sha256": "705ec312be9288ed7f184fa27dd75736446e8e687e7cf6e25da55446e0bd8cd4",
+     "size": 309,
+     "named_sha256": "f91dbdd6f5a48966d7b4abb211d7495151b2bce9a8d7a366d5cf3eb823ba896a",
+     "named_size": 330,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Quiz Crayon Shinchan (Japan).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Quiz H.Q. (Japan) [quizhq].json",
-     "sha256": "b8982d31d0145f6631391693cdec2c6979afb3efbcbf7857446f4913b8fddb22",
-     "size": 330,
-     "named_sha256": "6f85248231e33a2bf0231942dc301f9665c4f8dca21c752dd33cd66b554d8574",
-     "named_size": 341,
+     "sha256": "f800ec899853f3ad4270f806f500aa09162dba28c55fb54508d1e948058393ed",
+     "size": 308,
+     "named_sha256": "b3aca21a731673d23460cb47cfe4249108160cc7e27ebbdfc0d7103a2c511bbf",
+     "named_size": 319,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Quiz H.Q. (Japan).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Quiz Jinsei Gekijoh (Japan) [qjinsei].json",
-     "sha256": "164261cef8bb284e1b5ce390fadb9c56a4ea8a0ffff23f69b4f59fb87de85f4b",
-     "size": 331,
-     "named_sha256": "b533efe14a26e82c20e1822e5f3355fcb756e21c846be8362493b86c8ec874d1",
-     "named_size": 351,
+     "sha256": "d3168e398d3c5cde2bc6b5ada14397ca1d7555290e804610ab7e78064469d418",
+     "size": 309,
+     "named_sha256": "79a3167b628ddf35488343c3ec33dd58f697891df38150fcf2b742da64043633",
+     "named_size": 329,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Quiz Jinsei Gekijoh (Japan).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Quiz Quest - Hime to Yuusha no Monogatari (Japan) [qzquest].json",
-     "sha256": "eeacabe6fe8767cbfd4127714e089d8fd2f5afcc7e617364ff34e089296e8985",
-     "size": 331,
-     "named_sha256": "cb29628b2fcdd0d895d23c8ecca9954a73001db8dd6f1f0336e12bad8071c960",
-     "named_size": 373,
+     "sha256": "ee651cd7bbdf708ffd9d172177e237a0b230a296e22a523eb312cfda358dbc61",
+     "size": 309,
+     "named_sha256": "f648c9a9def06464a7793593da7e1d27bae2ef84c643eb17d51577325a41dcc4",
+     "named_size": 351,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Quiz Quest - Hime to Yuusha no Monogatari (Japan).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Quiz Torimonochou (Japan) [qtorimon].json",
-     "sha256": "5e15b3c756974c9cca19062a7623961a0545bd4ed566202334cab4f95fbbf662",
-     "size": 332,
-     "named_sha256": "46e319e400f89478e8e0ae25f891f8974d1ba63d12cd8d4ee55316ac555e68bf",
-     "named_size": 349,
+     "sha256": "20f869565b8f02f8c2c670b9cf167338277a3dbab3059dbd16dfba9f1577a340",
+     "size": 310,
+     "named_sha256": "16fc4eac72feb8dafe9585f6fd5a47f5e1c23acfa3ff846ce144b4f50eae286b",
+     "named_size": 327,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Quiz Torimonochou (Japan).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Runark (Japan).json",
+     "sha256": "c79c9948a48c0dccec4ede1cd37b5e16391a378257a2a26f212cb21f49fcb848",
+     "size": 316
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Solitary Fighter (World) [solfigtr].json",
-     "sha256": "e95a621a832c9f67fd1ac544717d26c96155b72601e8492b065b7455b6f3b630",
-     "size": 332,
-     "named_sha256": "d6f09f320549a49f60e37630bc12d98c7bbda32e24632b4751524def3dca2b5d",
-     "named_size": 348,
+     "sha256": "b126f0499abd1e8751aa35c6e373f4e9ed5689aa273fe375ad0e5810b4b61541",
+     "size": 310,
+     "named_sha256": "eee744a1dc0815688ac1b13efc356f6f4963488fe399caa196efdda9c1a52d1f",
+     "named_size": 326,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Solitary Fighter (World).rom"
      ]
     },
     {
      "path": "Assets/taitof2/bazset.TaitoF2/Super Space Invaders '91 (World, revised code, Rev 1) [ssi].json",
-     "sha256": "2a2075c4cffe3854346d5adde616867ccda2e907e1dae760cb3980acff954a26",
-     "size": 327,
-     "named_sha256": "12080032e3a42e7dc5207ee2c1da64c129a79e93738bb2c33bef9372447b739b",
-     "named_size": 377,
+     "sha256": "f9d2c40b4db68a408565bdfde2f2238bf66f67847febe314c1a9f3c475f5646b",
+     "size": 305,
+     "named_sha256": "deee89bc5b86c05dd0a95dac9cd234c36b64e2a5979db26c86da728ac772d654",
+     "named_size": 355,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Super Space Invaders '91 (World, revised code, Rev 1).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/The Ninja Kids (Japan).json",
+     "sha256": "7d59e80753e91a3f5adcfdf0b1f8e5007af50a6c6cdb82384b4cc4125b769b17",
+     "size": 324
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/The Ninja Kids (World) [ninjak].json",
-     "sha256": "8d74a5cd892d3e1b8c2c95b5f3176dd11d52f391d7e057582ba11c539677b6b7",
-     "size": 330,
-     "named_sha256": "c1186ec272ac9bfaf954ef7bb25009377ca9c5d1da8d00cb69d21449b8aa3e00",
-     "named_size": 346,
+     "sha256": "6616007c809b769839d97c67574f8adfa7c17e0b009a85090301be2f268ff051",
+     "size": 308,
+     "named_sha256": "10a3b3690bb9959007e0a8b98571d782fcc36eb70f66a420d883649fabb2b384",
+     "named_size": 324,
      "named_dependencies": [
       "Assets/taitof2/common/roms/The Ninja Kids (World).rom"
      ]
     },
     {
+     "path": "Assets/taitof2/bazset.TaitoF2/Thunder Fox (Japan).json",
+     "sha256": "941c423ff479cfbca16ea57d2166b7233c031f2cad8edc1375fa924d85853af2",
+     "size": 321
+    },
+    {
      "path": "Assets/taitof2/bazset.TaitoF2/Thunder Fox (World, rev 1) [thundfox].json",
-     "sha256": "883d58078d16fb6f36773f15cee70631f69bff3dfc8762aca5bb2a8ccde636b3",
-     "size": 332,
-     "named_sha256": "36d964e62c8a0bb3031f1a33601df55afe5eea4b1112c9bced85798dfe31c94c",
-     "named_size": 350,
+     "sha256": "e7c7ffed82ee2671aff43b11e7d482c7a1e7b1070f61d5259870b9c3ef3c64bf",
+     "size": 310,
+     "named_sha256": "535fd7aced5cb9decfbd8df419eeb0cbbfdf6ffdbd4e31e4514b1e1d1d30957b",
+     "named_size": 328,
      "named_dependencies": [
       "Assets/taitof2/common/roms/Thunder Fox (World, rev 1).rom"
      ]
@@ -25626,13 +25706,13 @@
     },
     {
      "path": "Cores/bazset.TaitoF2/bitstream.rbf_r",
-     "sha256": "03cefd4586ebfbc52c76ed9154d9ec06492ec1f22961916a791944c082d0ec36",
-     "size": 2069664
+     "sha256": "971b3ee9268c281780847221f284ca113dd656271d73c8c026826a9d464d4c71",
+     "size": 2076928
     },
     {
      "path": "Cores/bazset.TaitoF2/core.json",
-     "sha256": "d88edbd42dc632ea25d3c9a5d6960e38d2258a3fd000db28c20b36cc1d2f1cbf",
-     "size": 792
+     "sha256": "d0e1df4b8bbc0204a2872210c3fa6752217cca03f17eb8c7351ae45ff398848a",
+     "size": 783
     },
     {
      "path": "Cores/bazset.TaitoF2/data.json",
@@ -25646,8 +25726,8 @@
     },
     {
      "path": "Cores/bazset.TaitoF2/info.txt",
-     "sha256": "d4e3b8b8605a95c4af28b5eb6803a1298365a0b4a88a348bb20fde42efbcd6ce",
-     "size": 752
+     "sha256": "4c1756ab38329da374df58fc30d1dd97be17b838170cba1d432abfb0fef153fc",
+     "size": 193
     },
     {
      "path": "Cores/bazset.TaitoF2/input.json",
@@ -25658,106 +25738,6 @@
      "path": "Cores/bazset.TaitoF2/interact.json",
      "sha256": "580c68b0509f23f6c9c4f8fdab56d3ae8331383e0470bd0e4b9ecf05ad126436",
      "size": 76
-    },
-    {
-     "path": "Cores/bazset.TaitoF2/variants.json",
-     "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
-     "size": 79
-    },
-    {
-     "path": "Cores/bazset.TaitoF2/video.json",
-     "sha256": "8d8730b13efcd9a0b9a7969c6204b9b4b6083896c299c5f0ac8fb638554b35fd",
-     "size": 561
-    },
-    {
-     "path": "Platforms/_images/taitof2.bin",
-     "sha256": "6b2c6175e6d667403bf88da33db1ce69db87f7ed03e41353a5e7d98c8bdda546",
-     "size": 171930
-    },
-    {
-     "path": "Platforms/taitof2.json",
-     "sha256": "4c16d903bfae6934d6572b68a799b24e06ad657a0df4e83adcbaeb14f569c619",
-     "size": 134
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Cameltry (Japan).json",
-     "sha256": "3146c5f76a510c3a8d8b3f218344599b1b00a9bb72f275284bc435c209612ae0",
-     "size": 322
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Dino Rex (Japan).json",
-     "sha256": "804e5e4027b26a8a404470010150ccbc35063f02b5c1148a7d8922ddf9c2649c",
-     "size": 322
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Don Doko Don (Japan).json",
-     "sha256": "653176548c3ee2a12577fe7262f5eb9d05988bd37a72bd326a46b869741d9f32",
-     "size": 326
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Drift Out (Japan).json",
-     "sha256": "a9112196c323676be3d10beb26512b32769b8a955875afe03ecc72e8bbdaa000",
-     "size": 323
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Euro Champ '92 (Japan).json",
-     "sha256": "285eb54f883242d12caff3a8a006800ec53bcdc1d77280e29764bf126dda9c5c",
-     "size": 328
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Final Blow (Japan).json",
-     "sha256": "70cd2cb088fc4a6070233213bfbd9a193a6096c3b5233ee5ab8e22e64c09cf51",
-     "size": 324
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Hat Trick Hero (USA).json",
-     "sha256": "9eb15482467168da55d4516e26029da3524cb08a486281ebec68776d87c62bb9",
-     "size": 326
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Runark (Japan).json",
-     "sha256": "86bd4374689f8039106569d487e8feab6d4da7bfa99562ed96ba4c876efb6ea5",
-     "size": 320
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Gun & Frontier (Japan).json",
-     "sha256": "6c74e6834d93928c43b25530ec7501a41eb3636dbe4abbf38bbbfd3fcf7aec35",
-     "size": 328
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Mizubaku Daibouken (Japan).json",
-     "sha256": "83606adb171d8b4c4c0ab9dd73091baf067bc55572c5553b8ce848f082460339",
-     "size": 332
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Mega Blast (Japan).json",
-     "sha256": "d63c82c61eb95c68f66215c57b127293ce92e378048d0aa3651696aa0e336a62",
-     "size": 324
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Metal Black (Japan).json",
-     "sha256": "e5b9be6d641c35aec0afdd40c6cd43ec37cfa4932d7b36dca6810b384acb051c",
-     "size": 325
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/PuLiRuLa (Japan).json",
-     "sha256": "b5c869349bdfd35ab60344864cb9d28f128d4bcf9230d89921353bfb57723cbb",
-     "size": 322
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Majestic Twelve (Japan).json",
-     "sha256": "1dc780169c7f9600d28a7b82e82706536a65ce450eae2d082463b455c4c5232b",
-     "size": 329
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/The Ninja Kids (Japan).json",
-     "sha256": "30e4f51479ed8ae8fa9713848e6c06c23062b10d6a443324603cd7b60d765ee7",
-     "size": 328
-    },
-    {
-     "path": "Assets/taitof2/bazset.TaitoF2/Thunder Fox (Japan).json",
-     "sha256": "59bf1bead94b73da5ae71ca33f75fdcffa62ea04377c2213443fe5f400851167",
-     "size": 325
     },
     {
      "path": "Cores/bazset.TaitoF2/licenses/CREDITS.txt",
@@ -25788,6 +25768,26 @@
      "path": "Cores/bazset.TaitoF2/licenses/upstream_rtl_jt12_jt89_LICENSE",
      "sha256": "53927bd0b739d38c87a0a82236fd9b070c2dfff11c0c119be50372005d5047ad",
      "size": 35815
+    },
+    {
+     "path": "Cores/bazset.TaitoF2/variants.json",
+     "sha256": "74f6e88ddfe0a4eeaf8846627625e35528cf90dc4887dbe82abb77bab48bed04",
+     "size": 79
+    },
+    {
+     "path": "Cores/bazset.TaitoF2/video.json",
+     "sha256": "8f7191e3fa5a4a0e5eaccfee12cd3c8f30f03b35c5e5044684ed070dc9e4aab1",
+     "size": 787
+    },
+    {
+     "path": "Platforms/_images/taitof2.bin",
+     "sha256": "6b2c6175e6d667403bf88da33db1ce69db87f7ed03e41353a5e7d98c8bdda546",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/taitof2.json",
+     "sha256": "895cc9bc12407a347bf7d63610b46489db6c8378656a374cb064d4ceed0432a9",
+     "size": 136
     }
    ],
    "adapter": "adapters/by-sha256/c5ac32ff827041aadad2503c1d7198c39b7f9223703d5bbaea05024c12bd7dec/taito_f2.exe",
@@ -26376,7 +26376,7 @@
    ],
    "release_date": "2026-12-13",
    "studio": "Taito · 1988–1993",
-   "description": "42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. Owner-tested P101 is now released.",
+   "description": "42 selectable arcade sets in one Pocket core: Don Doko Don, Liquid Kids, Metal Black, Growl, Final Blow, Cameltry and more. 1.0.2 fixes the freezes and relaunch black screen and starts all 42 sets (owner-tested).",
    "artwork_sha256": "e8a3cb664e3fad46e59097f8ecea939214fe82bf09d47819b993d7935d020be9",
    "artwork_size": 222986,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/taito_f2-e8a3cb664e3fad46.jpg",
@@ -33153,7 +33153,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T20:47:43.952744+00:00",
+ "generated_at": "2026-12-29T21:28:53.682992+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
