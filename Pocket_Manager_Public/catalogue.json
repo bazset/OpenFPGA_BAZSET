@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "e045b0ad2930269ad6aacc3b6081000b8b25ec7c",
+ "revision": "6cdc83c901903d5cfe9ebde3b92692da4fe286f6",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -12790,6 +12790,210 @@
    "artwork_sha256": "f6ecdd7f348e0b895a48fdc838419a1b240f830c8970a9c5754ac3e691887006",
    "artwork_size": 321056,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/nintendovs-f6ecdd7f348e0b89.jpg"
+  },
+  {
+   "id": "pacificnovelty",
+   "title": "Pacific Novelty Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/6cdc83c901903d5cfe9ebde3b92692da4fe286f6/PacificNovelty/PacificNovelty_Pocket.zip",
+   "package_sha256": "bc40193a7eabaf1eef259302e334c41cc757b9b84489b37fcdd534ef1818863a",
+   "package_size": 720032,
+   "core_ids": [
+    "bazset.PacificNovelty"
+   ],
+   "platform_ids": [
+    "pacificnovelty"
+   ],
+   "files": [
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/NATO Defense (Alternate Mazes).json",
+     "sha256": "44419c69dbaf9b1fd0292201fac955cbb5f5aee0436d42cff8553128adf18ef7",
+     "size": 254
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/NATO Defense (Alternate Mazes).mra",
+     "sha256": "2c0ee67cf49cf68ada38c107fc886d6fc35739969b8e58939e70f744c2c84d63",
+     "size": 1893
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/NATO Defense.json",
+     "sha256": "5f584b3b6caa33a2a5b20f5af7f827c2ebe8f137f398c604ac0f13708710522e",
+     "size": 253
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/NATO Defense.mra",
+     "sha256": "5c19ef51038906e283955486adc7f4751c89b8cad82861461856da5245a0689a",
+     "size": 1861
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/Shark Attack.json",
+     "sha256": "b03a7afcf24358839654ce96f6d00b530345c82cd0e44d497ae852fba3641b68",
+     "size": 254
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/Shark Attack.mra",
+     "sha256": "c79d395185d85d3066f62da58d176fff72dd1eaded4b58b689a97ffdbb249460",
+     "size": 1071
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/The Amazing Adventures Of Mr. F. Lea.json",
+     "sha256": "06be57b72a4e08b6f55190b779417e46e3cf7d5c73e3d62f6b39b1f5ecda2209",
+     "size": 252
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/The Amazing Adventures Of Mr. F. Lea.mra",
+     "sha256": "89de0f274bfa686d4930ad9cfefbd8196741ebb90b5ee61ccec1f0c65d9dfc41",
+     "size": 1582
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/Thief.json",
+     "sha256": "9680c6282178bc47c7e415a0159b347e2b9f461d9e1bda31d4e49c153b785ff4",
+     "size": 251
+    },
+    {
+     "path": "Assets/pacificnovelty/bazset.PacificNovelty/Thief.mra",
+     "sha256": "758a1163f6df29c8ca5585beec09d3bea93d57644a26e7fc1509b80a4031daf1",
+     "size": 1083
+    },
+    {
+     "path": "Assets/pacificnovelty/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/bitstream.rbf_r",
+     "sha256": "b7a978933d77042e97f8fcab7010404b7bf159cae175bea2f760b7151974a79d",
+     "size": 2632660
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/core.json",
+     "sha256": "5c5a3ef164ba479c748161bf849432baf54bf706fcfd11ba13661a795997d07a",
+     "size": 807
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/data.json",
+     "sha256": "ca22cfe7d96ec3845a0ecc9a1db0f7e6d26e3aae92c72dd2ca74aacf8b32a309",
+     "size": 586
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/info.txt",
+     "sha256": "39d1971a445b698c15c005b5491e75bece812bde87df73391f18dcffca8ac35b",
+     "size": 141
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/input.json",
+     "sha256": "3944078ea61950472ee48884ed729f7aa7f8ce6d7aaa5e205d1c2170b9681529",
+     "size": 1108
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/licenses/LICENSE.txt",
+     "sha256": "6e949a25415666ad6385f7d3ea8c59da2648b70a33d0b4627bf04d13a35eb5a0",
+     "size": 32817
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.PacificNovelty/video.json",
+     "sha256": "c28411bc8a6afc20811195657869a15cbc05957bcd9f3ef32b1287a3e94ac74f",
+     "size": 377
+    },
+    {
+     "path": "Platforms/_images/pacificnovelty.bin",
+     "sha256": "493277b612b9612fe007036860c383d517b2255c584db482b1b6beeb41d648c2",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/pacificnovelty.json",
+     "sha256": "9a7e1f5ab4e926aec297b0c9809a9ad8514e496985a442b4f66e653cb5e79a8a",
+     "size": 142
+    }
+   ],
+   "adapter": "adapters/by-sha256/982182f9ffc3e5d5bbc30c5588415d1ffec1f0fb5d3392120622af54fbbd437d/pacificnovelty.exe",
+   "adapter_sha256": "982182f9ffc3e5d5bbc30c5588415d1ffec1f0fb5d3392120622af54fbbd437d",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Thief",
+     "output": "Assets/pacificnovelty/common/thief.rom",
+     "canonical_output": "Assets/pacificnovelty/common/thief.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "thief.zip"
+     ],
+     "sha256": "5a081b7de74af49fe07d09f6abd1fd952512684f723d23dc192869524f456691",
+     "size": 196680
+    },
+    {
+     "title": "NATO Defense",
+     "output": "Assets/pacificnovelty/common/natodef.rom",
+     "canonical_output": "Assets/pacificnovelty/common/natodef.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "natodef.zip"
+     ],
+     "sha256": "dfa35a3e1ae6d1610ea5620ca0445b0a64c4221568df9fbfeb6236529f610066",
+     "size": 196680
+    },
+    {
+     "title": "NATO Defense (Alternate Mazes)",
+     "output": "Assets/pacificnovelty/common/natodefa.rom",
+     "canonical_output": "Assets/pacificnovelty/common/natodefa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "natodefa.zip",
+      "natodef.zip"
+     ],
+     "sha256": "8931bcac67f3d832c163bf617e86f1fda673593ee1cc0d9b9e9470a056c5598d",
+     "size": 196680
+    },
+    {
+     "title": "Shark Attack",
+     "output": "Assets/pacificnovelty/common/sharkatt.rom",
+     "canonical_output": "Assets/pacificnovelty/common/sharkatt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sharkatt.zip"
+     ],
+     "sha256": "35c6e36115e9bb9518775d567954a529ab94db38ed2c869a8e6589d10a91a902",
+     "size": 196680
+    },
+    {
+     "title": "The Amazing Adventures Of Mr. F. Lea",
+     "output": "Assets/pacificnovelty/common/mrflea.rom",
+     "canonical_output": "Assets/pacificnovelty/common/mrflea.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mrflea.zip"
+     ],
+     "sha256": "e1f7e9f30d2ee148b51c15462fedd9c78d2cc8e3e45de5cefdb3b8d05f36a520",
+     "size": 196680
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Pacific Novelty",
+   "description": "Thief, Shark Attack, NATO Defense and Mr. F. Lea. 5 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "78aa3da833cfefec6f32315830c8087ac9681865facc3a276e5e969e3146e563",
+   "artwork_size": 297076,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/pacificnovelty-78aa3da833cfefec.jpg"
   },
   {
    "id": "playchoice10",
@@ -32949,7 +33153,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T20:44:57.866848+00:00",
+ "generated_at": "2026-12-29T20:47:43.952744+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
