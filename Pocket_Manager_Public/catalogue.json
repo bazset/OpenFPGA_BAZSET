@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "94564f210d2fdca680afbf9f2a7cf138812d1bf9",
+ "revision": "d70e1c7f1e10ce733ed69b6406b2651823c72131",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -718,9 +718,9 @@
    "id": "capcom6809",
    "title": "Capcom 6809 Multicore",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/f584d99f7dd1c713a091458f0223ecf593b018df/Capcom6809/Capcom6809_Pocket.zip",
-   "package_sha256": "74dffca21df0848442606db1ad102233bd648bf2e0b2f74188b90b54ac61abcf",
-   "package_size": 1370210,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/d70e1c7f1e10ce733ed69b6406b2651823c72131/Capcom6809/Capcom6809_Pocket.zip",
+   "package_sha256": "31841b1b32a96e77d081d059b342259a8551a1217ee11c9e5730e445bd4c1547",
+   "package_size": 1386808,
    "core_ids": [
     "bazset.Capcom6809"
    ],
@@ -1005,7 +1005,7 @@
     },
     {
      "path": "Platforms/_images/capcom6809.bin",
-     "sha256": "fa9eb66c77f4dbe94680fab3e9cc5d77825eef9436594688c240d630c0d254ce",
+     "sha256": "c65d7bcfa587c8a6799418d36bae152adcdc392fb037560657b866ae935726ba",
      "size": 171930
     },
     {
@@ -1271,9 +1271,9 @@
    "release_date": "2026-12-29",
    "studio": "Capcom",
    "description": "Ghosts'n Goblins, Son Son, The Speed Rumbler and Diamond Run. 21 sets. Owner-tested on Analogue Pocket.",
-   "artwork_sha256": "aad17d9260a3a0aaba923eb6bb1d4e07a698d325eab227349bda4a300dddbb83",
-   "artwork_size": 196079,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/capcom6809-aad17d9260a3a0aa.jpg"
+   "artwork_sha256": "f43c7dc3d89c7de974e145be462974ff521b95a531a593120e76b8ca6f6f7b0d",
+   "artwork_size": 235839,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/capcom6809-f43c7dc3d89c7de9.jpg"
   },
   {
    "id": "cps3",
@@ -28170,7 +28170,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T15:57:55.390900+00:00",
+ "generated_at": "2026-12-29T15:59:06.359908+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
