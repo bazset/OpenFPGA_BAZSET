@@ -7,9 +7,9 @@
   },
   "bitstream_unchanged": true,
   "metadata_changes_from_tested_pack": "version, date, link, About text, licence folder, title artwork, MRA recipes; ROMs removed",
-  "zip_sha256": "866672e81814d4e1a8956d3a38b3a388e943d42537882431d40f9a86c9e210a8",
-  "zip_bytes": 1015021,
-  "builder_sha256": "66ac5a7ad46c8bcabf52ac763fc5dd46b3e215d54f73ddb9fe3e51fc03a1faa3",
+  "zip_sha256": "bad08a2859c902a3ebaf55ae9e3508a74f32600abe283a3f9e43e142fdbd746a",
+  "zip_bytes": 1015225,
+  "builder_sha256": "1fc6894f94b62fa1df1e8e2c8f083829f6db0dbe6b61fba86f80a94fa853febc",
   "rom_outputs_verified": 26,
   "mra_sets": 26,
   "mra_parity": "byte-identical to builder output (mra-tools-c)",
@@ -23,6 +23,5 @@
   ],
   "manager_adapter_sha256": "15593b79e03ad0b6cbceb302ac063368967ab4fbef8bcbfd1677b9f8c026b928",
   "manager_install_test": "26 of 26 sets, isolated card folder, real local ROMs",
-  "artwork": "Owner-supplied multicore marquee (2026-12-29)",
-  "public_core_commit": "003d9a6be0f9ab941fc27ee09f405fb40e4282e3"
+  "artwork": "Owner-supplied multicore marquee (2026-12-29)"
 }

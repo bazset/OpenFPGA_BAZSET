@@ -957,13 +957,13 @@
   "name": "Technos 6502",
   "kind": "Owner-supplied multicore marquee (Renegade artwork), grayscale on the Pocket",
   "source_url": "supplied by the repository owner",
-  "sha256": "6565a2504362a07e3bda59bb4dd99ce9e428180e83155293373cbbcc351bc018",
+  "sha256": "d17fbf15858b6348351496e0be1447f381574a819b1d32e02df024a60f364839",
   "core_directory": "Technos6502",
   "published_package": "Technos6502/Technos6502_Pocket.zip",
   "platform_image": "Platforms/_images/technos6502.bin",
-  "artwork_bin_sha256": "3766e3c71720ababdaf054127f70d010b87f8eb57f259e25228355f14224a665",
-  "new_zip_sha256": "866672e81814d4e1a8956d3a38b3a388e943d42537882431d40f9a86c9e210a8",
-  "new_zip_bytes": 1015021,
+  "artwork_bin_sha256": "bf3b2f22729a512842a1390e8fda341c6bb94c0dccbeec191c3fdfb7118e47f2",
+  "new_zip_sha256": "bad08a2859c902a3ebaf55ae9e3508a74f32600abe283a3f9e43e142fdbd746a",
+  "new_zip_bytes": 1015225,
   "bitstream_sha256": {
    "Cores/bazset.Technos6502/t6502.rbf_r": "124e1052873621ed8bdbcf3dfbf256c2b622ad6f1345342a0555609fab09a980"
   },

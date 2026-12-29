@@ -153,4 +153,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Namco System 1 Multicore: platform artwork supplied by the BAZSET owner.
 - Capcom 6809 Multicore: platform artwork supplied by the BAZSET owner. Title-screen reference images in `capcom6809/` are from https://github.com/RodimusFVC/Arcade-Capcom6809_MiSTer (`Useful Information/`).
 - Technos 68000 Multicore: marquee artwork supplied by the BAZSET owner.
-- Technos 6502: multicore marquee supplied by the owner, based on the Renegade arcade marquee.
+- Technos 6502: multicore marquee supplied by the owner, based on the Renegade arcade marquee, with a BAZSET badge.
