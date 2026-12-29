@@ -178,6 +178,13 @@ Q205 closes the four internal timing corners (setup +0.055 ns, hold +0.109 ns); 
 > [!NOTE]
 > **The ROM Builder is a separate download.** The Pocket ZIP holds only the files for your SD card. [Get the ROM Builder](BAZSET_Dragon_Gun_ROM_Builder.exe) and run it on your PC.
 
+## About `dvi_decrypt.bin`
+
+Dragon Gun needs `dvi_decrypt.bin` (1,024 bytes, CRC32 `2d049a30`), part of the MAME 0.290 `dragngun` set. MAME 0.290 is not out yet (as of December 29, 2026). BAZSET does not provide or link to ROM files.
+
+- [MAME release page](https://www.mamedev.org/release.html): check whether 0.290 is out. MAME does not supply the game files.
+- [MAME Dragon Gun source file](https://github.com/mamedev/mame/blob/master/src/mame/dataeast/dragngun.cpp): lists the size and checksum so you can confirm your copy.
+
 <a name="pocket-setup"></a>
 
 <a name="guide-install"></a>
