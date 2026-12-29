@@ -1,0 +1,32 @@
+{
+  "interact": {
+    "magic": "APF_VER_1",
+    "variables": [
+      {
+        "name": "Screen",
+        "id": 10,
+        "type": "list",
+        "enabled": true,
+        "persist": true,
+        "address": "0x90000000",
+        "defaultval": 0,
+        "mask": "0x00000000",
+        "options": [
+          {
+            "value": 0,
+            "name": "Auto switch"
+          },
+          {
+            "value": 1,
+            "name": "Two screens: game"
+          },
+          {
+            "value": 2,
+            "name": "Two screens: top"
+          }
+        ]
+      }
+    ],
+    "messages": []
+  }
+}

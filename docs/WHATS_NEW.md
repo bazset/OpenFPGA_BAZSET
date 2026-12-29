@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROM and settings stay as they are.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip) · [Game guide](../The_Outfoxies/README.md)
 
+## December 29, 2026 - PlayChoice-10 Multicore 1.0.0
+
+- Released PlayChoice-10 Multicore 1.0.0 (Arcade Multi), 56 sets, owner-tested on Analogue Pocket.
+- Screen menu option for auto switch or two screens. Windows ROM Builder and 56 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/PlayChoice10/PlayChoice10_Pocket.zip) - [Game guide](../PlayChoice10/README.md)
+
 ## December 29, 2026 - New marquees for five multicores
 
 - New colour and Pocket grayscale marquees for Nintendo VS. System, Sega System 16, Irem M72, Namco System 1 and Toaplan 68k.

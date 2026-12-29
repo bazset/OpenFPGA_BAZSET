@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstream",
+  "owner_hardware_result": "Owner: T01 test pack, \"this works\" on Analogue Pocket (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.PlayChoice10/pc10.rbf_r": "0accdff22b8e70728985b4edc8eab320913723503790661f9cc688cbef24815b"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence folder, icon, MRA recipes; ROMs removed",
+  "rom_changes_from_tested_pack": "pc_grdue and pc_virus rebuilt with the missing playch10.zip BIOS chip (simulation checked to PlayChoice screen; not run on hardware)",
+  "zip_sha256": "083f8f828600c016843f37414353207c374aa64fba42551ccfcbe4f00804cb30",
+  "zip_bytes": 676583,
+  "builder_sha256": "b22a083b601d18aff7ddb57ebe06a7480dd578ecf43c66eec0acf1b5346014df",
+  "rom_outputs_verified": 56,
+  "mra_sets": 56,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.122,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET. Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ]
+}

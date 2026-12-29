@@ -1,0 +1,1 @@
+pc10.rbf_r: worst slack +0.122 ns, no negative slack in any reported check

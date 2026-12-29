@@ -992,5 +992,24 @@
   "packaging_source": "IremM75/artwork/iremm75.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "playchoice10",
+  "name": "PlayChoice-10 Multicore",
+  "kind": "Owner-supplied multicore marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "d4fcced5f1253c39671eb60dd3840f22b894271e45bddf17a244aab065de456d",
+  "core_directory": "PlayChoice10",
+  "published_package": "PlayChoice10/PlayChoice10_Pocket.zip",
+  "platform_image": "Platforms/_images/playchoice10.bin",
+  "artwork_bin_sha256": "d8691fbd63e1927ef8b451e1cb9b1a2826f89120d5d69635db55d1d4124af177",
+  "new_zip_sha256": "083f8f828600c016843f37414353207c374aa64fba42551ccfcbe4f00804cb30",
+  "new_zip_bytes": 676583,
+  "bitstream_sha256": {
+   "Cores/bazset.PlayChoice10/pc10.rbf_r": "0accdff22b8e70728985b4edc8eab320913723503790661f9cc688cbef24815b"
+  },
+  "packaging_source": "PlayChoice10/artwork/playchoice10.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]
