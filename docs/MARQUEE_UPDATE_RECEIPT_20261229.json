@@ -59,5 +59,43 @@
       "color_jpg_sha256": "90503c017d805649625d83659e83866ceecb550a713fdb20a1d6adf8c4bd4e0d",
       "only_changed_entry": "Platforms/_images/toaplan68k.bin"
     }
-  ]
+  ],
+  "small_print_removal": {
+    "scope": "Artwork only. Licence, trademark, copyright and distributor small print removed; supersedes the entries above for these packages.",
+    "packages": [
+      {
+        "platform_id": "irem_m72",
+        "package": "IremM72/IremM72_Pocket.zip",
+        "old_zip_sha256": "71574166e1bf60c14e9b037452108d1ff5fc7ae72ae53f76b7c8b9ec814cf94b",
+        "new_zip_sha256": "215f7571f26bd8f1cad59d196bda50f5b20f4af5990abc6a4346607c7810c325",
+        "new_zip_bytes": 1562969,
+        "marquee_bin_sha256": "7e72df624df54992441f4c29696913096a88787b63fe22cfce4b9f022d070361",
+        "marquee_png_sha256": "b49c24e3fa1407e95953743953ab1060a8fe66b2aafaa45e6a462a347bbea975",
+        "color_jpg_sha256": "c17f93e7a9848eb2715a065b3049aa18dee1a1f74f7137dbcc6f4618fdc72a34",
+        "only_changed_entry": "Platforms/_images/irem_m72.bin"
+      },
+      {
+        "platform_id": "namcos1",
+        "package": "NamcoSystem1/NamcoSystem1_Pocket.zip",
+        "old_zip_sha256": "cd233bf87bd758d2e9a497b5705e6c9fbf2f3bb0576d684e536c58a21ae045e8",
+        "new_zip_sha256": "5c6a15c7dd0e151d5aa65e7627f37b44d9d8cfa30f9084902513d5418e01d74f",
+        "new_zip_bytes": 1620292,
+        "marquee_bin_sha256": "7ab1936836e612a54ed6760fbd034b867466f80517bd04d7ba29abc8a549324c",
+        "marquee_png_sha256": "793098c9854ec5dfa0b1d76a6ff37fa05003ee24d28c12046d3af53e5abee1cf",
+        "color_jpg_sha256": "fb1b03dba72fd035444e0a17cffe86a829a19711f1ffa2e437d51f26eb52eb9b",
+        "only_changed_entry": "Platforms/_images/namcos1.bin"
+      },
+      {
+        "platform_id": "toaplan68k",
+        "package": "Toaplan68K/Toaplan68K_Pocket.zip",
+        "old_zip_sha256": "2dd3aec7b86ea0a27c113a6a11d6291854b00d272506182f2b81db8c1a632e29",
+        "new_zip_sha256": "77bbbcc65d68c6dc1b302e3df9cbdb231fd065c92bb528afe29f634a8d251eb9",
+        "new_zip_bytes": 1430910,
+        "marquee_bin_sha256": "a70b886573d5f176bab704f2cf45211697b31a74f20ef1def6a8c73c92cf014b",
+        "marquee_png_sha256": "d577206f86a7cee5ef76bd7ad1af461087dbff60e2364de360a244ad26e59c39",
+        "color_jpg_sha256": "823b0513729a10996ed0df298e358510b8d89e1987da71bbdb5610cb41279678",
+        "only_changed_entry": "Platforms/_images/toaplan68k.bin"
+      }
+    ]
+  }
 }
