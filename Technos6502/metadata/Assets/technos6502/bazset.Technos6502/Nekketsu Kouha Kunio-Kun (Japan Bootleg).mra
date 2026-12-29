@@ -1,0 +1,34 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6502 1.0.0 -->
+  <name>Nekketsu Kouha Kunio-Kun (Japan Bootleg)</name>
+  <setname>kuniokunb</setname>
+  <rom index="0" zip="kuniokunb.zip|renegade.zip"><part>09 00 00 00 ff ff 8f bf ff ff ff ff 80 80 00 01 80 80 80 80 04 03 01 02 05 06 13 14 0c 0b 09 0a 0d 0e 11 12 00 00 07 0f 00 00 00 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 8f bf ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f240f5cd" name="ta18-11.bin" />
+        <part crc="a90cf44a" name="ta18-10.bin" />
+        <part crc="3587de3b" name="n0-5.bin" />
+        <part crc="9bd2bea3" name="ta18-25.bin" />
+        <part repeat="0x60000">00</part>
+        <part crc="daf15024" name="ta18-01.bin" />
+        <part crc="1f59a248" name="ta18-06.bin" />
+        <part crc="7ca5a532" name="n7-5.bin" />
+        <part crc="994c0021" name="ta18-02.bin" />
+        <part crc="55b9e8aa" name="ta18-04.bin" />
+        <part crc="0475c99a" name="ta18-03.bin" />
+        <part repeat="0x50000">00</part>
+        <part crc="c7d54139" name="ta18-20.bin" />
+        <part crc="84677d45" name="ta18-24.bin" />
+        <part crc="1c770853" name="ta18-18.bin" />
+        <part crc="af656017" name="ta18-14.bin" />
+        <part crc="3fd19cf7" name="ta18-23.bin" />
+        <part crc="74c64c6e" name="ta18-17.bin" />
+        <part crc="c8795fd7" name="ta18-19.bin" />
+        <part crc="df3a2ff5" name="ta18-22.bin" />
+        <part crc="7244bad0" name="ta18-16.bin" />
+        <part crc="b6b14d46" name="ta18-13.bin" />
+        <part crc="c95e009b" name="ta18-21.bin" />
+        <part crc="a5d61d01" name="ta18-15.bin" />
+        <part repeat="0x20000">00</part>
+        <part crc="07ed4705" name="ta18-09.bin" />
+        <part crc="c9312613" name="ta18-08.bin" />
+        <part crc="02e3f3ed" name="ta18-07.bin" />
+    </rom>
+</misterromdescription>

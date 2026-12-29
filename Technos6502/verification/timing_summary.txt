@@ -1,0 +1,1 @@
+t6502.rbf_r: worst slack +0.118 ns, no negative slack in any reported check

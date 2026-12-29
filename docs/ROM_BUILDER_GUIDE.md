@@ -50,6 +50,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
 | [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Technos 6502](../Technos6502/) | `Platforms/_images/technos6502.bin` | [View](assets/marquees/technos6502.png) |
 | [Technos 68000 Multicore](../Technos68K/) | `Platforms/_images/technos68k.bin` | [View](assets/marquees/technos68k.png) |
 | [Capcom 6809 Multicore](../Capcom6809/) | `Platforms/_images/capcom6809.bin` | [View](assets/marquees/capcom6809.png) |
 | [Namco System 1 Multicore](../NamcoSystem1/) | `Platforms/_images/namcos1.bin` | [View](assets/marquees/namcos1.png) |
@@ -169,6 +170,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mach Breakers](../Mach_Breakers/) — 1.0.0 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
 | [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [Technos 6502](../Technos6502/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/technos6502/common/<set>.rom` |
 | [Technos 68000 Multicore](../Technos68K/) - 1.0.0 | Your MAME ZIP (plus parent for split sets) | Assets/technos68k/common/<set>.rom |
 | [Sega System 16](../Sega_System_16/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/segas16/common/<set>.rom` |
 | [Toaplan 68k Multicore](../Toaplan68K/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/toaplan68k/common/<set>.rom` |

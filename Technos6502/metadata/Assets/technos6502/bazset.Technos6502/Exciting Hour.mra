@@ -1,0 +1,44 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6502 1.0.0 -->
+  <name>Exciting Hour</name>
+  <setname>excthour</setname>
+  <rom index="0" zip="excthour.zip|matmania.zip"><part>05 14 00 00 ff ff df ff ff ff ff ff 80 80 00 01 80 80 80 80 04 03 01 02 05 06 12 11 0c 0b 09 0a 0d 0e 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 df ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c453e855" name="e29" />
+        <part crc="17b63708" name="e28" />
+        <part crc="269ab3bc" name="e27" />
+        <part crc="86dab489" name="k4-0" />
+        <part crc="4c41cdba" name="k5-0" />
+        <part crc="b2875329" name="e30" />
+        <part crc="c9506de8" name="e31" />
+        <part crc="00d1635f" name="e32" />
+        <part crc="0604dc55" name="e5" />
+        <part crc="2e9f3ba0" name="ks-02" />
+        <part crc="ebd273c6" name="e3" />
+        <part repeat="0x10000">00</part>
+        <part crc="1b58f01f" name="matmania.1" />
+        <part crc="2029f85f" name="matmania.5" />
+        <part crc="b6ac1fd5" name="matmania.2" />
+        <part crc="09325dc2" name="matmania.16" />
+        <part repeat="0x9F80">00</part>
+        <part crc="294d0878" name="k6-00" />
+        <part crc="0908c2f5" name="k7-00" />
+        <part crc="ae8341e1" name="k8-00" />
+        <part crc="752ac2c6" name="k9-00" />
+        <part crc="46a9cb16" name="ka-00" />
+        <part crc="bf016772" name="kb-00" />
+        <part crc="8d08bce7" name="kc-00" />
+        <part crc="af1d6a60" name="kd-00" />
+        <part crc="614f19b0" name="ke-00" />
+        <part crc="bdf58c18" name="kf-00" />
+        <part crc="2189f5cf" name="kg-00" />
+        <part crc="6b11ed1f" name="kh-00" />
+        <part crc="d7ac4ec5" name="ki-00" />
+        <part crc="2caee05d" name="kj-00" />
+        <part crc="eb54f010" name="kk-00" />
+        <part crc="fa4c7e0c" name="kl-00" />
+        <part crc="6d2369b6" name="km-00" />
+        <part crc="c55733e2" name="kn-00" />
+        <part crc="ed3c3476" name="ko-00" />
+        <part crc="9c84a969" name="kp-00" />
+        <part crc="fa2f0003" name="kq-00" />
+    </rom>
+</misterromdescription>

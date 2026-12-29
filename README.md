@@ -10,7 +10,7 @@
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-57-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-58-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**56 public releases · 1 development / experimental projects · 57 total**
+**57 public releases · 1 development / experimental projects · 58 total**
 
 **525 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
@@ -603,6 +603,17 @@ Double Dragon 3, The Combatribes, Shadow Force, WWF WrestleFest, WWF Superstars,
 </td>
 </tr>
 <tr>
+<td align="center" valign="top" width="50%">
+<a href="Technos6502/"><img src="docs/assets/arcade/technos6502/marquee-color.jpg" alt="Technos 6502 marquee" width="480"></a><br>
+<h3><a href="Technos6502/">Technos 6502</a></h3>
+<strong>Technos Japan - 1983-1988</strong><br>
+<em>Arcade Multi - Action</em><br>
+<strong>26 sets</strong><br><br>
+Renegade, Super Dodge Ball, U.S. Championship V'Ball, Mat Mania and more of the Technos Japan 6502 boards in one Arcade Multi core. Owner-tested on Analogue Pocket.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos6502/Technos6502_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Technos 6502 1.0.0"></a><br>
+<sub>1.0.0 - Owner-tested</sub><br><br>
+<a href="Technos6502/">Game guide</a> - <a href="Technos6502/#pocket-setup">Setup</a> - <a href="Technos6502/#play-controls">Controls</a> - <a href="Technos6502/mra/README.md">MRAs</a> - <a href="docs/assets/arcade/technos6502/marquee-color.jpg">Artwork</a>
+</td>
 <td align="center" valign="top" width="50%">
 <a href="Technos6809/"><img src="docs/assets/arcade/technos6809/marquee-color.jpg" alt="Technos 6809 marquee" width="480"></a><br>
 <h3><a href="Technos6809/">Technos 6809</a></h3>

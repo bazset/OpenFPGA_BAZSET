@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6502 1.0.0 -->
+  <name>Nekketsu Koukou Dodgeball Bu (Japan, Bootleg)</name>
+  <setname>nkdodgeb</setname>
+  <rom index="0" zip="nkdodgeb.zip|spdodgeb.zip"><part>0a 00 00 00 fc ff ff ff ff ff ff ff 00 01 80 80 02 80 80 80 00 00 00 11 12 16 00 00 00 00 00 00 00 00 00 00 04 03 01 02 05 06 13 14 0c 0b 09 0a 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fc ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="aa674fd8" name="12.bin" />
+        <part crc="c31e264e" name="22j5-0.33" />
+        <part crc="7162a97b" name="hd63701y0p.n12" />
+        <part crc="317e42ea" name="27s191.bin" offset="0x0" length="0x400" />
+        <part crc="6059f401" name="82s137.bin" />
+        <part repeat="0x63800">00</part>
+        <part crc="442326fd" name="10.bin" />
+        <part crc="2140b070" name="11.bin" />
+        <part crc="18660ac1" name="9.bin" />
+        <part crc="5caae3c9" name="8.bin" />
+        <part repeat="0x40000">00</part>
+        <interleave input="8" output="16">
+      <part crc="1271583e" name="2.bin" offset="0x0" length="0x10000" map="01" />
+      <part crc="f5022822" name="4.bin" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <interleave input="8" output="16">
+      <part crc="5ae6cccf" name="1.bin" offset="0x0" length="0x10000" map="01" />
+      <part crc="05a71179" name="3.bin" offset="0x0" length="0x10000" map="10" />
+      </interleave>
+    <part repeat="0x40000">00</part>
+        <part crc="744a26e3" name="22j6-0.83" />
+        <part crc="2fa1de21" name="22j7-0.82" />
+    </rom>
+</misterromdescription>

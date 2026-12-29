@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Technos6502 1.0.0 -->
+  <name>The Big Pro Wrestling!</name>
+  <setname>bigprowr</setname>
+  <rom index="0" zip="bigprowr.zip"><part>04 14 00 00 ff ff 8f 01 ff ff ff ff 80 80 00 01 80 80 80 80 04 03 01 02 05 06 11 12 0c 0b 09 0a 0d 0e 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 8f 01 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="8aba32c9" name="bf00-1.20" />
+        <part crc="0a41f3ae" name="bf01.33" />
+        <part crc="a28b0a0e" name="bf02.34" />
+        <part crc="d4cf7ec7" name="bf03.46" />
+        <part crc="0558e1d8" name="bf4.8" />
+        <part crc="c1073f24" name="bf5.7" />
+        <part crc="208cd081" name="bf6.6" />
+        <part crc="34a033dc" name="bf7.3" />
+        <part crc="eafe8056" name="bf8.2" />
+        <part crc="d589ce1b" name="bf9.1" />
+        <part crc="b1868746" name="bf10.89" />
+        <part crc="c3fe99c1" name="bf11.94" />
+        <part crc="c8717a46" name="bf12.103" />
+        <part crc="23ee34d3" name="bf13.91" />
+        <part crc="a6721142" name="bf14.95" />
+        <part crc="60ae1078" name="bf15.105" />
+        <part crc="d33dc245" name="bf16.93" />
+        <part crc="ccf42380" name="bf17.96" />
+        <part crc="fd6f006d" name="bf18.107" />
+        <part repeat="0x10000">00</part>
+        <part crc="b6ee1483" name="fko.8" />
+        <part crc="24da2b63" name="fjo.25" />
+    </rom>
+</misterromdescription>
