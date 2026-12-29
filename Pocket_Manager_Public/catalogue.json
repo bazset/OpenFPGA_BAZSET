@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "1eaa965165506b38b2b214aedda78de95cd90d57",
+ "revision": "fee4e1312cdffaeb203ecef9b809db50b3b1c5d0",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -5768,9 +5768,9 @@
    "id": "iremm72",
    "title": "Irem M72",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1eaa965165506b38b2b214aedda78de95cd90d57/IremM72/IremM72_Pocket.zip",
-   "package_sha256": "71574166e1bf60c14e9b037452108d1ff5fc7ae72ae53f76b7c8b9ec814cf94b",
-   "package_size": 1563083,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fee4e1312cdffaeb203ecef9b809db50b3b1c5d0/IremM72/IremM72_Pocket.zip",
+   "package_sha256": "215f7571f26bd8f1cad59d196bda50f5b20f4af5990abc6a4346607c7810c325",
+   "package_size": 1562969,
    "core_ids": [
     "bazset.IremM72"
    ],
@@ -6335,7 +6335,7 @@
     },
     {
      "path": "Platforms/_images/irem_m72.bin",
-     "sha256": "f4f1db7281f9940b2611795ed3f09f0897526590ee7c05a0fa7253bf43650884",
+     "sha256": "7e72df624df54992441f4c29696913096a88787b63fe22cfce4b9f022d070361",
      "size": 171930
     },
     {
@@ -6927,9 +6927,9 @@
    "release_date": "2026-12-25",
    "studio": "Irem",
    "description": "R-Type, R-Type II, Image Fight, Ninja Spirit, Hammerin' Harry and more. 49 sets. Owner-tested on Analogue Pocket.",
-   "artwork_sha256": "c371ecd6ab574fe41787fb2a065a49af4b88c96bb729180c0399b2fbdded0e66",
-   "artwork_size": 324435,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m72-c371ecd6ab574fe4.jpg"
+   "artwork_sha256": "c17f93e7a9848eb2715a065b3049aa18dee1a1f74f7137dbcc6f4618fdc72a34",
+   "artwork_size": 323126,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/irem_m72-c17f93e7a9848eb2.jpg"
   },
   {
    "id": "krull",
@@ -8121,9 +8121,9 @@
    "id": "namcosystem1",
    "title": "Namco System 1",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1eaa965165506b38b2b214aedda78de95cd90d57/NamcoSystem1/NamcoSystem1_Pocket.zip",
-   "package_sha256": "cd233bf87bd758d2e9a497b5705e6c9fbf2f3bb0576d684e536c58a21ae045e8",
-   "package_size": 1620906,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fee4e1312cdffaeb203ecef9b809db50b3b1c5d0/NamcoSystem1/NamcoSystem1_Pocket.zip",
+   "package_sha256": "5c6a15c7dd0e151d5aa65e7627f37b44d9d8cfa30f9084902513d5418e01d74f",
+   "package_size": 1620292,
    "core_ids": [
     "bazset.NamcoSystem1"
    ],
@@ -8708,7 +8708,7 @@
     },
     {
      "path": "Platforms/_images/namcos1.bin",
-     "sha256": "1488e246dfa52ad2eb7b1bcc7e6da601994fc4b6cd788429a880e3e4a4e257f1",
+     "sha256": "7ab1936836e612a54ed6760fbd034b867466f80517bd04d7ba29abc8a549324c",
      "size": 171930
     },
     {
@@ -9312,9 +9312,9 @@
    "release_date": "2026-12-25",
    "studio": "Namco",
    "description": "Galaga '88, Splatterhouse, Pac-Mania, Rolling Thunder and more. 51 sets. Owner-tested on Analogue Pocket.",
-   "artwork_sha256": "c1adc9a488f6c934881e991e2a29c3e32b9c3337d43f6acc9a7691c9a3917b37",
-   "artwork_size": 330913,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/namcosystem1-c1adc9a488f6c934.jpg"
+   "artwork_sha256": "fb1b03dba72fd035444e0a17cffe86a829a19711f1ffa2e437d51f26eb52eb9b",
+   "artwork_size": 328409,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/namcosystem1-fb1b03dba72fd035.jpg"
   },
   {
    "id": "nintendo_8080",
@@ -25880,9 +25880,9 @@
    "id": "toaplan68k",
    "title": "Toaplan 68k Multicore",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1eaa965165506b38b2b214aedda78de95cd90d57/Toaplan68K/Toaplan68K_Pocket.zip",
-   "package_sha256": "2dd3aec7b86ea0a27c113a6a11d6291854b00d272506182f2b81db8c1a632e29",
-   "package_size": 1431226,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/fee4e1312cdffaeb203ecef9b809db50b3b1c5d0/Toaplan68K/Toaplan68K_Pocket.zip",
+   "package_sha256": "77bbbcc65d68c6dc1b302e3df9cbdb231fd065c92bb528afe29f634a8d251eb9",
+   "package_size": 1430910,
    "core_ids": [
     "bazset.Toaplan68K"
    ],
@@ -26697,7 +26697,7 @@
     },
     {
      "path": "Platforms/_images/toaplan68k.bin",
-     "sha256": "924a1e3b4e10819af45bdf43563c699926c6d4e6a23cf619c424a2ba0aefff89",
+     "sha256": "a70b886573d5f176bab704f2cf45211697b31a74f20ef1def6a8c73c92cf014b",
      "size": 171930
     },
     {
@@ -27577,9 +27577,9 @@
    "release_date": "2026-12-25",
    "studio": "Toaplan",
    "description": "Truxton, Zero Wing, Out Zone, Fire Shark, Twin Cobra, Snow Bros. and more. 74 sets. Owner-tested on Analogue Pocket.",
-   "artwork_sha256": "90503c017d805649625d83659e83866ceecb550a713fdb20a1d6adf8c4bd4e0d",
-   "artwork_size": 480532,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/toaplan68k-90503c017d805649.jpg"
+   "artwork_sha256": "823b0513729a10996ed0df298e358510b8d89e1987da71bbdb5610cb41279678",
+   "artwork_size": 474685,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/toaplan68k-823b0513729a1099.jpg"
   },
   {
    "id": "toki",
