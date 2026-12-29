@@ -955,15 +955,15 @@
  {
   "id": "technos6502",
   "name": "Technos 6502",
-  "kind": "Original title screens (Super Dodge Ball, Renegade, Mat Mania) from the upstream core, grayscale on black",
-  "source_url": "https://github.com/RodimusFVC/Arcade-Technos6502_MiSTer/tree/main/Useful%20Information",
-  "sha256": "bb0c2d0ac5bc5a5ebc28a933ceffdd7a6df7ccc8bdf1e401bb33f7573d5051cf",
+  "kind": "Owner-supplied multicore marquee (Renegade artwork), grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "6565a2504362a07e3bda59bb4dd99ce9e428180e83155293373cbbcc351bc018",
   "core_directory": "Technos6502",
   "published_package": "Technos6502/Technos6502_Pocket.zip",
   "platform_image": "Platforms/_images/technos6502.bin",
-  "artwork_bin_sha256": "ebc4427eb9ac11651dbf639a58a0a3192dcee42da0cd1b2ee319d6bbfd7755cd",
-  "new_zip_sha256": "dc636577c91d6db6295ff214beb3ed249dcb305b1ddff12b6531239162bdfe46",
-  "new_zip_bytes": 968926,
+  "artwork_bin_sha256": "3766e3c71720ababdaf054127f70d010b87f8eb57f259e25228355f14224a665",
+  "new_zip_sha256": "866672e81814d4e1a8956d3a38b3a388e943d42537882431d40f9a86c9e210a8",
+  "new_zip_bytes": 1015021,
   "bitstream_sha256": {
    "Cores/bazset.Technos6502/t6502.rbf_r": "124e1052873621ed8bdbcf3dfbf256c2b622ad6f1345342a0555609fab09a980"
   },
