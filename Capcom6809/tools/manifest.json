@@ -1,0 +1,236 @@
+{
+ "game": "Capcom 6809 Multicore",
+ "publisher": "Capcom / KH Video",
+ "core_version": "1.0.0",
+ "mame_version": "0.289",
+ "asset_directory": "Assets/capcom6809/common",
+ "variants": [
+  {
+   "title": "Ghosts'n Goblins",
+   "output": "gng.rom",
+   "archives": [
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"4f94130f\" name=\"mm_c_04\" />\n        <part crc=\"1def138a\" name=\"mm_c_03\" />\n        <part crc=\"ed28e86e\" name=\"mm_c_05\" />\n        <part crc=\"615f5b6f\" name=\"gg2.bin\" />\n        <part crc=\"0eaf5158\" name=\"tbp24s10.14k\" />\n        <part crc=\"4a1285a4\" name=\"63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"ecfccf07\" name=\"gg1.bin\" />\n        <part crc=\"ddd56fa9\" name=\"gg11.bin\" />\n        <part crc=\"7302529d\" name=\"gg10.bin\" />\n        <part crc=\"20035bda\" name=\"gg9.bin\" />\n        <part crc=\"f12ba271\" name=\"gg8.bin\" />\n        <part crc=\"e525207d\" name=\"gg7.bin\" />\n        <part crc=\"2d77e9b2\" name=\"gg6.bin\" />\n        <part crc=\"93e50a8f\" name=\"gg17.bin\" />\n        <part crc=\"06d7e5ca\" name=\"gg16.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg15.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"6aaf12f9\" name=\"gg14.bin\" />\n        <part crc=\"e80c3fca\" name=\"gg13.bin\" />\n        <part crc=\"7780a925\" name=\"gg12.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "68d3f5a9a3e67173504f3c9c537819f5437e8dbbb54fa17959a23f2848af39c3"
+  },
+  {
+   "title": "Diamond Run",
+   "output": "diamrun.rom",
+   "archives": [
+    "diamrun.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"diamrun.zip\">\n    <part>02 01 00 00 ff ff ff 81 07 ff 80 80 80 00 01 80 13 14 00 00 00 00 11 12 04 03 02 01 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 81 07 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"ba4bf9f1\" name=\"d3o\" />\n        <part crc=\"f436d6fa\" name=\"d3\" />\n        <part crc=\"ae58bd3a\" name=\"d5o\" />\n        <part crc=\"615f5b6f\" name=\"d2\" />\n        <part crc=\"0eaf5158\" name=\"prom1\" />\n        <part crc=\"4a1285a4\" name=\"prom2\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"3a24e504\" name=\"d1\" />\n        <part crc=\"754357d7\" name=\"d11\" />\n        <part crc=\"7531edcd\" name=\"d10\" />\n        <part crc=\"22eeca08\" name=\"d9\" />\n        <part crc=\"6b61be60\" name=\"d8\" />\n        <part crc=\"fd595274\" name=\"d7\" />\n        <part crc=\"7f51dcd2\" name=\"d6\" />\n        <part crc=\"8164b005\" name=\"d17\" />\n        <part repeat=\"0xC000\">00</part>\n        <part crc=\"6f132163\" name=\"d14\" />\n    </rom>",
+   "size": 327808,
+   "sha256": "97d90a57e772928be1c65afe3f1bc215f5815f31c5ae48fc3d7f303622bbd32a"
+  },
+  {
+   "title": "Son Son",
+   "output": "sonson.rom",
+   "archives": [
+    "sonson.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"sonson.zip\">\n    <part>04 01 00 00 ff ff ff df cb ff 80 80 80 00 01 80 13 14 00 00 11 12 00 00 05 00 03 04 01 02 00 00 0d 00 0b 0c 09 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 01 c0 00 02 00 00 ff ff ff 02 80 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df cb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"cd40cc54\" name=\"ss.01e\" />\n        <part crc=\"c3476527\" name=\"ss.02e\" />\n        <part crc=\"1fd0e729\" name=\"ss.03e\" />\n        <part crc=\"1135c48a\" name=\"ss_6.c11\" />\n        <part repeat=\"0xE000\">00</part>\n        <part crc=\"c8eaf234\" name=\"ssb4.b2\" />\n        <part crc=\"0e434add\" name=\"ssb5.b1\" />\n        <part crc=\"c53321c6\" name=\"ssb2.c4\" />\n        <part crc=\"7d2c324a\" name=\"ssb3.h7\" />\n        <part crc=\"a04b0cfe\" name=\"ssb1.k11\" />\n        <part repeat=\"0x3CC0\">00</part>\n        <part crc=\"990890b1\" name=\"ss_7.b6\" />\n        <part crc=\"9388ff82\" name=\"ss_8.b5\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"8cb1cacf\" name=\"ss_9.m5\" />\n        <part crc=\"f802815e\" name=\"ss_10.m6\" />\n        <part crc=\"4dbad88a\" name=\"ss_11.m3\" />\n        <part crc=\"aa05e687\" name=\"ss_12.m4\" />\n        <part crc=\"66119bfa\" name=\"ss_13.m1\" />\n        <part crc=\"e14ef54e\" name=\"ss_14.m2\" />\n    </rom>",
+   "size": 213120,
+   "sha256": "c8dec71c45108ecb1771aa6b517cef3cfb948176572914ef919cc9b5865646fb"
+  },
+  {
+   "title": "The Speed Rumbler",
+   "output": "srumbler.rom",
+   "archives": [
+    "srumbler.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"srumbler.zip\">\n    <part>03 10 00 00 ff ff ff ff 73 ff 80 80 80 00 01 80 13 14 00 00 00 17 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00 00 01 c0 00 06 00 00 06 40 00 0a 40 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 73 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"0177cebe\" name=\"rc05.2f\" />\n        <part repeat=\"0x14000\">00</part>\n        <part crc=\"8421786f\" name=\"63s141.12a\" />\n        <part crc=\"6048583f\" name=\"63s141.13a\" />\n        <part crc=\"1a89a7ff\" name=\"63s141.8j\" />\n        <part repeat=\"0x3D00\">00</part>\n        <part crc=\"a68ce89c\" name=\"rc04.14e\" />\n        <part crc=\"87bda812\" name=\"rc03.13e\" />\n        <part crc=\"d8609cca\" name=\"rc02.12e\" />\n        <part crc=\"27ec4776\" name=\"rc01.11e\" />\n        <part crc=\"2146101d\" name=\"rc09.14f\" />\n        <part crc=\"838369a6\" name=\"rc08.13f\" />\n        <part crc=\"de785076\" name=\"rc07.12f\" />\n        <part crc=\"a70f4fd4\" name=\"rc06.11f\" />\n        <part crc=\"adabe271\" name=\"rc10.6g\" />\n        <part crc=\"5fa042ba\" name=\"rc11.11a\" />\n        <part crc=\"a2db64af\" name=\"rc12.13a\" />\n        <part crc=\"f1df5499\" name=\"rc13.14a\" />\n        <part crc=\"b22b31b3\" name=\"rc14.15a\" />\n        <part crc=\"ca3a3af3\" name=\"rc15.11c\" />\n        <part crc=\"c49a4a11\" name=\"rc16.13c\" />\n        <part crc=\"aa80aaab\" name=\"rc17.14c\" />\n        <part crc=\"ce67868e\" name=\"rc18.15c\" />\n        <part crc=\"3924c861\" name=\"rc20.15e\" />\n        <part crc=\"ff8f9129\" name=\"rc19.14e\" />\n        <part crc=\"ab64161c\" name=\"rc22.15f\" />\n        <part crc=\"fd64bcd1\" name=\"rc21.14f\" />\n        <part crc=\"c972af3e\" name=\"rc24.15h\" />\n        <part crc=\"8c9abf57\" name=\"rc23.14h\" />\n        <part crc=\"d4f1732f\" name=\"rc26.15j\" />\n        <part crc=\"d2a4ea4f\" name=\"rc25.14j\" />\n    </rom>",
+   "size": 934016,
+   "sha256": "f6e8acbf01e77351435a3e9a2c2737730e869fb46a77fa5bc50531b96199209d"
+  },
+  {
+   "title": "Ghosts'n Goblins (Bootleg With Cross)",
+   "output": "gngbl.rom",
+   "archives": [
+    "gngbl.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gngbl.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"66606beb\" name=\"5.84490.10n\" />\n        <part crc=\"527f5c39\" name=\"4.84490.9n\" />\n        <part crc=\"1c5175d5\" name=\"3.84490.8n\" />\n        <part crc=\"fd9a8dda\" name=\"7.84490.13n\" />\n        <part crc=\"c83dbd10\" name=\"6.84490.12n\" />\n        <part crc=\"55cfb196\" name=\"2.8529.13h\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"ecfccf07\" name=\"1.84490.11e\" />\n        <part crc=\"ddd56fa9\" name=\"13.84490.3e\" />\n        <part crc=\"7302529d\" name=\"12.84490.1e\" />\n        <part crc=\"20035bda\" name=\"11.84490.3c\" />\n        <part crc=\"f12ba271\" name=\"10.84490.1c\" />\n        <part crc=\"e525207d\" name=\"9.84490.3b\" />\n        <part crc=\"2d77e9b2\" name=\"8.84490.1b\" />\n        <part crc=\"4613afdc\" name=\"19.84472.4n\" />\n        <part crc=\"06d7e5ca\" name=\"18.84472.3n\" />\n        <part crc=\"bc1fe02d\" name=\"17.84472.1n\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"608d68d5\" name=\"16.84472.4l\" />\n        <part crc=\"e80c3fca\" name=\"15.84490.3l\" />\n        <part crc=\"7780a925\" name=\"14.84490.1l\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "837a8cc3ceb063e6c894ce4c61aa8d929259924b445994b1ee0cc0ccc4d49207"
+  },
+  {
+   "title": "Ghosts'n Goblins (Bootleg)",
+   "output": "gngbla.rom",
+   "archives": [
+    "gngbla.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gngbla.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"4f94130f\" name=\"3.10n\" />\n        <part crc=\"08322bef\" name=\"4.9n\" />\n        <part crc=\"b6582167\" name=\"5.8n\" />\n        <part crc=\"fd9a8dda\" name=\"1.13n\" />\n        <part crc=\"f32c2e55\" name=\"2.12n\" />\n        <part crc=\"615f5b6f\" name=\"6.13h\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"ecfccf07\" name=\"7.10e\" />\n        <part crc=\"ddd56fa9\" name=\"19.e3\" />\n        <part crc=\"7302529d\" name=\"12.e1\" />\n        <part crc=\"20035bda\" name=\"11.c3\" />\n        <part crc=\"f12ba271\" name=\"10.c1\" />\n        <part crc=\"e525207d\" name=\"9.b3\" />\n        <part crc=\"2d77e9b2\" name=\"8.1b\" />\n        <part crc=\"4613afdc\" name=\"13.n4\" />\n        <part crc=\"06d7e5ca\" name=\"14.n3\" />\n        <part crc=\"bc1fe02d\" name=\"15.n1\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"608d68d5\" name=\"16.l4\" />\n        <part crc=\"e80c3fca\" name=\"17.l3\" />\n        <part crc=\"7780a925\" name=\"18.l1\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "e19315d3857951392e6378e1b71dc51a7e2c7e550542ab748e965ea7d99c4a3a"
+  },
+  {
+   "title": "Ghosts'n Goblins (Italian Bootleg, Harder)",
+   "output": "gngblita.rom",
+   "archives": [
+    "gngblita.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gngblita.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"4859d068\" name=\"3\" />\n        <part crc=\"233a4589\" name=\"4-5\" />\n        <part crc=\"ed28e86e\" name=\"1-2\" />\n        <part crc=\"615f5b6f\" name=\"gg2.bin\" />\n        <part crc=\"0eaf5158\" name=\"tbp24s10.14k\" />\n        <part crc=\"4a1285a4\" name=\"63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"ecfccf07\" name=\"gg1.bin\" />\n        <part crc=\"ddd56fa9\" name=\"gg11.bin\" />\n        <part crc=\"7302529d\" name=\"gg10.bin\" />\n        <part crc=\"20035bda\" name=\"gg9.bin\" />\n        <part crc=\"f12ba271\" name=\"gg8.bin\" />\n        <part crc=\"e525207d\" name=\"gg7.bin\" />\n        <part crc=\"2d77e9b2\" name=\"gg6.bin\" />\n        <part crc=\"93e50a8f\" name=\"gg17.bin\" />\n        <part crc=\"06d7e5ca\" name=\"gg16.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg15.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"6aaf12f9\" name=\"gg14.bin\" />\n        <part crc=\"e80c3fca\" name=\"gg13.bin\" />\n        <part crc=\"7780a925\" name=\"gg12.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "49caff179c8bec838a2ec27a0b135223348f4158c00b9ec8109a5775860b33c7"
+  },
+  {
+   "title": "Ghosts'n Goblins (Prototype)",
+   "output": "gngprot.rom",
+   "archives": [
+    "gngprot.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gngprot.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"5d2a2c90\" name=\"gg10n.bin\" />\n        <part crc=\"30eb183d\" name=\"gg9n.bin\" />\n        <part crc=\"4b5e2145\" name=\"gg8n.bin\" />\n        <part crc=\"2664aae6\" name=\"gg13n.bin\" />\n        <part crc=\"c7ef4ae8\" name=\"gg12n.bin\" />\n        <part crc=\"55cfb196\" name=\"gg14h.bin\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"ccea9365\" name=\"gg11e.bin\" />\n        <part crc=\"68db22c8\" name=\"gg3e.bin\" />\n        <part crc=\"dad8dd2f\" name=\"gg1e.bin\" />\n        <part crc=\"7a158323\" name=\"gg3c.bin\" />\n        <part crc=\"7314d095\" name=\"gg1c.bin\" />\n        <part crc=\"03a96d9b\" name=\"gg3b.bin\" />\n        <part crc=\"7b9899bc\" name=\"gg1b.bin\" />\n        <part crc=\"49cf81b4\" name=\"gg4l.bin\" />\n        <part crc=\"e61437b1\" name=\"gg3l.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg1l.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"d5aff5a7\" name=\"gg4n.bin\" />\n        <part crc=\"d589caeb\" name=\"gg3n.bin\" />\n        <part crc=\"7780a925\" name=\"gg1n.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "4b6bce8b0c78b7a649f578faeef776d324faba6cf13c8e211408a1fffd2fb5fa"
+  },
+  {
+   "title": "Ghosts'n Goblins (US)",
+   "output": "gngt.rom",
+   "archives": [
+    "gngt.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gngt.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"652406f6\" name=\"mmt04d.10n\" />\n        <part crc=\"fb040b42\" name=\"mmt03d.8n\" />\n        <part crc=\"8f7cff61\" name=\"mmt05d.13n\" />\n        <part crc=\"615f5b6f\" name=\"mm02.14h\" />\n        <part crc=\"0eaf5158\" name=\"m-02.14k\" />\n        <part crc=\"4a1285a4\" name=\"m-01.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"ecfccf07\" name=\"mm01.11e\" />\n        <part crc=\"ddd56fa9\" name=\"mm11.3e\" />\n        <part crc=\"7302529d\" name=\"mm10.1e\" />\n        <part crc=\"20035bda\" name=\"mm09.3c\" />\n        <part crc=\"f12ba271\" name=\"mm08.1c\" />\n        <part crc=\"e525207d\" name=\"mm07.3b\" />\n        <part crc=\"2d77e9b2\" name=\"mm06.1b\" />\n        <part crc=\"93e50a8f\" name=\"mm17.4n\" />\n        <part crc=\"06d7e5ca\" name=\"mm16.3n\" />\n        <part crc=\"bc1fe02d\" name=\"mm15.1n\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"6aaf12f9\" name=\"mm14.4l\" />\n        <part crc=\"e80c3fca\" name=\"mm13.3l\" />\n        <part crc=\"7780a925\" name=\"mm12.1l\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "9a0fe5de54007e481174a215bc6b8e8eef2d1123c8d2a307ad515b72c51488f4"
+  },
+  {
+   "title": "Ghosts'n Goblins (World Set 2)",
+   "output": "gnga.rom",
+   "archives": [
+    "gnga.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gnga.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"66606beb\" name=\"mjg_04.10n\" />\n        <part crc=\"9e01c65e\" name=\"mjg_03.8n\" />\n        <part crc=\"d6397b2b\" name=\"mjg_05.12n\" />\n        <part crc=\"615f5b6f\" name=\"capsom_m5m23256p_p_62410p_mjg_02.14h\" />\n        <part crc=\"0eaf5158\" name=\"m-02_63s141.14k\" />\n        <part crc=\"4a1285a4\" name=\"m-01_63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"1ab9038a\" name=\"capsom_m5m23256p_p_616105_mjg_01.11e\" offset=\"0x0\" length=\"0x4000\" />\n        <part crc=\"c09a716f\" name=\"capsom_m5m23256p_p_616105_mmg_08.3e\" />\n        <part crc=\"0b92b129\" name=\"capsom_m5m23256p_p_61710z_mmg_07.3c\" />\n        <part crc=\"830176af\" name=\"capsom_m5m23256p_p_616105_mmg_06.3b\" />\n        <part crc=\"dbf05081\" name=\"capsom_m5m23256p_p_61710g_mjg_12.4n\" />\n        <part crc=\"cf533077\" name=\"capsom_m5m23256p_p_620108_mjg_11.3n\" />\n        <part crc=\"5f36734e\" name=\"capsom_m5m23256p_p_62410p_mjg_10.4l\" />\n        <part crc=\"89c71940\" name=\"capsom_m5m23256p_p_61710g_mjg_09.3l\" />\n    </rom>",
+   "size": 376960,
+   "sha256": "4ec3f1e5cef7a0362f7c6bcdf5ee0f536cc8829ff48aabd77e503f01dab66820"
+  },
+  {
+   "title": "Ghosts'n Goblins (World Set 3)",
+   "output": "gngb.rom",
+   "archives": [
+    "gngb.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gngb.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"66606beb\" name=\"gg4.bin\" />\n        <part crc=\"9e01c65e\" name=\"gg3.bin\" />\n        <part crc=\"d6397b2b\" name=\"gg5.bin\" />\n        <part crc=\"615f5b6f\" name=\"gg2.bin\" />\n        <part crc=\"0eaf5158\" name=\"tbp24s10.14k\" />\n        <part crc=\"4a1285a4\" name=\"63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"ecfccf07\" name=\"gg1.bin\" />\n        <part crc=\"ddd56fa9\" name=\"gg11.bin\" />\n        <part crc=\"7302529d\" name=\"gg10.bin\" />\n        <part crc=\"20035bda\" name=\"gg9.bin\" />\n        <part crc=\"f12ba271\" name=\"gg8.bin\" />\n        <part crc=\"e525207d\" name=\"gg7.bin\" />\n        <part crc=\"2d77e9b2\" name=\"gg6.bin\" />\n        <part crc=\"93e50a8f\" name=\"gg17.bin\" />\n        <part crc=\"06d7e5ca\" name=\"gg16.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg15.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"6aaf12f9\" name=\"gg14.bin\" />\n        <part crc=\"e80c3fca\" name=\"gg13.bin\" />\n        <part crc=\"7780a925\" name=\"gg12.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "a90331db6a59ecf81a1fd9d08218194584518e37b7f32f7b33382e17c9374df9"
+  },
+  {
+   "title": "Ghosts'n Goblins (World Set 4)",
+   "output": "gngc.rom",
+   "archives": [
+    "gngc.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gngc.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"60343188\" name=\"gng.n10\" />\n        <part crc=\"b6b91cfb\" name=\"gng.n9\" />\n        <part crc=\"a5cfa928\" name=\"gng.n8\" />\n        <part crc=\"fd9a8dda\" name=\"gng.n13\" />\n        <part crc=\"13cf6238\" name=\"gng.n12\" />\n        <part crc=\"615f5b6f\" name=\"gg2.bin\" />\n        <part crc=\"0eaf5158\" name=\"tbp24s10.14k\" />\n        <part crc=\"4a1285a4\" name=\"63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"ecfccf07\" name=\"gg1.bin\" />\n        <part crc=\"ddd56fa9\" name=\"gg11.bin\" />\n        <part crc=\"7302529d\" name=\"gg10.bin\" />\n        <part crc=\"20035bda\" name=\"gg9.bin\" />\n        <part crc=\"f12ba271\" name=\"gg8.bin\" />\n        <part crc=\"e525207d\" name=\"gg7.bin\" />\n        <part crc=\"2d77e9b2\" name=\"gg6.bin\" />\n        <part crc=\"93e50a8f\" name=\"gg17.bin\" />\n        <part crc=\"06d7e5ca\" name=\"gg16.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg15.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"6aaf12f9\" name=\"gg14.bin\" />\n        <part crc=\"e80c3fca\" name=\"gg13.bin\" />\n        <part crc=\"7780a925\" name=\"gg12.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "12c61c0c11500d367270436928674a8230d2dee7707a031ac2c6501dff7786ee"
+  },
+  {
+   "title": "Makaimura (Japan Revision A)",
+   "output": "makaimur.rom",
+   "archives": [
+    "makaimur.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"makaimur.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"81e567e0\" name=\"10n.rom\" />\n        <part crc=\"9612d66c\" name=\"8n.rom\" />\n        <part crc=\"65a6a97b\" name=\"12n.rom\" />\n        <part crc=\"615f5b6f\" name=\"gg2.bin\" />\n        <part crc=\"0eaf5158\" name=\"tbp24s10.14k\" />\n        <part crc=\"4a1285a4\" name=\"63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"ecfccf07\" name=\"gg1.bin\" />\n        <part crc=\"ddd56fa9\" name=\"gg11.bin\" />\n        <part crc=\"7302529d\" name=\"gg10.bin\" />\n        <part crc=\"20035bda\" name=\"gg9.bin\" />\n        <part crc=\"f12ba271\" name=\"gg8.bin\" />\n        <part crc=\"e525207d\" name=\"gg7.bin\" />\n        <part crc=\"2d77e9b2\" name=\"gg6.bin\" />\n        <part crc=\"4613afdc\" name=\"gng13.n4\" />\n        <part crc=\"06d7e5ca\" name=\"gg16.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg15.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"608d68d5\" name=\"gng16.l4\" />\n        <part crc=\"e80c3fca\" name=\"gg13.bin\" />\n        <part crc=\"7780a925\" name=\"gg12.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "a80ea0a8e4f88561bd9b2ffdad989be6552ded729332ca9b2d7e5e0718f59121"
+  },
+  {
+   "title": "Makaimura (Japan Revision B Bootleg)",
+   "output": "makaimurbbl.rom",
+   "archives": [
+    "makaimurbbl.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"makaimurbbl.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"f8bda78f\" name=\"gg5.bin\" />\n        <part crc=\"ac0b25fb\" name=\"gg4.bin\" />\n        <part crc=\"762b5af0\" name=\"gg3.bin\" />\n        <part crc=\"fd9a8dda\" name=\"gg7.bin\" />\n        <part crc=\"2e44634f\" name=\"gg6.bin\" />\n        <part crc=\"615f5b6f\" name=\"gg2.bin\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"ecfccf07\" name=\"gg1.bin\" />\n        <part crc=\"ddd56fa9\" name=\"gg13.bin\" />\n        <part crc=\"7302529d\" name=\"gg12.bin\" />\n        <part crc=\"20035bda\" name=\"gg11.bin\" />\n        <part crc=\"f12ba271\" name=\"gg10.bin\" />\n        <part crc=\"e525207d\" name=\"gg9.bin\" />\n        <part crc=\"2d77e9b2\" name=\"gg8.bin\" />\n        <part crc=\"93e50a8f\" name=\"gg19.bin\" />\n        <part crc=\"06d7e5ca\" name=\"gg18.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg17.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"6aaf12f9\" name=\"gg16.bin\" />\n        <part crc=\"e80c3fca\" name=\"gg15.bin\" />\n        <part crc=\"7780a925\" name=\"gg14.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "d9f59bd1171cd87617c262b449879ae9eeb8311b054b830450d689b58fd69e96"
+  },
+  {
+   "title": "Makaimura (Japan Revision B)",
+   "output": "makaimurb.rom",
+   "archives": [
+    "makaimurb.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"makaimurb.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"f8bda78f\" name=\"mj04b.10n\" />\n        <part crc=\"0ba14114\" name=\"mj03b.8n\" />\n        <part crc=\"3040a574\" name=\"mj05b.12n\" />\n        <part crc=\"615f5b6f\" name=\"mm02.14h\" />\n        <part crc=\"0eaf5158\" name=\"tbp24s10.14k\" />\n        <part crc=\"4a1285a4\" name=\"63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"178366b4\" name=\"mj01.11e\" />\n        <part crc=\"ddd56fa9\" name=\"mm11.3e\" />\n        <part crc=\"7302529d\" name=\"mm10.1e\" />\n        <part crc=\"20035bda\" name=\"mm09.3c\" />\n        <part crc=\"f12ba271\" name=\"mm08.1c\" />\n        <part crc=\"e525207d\" name=\"mm07.3b\" />\n        <part crc=\"2d77e9b2\" name=\"mm06.1b\" />\n        <part crc=\"4613afdc\" name=\"mj17.4n\" />\n        <part crc=\"06d7e5ca\" name=\"mj16.3n\" />\n        <part crc=\"bc1fe02d\" name=\"mj15.1n\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"608d68d5\" name=\"mj14.4l\" />\n        <part crc=\"e80c3fca\" name=\"mj13.3l\" />\n        <part crc=\"7780a925\" name=\"mj12.1l\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "cdaf33eba3cd8fc02e6a48d218f168af56603d7c69729ebf1e06f0888f225dcc"
+  },
+  {
+   "title": "Makaimura (Japan Revision C)",
+   "output": "makaimurc.rom",
+   "archives": [
+    "makaimurc.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"makaimurc.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"1294edb1\" name=\"mj04c.bin\" />\n        <part crc=\"d343332d\" name=\"mj03c.bin\" />\n        <part crc=\"535342c2\" name=\"mj05c.bin\" />\n        <part crc=\"615f5b6f\" name=\"gg2.bin\" />\n        <part crc=\"0eaf5158\" name=\"tbp24s10.14k\" />\n        <part crc=\"4a1285a4\" name=\"63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"ecfccf07\" name=\"gg1.bin\" />\n        <part crc=\"ddd56fa9\" name=\"gg11.bin\" />\n        <part crc=\"7302529d\" name=\"gg10.bin\" />\n        <part crc=\"20035bda\" name=\"gg9.bin\" />\n        <part crc=\"f12ba271\" name=\"gg8.bin\" />\n        <part crc=\"e525207d\" name=\"gg7.bin\" />\n        <part crc=\"2d77e9b2\" name=\"gg6.bin\" />\n        <part crc=\"4613afdc\" name=\"gng13.n4\" />\n        <part crc=\"06d7e5ca\" name=\"gg16.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg15.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"608d68d5\" name=\"gng16.l4\" />\n        <part crc=\"e80c3fca\" name=\"gg13.bin\" />\n        <part crc=\"7780a925\" name=\"gg12.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "5286eb03cd7fa3e364ec1d590444953d0eab96daedcb2cd0b9a80cf7b6b62b45"
+  },
+  {
+   "title": "Makaimura (Japan Revision G)",
+   "output": "makaimurg.rom",
+   "archives": [
+    "makaimurg.zip",
+    "gng.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"makaimurg.zip|gng.zip\">\n    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"757c94d3\" name=\"mj04g.bin\" />\n        <part crc=\"61b043bb\" name=\"mj03g.bin\" />\n        <part crc=\"f2fdccf5\" name=\"mj05g.bin\" />\n        <part crc=\"615f5b6f\" name=\"gg2.bin\" />\n        <part crc=\"0eaf5158\" name=\"tbp24s10.14k\" />\n        <part crc=\"4a1285a4\" name=\"63s141.2e\" />\n        <part repeat=\"0x3E00\">00</part>\n        <part crc=\"ecfccf07\" name=\"gg1.bin\" />\n        <part crc=\"ddd56fa9\" name=\"gg11.bin\" />\n        <part crc=\"7302529d\" name=\"gg10.bin\" />\n        <part crc=\"20035bda\" name=\"gg9.bin\" />\n        <part crc=\"f12ba271\" name=\"gg8.bin\" />\n        <part crc=\"e525207d\" name=\"gg7.bin\" />\n        <part crc=\"2d77e9b2\" name=\"gg6.bin\" />\n        <part crc=\"4613afdc\" name=\"gng13.n4\" />\n        <part crc=\"06d7e5ca\" name=\"gg16.bin\" />\n        <part crc=\"bc1fe02d\" name=\"gg15.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n        <part crc=\"608d68d5\" name=\"gng16.l4\" />\n        <part crc=\"e80c3fca\" name=\"gg13.bin\" />\n        <part crc=\"7780a925\" name=\"gg12.bin\" />\n        <part repeat=\"0x4000\">FF</part>\n    </rom>",
+   "size": 376960,
+   "sha256": "e51d1e534f9f2a16b41d90660d2739bc590a3feb6de4e8fb6eaf9a8a6c097216"
+  },
+  {
+   "title": "Rush & Crash (Japan)",
+   "output": "rushcrsh.rom",
+   "archives": [
+    "rushcrsh.zip",
+    "srumbler.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rushcrsh.zip|srumbler.zip\">\n    <part>03 10 00 00 ff ff ff ff 73 ff 80 80 80 00 01 80 13 14 00 00 00 17 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00 00 01 c0 00 06 00 00 06 40 00 0a 40 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 73 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"ea04fa07\" name=\"rc05.2f\" />\n        <part repeat=\"0x14000\">00</part>\n        <part crc=\"8421786f\" name=\"63s141.12a\" />\n        <part crc=\"6048583f\" name=\"63s141.13a\" />\n        <part crc=\"1a89a7ff\" name=\"63s141.8j\" />\n        <part repeat=\"0x3D00\">00</part>\n        <part crc=\"a68ce89c\" name=\"rc04.14e\" />\n        <part crc=\"a49c9be0\" name=\"rc03.13e\" />\n        <part crc=\"009a62d8\" name=\"rc02.12e\" />\n        <part crc=\"2ac48d1d\" name=\"rc01.11e\" />\n        <part crc=\"64f23e72\" name=\"rc09.14f\" />\n        <part crc=\"2c25874b\" name=\"rc08.13f\" />\n        <part crc=\"de785076\" name=\"rc07.12f\" />\n        <part crc=\"a70f4fd4\" name=\"rc06.11f\" />\n        <part crc=\"0a3c0b0d\" name=\"rc10.6g\" />\n        <part crc=\"5fa042ba\" name=\"rc11.11a\" />\n        <part crc=\"a2db64af\" name=\"rc12.13a\" />\n        <part crc=\"f1df5499\" name=\"rc13.14a\" />\n        <part crc=\"b22b31b3\" name=\"rc14.15a\" />\n        <part crc=\"ca3a3af3\" name=\"rc15.11c\" />\n        <part crc=\"c49a4a11\" name=\"rc16.13c\" />\n        <part crc=\"aa80aaab\" name=\"rc17.14c\" />\n        <part crc=\"ce67868e\" name=\"rc18.15c\" />\n        <part crc=\"3924c861\" name=\"rc20.15e\" />\n        <part crc=\"ff8f9129\" name=\"rc19.14e\" />\n        <part crc=\"ab64161c\" name=\"rc22.15f\" />\n        <part crc=\"fd64bcd1\" name=\"rc21.14f\" />\n        <part crc=\"c972af3e\" name=\"rc24.15h\" />\n        <part crc=\"8c9abf57\" name=\"rc23.14h\" />\n        <part crc=\"d4f1732f\" name=\"rc26.15j\" />\n        <part crc=\"d2a4ea4f\" name=\"rc25.14j\" />\n    </rom>",
+   "size": 934016,
+   "sha256": "885d641c2d51731e8f11ed064991286321c048e47b3e3e21e35a6f40de769839"
+  },
+  {
+   "title": "Son Son (Japan)",
+   "output": "sonsonj.rom",
+   "archives": [
+    "sonsonj.zip",
+    "sonson.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"sonsonj.zip|sonson.zip\">\n    <part>04 01 00 00 ff ff ff df cb ff 80 80 80 00 01 80 13 14 00 00 11 12 00 00 05 00 03 04 01 02 00 00 0d 00 0b 0c 09 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 01 c0 00 02 00 00 ff ff ff 02 80 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df cb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"705c168f\" name=\"ss_0.l9\" />\n        <part crc=\"0f03b57d\" name=\"ss_1.j9\" />\n        <part crc=\"a243a15d\" name=\"ss_2.l8\" />\n        <part crc=\"cb64681a\" name=\"ss_3.j8\" />\n        <part crc=\"4c3e9441\" name=\"ss_4.l7\" />\n        <part crc=\"847f660c\" name=\"ss_5.j7\" />\n        <part crc=\"1135c48a\" name=\"ss_6.c11\" />\n        <part repeat=\"0xE000\">00</part>\n        <part crc=\"c8eaf234\" name=\"ssb4.b2\" />\n        <part crc=\"0e434add\" name=\"ssb5.b1\" />\n        <part crc=\"c53321c6\" name=\"ssb2.c4\" />\n        <part crc=\"7d2c324a\" name=\"ssb3.h7\" />\n        <part crc=\"a04b0cfe\" name=\"ssb1.k11\" />\n        <part repeat=\"0x3CC0\">00</part>\n        <part crc=\"990890b1\" name=\"ss_7.b6\" />\n        <part crc=\"9388ff82\" name=\"ss_8.b5\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"8cb1cacf\" name=\"ss_9.m5\" />\n        <part crc=\"f802815e\" name=\"ss_10.m6\" />\n        <part crc=\"4dbad88a\" name=\"ss_11.m3\" />\n        <part crc=\"aa05e687\" name=\"ss_12.m4\" />\n        <part crc=\"66119bfa\" name=\"ss_13.m1\" />\n        <part crc=\"e14ef54e\" name=\"ss_14.m2\" />\n    </rom>",
+   "size": 213120,
+   "sha256": "cf3b0cdf8146176c62d6d9b590becef20b5366752f5e6687699ebdd377175c85"
+  },
+  {
+   "title": "The Speed Rumbler (Set 2)",
+   "output": "srumbler2.rom",
+   "archives": [
+    "srumbler2.zip",
+    "srumbler.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"srumbler2.zip|srumbler.zip\">\n    <part>03 10 00 00 ff ff ff ff 73 ff 80 80 80 00 01 80 13 14 00 00 00 17 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00 00 01 c0 00 06 00 00 06 40 00 0a 40 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 73 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"ea04fa07\" name=\"rc05.2f\" />\n        <part repeat=\"0x14000\">00</part>\n        <part crc=\"8421786f\" name=\"63s141.12a\" />\n        <part crc=\"6048583f\" name=\"63s141.13a\" />\n        <part crc=\"1a89a7ff\" name=\"63s141.8j\" />\n        <part repeat=\"0x3D00\">00</part>\n        <part crc=\"a68ce89c\" name=\"rc04.14e\" />\n        <part crc=\"e82f78d4\" name=\"rc03.13e\" />\n        <part crc=\"009a62d8\" name=\"rc02.12e\" />\n        <part crc=\"2ac48d1d\" name=\"rc01.11e\" />\n        <part crc=\"64f23e72\" name=\"rc09.14f\" />\n        <part crc=\"74c71007\" name=\"rc08.13f\" />\n        <part crc=\"de785076\" name=\"rc07.12f\" />\n        <part crc=\"a70f4fd4\" name=\"rc06.11f\" />\n        <part crc=\"adabe271\" name=\"rc10.6g\" />\n        <part crc=\"5fa042ba\" name=\"rc11.11a\" />\n        <part crc=\"a2db64af\" name=\"rc12.13a\" />\n        <part crc=\"f1df5499\" name=\"rc13.14a\" />\n        <part crc=\"b22b31b3\" name=\"rc14.15a\" />\n        <part crc=\"ca3a3af3\" name=\"rc15.11c\" />\n        <part crc=\"c49a4a11\" name=\"rc16.13c\" />\n        <part crc=\"aa80aaab\" name=\"rc17.14c\" />\n        <part crc=\"ce67868e\" name=\"rc18.15c\" />\n        <part crc=\"3924c861\" name=\"rc20.15e\" />\n        <part crc=\"ff8f9129\" name=\"rc19.14e\" />\n        <part crc=\"ab64161c\" name=\"rc22.15f\" />\n        <part crc=\"fd64bcd1\" name=\"rc21.14f\" />\n        <part crc=\"c972af3e\" name=\"rc24.15h\" />\n        <part crc=\"8c9abf57\" name=\"rc23.14h\" />\n        <part crc=\"d4f1732f\" name=\"rc26.15j\" />\n        <part crc=\"d2a4ea4f\" name=\"rc25.14j\" />\n    </rom>",
+   "size": 934016,
+   "sha256": "ee8cb37ceb0486a17e09175245b1921748f4bb3a976ef7b5a1d727ad85a53376"
+  },
+  {
+   "title": "The Speed Rumbler (Set 3)",
+   "output": "srumbler3.rom",
+   "archives": [
+    "srumbler3.zip",
+    "srumbler.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"srumbler3.zip|srumbler.zip\">\n    <part>03 10 00 00 ff ff ff ff 73 ff 80 80 80 00 01 80 13 14 00 00 00 17 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00 00 01 c0 00 06 00 00 06 40 00 0a 40 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 73 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>\n    <part crc=\"ea04fa07\" name=\"rc05.2f\" />\n        <part repeat=\"0x14000\">00</part>\n        <part crc=\"8421786f\" name=\"63s141.12a\" />\n        <part crc=\"6048583f\" name=\"63s141.13a\" />\n        <part crc=\"1a89a7ff\" name=\"63s141.8j\" />\n        <part repeat=\"0x3D00\">00</part>\n        <part crc=\"a68ce89c\" name=\"rc04.14e\" />\n        <part crc=\"0a21992b\" name=\"rc03.13e\" />\n        <part crc=\"009a62d8\" name=\"rc02.12e\" />\n        <part crc=\"2ac48d1d\" name=\"rc01.11e\" />\n        <part crc=\"64f23e72\" name=\"rc09.14f\" />\n        <part crc=\"e361b55c\" name=\"rc08.13f\" />\n        <part crc=\"de785076\" name=\"rc07.12f\" />\n        <part crc=\"a70f4fd4\" name=\"rc06.11f\" />\n        <part crc=\"adabe271\" name=\"rc10.6g\" />\n        <part crc=\"5fa042ba\" name=\"rc11.11a\" />\n        <part crc=\"a2db64af\" name=\"rc12.13a\" />\n        <part crc=\"f1df5499\" name=\"rc13.14a\" />\n        <part crc=\"b22b31b3\" name=\"rc14.15a\" />\n        <part crc=\"ca3a3af3\" name=\"rc15.11c\" />\n        <part crc=\"c49a4a11\" name=\"rc16.13c\" />\n        <part crc=\"aa80aaab\" name=\"rc17.14c\" />\n        <part crc=\"ce67868e\" name=\"rc18.15c\" />\n        <part crc=\"3924c861\" name=\"rc20.15e\" />\n        <part crc=\"ff8f9129\" name=\"rc19.14e\" />\n        <part crc=\"ab64161c\" name=\"rc22.15f\" />\n        <part crc=\"fd64bcd1\" name=\"rc21.14f\" />\n        <part crc=\"c972af3e\" name=\"rc24.15h\" />\n        <part crc=\"8c9abf57\" name=\"rc23.14h\" />\n        <part crc=\"d4f1732f\" name=\"rc26.15j\" />\n        <part crc=\"d2a4ea4f\" name=\"rc25.14j\" />\n    </rom>",
+   "size": 934016,
+   "sha256": "69f10c1c88e39b8bfff66beae3cafeb161710af20b68c28a8a40272c0952cea4"
+  }
+ ]
+}

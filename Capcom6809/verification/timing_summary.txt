@@ -1,0 +1,2 @@
+gng.rbf_r: worst setup slack +1.850 ns, no negative slack in any reported check
+srumbler.rbf_r: worst setup slack +1.849 ns, no negative slack in any reported check

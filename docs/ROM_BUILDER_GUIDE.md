@@ -50,6 +50,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
 | [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Capcom 6809 Multicore](../Capcom6809/) | `Platforms/_images/capcom6809.bin` | [View](assets/marquees/capcom6809.png) |
 | [Namco System 1 Multicore](../NamcoSystem1/) | `Platforms/_images/namcos1.bin` | [View](assets/marquees/namcos1.png) |
 | [Sega System 16](../Sega_System_16/) | `Platforms/_images/segas16.bin` | [View](assets/marquees/segas16.png) |
 | [Toaplan 68k Multicore](../Toaplan68K/) | `Platforms/_images/toaplan68k.bin` | [View](assets/marquees/toaplan68k.png) |
@@ -172,6 +173,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Nintendo VS. System](../NintendoVS/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/nintendovs/common/<set>.rom` |
 | [Irem M72](../IremM72/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/irem_m72/common/<set>.rom` |
 | [Technos 6809](../Technos6809/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/technos6809/common/<set>.rom` |
+| [Capcom 6809 Multicore](../Capcom6809/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/capcom6809/common/<set>.rom` |
 | [Namco System 1 Multicore](../NamcoSystem1/) — 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/namcos1/common/<set>.rom` |
 | [Sega System 1 / System 2](../Sega_System_1_2/) — 1.0.1 | [59 selectable sets — matching archives](../Sega_System_1_2/README.md) | `Assets/segasys12/common/` — use the builder’s exact generated filenames |
 | [Sega System E Arcade Multi](../Sega_System_E/) — 1.0.1 | [9 selectable sets — matching archives](../Sega_System_E/README.md) | `Assets/segasysteme/bazset.SegaSystemE/roms/` — use the builder’s exact generated filenames |

@@ -1,0 +1,30 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Capcom6809 1.0.0 -->
+  <name>Makaimura (Japan Revision B)</name>
+  <setname>makaimurb</setname>
+  <rom index="0" zip="makaimurb.zip|gng.zip">
+    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="f8bda78f" name="mj04b.10n" />
+        <part crc="0ba14114" name="mj03b.8n" />
+        <part crc="3040a574" name="mj05b.12n" />
+        <part crc="615f5b6f" name="mm02.14h" />
+        <part crc="0eaf5158" name="tbp24s10.14k" />
+        <part crc="4a1285a4" name="63s141.2e" />
+        <part repeat="0x3E00">00</part>
+        <part crc="178366b4" name="mj01.11e" />
+        <part crc="ddd56fa9" name="mm11.3e" />
+        <part crc="7302529d" name="mm10.1e" />
+        <part crc="20035bda" name="mm09.3c" />
+        <part crc="f12ba271" name="mm08.1c" />
+        <part crc="e525207d" name="mm07.3b" />
+        <part crc="2d77e9b2" name="mm06.1b" />
+        <part crc="4613afdc" name="mj17.4n" />
+        <part crc="06d7e5ca" name="mj16.3n" />
+        <part crc="bc1fe02d" name="mj15.1n" />
+        <part repeat="0x4000">FF</part>
+        <part crc="608d68d5" name="mj14.4l" />
+        <part crc="e80c3fca" name="mj13.3l" />
+        <part crc="7780a925" name="mj12.1l" />
+        <part repeat="0x4000">FF</part>
+    </rom>
+</misterromdescription>

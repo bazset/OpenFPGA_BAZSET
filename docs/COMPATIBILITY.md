@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**54 released · 1 development / experimental · 55 total**
+**55 released · 1 development / experimental · 56 total**
 
 </div>
 
@@ -34,6 +34,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Blood Warrior](../Blood_Warrior/) | 🟢 Released | R16 (0.1.1) | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip) |
 | [Bonk's Adventure](../Bonks_Adventure/) | Released | 1.0.0 (B01/P001) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonks_Adventure/BonksAdventure_Pocket.zip) |
 | [Bonze Adventure](../Bonze_Adventure/) | 🟢 Released | 1.0.1 (P011) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip) |
+| [Capcom 6809 Multicore](../Capcom6809/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+1.849 ns worst setup slack); not every set individually verified; high scores are not saved; games use their default DIP settings; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Capcom6809/Capcom6809_Pocket.zip) |
 | [Capcom CPS III](../CPS3/) | 🟢 Released | 1.0.0 (P1285) | Horizontal | All six CPS III games in one core, including Street Fighter III: 3rd Strike, with the full six-button layout. | [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CPS3/CPS3_Pocket.zip) |
 | [Chack'n Pop](../Chack_n_Pop/) | 🟢 Released | B01 | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chack_n_Pop/ChacknPop_Pocket.zip) |
 | [Chase H.Q.](../Chase_HQ/) | Released | 1.0.0 | Horizontal | Owner-tested build; 1.0.0 adds only a new button layout; 651 game-clock paths miss the slow corner (worst -3.68 ns); SDRAM pins pass; Dock not supported; high scores not saved | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/ChaseHQ_Pocket.zip) |
@@ -109,6 +110,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Blood Warrior](../Blood_Warrior/) | `bloodwar.zip`, `oedfight.zip` (parent `bloodwar.zip` if needed) | [Guide](../Blood_Warrior/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Bonk's Adventure](../Bonks_Adventure/) | `bonkadv.zip` (World) | [Guide](../Bonks_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Bonze Adventure](../Bonze_Adventure/) |`bonzeadv.zip` and `cchip.zip`, jigkmgri.zip | [Guide](../Bonze_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Capcom 6809 Multicore](../Capcom6809/) | 21 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Capcom6809/BAZSET_Capcom6809_ROM_Builder.exe) · [MRAs](../Capcom6809/mra/README.md) | Assets/capcom6809/common/ |
 | [Capcom CPS III](../CPS3/) | `MAME 0.289` | [Guide](../CPS3/README.md) | Windows GUI and public Pocket Manager |
 | [Chack'n Pop](../Chack_n_Pop/) | `chaknpop.zip` | [Guide](../Chack_n_Pop/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Chase H.Q.](../Chase_HQ/) | chasehq.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Chase_HQ/BAZSET_ChaseHQ_ROM_Builder.exe) · [MRAs](../Chase_HQ/mra/README.md) | Assets/chasehq/common/ |

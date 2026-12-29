@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Capcom6809 1.0.0 -->
+  <name>Diamond Run</name>
+  <setname>diamrun</setname>
+  <rom index="0" zip="diamrun.zip">
+    <part>02 01 00 00 ff ff ff 81 07 ff 80 80 80 00 01 80 13 14 00 00 00 00 11 12 04 03 02 01 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 81 07 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="ba4bf9f1" name="d3o" />
+        <part crc="f436d6fa" name="d3" />
+        <part crc="ae58bd3a" name="d5o" />
+        <part crc="615f5b6f" name="d2" />
+        <part crc="0eaf5158" name="prom1" />
+        <part crc="4a1285a4" name="prom2" />
+        <part repeat="0x3E00">00</part>
+        <part crc="3a24e504" name="d1" />
+        <part crc="754357d7" name="d11" />
+        <part crc="7531edcd" name="d10" />
+        <part crc="22eeca08" name="d9" />
+        <part crc="6b61be60" name="d8" />
+        <part crc="fd595274" name="d7" />
+        <part crc="7f51dcd2" name="d6" />
+        <part crc="8164b005" name="d17" />
+        <part repeat="0xC000">00</part>
+        <part crc="6f132163" name="d14" />
+    </rom>
+</misterromdescription>

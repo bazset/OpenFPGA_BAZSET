@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstreams",
+  "owner_hardware_result": "Owner: T02 test pack works perfectly on Analogue Pocket (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Capcom6809/gng.rbf_r": "3a3d5efa16d0dc51ca3cb7b99f9b938030381a754935670a5874b8c364535617",
+    "Cores/bazset.Capcom6809/srumbler.rbf_r": "528723b7a910bbd2cd5ebe69d7fb377ff3c328413eaba52503333d4db6a312b7"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence location and note, platform artwork, Pocket MRA recipes; ROMs removed",
+  "zip_sha256": "74dffca21df0848442606db1ad102233bd648bf2e0b2f74188b90b54ac61abcf",
+  "zip_bytes": 1370210,
+  "builder_sha256": "87c54a04bb9ebe71bdb1ab0c58e544d27159fb59fd753cb8c200027729567307",
+  "rom_outputs_verified": 21,
+  "mra_sets": 21,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 1.849,
+  "permissions": "Core by Rodimus; permission for RodimusFVC cores confirmed by BAZSET. Notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate (rejects core_select object form)",
+    "Pocket screenshots on the game page",
+    "Dock and player 2 check"
+  ]
+}

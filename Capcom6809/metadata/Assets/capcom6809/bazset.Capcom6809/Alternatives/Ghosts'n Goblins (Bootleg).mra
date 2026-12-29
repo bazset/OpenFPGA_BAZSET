@@ -1,0 +1,30 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Capcom6809 1.0.0 -->
+  <name>Ghosts'n Goblins (Bootleg)</name>
+  <setname>gngbla</setname>
+  <rom index="0" zip="gngbla.zip|gng.zip">
+    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="4f94130f" name="3.10n" />
+        <part crc="08322bef" name="4.9n" />
+        <part crc="b6582167" name="5.8n" />
+        <part crc="fd9a8dda" name="1.13n" />
+        <part crc="f32c2e55" name="2.12n" />
+        <part crc="615f5b6f" name="6.13h" />
+        <part repeat="0x4000">00</part>
+        <part crc="ecfccf07" name="7.10e" />
+        <part crc="ddd56fa9" name="19.e3" />
+        <part crc="7302529d" name="12.e1" />
+        <part crc="20035bda" name="11.c3" />
+        <part crc="f12ba271" name="10.c1" />
+        <part crc="e525207d" name="9.b3" />
+        <part crc="2d77e9b2" name="8.1b" />
+        <part crc="4613afdc" name="13.n4" />
+        <part crc="06d7e5ca" name="14.n3" />
+        <part crc="bc1fe02d" name="15.n1" />
+        <part repeat="0x4000">FF</part>
+        <part crc="608d68d5" name="16.l4" />
+        <part crc="e80c3fca" name="17.l3" />
+        <part crc="7780a925" name="18.l1" />
+        <part repeat="0x4000">FF</part>
+    </rom>
+</misterromdescription>

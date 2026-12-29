@@ -1,0 +1,30 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Capcom6809 1.0.0 -->
+  <name>Ghosts'n Goblins (Prototype)</name>
+  <setname>gngprot</setname>
+  <rom index="0" zip="gngprot.zip|gng.zip">
+    <part>01 01 00 00 ff ff ff df fb ff 80 80 80 00 01 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 40 00 01 c0 00 02 00 00 02 40 00 03 c0 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 df fb ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part crc="5d2a2c90" name="gg10n.bin" />
+        <part crc="30eb183d" name="gg9n.bin" />
+        <part crc="4b5e2145" name="gg8n.bin" />
+        <part crc="2664aae6" name="gg13n.bin" />
+        <part crc="c7ef4ae8" name="gg12n.bin" />
+        <part crc="55cfb196" name="gg14h.bin" />
+        <part repeat="0x4000">00</part>
+        <part crc="ccea9365" name="gg11e.bin" />
+        <part crc="68db22c8" name="gg3e.bin" />
+        <part crc="dad8dd2f" name="gg1e.bin" />
+        <part crc="7a158323" name="gg3c.bin" />
+        <part crc="7314d095" name="gg1c.bin" />
+        <part crc="03a96d9b" name="gg3b.bin" />
+        <part crc="7b9899bc" name="gg1b.bin" />
+        <part crc="49cf81b4" name="gg4l.bin" />
+        <part crc="e61437b1" name="gg3l.bin" />
+        <part crc="bc1fe02d" name="gg1l.bin" />
+        <part repeat="0x4000">FF</part>
+        <part crc="d5aff5a7" name="gg4n.bin" />
+        <part crc="d589caeb" name="gg3n.bin" />
+        <part crc="7780a925" name="gg1n.bin" />
+        <part repeat="0x4000">FF</part>
+    </rom>
+</misterromdescription>
