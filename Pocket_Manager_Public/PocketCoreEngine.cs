@@ -15,7 +15,7 @@ using System.Web.Script.Serialization;
 
 public class Game { public string title, output, sha256, set, canonical_output; public string[] archives,legacy_outputs; public long size; }
 public class Item { public string path, sha256, named_sha256; public long size,named_size; public string[] named_dependencies; }
-public class Core { public string id,title,version,url,package_sha256,adapter,adapter_sha256,mode,release_date,first_release_at,studio,description,artwork_url,artwork_sha256,preview_status,known_issues; public bool IsPreview(){return !String.IsNullOrWhiteSpace(preview_status);} public long package_size,artwork_size; public string[] core_ids,platform_ids; public Item[] files,extras; public Game[] games; }
+public class Core { public string id,title,version,url,package_sha256,adapter,adapter_sha256,mode,release_date,first_release_at,studio,description,artwork_url,artwork_sha256,preview_status,known_issues; public bool IsPreview(){return !String.IsNullOrWhiteSpace(preview_status);} public long package_size,artwork_size; public string[] core_ids,platform_ids,retired_core_ids; public Item[] files,extras; public Game[] games; }
 public class Catalog { public int schema; public string revision,generated_at; public Core[] cores,previews,development; public IEnumerable<Core> Entries(){return cores.Concat(previews??new Core[0]);} }
 public class RomIssue {public string core,title,expected,found,absent,reason;public override string ToString(){return core+" - "+title+"\r\n  Expected MAME ZIPs: "+expected+"\r\n  Found by name: "+found+"\r\n  Not found by name: "+absent+"\r\n  Builder result: "+reason+"\r\n";}}
 public class Result { public List<RomIssue> romIssues=new List<RomIssue>(); public int cores, games, missing, errors, unchanged, copied, renamed, removed, conflicts; }
@@ -148,11 +148,29 @@ public static class Manager {
     }
     if(!verify&&!metadataSafe)log("  Old-name cleanup deferred for this core because an APF reference is missing, changed, or not ready.");
     if(verify){var aliases=c.games.SelectMany(g=>g.legacy_outputs).Distinct(StringComparer.OrdinalIgnoreCase);foreach(string a in aliases){if(File.Exists(Safe(sd,a))){log("  LEGACY NAME STILL PRESENT: "+a);res.conflicts++;}}}
+    if(install&&metadataSafe&&!cancelled())RetireOldCores(c,sd,back,log,serial);
     res.cores++;state=res.errors>oldErrors?"Failed":res.missing>oldMissing||res.conflicts>oldConflicts?"Needs attention":"Completed";
    }catch(Exception e){state="Failed";res.errors++;log("  ERROR: "+e.Message);}finally{if(jobChanged!=null)jobChanged(position,cancelled()?"Stopped":state);}
   }
   }finally{if(!verify){Directory.CreateDirectory(Path.GetDirectoryName(ledger));File.WriteAllText(ledger,Json().Serialize(records));}try{Directory.Delete(temp,true);}catch{}}
   log(String.Format("Finished: {0} cores, {1} verified games, {2} skipped/unverified games, {3} errors, {4} written, {5} unchanged, {6} renamed/migrated, {7} old-name duplicates removed, {8} conflicts/legacy names retained.",res.cores,res.games,res.missing,res.errors,res.copied,res.unchanged,res.renamed,res.removed,res.conflicts));if(Directory.Exists(backup))log("Previous files and deleted duplicates backed up to "+backup);return res;
+ }
+ // A renamed core leaves its old folder behind, which the Pocket would list twice.
+ // Only after the new core.json is verified: back up the old folder, then remove it.
+ static void RetireOldCores(Core c,string sd,string back,Action<string> log,uint? serial){
+  if(c.retired_core_ids==null)return;
+  string current="Cores/"+c.core_ids[0]+"/core.json";var meta=c.files.FirstOrDefault(f=>f.path==current);
+  if(meta==null||!Match(Safe(sd,current),RomNames.FileHash(meta)))return;
+  foreach(string old in c.retired_core_ids){
+   if(!old.StartsWith("bazset.",StringComparison.OrdinalIgnoreCase)||old.IndexOfAny(new[]{'/','\\',':'})>=0||!c.core_ids.Skip(1).Contains(old,StringComparer.OrdinalIgnoreCase))throw new Exception("Unsafe retired core id: "+old);
+   string dir=Safe(sd,"Cores/"+old);if(!Directory.Exists(dir))continue;
+   CardGuard.Check(sd,serial);
+   foreach(string file in Directory.GetFiles(dir,"*",SearchOption.AllDirectories)){
+    string rel="Cores/"+old+"/"+file.Substring(dir.Length+1).Replace('\\','/');string saved=Safe(back,rel);Directory.CreateDirectory(Path.GetDirectoryName(saved));File.Copy(file,saved,true);
+    if(!Match(saved,Hash(file)))throw new Exception("Backup of old core failed: "+rel);
+   }
+   Directory.Delete(dir,true);log("  REMOVED old core folder Cores/"+old+" (backed up)");
+  }
  }
  static string HashText(string s){using(var h=SHA256.Create())return BitConverter.ToString(h.ComputeHash(System.Text.Encoding.UTF8.GetBytes(s))).Replace("-","");}
 }

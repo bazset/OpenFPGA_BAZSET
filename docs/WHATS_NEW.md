@@ -1,3 +1,8 @@
+## December 29, 2026 - Pocket Manager v0.1.5.5
+
+- New Update all cores button at the top, offline-mode warning, and renamed cores (Gals Panic II) are upgraded with the old folder backed up and removed.
+- [Release and downloads](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.5).
+
 ## December 29, 2026 - Gals Panic II 1.0.1
 
 - The Pocket menu now says Gals Panic II (no more "Test"); the core folder is bazset.GalsPanicII.

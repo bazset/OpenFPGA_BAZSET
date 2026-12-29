@@ -3406,7 +3406,10 @@
    "artwork_sha256": "981cc3b659deb504ca164f3f7cc15fd6c8e96fd725d9e31d76a24711c456582f",
    "artwork_size": 109689,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/gals_panic_ii-981cc3b659deb504.jpg",
-   "known_issues": "Percentage can be wrong; some backgrounds fail to load; crashes are possible."
+   "known_issues": "Percentage can be wrong; some backgrounds fail to load; crashes are possible.",
+   "retired_core_ids": [
+    "bazset.gp2test"
+   ]
   },
   {
    "id": "gorf",
@@ -25384,7 +25387,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T14:09:59.870996+00:00",
+ "generated_at": "2026-12-29T14:12:39.529404+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
