@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "86ce5bdea9335c71d07452332e87777adef36135",
+ "revision": "2ac555775f5738c3235d09cef6028db7ec3a17d6",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -10818,6 +10818,1338 @@
    "artwork_sha256": "f6ecdd7f348e0b895a48fdc838419a1b240f830c8970a9c5754ac3e691887006",
    "artwork_size": 321056,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/nintendovs-f6ecdd7f348e0b89.jpg"
+  },
+  {
+   "id": "playchoice10",
+   "title": "PlayChoice-10 Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/2ac555775f5738c3235d09cef6028db7ec3a17d6/PlayChoice10/PlayChoice10_Pocket.zip",
+   "package_sha256": "083f8f828600c016843f37414353207c374aa64fba42551ccfcbe4f00804cb30",
+   "package_size": 676583,
+   "core_ids": [
+    "bazset.PlayChoice10"
+   ],
+   "platform_ids": [
+    "playchoice10"
+   ],
+   "files": [
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/1942.json",
+     "sha256": "ecb592f7becffa3afa293cf16de57567c5e1db2687ee650216f2bebf6ec41240",
+     "size": 252
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/1942.mra",
+     "sha256": "d3a7a66376b22d93f7a8debc9be378a6719256cd71e802d9135c786d57585e16",
+     "size": 13419
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Alternatives/Gradius (PlayChoice-10, Older).json",
+     "sha256": "9382f5f419e7ccf7c47400cf73a19e33fd49fe265c4b0a9b3adae39e0741e7e9",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Alternatives/Gradius (PlayChoice-10, Older).mra",
+     "sha256": "4e9f032c65adf93ffc3866974f160955fcfd51c8be86310127ff531b34bb3b74",
+     "size": 13470
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Alternatives/Virus (Dr. Mario Prototype, PlayChoice-10).json",
+     "sha256": "fce0bce843c8dc9349e2cd84fe09ee64092453b6b5c692dc9296ba1ce94765ad",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Alternatives/Virus (Dr. Mario Prototype, PlayChoice-10).mra",
+     "sha256": "c75ec5a52feeba7aabf5ecf71be55ac8f18cd9f8593552be46709abaca1a4d46",
+     "size": 13783
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Balloon Fight.json",
+     "sha256": "eca567b66f7a3679b20ce18d78b41c1bac0b44dbf6543de92e0ac9cb0bee1772",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Balloon Fight.mra",
+     "sha256": "98c2a510934e5aed8a73672d1ba2c7303d797668def9d66e890db181b92fcc84",
+     "size": 13542
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Baseball Stars- Be A Champ!.json",
+     "sha256": "3dc72a5dbba274bdda82d63462bf75ec2f8af4ceedf07586e149f87725858ae8",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Baseball Stars- Be A Champ!.mra",
+     "sha256": "29f66eb909bcd8f01d50d88d1b493f7e1b0cf7ecba4ce7161fcf195977608386",
+     "size": 13453
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Baseball.json",
+     "sha256": "d3afe05c9c24943efd8ce4af641e0c633b5344d8c33aeaba97e5c7d63a1ba763",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Baseball.mra",
+     "sha256": "81183df13c74491072a4ab4d195c3ea074d9b3af001ba2e33500b48676814ec5",
+     "size": 13537
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Bases Loaded.json",
+     "sha256": "90d5342d6e6ad90255a36ff36926dda55a86540013e6559ae06d367903cf3b1e",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Bases Loaded.mra",
+     "sha256": "c5e0144c41a5465b8542c26d6a5e3c39237a0587cc5c697bf98f4c6dbd75efa5",
+     "size": 13505
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Captain Sky Hawk.json",
+     "sha256": "d99c35b6105d130441e8a9f3937d4adcd1ecbe94d312f138ec0c4b834c97ae9c",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Captain Sky Hawk.mra",
+     "sha256": "be1f7c3cc3d34812231dd4f0c8a2fb839130de65f39f33624e13fe7c0437e64e",
+     "size": 13397
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Castlevania.json",
+     "sha256": "a0ba7e1e1bce147f7506bfdd94a58e4308933471df6d2710f793c996c1cd7d25",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Castlevania.mra",
+     "sha256": "5aaa680499f32cdd6e78469cb38968acd7ce393311a55f5006bb1cee23c7bd05",
+     "size": 13434
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Chip'n Dale- Rescue Rangers.json",
+     "sha256": "e8ae7bda8fc7731389b844af0b16e4b9636083c05d1f1e9aad72edbba90bffa2",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Chip'n Dale- Rescue Rangers.mra",
+     "sha256": "00c3ea8944c7f20b2bc94266599dfdb1c17fabdc3541eaedc84821135e2c5cf4",
+     "size": 13453
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Contra.json",
+     "sha256": "b65973b7c2c9dd7bdb3190a241b856b62a0d93a0aafcc41649f051339f5d02d5",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Contra.mra",
+     "sha256": "61f698085caab22f4e8b0933f1540c6cecc96c616a55bfca30bca650a989e94e",
+     "size": 13429
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Double Dragon.json",
+     "sha256": "3caa22555c92b18cae129e7b74b81afc4593f780532b73184f69bc8290c5f7b9",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Double Dragon.mra",
+     "sha256": "db73ba9546c3a133aa13285df55326009f4c830b88c359fbd7169f867217f470",
+     "size": 13439
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Double Dribble.json",
+     "sha256": "5625508738d73c91840b00ba9be5c4292f17d16b0959e91a574e1e9fd5d4ed8d",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Double Dribble.mra",
+     "sha256": "c6b8267797101e5e1494f65134de882fe228d461f60e9922e52e4c0cb63de83b",
+     "size": 13440
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Dr. Mario.json",
+     "sha256": "ad93e074a9d6d12200e0cf412fd8ef74059b5072f6c72efeaf6d6a178cd3ac1f",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Dr. Mario.mra",
+     "sha256": "889742073149e04262b84efbc4bf92f2074c06006dd294bf1c78a620e3473672",
+     "size": 13686
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Duck Hunt.json",
+     "sha256": "2d178539f7e05eb0f11ac58c09a7ab353f869620577f9492f631a300f9e2b6d0",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Duck Hunt.mra",
+     "sha256": "375f4c30cda219eb2005a1be5881a02eaf04ca7babc500a7d1e31af8aefe54a9",
+     "size": 13526
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Excitebike.json",
+     "sha256": "e08ec9d8364a3e532040bfd8c3ed3ee3c6292b3659c707b5212cf6faef98955c",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Excitebike.mra",
+     "sha256": "acdee3d5c3f42940d7800d96c76331726841b73582227149190fb0f13240ed66",
+     "size": 13535
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Gauntlet.json",
+     "sha256": "297e90d0c48fc186d02c1bb5ff6c46fd64c283e031a7cdfa3af7ca9d5b4ad746",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Gauntlet.mra",
+     "sha256": "71414a3fb0d71ed5d7517da3089efb53352eb3a74349614ca65dd02572b06003",
+     "size": 13447
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Golf.json",
+     "sha256": "2cbc27b007042c3229fa79796f5a5de80304011f1b4be98cbbcea2b74dbac9f6",
+     "size": 252
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Golf.mra",
+     "sha256": "dd821708adef267053bd3a2954f53814e3611cadf29cbccdde6c29638fd44c9c",
+     "size": 13531
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Gradius.json",
+     "sha256": "7b26efea85bbb302bbe0baeee216864c7d7b0158f071597d3c9dbe929b632925",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Gradius.mra",
+     "sha256": "20fc6eb0673c5b6d2b1261c19fea84515a350970a0b909502cb9c28655101e7c",
+     "size": 13433
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Hogan's Alley.json",
+     "sha256": "805493ae6ce892f6b2ff7f898028ce2feb51e32854fac9853171432eebfea929",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Hogan's Alley.mra",
+     "sha256": "e8c5bd44abd018ddc19d7cf419af379c10a0ad431a4815f99f16ecc57049bdd6",
+     "size": 13542
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Kung Fu.json",
+     "sha256": "820b2878eb9e2313de7e5eebfed5f539b4a20d6804bf4613692ec32438f61575",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Kung Fu.mra",
+     "sha256": "3635440d471a53989fcb3d3d5b5e9922436149c6230c0f1736c3cf17b664d07a",
+     "size": 13433
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Mario Bros..json",
+     "sha256": "4d58c806f2651255f52b25b36015d9fc4a8cbae4a651789a3b76c85ea3c940b7",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Mario Bros..mra",
+     "sha256": "3d95c46760c35b51a280918049613fbdc2cebe79f77682fc367aa368e6aac2bf",
+     "size": 13540
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Mario's Open Golf.json",
+     "sha256": "8f6481ba0fe7346e464e3884f674962e7d85bf47b6b564a933e6b8b6946671e0",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Mario's Open Golf.mra",
+     "sha256": "2aca1889577a8f36ceb8ae68f553854ee5b15d8c89a6784e92834a37f0f47fe4",
+     "size": 13398
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Mega Man III.json",
+     "sha256": "187ea3236b9ca45ab3a5cd4f0f90df71e8e7ede1bb3e2ac04af04792b1dc621d",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Mega Man III.mra",
+     "sha256": "0345485913ff537123f86520f01e699fe12a5ada8c524e35411dcd0b9b2df727",
+     "size": 13483
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Metroid.json",
+     "sha256": "ec92f7f808d23cdcb3ae9160722aac512b0b9077345f52f19317d2f65f902590",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Metroid.mra",
+     "sha256": "885392bcbd02d0aca755db76f3ed8ea9fead7ad70fdae82eecab71136bf7a4b0",
+     "size": 13433
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Mike Tyson's Punch-Out!!.json",
+     "sha256": "4d6e62a9d58cfda4f0b3b69b83735648912321f7d50f089bfc8af2e4cd1aae26",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Mike Tyson's Punch-Out!!.mra",
+     "sha256": "8a8952dccdfc78ac4df1dce3f582c252129a8f0f630de01cce69184a3c69d125",
+     "size": 13447
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Ninja Gaiden Episode II- The Dark Sword Of Chaos.json",
+     "sha256": "6049601b452fecb7e6c47a1d0bfb7ff9313b5f06c21362adff0cc338b82dadf5",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Ninja Gaiden Episode II- The Dark Sword Of Chaos.mra",
+     "sha256": "2b6e1c237c438e66bf21cfb405be7e7925229e7ce78aa253253d3b1ff2aa9527",
+     "size": 13474
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Ninja Gaiden Episode III- The Ancient Ship Of Doom.json",
+     "sha256": "231786847038a18251161269f91eb814f21ea0a5a70b40e7a133fb382f957d19",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Ninja Gaiden Episode III- The Ancient Ship Of Doom.mra",
+     "sha256": "de8e8944dc0e5afaf3febcda4f25ef126529350086d445403244263716c74adb",
+     "size": 13473
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Ninja Gaiden.json",
+     "sha256": "a45fdc89e370d210ead2447aca0e6623d9fb67ab0f0071176bfe8e8d5aa6dc8f",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Ninja Gaiden.mra",
+     "sha256": "61cfc21dd005efe052162d8bcefd0e3fd8ff4b0d3700f651e244930007556a76",
+     "size": 13435
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Nintendo World Cup.json",
+     "sha256": "8d6ab5610f75a98eee2f9597786bc55a73a3a56ec710c068a7b816d99ee6fff2",
+     "size": 252
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Nintendo World Cup.mra",
+     "sha256": "f8ab5a1870c81c0737e7ff380d45288661619bc742b476132b77508b23b4ac62",
+     "size": 13442
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/PinBot.json",
+     "sha256": "49c6429d58e4d9f50d39ed4da21617fe1299e442be9134d9db307e4dc452956c",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/PinBot.mra",
+     "sha256": "862eb780838ccb6f7108e402f0be3a35eb4c64bbe0077808ffe6cb2994fe99a4",
+     "size": 13432
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Power Blade.json",
+     "sha256": "606bc6857e2495b8a2a4e23c26b33f9f91641c4874e3f01135c68b449eb4d1fc",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Power Blade.mra",
+     "sha256": "3b714d7e12414ba6b8ecc330634a25f9d9f9cb89dbdf68f8957a2c3b545505b4",
+     "size": 13437
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Pro Wrestling.json",
+     "sha256": "4ac3604ed90263f0aa82437992132b6a8bb24f03c0d9deb84f752c6185897319",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Pro Wrestling.mra",
+     "sha256": "a56555fe4411fd1acdcd4e1eed8053e1791c2d3e4e93dab0166b49c18a9906a4",
+     "size": 13542
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/R.C. Pro-Am.json",
+     "sha256": "9e654b8c505209536318e1c7f5d5f0545ed8763b73cc1277934480a084a11f81",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/R.C. Pro-Am.mra",
+     "sha256": "b0d72d54d6e94ab478709b1b2c2341405db74fcee4ad6841cdedeef1093c548b",
+     "size": 13688
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rad Racer II.json",
+     "sha256": "35f905e17bd820c1ac5926d020f11a32e3ba1b6e3ca33db1d40fc4ba3fa89695",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rad Racer II.mra",
+     "sha256": "36b8eba0f8a4643699f27aef37c6cae77fb9075f016001dafc99cbaa0a22bf41",
+     "size": 13438
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rad Racer.json",
+     "sha256": "b034834eab8cef830ef26d0201b068b6ad357fd49ed7ad5f4aa2e1a443e03c80",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rad Racer.mra",
+     "sha256": "5616642b859d706aff3de3853a3000d97a5121f5bfb84d745e187daa54eec241",
+     "size": 13435
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rockin' Kats.json",
+     "sha256": "55e3ebdd1a50db0f498ae516178bcd6fa0e400085fb6c0159230f084518f636a",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rockin' Kats.mra",
+     "sha256": "538d5a2903eb5bc469551a886a254441db252f70874d85ee26d9f54203c02d70",
+     "size": 13438
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rush'n Attack.json",
+     "sha256": "99251479ac2214ba4a3f07c92387fc1fcb86972068e59f7d633c868295b548fb",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rush'n Attack.mra",
+     "sha256": "97febdc810e1c28bc9bd271ddd223dc3919ae1d9b03e3a2c5b8a8f129b2692b8",
+     "size": 13439
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rygar.json",
+     "sha256": "e5db30ddab7fa36b1b96be3340e1e1ffd153d992657a523c2559f0e6ccfb503e",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Rygar.mra",
+     "sha256": "87122e4c2150c018928c576c3188da338b5045a35d1e3cfe3aec39bb84c25bb9",
+     "size": 13431
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Solar Jetman.json",
+     "sha256": "6ebcea63a5758c3ab13adc5080b5450f506e3b76634ddc1e04e1d67cec694474",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Solar Jetman.mra",
+     "sha256": "643cd3d922232eda62abe0c894314c82b2b41bd8cf7352dda1a6cf0aed536ece",
+     "size": 13393
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Super C.json",
+     "sha256": "fa66c63ac11ed63f46b4cbcc53c7e8066e009350c1a13532611b56b6a6a5f34a",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Super C.mra",
+     "sha256": "b27ccf5297de48564661abe23680c63642d964f9806926ea19a31531c14b2f3f",
+     "size": 13433
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Super Mario Bros. 2.json",
+     "sha256": "bbdf85aebeadf0032e914c1a2173d8f3cd997203b62375b74fb2cf447eef94d3",
+     "size": 252
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Super Mario Bros. 2.mra",
+     "sha256": "15906d8335cbda18a20aa858a51a0267f03d75ee81783f4772b90d1bceee0d6b",
+     "size": 13443
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Super Mario Bros. 3.json",
+     "sha256": "28e9d1c8813820cc4e4079b42cf787a185df8bf7e48feb072ffb94989f03f9d3",
+     "size": 252
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Super Mario Bros. 3.mra",
+     "sha256": "4239adb7a3fda558f11c15febf15f8a9cbeddd93209666ec0e5fcf30c83486de",
+     "size": 13484
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Super Mario Bros..json",
+     "sha256": "b16dfba4506d1e6a8507effd2c61e8f2f3c4cd2bc728030ce706bafe78e1f400",
+     "size": 251
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Super Mario Bros..mra",
+     "sha256": "396690f4b79f886561ebada849db83ebd5da47cebe3b197d61c0924fd5d23e07",
+     "size": 13436
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Tecmo Bowl.json",
+     "sha256": "f93a40d564a1db4bb08140e3c8f4a1049e2301a550ad0ef21fd9ab8bbff30e6e",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Tecmo Bowl.mra",
+     "sha256": "ebd38664250f6ec1cfd6bcffe4c7393e7e669a30214f69053f068faff4c6668b",
+     "size": 13436
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Teenage Mutant Ninja Turtles II- The Arcade Game.json",
+     "sha256": "34f2d7fde83f4ef1e08ff4fd1a5f080b7d94604372106e253bc4715520a70b1d",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Teenage Mutant Ninja Turtles II- The Arcade Game.mra",
+     "sha256": "c22e15fb3ae58a3cd3de5885254f894abe9bd45e72d2973c4a764e10d6648f1b",
+     "size": 13474
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Teenage Mutant Ninja Turtles.json",
+     "sha256": "e0a2c160a042bdaf9acd61c149c12c8d987b73a572e21786d1202bb873efafb2",
+     "size": 252
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Teenage Mutant Ninja Turtles.mra",
+     "sha256": "baa544e4b1786ed0c5c389df754e48faa5fb01595c2345a9fbb871a8129ce43a",
+     "size": 13449
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Tennis.json",
+     "sha256": "a706a1c2a386fce76c4b5463a6639d7abad1171c55dbbed91f3c4cc5f28efb3a",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Tennis.mra",
+     "sha256": "35f5c1287a8371bc758644ac5f1d25e253a23ce1228ed2850999dbcbc8ad375d",
+     "size": 13535
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/The Goonies.json",
+     "sha256": "b477da83eae33ab4bbcfbafd5e9cb63dd56dcd19b7d4b8733d99a38d95d57510",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/The Goonies.mra",
+     "sha256": "de257adfb7d720ad39547d44d1356be6da75cc5462c2627491d57e3f65b306cb",
+     "size": 13437
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Tiny Toon Adventures.json",
+     "sha256": "963c0a0443b97102d3af1a0eb8704a472c86568972aa6c644f02789e6f0ab616",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Tiny Toon Adventures.mra",
+     "sha256": "a3a52a915490463b79150801895c7678d46cc3a6214b7e351938ebb2d960bb08",
+     "size": 13457
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Track & Field.json",
+     "sha256": "8e9ee8636fda66c5434751b2e9af34fcc60904a2b691e84d6718eca9fd4b3cf6",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Track & Field.mra",
+     "sha256": "743ad75f876246ceb979ecce8758510fc6b45fe9dfe156edeb3b0f77612f4261",
+     "size": 13440
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Trojan.json",
+     "sha256": "80c1ec74b35d76a70d986d01b513e64fd2079a83164d63a5847611a414bf3a33",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Trojan.mra",
+     "sha256": "6236fee0c659cfad2907c629b4d698adc195983436eb6a112b8945f209fabcaf",
+     "size": 13432
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Uncle Fester's Quest- The Addams Family.json",
+     "sha256": "714231efeb5b5a84dd3191cb073d6b09a07ddd1c1daa42b058ebd3d2e34aa200",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Uncle Fester's Quest- The Addams Family.mra",
+     "sha256": "98d3c7fe06d2d66db08aa3050eceb8d0ef21cddcb9f58bae807122d026e89ad7",
+     "size": 13465
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Volley Ball.json",
+     "sha256": "7ee26b0ff046db59cb0493a6d517af4d2544e89599c7b10c9f858c1ed493a8e3",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Volley Ball.mra",
+     "sha256": "ec858ee75252531f5ea30f8f1bde2b0fd6f4e3973f174216bf54adb8ce71e1aa",
+     "size": 13437
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Wild Gunman.json",
+     "sha256": "642bafd90fe155d0811ab27f6560593d0d026f94a84507db8dd67c99935bd4e1",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Wild Gunman.mra",
+     "sha256": "9ae69e5fa988edba7c2ee3a35b09d936711f1839b4b5d6d45e5193e7f3ea3775",
+     "size": 13540
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Yo! Noid.json",
+     "sha256": "43d5c93a1bbcd2907b1f6f4a81323f15bd5e4e9d2d29b166f51e1ff5aa1d8907",
+     "size": 253
+    },
+    {
+     "path": "Assets/playchoice10/bazset.PlayChoice10/Yo! Noid.mra",
+     "sha256": "22262229555ce37e95762ae0bbb6c82fe8e7903e46d8f85c0e230ec0586e14e9",
+     "size": 13434
+    },
+    {
+     "path": "Assets/playchoice10/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/core.json",
+     "sha256": "8b794441de78b01abfeffd380b3a9e05fad8f116b8485ddaeecac7f083a55b10",
+     "size": 770
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/data.json",
+     "sha256": "e8fe27284b35dab33a0b13a5fe3e17ab548742c86b7eb688bf63ed9f7a771247",
+     "size": 555
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/info.txt",
+     "sha256": "225ed33f3fec88c36307de73fa9bdfc371f2829708ef9434ede131fc9cf46f30",
+     "size": 122
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/input.json",
+     "sha256": "e96d5536c150ebab7934bdea13b75c75715033d323dd0a34a371b8494fdef696",
+     "size": 1026
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/interact.json",
+     "sha256": "901308023cae54618ad4b65198a0fbbc79d491d5e506d251650328cf6e56a452",
+     "size": 606
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/licenses/LICENSE.txt",
+     "sha256": "fbba423d13a8a98cf6d93fee33026a6ea9bf45ec498c5184e4d73d09eef051b0",
+     "size": 17096
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/pc10.rbf_r",
+     "sha256": "0accdff22b8e70728985b4edc8eab320913723503790661f9cc688cbef24815b",
+     "size": 1824376
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.PlayChoice10/video.json",
+     "sha256": "d1d944c22980255dfba13b29b0468edf226de14a36eb4e51a9129d1f1583f946",
+     "size": 481
+    },
+    {
+     "path": "Platforms/_images/playchoice10.bin",
+     "sha256": "d8691fbd63e1927ef8b451e1cb9b1a2826f89120d5d69635db55d1d4124af177",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/playchoice10.json",
+     "sha256": "19d190541dc96fc9223d4e0af21a3d493248aca8488e092a62633924cf56d902",
+     "size": 143
+    }
+   ],
+   "adapter": "adapters/by-sha256/284d765afd4481125299f09b05f6c3929aa78392f7f0cbdf7c3efc6aa325617a/playchoice10.exe",
+   "adapter_sha256": "284d765afd4481125299f09b05f6c3929aa78392f7f0cbdf7c3efc6aa325617a",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Super Mario Bros.",
+     "output": "Assets/playchoice10/common/pc_smb.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_smb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_smb.zip",
+      "playch10.zip"
+     ],
+     "sha256": "449e5d27eaae63afc79f692dffef9ce3c376a5dac9ee71891e131c17180c6388",
+     "size": 450576
+    },
+    {
+     "title": "1942",
+     "output": "Assets/playchoice10/common/pc_1942.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_1942.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_1942.zip",
+      "playch10.zip"
+     ],
+     "sha256": "4f1ce2eec53c06777032c778272862cd0a4d08793d63f3a15073bb7ce4daec0d",
+     "size": 450576
+    },
+    {
+     "title": "Balloon Fight",
+     "output": "Assets/playchoice10/common/pc_bfght.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_bfght.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_bfght.zip",
+      "playch10.zip"
+     ],
+     "sha256": "cc962060851b968fd4785f3ae5aeb8367ef3af0f06c9175e14dafae42d3e34b5",
+     "size": 450576
+    },
+    {
+     "title": "Baseball",
+     "output": "Assets/playchoice10/common/pc_bball.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_bball.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_bball.zip",
+      "playch10.zip"
+     ],
+     "sha256": "21f3f84dbb5b361a48feb76aaf98687cf0ab68d176f934c8a61dbb6137a591ab",
+     "size": 450576
+    },
+    {
+     "title": "Baseball Stars- Be A Champ!",
+     "output": "Assets/playchoice10/common/pc_bstar.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_bstar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_bstar.zip",
+      "playch10.zip"
+     ],
+     "sha256": "511c896aab85a999a9d4f1423350f128a4baec93bfcd0e18167a8578d0e21ce6",
+     "size": 671760
+    },
+    {
+     "title": "Bases Loaded",
+     "output": "Assets/playchoice10/common/pc_bload.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_bload.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_bload.zip",
+      "playch10.zip"
+     ],
+     "sha256": "a734dbf68742622bdd061d41027c7a2dc1e0fbb1c2ac0fd8535397b22fd01e55",
+     "size": 802832
+    },
+    {
+     "title": "Captain Sky Hawk",
+     "output": "Assets/playchoice10/common/pc_cshwk.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_cshwk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_cshwk.zip",
+      "playch10.zip"
+     ],
+     "sha256": "1ceccc8a039a599f1dd573df2d5984aab06b1d1e8c88ae97834586df3cedd25f",
+     "size": 540688
+    },
+    {
+     "title": "Castlevania",
+     "output": "Assets/playchoice10/common/pc_cvnia.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_cvnia.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_cvnia.zip",
+      "playch10.zip"
+     ],
+     "sha256": "c500152c064596ecc54c68ac976c49ffa43cf7210f5d8051c1a8b2507108a182",
+     "size": 540688
+    },
+    {
+     "title": "Chip'n Dale- Rescue Rangers",
+     "output": "Assets/playchoice10/common/pc_rrngr.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_rrngr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_rrngr.zip",
+      "playch10.zip"
+     ],
+     "sha256": "820fc708d0f3cfd91e7d172d2abec3f6d9cc7d720207e1ff926029552cce2e41",
+     "size": 671760
+    },
+    {
+     "title": "Contra",
+     "output": "Assets/playchoice10/common/pc_cntra.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_cntra.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_cntra.zip",
+      "playch10.zip"
+     ],
+     "sha256": "5f03885131c0a2f98b929a1781baa4b844d843721bcf624999d2d3b8b23cc803",
+     "size": 540688
+    },
+    {
+     "title": "Double Dragon",
+     "output": "Assets/playchoice10/common/pc_ddrgn.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_ddrgn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_ddrgn.zip",
+      "playch10.zip"
+     ],
+     "sha256": "31ac8444c51184d210aed8ba66f26e9c172530366c1c1887ab5cf6ed69de3404",
+     "size": 671760
+    },
+    {
+     "title": "Double Dribble",
+     "output": "Assets/playchoice10/common/pc_dbldr.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_dbldr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_dbldr.zip",
+      "playch10.zip"
+     ],
+     "sha256": "adb0a018702339dc65c3fa27f2ceee8a9c8cdaee272f69d96be3e08c609fa6b3",
+     "size": 540688
+    },
+    {
+     "title": "Dr. Mario",
+     "output": "Assets/playchoice10/common/pc_drmro.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_drmro.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_drmro.zip",
+      "playch10.zip"
+     ],
+     "sha256": "c37447b090f70ea9f6cb116e7f9d99b1e626d03f5af5634ddf1f7ab36c59c0e4",
+     "size": 573456
+    },
+    {
+     "title": "Duck Hunt",
+     "output": "Assets/playchoice10/common/pc_duckh.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_duckh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_duckh.zip",
+      "playch10.zip"
+     ],
+     "sha256": "f72f71efe2524d3b163d333b8b1c9579f636dc5c5ba4b4a3dccbce2aeec2b444",
+     "size": 450576
+    },
+    {
+     "title": "Excitebike",
+     "output": "Assets/playchoice10/common/pc_ebike.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_ebike.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_ebike.zip",
+      "playch10.zip"
+     ],
+     "sha256": "23e25859ba83988a731fa9cf5f7f207c929fecc78e9208c2800af2338e090d7b",
+     "size": 450576
+    },
+    {
+     "title": "Gauntlet",
+     "output": "Assets/playchoice10/common/pc_gntlt.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_gntlt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_gntlt.zip",
+      "playch10.zip"
+     ],
+     "sha256": "32b66b0457fafcb58523350c9aa989bcdf26394a6870a75b03a3d26145896941",
+     "size": 606224
+    },
+    {
+     "title": "Golf",
+     "output": "Assets/playchoice10/common/pc_golf.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_golf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_golf.zip",
+      "playch10.zip"
+     ],
+     "sha256": "4c610e05e6aff9eb2866524f8d9172aa01899b07384040ef2c93c208d28d5cd0",
+     "size": 450576
+    },
+    {
+     "title": "Gradius",
+     "output": "Assets/playchoice10/common/pc_grdus.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_grdus.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_grdus.zip",
+      "playch10.zip"
+     ],
+     "sha256": "d1eecec5c7f639d9a01d1b8af0f3f05bc27254561380aa5b92a6daa74a4e09c1",
+     "size": 475152
+    },
+    {
+     "title": "Gradius (PlayChoice-10, Older)",
+     "output": "Assets/playchoice10/common/pc_grdue.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_grdue.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_grdue.zip",
+      "pc_grdus.zip",
+      "playch10.zip"
+     ],
+     "sha256": "50f725565aa36ff277aa7c7303bebe2ef91141a3562b5c8d4b234209c9447837",
+     "size": 475152
+    },
+    {
+     "title": "Hogan's Alley",
+     "output": "Assets/playchoice10/common/pc_hgaly.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_hgaly.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_hgaly.zip",
+      "playch10.zip"
+     ],
+     "sha256": "b1796f403ab14c6e403cbff07b8ea049677b46af4c3a3b4d6589df5de784458e",
+     "size": 450576
+    },
+    {
+     "title": "Kung Fu",
+     "output": "Assets/playchoice10/common/pc_kngfu.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_kngfu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_kngfu.zip",
+      "playch10.zip"
+     ],
+     "sha256": "fbcbfcfc94121791d3d747277a06f64084b3ad53374da78b3d35e8c026df4edb",
+     "size": 450576
+    },
+    {
+     "title": "Mario Bros.",
+     "output": "Assets/playchoice10/common/pc_mario.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_mario.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_mario.zip",
+      "playch10.zip"
+     ],
+     "sha256": "deda9d11a41b6dcbde45f1fa18f3f3bad9b80a1f1285b806f117943f04b6ef43",
+     "size": 450576
+    },
+    {
+     "title": "Mario's Open Golf",
+     "output": "Assets/playchoice10/common/pc_moglf.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_moglf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_moglf.zip",
+      "playch10.zip"
+     ],
+     "sha256": "9e6cc47ff7fc05b67230bab8dacad7cb1a7cda113c6080795e3889a7ae2d8db3",
+     "size": 671760
+    },
+    {
+     "title": "Mega Man III",
+     "output": "Assets/playchoice10/common/pc_mman3.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_mman3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_mman3.zip",
+      "playch10.zip"
+     ],
+     "sha256": "0a434929aa19e855139d43e8d26e48514320625e20b56a0412863f501748be63",
+     "size": 802832
+    },
+    {
+     "title": "Metroid",
+     "output": "Assets/playchoice10/common/pc_mtoid.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_mtoid.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_mtoid.zip",
+      "playch10.zip"
+     ],
+     "sha256": "6a10afc1303f11364e2172a2fe77771fa2c5a605cf919ce9aa10b840f6ad102d",
+     "size": 540688
+    },
+    {
+     "title": "Mike Tyson's Punch-Out!!",
+     "output": "Assets/playchoice10/common/pc_miket.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_miket.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_miket.zip",
+      "playch10.zip"
+     ],
+     "sha256": "f2f21cfef94adbfa71840328682b201b449411c8c43fd5eab4a005b3def4bbe8",
+     "size": 671760
+    },
+    {
+     "title": "Ninja Gaiden",
+     "output": "Assets/playchoice10/common/pc_ngaid.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_ngaid.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_ngaid.zip",
+      "playch10.zip"
+     ],
+     "sha256": "af47c87221c64076e06271dfc78c0035093818f124ecf723cbc0c456afb95729",
+     "size": 671760
+    },
+    {
+     "title": "Ninja Gaiden Episode II- The Dark Sword Of Chaos",
+     "output": "Assets/playchoice10/common/pc_ngai2.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_ngai2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_ngai2.zip",
+      "playch10.zip"
+     ],
+     "sha256": "895943d7d52404196cceaab78d72ff9ffc12c8a4726a9d3bae002e94295a9ae6",
+     "size": 671760
+    },
+    {
+     "title": "Ninja Gaiden Episode III- The Ancient Ship Of Doom",
+     "output": "Assets/playchoice10/common/pc_ngai3.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_ngai3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_ngai3.zip",
+      "playch10.zip"
+     ],
+     "sha256": "ee852723cb6eeddb630e7778319a8cf9bc876471912f1a20a58583440980febd",
+     "size": 671760
+    },
+    {
+     "title": "Nintendo World Cup",
+     "output": "Assets/playchoice10/common/pc_wcup.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_wcup.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_wcup.zip",
+      "playch10.zip"
+     ],
+     "sha256": "cf9ad4aa5d6816361d3a33e6b93918db4624c36e5d0e488b46655eaed0fdabd3",
+     "size": 671760
+    },
+    {
+     "title": "PinBot",
+     "output": "Assets/playchoice10/common/pc_pinbt.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_pinbt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_pinbt.zip",
+      "playch10.zip"
+     ],
+     "sha256": "45b6fbebd14f7119754dd6620f38dcecbd1a978bd4b0f4a6d2add5dfbec41117",
+     "size": 606224
+    },
+    {
+     "title": "Power Blade",
+     "output": "Assets/playchoice10/common/pc_pwbld.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_pwbld.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_pwbld.zip",
+      "playch10.zip"
+     ],
+     "sha256": "a81bc1163849e64415e88440520307f08e96db9690215ac3566dcd05b427751c",
+     "size": 671760
+    },
+    {
+     "title": "Pro Wrestling",
+     "output": "Assets/playchoice10/common/pc_pwrst.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_pwrst.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_pwrst.zip",
+      "playch10.zip"
+     ],
+     "sha256": "7b8f89bd47beac8d5eaf0139cb41f90314200ba7ed01866b4f47cbb670641e85",
+     "size": 540688
+    },
+    {
+     "title": "R.C. Pro-Am",
+     "output": "Assets/playchoice10/common/pc_rcpam.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_rcpam.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_rcpam.zip",
+      "playch10.zip"
+     ],
+     "sha256": "c14fe9c8b060583fa54c425474713631622848e162d2786b79db8ce0151c5f6c",
+     "size": 573456
+    },
+    {
+     "title": "Rad Racer",
+     "output": "Assets/playchoice10/common/pc_radrc.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_radrc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_radrc.zip",
+      "playch10.zip"
+     ],
+     "sha256": "6e88a5270978aab1fc9f040f57aa53c154356a21d6d92a237bee962d79a1ceb4",
+     "size": 540688
+    },
+    {
+     "title": "Rad Racer II",
+     "output": "Assets/playchoice10/common/pc_radr2.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_radr2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_radr2.zip",
+      "playch10.zip"
+     ],
+     "sha256": "cfb8c125fee29fe47902954200f079e6d968d86ed2c33195d37cfc4d18e8938f",
+     "size": 540688
+    },
+    {
+     "title": "Rockin' Kats",
+     "output": "Assets/playchoice10/common/pc_rkats.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_rkats.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_rkats.zip",
+      "playch10.zip"
+     ],
+     "sha256": "c1dcb4ad73371f987e486d2d3a5ea44bf1d40c87fdf40d661de43398eaf55ffe",
+     "size": 671760
+    },
+    {
+     "title": "Rush'n Attack",
+     "output": "Assets/playchoice10/common/pc_rnatk.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_rnatk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_rnatk.zip",
+      "playch10.zip"
+     ],
+     "sha256": "b46a79ad6ffbfc45789938d51b41fb3edb54a3f27945ba8e68d589337aca53a6",
+     "size": 540688
+    },
+    {
+     "title": "Rygar",
+     "output": "Assets/playchoice10/common/pc_rygar.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_rygar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_rygar.zip",
+      "playch10.zip"
+     ],
+     "sha256": "aa21bd79857ba4aa646b45970aa5b43fb0c16e517c3e84d6da776fdc291c44f0",
+     "size": 540688
+    },
+    {
+     "title": "Solar Jetman",
+     "output": "Assets/playchoice10/common/pc_sjetm.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_sjetm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_sjetm.zip",
+      "playch10.zip"
+     ],
+     "sha256": "1828a49d16c47c0deb823ed36d9e30422fa1004ecae78414f810bc1856baa014",
+     "size": 671760
+    },
+    {
+     "title": "Super C",
+     "output": "Assets/playchoice10/common/pc_suprc.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_suprc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_suprc.zip",
+      "playch10.zip"
+     ],
+     "sha256": "a9e959d4d3f3bb61359d8f4a88aa910b2ae5f9b0e5b95d4722ea650f3c973299",
+     "size": 671760
+    },
+    {
+     "title": "Super Mario Bros. 2",
+     "output": "Assets/playchoice10/common/pc_smb2.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_smb2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_smb2.zip",
+      "playch10.zip"
+     ],
+     "sha256": "104ef4312759503e19209e77744c3b3a56ee0d3ee57fedd28db6958f0e44505a",
+     "size": 671760
+    },
+    {
+     "title": "Super Mario Bros. 3",
+     "output": "Assets/playchoice10/common/pc_smb3.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_smb3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_smb3.zip",
+      "playch10.zip"
+     ],
+     "sha256": "cdd2b636724c78f1799f05534ca218cd8ff7f8b43582973cc6584f2bf76a83be",
+     "size": 802832
+    },
+    {
+     "title": "Tecmo Bowl",
+     "output": "Assets/playchoice10/common/pc_tbowl.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_tbowl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_tbowl.zip",
+      "playch10.zip"
+     ],
+     "sha256": "8c12400f794524bb808a6edce56b8f948693455323cc2d9a223dc8221325e6d0",
+     "size": 671760
+    },
+    {
+     "title": "Teenage Mutant Ninja Turtles",
+     "output": "Assets/playchoice10/common/pc_tmnt.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_tmnt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_tmnt.zip",
+      "playch10.zip"
+     ],
+     "sha256": "7e9e078a3649c6d22c0d47d9305b9149a48c9ee186ad1fd9027b6b834b1996e9",
+     "size": 671760
+    },
+    {
+     "title": "Teenage Mutant Ninja Turtles II- The Arcade Game",
+     "output": "Assets/playchoice10/common/pc_tmnt2.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_tmnt2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_tmnt2.zip",
+      "playch10.zip"
+     ],
+     "sha256": "447f241bbd3f22312463f215bacf87179d626eeb86a3b4b86cdebde22277ae36",
+     "size": 933904
+    },
+    {
+     "title": "Tennis",
+     "output": "Assets/playchoice10/common/pc_tenis.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_tenis.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_tenis.zip",
+      "playch10.zip"
+     ],
+     "sha256": "74e64ef0e4eba3fb0bb5a651a2f9268a39323c70f14b3a087060c9db4d52b0bd",
+     "size": 450576
+    },
+    {
+     "title": "The Goonies",
+     "output": "Assets/playchoice10/common/pc_goons.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_goons.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_goons.zip",
+      "playch10.zip"
+     ],
+     "sha256": "6c32649efb1a29d6363ca0639cd1d23d7b2b81e1dcd4436f16a103c284a85d2a",
+     "size": 458768
+    },
+    {
+     "title": "Tiny Toon Adventures",
+     "output": "Assets/playchoice10/common/pc_ttoon.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_ttoon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_ttoon.zip",
+      "playch10.zip"
+     ],
+     "sha256": "cb36b9194b2703216068557b403e048b72369539389c21a7f49380513586c308",
+     "size": 671760
+    },
+    {
+     "title": "Track & Field",
+     "output": "Assets/playchoice10/common/pc_tkfld.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_tkfld.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_tkfld.zip",
+      "playch10.zip"
+     ],
+     "sha256": "67928b805baf82917e1b0a05ebcdc9bff457a2a7bf3b169c0b7b1f5ce4bc88a4",
+     "size": 475152
+    },
+    {
+     "title": "Trojan",
+     "output": "Assets/playchoice10/common/pc_trjan.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_trjan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_trjan.zip",
+      "playch10.zip"
+     ],
+     "sha256": "8adbbc27e9cdb8ec919087487a3a1ac62f74db9d3cc666c7f2b90710f8c2f3a6",
+     "size": 540688
+    },
+    {
+     "title": "Uncle Fester's Quest- The Addams Family",
+     "output": "Assets/playchoice10/common/pc_ftqst.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_ftqst.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_ftqst.zip",
+      "playch10.zip"
+     ],
+     "sha256": "784f86af31ec78eac4cd344aeaf6747684608bc1096d26a626da8b907c758759",
+     "size": 671760
+    },
+    {
+     "title": "Virus (Dr. Mario Prototype, PlayChoice-10)",
+     "output": "Assets/playchoice10/common/pc_virus.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_virus.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_virus.zip",
+      "pc_drmro.zip",
+      "playch10.zip"
+     ],
+     "sha256": "bda7358dd9d4036476e7e2e7b77d2547bf31a7dbc5aa4cf164ff4adc8308e17f",
+     "size": 573456
+    },
+    {
+     "title": "Volley Ball",
+     "output": "Assets/playchoice10/common/pc_vball.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_vball.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_vball.zip",
+      "playch10.zip"
+     ],
+     "sha256": "15ab3174fcd541f70dadd413a83ae31877a29ed304a910177f495c99795673fa",
+     "size": 450576
+    },
+    {
+     "title": "Wild Gunman",
+     "output": "Assets/playchoice10/common/pc_wgnmn.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_wgnmn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_wgnmn.zip",
+      "playch10.zip"
+     ],
+     "sha256": "904a2381f9c69cdef5af949490d031c17d9039b1aa98ac70448696b222ffe7e6",
+     "size": 450576
+    },
+    {
+     "title": "Yo! Noid",
+     "output": "Assets/playchoice10/common/pc_ynoid.rom",
+     "canonical_output": "Assets/playchoice10/common/pc_ynoid.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pc_ynoid.zip",
+      "playch10.zip"
+     ],
+     "sha256": "059e4a2dcb0aa191a59b6b9d2e62f8793eb53f8d15fe34e903cc07402755ca00",
+     "size": 671760
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Nintendo",
+   "description": "Nintendo's arcade cabinet: Super Mario Bros., Duck Hunt, Punch-Out!! and more. 56 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "c66e616aff991c07c997b1f712b6498aa88c38ae404ce7a1338788c49fb10531",
+   "artwork_size": 144349,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/playchoice10-c66e616aff991c07.jpg"
   },
   {
    "id": "puckman_multi",
@@ -29645,7 +30977,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T19:49:14.606526+00:00",
+ "generated_at": "2026-12-29T20:02:15.429493+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
