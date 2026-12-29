@@ -1,4 +1,4 @@
-Mach Breakers (Namco, 1995) - BAZSET Analogue Pocket port, 1.0.0 / P001.
+Mach Breakers (Namco, 1995) - BAZSET Analogue Pocket port, 1.0.1 / P002.
 Combined work: GPL-3.0-or-later. Source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Mach_Breakers/source
 NB-2 arcade core: Copyright (C) 2026 Kyle Lester, GPL-3.0-or-later.
   https://github.com/kyledlester/Namco_NB2_MiSTer commit 9318c656090977256a23bb9c1b5e433ca520447f

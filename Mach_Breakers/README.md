@@ -10,11 +10,11 @@
 
 **Namco • 1995 • ANALOGUE POCKET**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![CORE](https://img.shields.io/badge/CORE-1.0.0-555?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![CORE](https://img.shields.io/badge/CORE-1.0.1-555?style=for-the-badge)
 
 [![Download core](https://img.shields.io/badge/DOWNLOAD-CORE_ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip) [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/BAZSET_MachBreakers_ROM_Builder.exe)
 
-**Released · 1.0.0 (P001) · Horizontal**
+**Released · 1.0.1 (P002) · Horizontal**
 
 [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) · [MRA recipe](mra/README.md) · [Source](source/) · [All BAZSET cores](../)
 
@@ -164,8 +164,9 @@ No game ROMs are included. The [illustrated ROM Builder tutorial](../docs/ROM_BU
 
 ## Testing and known limits
 
-The owner confirmed that this exact bitstream works on Analogue Pocket. Timing passes at all four corners with +0.200 ns worst setup slack. The memory timing assumes board delays, because Analogue does not publish them. See the [verification notes](verification/README.md).
+The owner confirmed that this exact bitstream works on Analogue Pocket. Timing passes at all four corners with +0.180 ns worst setup slack. The memory timing assumes board delays, because Analogue does not publish them. See the [verification notes](verification/README.md).
 
+- Fixed in 1.0.1: black screen when starting the core again after Quit Core ([issue #6](https://github.com/bazset/OpenFPGA_BAZSET/issues/6)). Update the core files; you do not need to delete the Settings folder or rebuild the ROM.
 - High scores and settings are not saved when you quit.
 - Dock and player 2 are not verified. Players 3 and 4 are not connected.
 - There is no pause, save state or DIP menu.

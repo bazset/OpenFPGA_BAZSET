@@ -751,7 +751,7 @@
   "new_zip_sha256": "ee3a60796e75f20d5bdd9315109417acd1634ef4b46bf5bb59cb175780303b62",
   "new_zip_bytes": 927335,
   "bitstream_sha256": {
-   "Cores/bazset.MachBreakers/bitstream.rbf_r": "871f588e457b79d168fe97d9d43b000bc9ba089b97743a3b2453969757565534"
+   "Cores/bazset.MachBreakers/bitstream.rbf_r": "2c22d52ea49f297afa13e05e3ef074f2bae3832ef51b9b9e300f0206a4104aeb"
   },
   "packaging_source": "Mach_Breakers/artwork/machbreakers.bin",
   "owner_approved": true,

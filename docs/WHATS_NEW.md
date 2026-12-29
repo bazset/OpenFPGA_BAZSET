@@ -1,3 +1,9 @@
+## December 29, 2026 - Mach Breakers 1.0.1
+
+- Fixed the black screen when starting the core again after Quit Core (issue #6). Owner-tested on Analogue Pocket.
+- Copy the new core files over the old ones. Your ROM and settings stay as they are.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip) · [Game guide](../Mach_Breakers/README.md)
+
 ## December 29, 2026 - The Outfoxies 1.0.1
 
 - Fixed the black screen when starting the core again after Quit Core (issue #6). Owner-tested on Analogue Pocket.

@@ -1,4 +1,4 @@
-BAZSET Mach Breakers - 1.0.0 / P001
+BAZSET Mach Breakers - 1.0.1 / P002
 1. Extract Cores, Assets and Platforms to the root of your Pocket SD card.
 2. Put your own machbrkr.zip (World version) and namcoc75.zip in one folder.
 3. Run BAZSET_MachBreakers_ROM_Builder.exe on Windows. Choose that folder,

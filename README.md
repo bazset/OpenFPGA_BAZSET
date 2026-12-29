@@ -357,8 +357,8 @@ Two-player arcade shooting challenges on Dragon Gun-related hardware. Owner acce
 <em>Sports · Horizontal</em><br>
 <strong>1 game</strong><br><br>
 Seven superhuman athletes and a run of impossible events. Namco’s sequel to Numan Athletics, owner-tested on Analogue Pocket.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Mach Breakers 1.0.0"></a><br>
-<sub>1.0.0 (P001) · Owner-tested</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Mach Breakers 1.0.1"></a><br>
+<sub>1.0.1 (P002) · Owner-tested</sub><br><br>
 <a href="Mach_Breakers/">Game guide</a> · <a href="Mach_Breakers/#pocket-setup">Setup</a> · <a href="Mach_Breakers/#play-controls">Controls</a> · <a href="Mach_Breakers/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/mach_breakers/marquee-color.jpg">Artwork</a>
 </td>
 </tr>

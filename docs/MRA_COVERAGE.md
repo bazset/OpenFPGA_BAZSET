@@ -46,7 +46,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Pac-Man](../Pac_Man/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Puckman Multi](../Puckman_Multi/mra/README.md) | 159 | All recipes byte-identical to the ROM Builder on real archives |
 | [The Outfoxies](../The_Outfoxies/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.1 ZIP |
-| [Mach Breakers](../Mach_Breakers/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Mach Breakers](../Mach_Breakers/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.1 ZIP |
 | [Diver Boy](../Diver_Boy/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [PlayChoice-10 Multicore](../PlayChoice10/mra/README.md) | 56 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
