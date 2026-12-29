@@ -1032,5 +1032,24 @@
   "packaging_source": "Konami82/artwork/konami82.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "pacificnovelty",
+  "name": "Pacific Novelty Multicore",
+  "kind": "Owner-supplied multicore marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "9ab29fc265efebca09af4c8191fda8314855f369565673b32588f92c264018ae",
+  "core_directory": "PacificNovelty",
+  "published_package": "PacificNovelty/PacificNovelty_Pocket.zip",
+  "platform_image": "Platforms/_images/pacificnovelty.bin",
+  "artwork_bin_sha256": "493277b612b9612fe007036860c383d517b2255c584db482b1b6beeb41d648c2",
+  "new_zip_sha256": "bc40193a7eabaf1eef259302e334c41cc757b9b84489b37fcdd534ef1818863a",
+  "new_zip_bytes": 720032,
+  "bitstream_sha256": {
+   "Cores/bazset.PacificNovelty/bitstream.rbf_r": "b7a978933d77042e97f8fcab7010404b7bf159cae175bea2f760b7151974a79d"
+  },
+  "packaging_source": "PacificNovelty/artwork/pacificnovelty.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

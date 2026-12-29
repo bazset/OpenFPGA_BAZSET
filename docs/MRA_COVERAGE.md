@@ -51,6 +51,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Konami 82](../Konami82/mra/README.md) | 86 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
 | [PlayChoice-10 Multicore](../PlayChoice10/mra/README.md) | 56 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
+| [Pacific Novelty Multicore](../PacificNovelty/mra/README.md) | 5 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
 | [Irem M75 Multicore](../IremM75/mra/README.md) | 21 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Technos 6502](../Technos6502/mra/README.md) | 26 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
 | [Technos 68000 Multicore](../Technos68K/mra/README.md) | 33 | Passed real ROM parity; MRA files beside each instance JSON in the v1.0.0 ZIP |

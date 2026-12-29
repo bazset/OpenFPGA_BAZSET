@@ -1,0 +1,18 @@
+<misterromdescription>
+  <name>Shark Attack</name>
+  <setname>sharkatt</setname>
+  <rom index="0" zip="sharkatt.zip"><part>01 00 00 00 7f 00 ff ff ff ff 00 01 80 80 80 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 01 03 04 13 14 05 06 0a 09 0b 0c 15 11 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7f 00 ff ff</part><part crc="c71505e9" name="sharkatt.0" />
+        <part crc="3e3abf70" name="sharkatt.1" />
+        <part crc="96ded944" name="sharkatt.2" />
+        <part crc="007283ae" name="sharkatt.3" />
+        <part crc="5cb114a7" name="sharkatt.4a" />
+        <part crc="1d88aaad" name="sharkatt.5" />
+        <part crc="c164bad4" name="sharkatt.6" />
+        <part crc="d78c4b8b" name="sharkatt.7" />
+        <part crc="5958476a" name="sharkatt.8" />
+        <part crc="4915eb37" name="sharkatt.9" />
+        <part crc="9d07cb68" name="sharkatt.10" />
+        <part crc="21edc962" name="sharkatt.11" />
+        <part crc="5dd8785a" name="sharkatt.12a" />
+    <part repeat="0x29800">00</part><part>f8 40 d4 73</part></rom>
+</misterromdescription>

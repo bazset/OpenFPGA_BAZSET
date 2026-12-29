@@ -157,3 +157,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Irem M75 Multicore: platform artwork supplied by the BAZSET owner. Images in `iremm75/` are simulation captures of the Pocket build.
 - PlayChoice-10: multicore marquee supplied by the owner.
 - Konami 82: multicore marquee supplied by the owner.
+- Pacific Novelty Multicore: multicore marquee supplied by the owner.

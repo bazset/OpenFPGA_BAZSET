@@ -1,0 +1,20 @@
+<misterromdescription>
+  <name>Thief</name>
+  <setname>thief</setname>
+  <rom index="0" zip="thief.zip"><part>01 01 00 01 00 00 ff ff ff ff 00 01 80 80 80 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 01 03 04 13 14 00 00 0a 09 0b 0c 15 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff</part><part crc="edbbf71c" name="t8a0ah0a" />
+        <part crc="85b4f6ff" name="t2662h2" />
+        <part crc="70478a82" name="tc162h4" />
+        <part crc="29de0425" name="t0cb4h6" />
+        <part crc="ea8dd847" name="tc707h8" />
+        <part crc="403c33b7" name="t857bh10" />
+        <part crc="4ca2748b" name="t606bh12" />
+        <part crc="22e7dcc3" name="tae4bh14" />
+        <part repeat="0x4000">00</part>
+        <part crc="fe865b2a" name="b8" />
+        <part crc="7ed5c923" name="c8" />
+        <part repeat="0x3C00">00</part>
+        <part crc="b48f0862" name="tdda7hh4" />
+        <part repeat="0x3000">00</part>
+        <part crc="928bd8ef" name="t079ahd4" />
+    <part repeat="0x1b000">00</part><part>90 a7 c9 1b</part></rom>
+</misterromdescription>

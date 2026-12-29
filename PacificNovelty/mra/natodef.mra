@@ -1,0 +1,26 @@
+<misterromdescription>
+  <name>NATO Defense</name>
+  <setname>natodef</setname>
+  <rom index="0" zip="natodef.zip"><part>01 01 00 03 00 00 ff ff ff ff 00 01 80 80 80 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 01 03 04 13 14 05 00 0a 09 0b 0c 15 11 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff</part><part crc="8397c787" name="p.n.m._inc._nato_062182_c317h_cpu_0.n1" />
+        <part crc="8cfbf26f" name="p.n.m._inc._nato_062182_21efh_cpu_2.l1" />
+        <part crc="b4c90fb2" name="p.n.m._inc._nato_062182_0a9eh_cpu_4.i1" />
+        <part crc="c6d0d35e" name="p.n.m._inc._nato_062182_dcc8h_cpu_6.g1" />
+        <part crc="e4b6c21e" name="p.n.m._inc._nato_062182_1a23h_cpu_8.n2" />
+        <part crc="888ecd42" name="p.n.m._inc._nato_062182_cbf8h_cpu_10.l2" />
+        <part crc="cf713bc9" name="p.n.m._inc._nato_062182_8c95h_cpu_12.i2" />
+        <part crc="4eef6bf4" name="p.n.m._inc._nato_062182_bb32h_cpu_14.g2" />
+        <part repeat="0x2000">00</part>
+        <part crc="65c3601b" name="p.n.m._inc._nato_062182_b312h_cpu_5.h1" />
+        <part repeat="0x1000">00</part>
+        <part crc="fe865b2a" name="nato_cop_b8.b8" />
+        <part crc="7ed5c923" name="nato_cop_c8.c8" />
+        <part repeat="0x3C00">00</part>
+        <part crc="b6d1623d" name="p.n.m._inc._nato_062182_f67ah_cop_h4.h4" />
+        <part crc="5302410d" name="p.n.m._inc._nato_060982_e987h_cop_j4.j4" />
+        <part crc="886c3f05" name="p.n.m._inc._nato_060982_629ch_cop_k4.k4" />
+        <part repeat="0x1000">00</part>
+        <part crc="39a868f8" name="p.n.m._inc._nato_062182_7058h_cop_d4.d4" />
+        <part crc="77cc9cfd" name="p.n.m._inc._nato_060982_59aah_cop_c4.c4" />
+        <part crc="b217909a" name="p.n.m._inc._nato_060982_71fch_cop_b4.b4" />
+    <part repeat="0x19000">00</part><part>42 b7 c9 05</part></rom>
+</misterromdescription>

@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROM and settings stay as they are.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip) · [Game guide](../Mach_Breakers/README.md)
 
+## December 29, 2026 - Pacific Novelty Multicore 1.0.0
+
+- Released Pacific Novelty Multicore 1.0.0 (Arcade Multi): Thief, Shark Attack, NATO Defense (two sets) and Mr. F. Lea, owner-tested on Analogue Pocket.
+- Windows ROM Builder and 5 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/PacificNovelty/PacificNovelty_Pocket.zip) - [Game guide](../PacificNovelty/README.md)
+
 ## December 29, 2026 - Konami 82 1.0.0
 
 - Released Konami 82 1.0.0 (Arcade Multi), 86 sets, owner-tested on Analogue Pocket.

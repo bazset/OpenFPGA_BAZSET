@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**60 released · 1 development / experimental · 61 total**
+**61 released · 1 development / experimental · 62 total**
 
 </div>
 
@@ -63,6 +63,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Namco System 1 Multicore](../NamcoSystem1/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.650 ns worst setup slack); not every set individually verified; no pause; high scores are not saved; games use their default DIP settings; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NamcoSystem1/NamcoSystem1_Pocket.zip) |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) | Released | 1.0.1 (P008) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Nintendo_8080/Nintendo8080_Pocket.zip) |
 | [Nintendo VS. System](../NintendoVS/) | Released | 1.0.0 | Horizontal | Owner-tested; timing passes (+1.062 ns worst setup slack); not every set individually verified; no save file, so high scores are not kept; no DIP switch menu; Dock and player 2 not verified; two-screen sets and Vs. Platoon are not supported | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NintendoVS/NintendoVS_Pocket.zip) |
+| [Pacific Novelty Multicore](../PacificNovelty/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.119 ns worst slack); nothing is saved (no high scores); two-player controls and Dock not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/PacificNovelty/PacificNovelty_Pocket.zip) |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | 🟢 Released | B02 (1.0.1) | Vertical (original ROT90) | Original arcade supports 2; Pocket not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Pack_n_Bang_Bang/PackNBangBang_Pocket.zip) |
 | [PlayChoice-10 Multicore](../PlayChoice10/) | Released | 1.0.0 | Horizontal | Owner-tested; timing passes (+0.122 ns worst slack); not every set individually verified; nothing is saved (including the Punch-Out!! battery save); light gun shooting and Dock not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/PlayChoice10/PlayChoice10_Pocket.zip) |
 | [Puckman Multi](../Puckman_Multi/) | Released | 1.1.1 | Per game | Owner-tested on Pocket including Ms. Pac-Man; other sets not individually verified; internal timing passes, +0.121 ns worst slack; external I/O unconstrained; Dock, player 2 and non-vertical rotation not verified; fixed DIP settings | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip) |
@@ -144,6 +145,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Namco System 1 Multicore](../NamcoSystem1/) | 51 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NamcoSystem1/BAZSET_NamcoSystem1_ROM_Builder.exe) · [MRAs](../NamcoSystem1/mra/README.md) | Assets/namcos1/common/ |
 | [Nintendo 8080 Arcade Collection](../Nintendo_8080/) |sheriff.zip, spacefev.zip, highsplt.zip, spacelnc.zip, helifire.zip, bandido.zip | [Guide](../Nintendo_8080/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Nintendo VS. System](../NintendoVS/) | 28 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NintendoVS/BAZSET_NintendoVS_ROM_Builder.exe) · [MRAs](../NintendoVS/mra/README.md) | Assets/nintendovs/common/ |
+| [Pacific Novelty Multicore](../PacificNovelty/) | 5 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/PacificNovelty/BAZSET_PacificNovelty_ROM_Builder.exe) - [MRAs](../PacificNovelty/mra/README.md) | Assets/pacificnovelty/common/ |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) | `packbang.zip` | [Guide](../Pack_n_Bang_Bang/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [PlayChoice-10 Multicore](../PlayChoice10/) | 56 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/PlayChoice10/BAZSET_PlayChoice10_ROM_Builder.exe) - [MRAs](../PlayChoice10/mra/README.md) | Assets/playchoice10/common/ |
 | [Puckman Multi](../Puckman_Multi/) | Your MAME sets (see guide) | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/BAZSET_PuckmanMulti_ROM_Builder.exe) · [MRAs](../Puckman_Multi/mra/README.md) | Assets/pacman_bf/common/roms/ |

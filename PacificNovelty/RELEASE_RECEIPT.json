@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "build": "P005 bitstream",
+  "owner_hardware_result": "Owner: P005 test pack, \"that fixed it\" on Analogue Pocket (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.PacificNovelty/bitstream.rbf_r": "b7a978933d77042e97f8fcab7010404b7bf159cae175bea2f760b7151974a79d"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "ROMs removed",
+  "zip_sha256": "bc40193a7eabaf1eef259302e334c41cc757b9b84489b37fcdd534ef1818863a",
+  "zip_bytes": 720032,
+  "builder_sha256": "b13064e78a8f4682adc58cbb84d2f72ebd43588cf731d0b860a10a43a1a1555f",
+  "rom_outputs_verified": 5,
+  "mra_sets": 5,
+  "mra_parity": "byte-identical to tested ROMs (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.119,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET. Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ]
+}
