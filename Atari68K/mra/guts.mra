@@ -1,0 +1,42 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Atari68K 1.0.0 -->
+  <name>Guts N' Glory</name>
+  <setname>guts</setname>
+  <rom index="0" zip="guts.zip"><part>02 00 00 00 ff ef ff 40 ff ff 80 80 80 80 80 80 06 05 00 07 00 00 00 00 00 00 00 00 00 00 00 00 0e 0d 00 0f 00 00 00 00 11 12 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 04 01 24 01 ff ff ff ff 44 01 00 00 ff ff ff ff 54 01 04 00 74 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ee965058" name="guts-alpha.bin" />
+        <part crc="b8d8d8da" name="guts-mo0.bin" />
+        <part crc="d01b5a7f" name="guts-mo1.bin" />
+        <part crc="4577b807" name="guts-mo2.bin" />
+        <part crc="4ab03c84" name="guts-mo3.bin" />
+        <part crc="04cae4fb" name="guts-mo4.bin" />
+        <part crc="c65322ec" name="guts-mo5.bin" />
+        <part crc="92602a5f" name="guts-mo6.bin" />
+        <part crc="71a1911d" name="guts-mo7.bin" />
+        <part crc="aa273234" name="guts-mo8.bin" />
+        <part crc="e85a12ef" name="guts-mo9.bin" />
+        <part crc="da1cc76f" name="guts-moa.bin" />
+        <part crc="246e7955" name="guts-mob.bin" />
+        <part crc="1764c272" name="guts-moc.bin" />
+        <part crc="8220f2f6" name="guts-mod.bin" />
+        <part crc="ee372eac" name="guts-moe.bin" />
+        <part crc="028ec56e" name="guts-mof.bin" />
+        <part crc="3afca24a" name="guts-hi0.50a" />
+        <part crc="a231f65d" name="guts-hi1.50b" />
+        <part crc="ce86cf23" name="guts-lo0.40a" />
+        <part crc="dbdd4910" name="guts-lo1.40b" />
+        <part crc="9fe065d7" name="guts-snd.10c" />
+        <part crc="92e9c35d" name="guts-adpcm0.1f" />
+        <part crc="0afddd3a" name="guts-adpcm1.1e" />
+        <part crc="1669fdb3" name="guts-pf0.bin" />
+        <part crc="135c41bd" name="guts-pf1.bin" />
+        <part crc="c0408d39" name="guts-pf2.bin" />
+        <part crc="577f25a6" name="guts-pf4.bin" />
+        <part crc="43cbc0e3" name="guts-pf5.bin" />
+        <part crc="03c096f4" name="guts-pf6.bin" />
+        <part crc="2f078b09" name="guts-pf8.bin" />
+        <part crc="7cb7302d" name="guts-pf9.bin" />
+        <part crc="a3919dae" name="guts-pfa.bin" />
+        <part crc="7c571ee8" name="guts-pfc.bin" />
+        <part crc="979af5b2" name="guts-pfd.bin" />
+        <part crc="bf384e4d" name="guts-pfe.bin" />
+    </rom>
+</misterromdescription>

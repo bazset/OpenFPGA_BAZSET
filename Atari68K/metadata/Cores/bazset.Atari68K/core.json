@@ -1,0 +1,51 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "atari68k"
+      ],
+      "shortname": "Atari68K",
+      "description": "Atari 68K Multicore (BAZFRAME)",
+      "author": "bazset",
+      "url": "https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Atari68K",
+      "version": "1.0.0",
+      "date_release": "2026-12-30"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "foodf",
+        "id": 0,
+        "filename": "foodf.rbf_r"
+      },
+      {
+        "name": "main",
+        "id": 1,
+        "filename": "main.rbf_r"
+      },
+      {
+        "name": "main2",
+        "id": 2,
+        "filename": "main2.rbf_r"
+      },
+      {
+        "name": "wide",
+        "id": 3,
+        "filename": "wide.rbf_r"
+      }
+    ]
+  }
+}

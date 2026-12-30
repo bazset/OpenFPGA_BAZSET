@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Atari68K 1.0.0 -->
+  <name>Bad Lands</name>
+  <setname>badlands</setname>
+  <rom index="0" zip="badlands.zip"><part>08 00 00 00 bf 40 00 ff ff ff 80 80 80 80 80 80 00 00 00 16 06 0e 00 00 12 11 00 00 00 00 00 00 05 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 00 50 00 ff ff ff ff 70 00 ff ff ff ff ff ff ff ff 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c15f629e" name="136074-1010.14r" />
+        <part crc="fb0b6717" name="136074-1011.10r" />
+        <part crc="0e26bff6" name="136074-1019.14t" />
+        <part crc="a3da5774" name="136074-1008.20f" />
+        <part crc="0e2e807f" name="136074-1009.17f" />
+        <part crc="aa03b4f3" name="136074-1006.27f" />
+        <part crc="99a20c2c" name="136074-1007.24f" />
+        <part crc="a05fd146" name="136074-1018.9c" />
+        <part crc="5d124c6c" name="136074-1012.4n" />
+        <part crc="b1ec90d6" name="136074-1013.2n" />
+        <part crc="248a6845" name="136074-1014.4s" />
+        <part crc="792296d8" name="136074-1015.2s" />
+        <part crc="878f7c66" name="136074-1016.4u" />
+        <part crc="ad0071a3" name="136074-1017.2u" />
+    </rom>
+</misterromdescription>

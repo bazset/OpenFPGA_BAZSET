@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "build": "0.3.0 bitstreams",
+  "owner_hardware_result": "Owner: all-games pack worked perfectly on Analogue Pocket (2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Atari68K/foodf.rbf_r": "cd869177348f48b2e2765017d0b01169d328bc19d5324fbaf919fa9c42e4ec3a",
+    "Cores/bazset.Atari68K/main.rbf_r": "6a295a85b4c3330a82575e112ba7c05e1ffba60740137c37a77c10271310b02a",
+    "Cores/bazset.Atari68K/main2.rbf_r": "2cdc8d738fac8054ee43db9e0c93727d8a7bcbe616a46b520be475d470484904",
+    "Cores/bazset.Atari68K/wide.rbf_r": "212328742782effc71a607a6bea99fbef9365e05dc6cebed40dd8c5caf173ff4"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, icon, About text, licence text, MRA recipes beside instance JSONs; ROMs removed",
+  "zip_sha256": "f236af3ea666e4371d7dd4ff2dd676beddb2fb315ce8ff9630bd6cebcd04cbfc",
+  "zip_bytes": 2929333,
+  "builder_sha256": "b8693134da3809cd9236f3dcc2d2f6b8ff86ec222a688b5336ef3c3410726322",
+  "rom_outputs_verified": 93,
+  "mra_sets": 93,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.889,
+  "permissions": "Core by RodimusFVC; permission to release on Pocket granted to BAZSET. Component notices in NOTICE.txt.",
+  "known_limits": [
+    "Xybots: Twist Left has no Pocket button (L is Pause), so you can only twist right",
+    "Vindicators and Vindicators Part II were built for twin sticks; the second tread is only partly controllable",
+    "Marble Madness, Road Runner, Road Blasters, Blasteroids and Bad Lands had analog controls; on Pocket they use the D-pad",
+    "If a game does not load after you played a different one, power the Pocket off and on",
+    "High scores and settings are not saved",
+    "DIP switches are fixed at the arcade defaults"
+  ],
+  "not_done": [
+    "per-set gameplay verification",
+    "Golden Rule 63 evidence gate"
+  ]
+}

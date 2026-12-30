@@ -1,0 +1,4 @@
+foodf.rbf_r: worst setup slack +3.521 ns, no negative slack in any reported check
+main.rbf_r: worst setup slack +0.889 ns, no negative slack in any reported check
+main2.rbf_r: worst setup slack +1.658 ns, no negative slack in any reported check
+wide.rbf_r: worst setup slack +1.895 ns, no negative slack in any reported check

@@ -1,0 +1,16 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Atari68K 1.0.0 -->
+  <name>Klax (Prototype Set 1)</name>
+  <setname>klaxp1</setname>
+  <rom index="0" zip="klaxp1.zip|klax.zip"><part>02 00 00 00 ff ff ff 40 ff ff 80 80 80 80 80 80 05 06 07 08 04 03 02 01 00 00 00 00 00 00 00 00 0d 0e 0f 10 0c 0b 0a 09 11 12 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 44 00 54 00 ff ff ff ff 64 00 00 00 ff ff ff ff 74 00 04 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="409d818e" name="klax125d" />
+        <part crc="a523c966" name="klaxprot.43s" />
+        <part crc="dbc678cd" name="klaxprot.76s" />
+        <part crc="af184754" name="klaxprot.47u" />
+        <part crc="7a56ffab" name="klaxprot.76u" />
+        <part crc="87ee72d1" name="klax_ft1.50a" />
+        <part crc="ba139fdb" name="klax_ft1.40a" />
+        <part crc="744734cb" name="klaxsnd.10c" />
+        <part crc="ba1e864f" name="klaxadp0.1f" />
+        <part crc="dec9a5ac" name="klaxadp1.1e" />
+    </rom>
+</misterromdescription>

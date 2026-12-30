@@ -49,6 +49,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Mach Breakers](../Mach_Breakers/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.1 ZIP |
 | [Diver Boy](../Diver_Boy/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Atari 68K Multicore](../Atari68K/mra/README.md) | 93 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Tehkan Z80 Multicore](../TehkanZ80/mra/README.md) | 61 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
 | [Dynamite Duke Multicore](../DynamiteDuke/mra/README.md) | 7 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
 | [Nichibutsu Armed F](../NichibutsuArmedF/mra/README.md) | 12 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |

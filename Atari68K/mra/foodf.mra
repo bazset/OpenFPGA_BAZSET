@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Atari68K 1.0.0 -->
+  <name>Food Fight</name>
+  <setname>foodf</setname>
+  <rom index="0" zip="foodf.zip"><part>03 00 00 00 ff 00 ff ff ff ff 80 80 80 80 80 80 11 12 13 14 16 05 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 07 00 0f 00 ff ff ff ff ff ff 00 00 17 00 02 00 ff ff 03 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c13c90eb" name="136020-109.6lm" />
+        <part crc="a4186b13" name="foodf.nv" />
+        <part repeat="0xF00">00</part>
+        <part crc="8870e3d6" name="136020-110.4e" />
+        <part crc="84372edf" name="136020-111.4d" />
+        <part crc="ef92dc5c" name="136020-302.9c" />
+        <part crc="ea596480" name="136020-204.9d" />
+        <part crc="95159a3e" name="136020-306.9e" />
+        <part crc="608690c9" name="136020-208.9f" />
+        <part crc="dfc3d5a8" name="136020-301.8c" />
+        <part crc="64b93076" name="136020-303.8d" />
+        <part crc="e6cff1b1" name="136020-305.8e" />
+        <part crc="17828dbb" name="136020-307.8f" />
+        <part crc="0aa962d6" name="136020-112.2p" />
+    </rom>
+</misterromdescription>

@@ -1248,5 +1248,26 @@
   "packaging_source": "TehkanZ80/artwork/tehkanz80.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "atari68k",
+  "name": "Atari 68K Multicore",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/atari68k/marquee-color.jpg",
+  "sha256": "f7657f2f104b2453e70ea45a1ef9ae59c5ef92d8614d10ae54d6addb534f92cd",
+  "core_directory": "Atari68K",
+  "published_package": "Atari68K/Atari68K_Pocket.zip",
+  "platform_image": "Platforms/_images/atari68k.bin",
+  "artwork_bin_sha256": "906967c3ad293850f0db68a381883ef95d7d81282db0268741812599240efbcc",
+  "new_zip_sha256": "f236af3ea666e4371d7dd4ff2dd676beddb2fb315ce8ff9630bd6cebcd04cbfc",
+  "new_zip_bytes": 2929333,
+  "bitstream_sha256": {
+   "Cores/bazset.Atari68K/foodf.rbf_r": "cd869177348f48b2e2765017d0b01169d328bc19d5324fbaf919fa9c42e4ec3a",
+   "Cores/bazset.Atari68K/main.rbf_r": "6a295a85b4c3330a82575e112ba7c05e1ffba60740137c37a77c10271310b02a",
+   "Cores/bazset.Atari68K/main2.rbf_r": "2cdc8d738fac8054ee43db9e0c93727d8a7bcbe616a46b520be475d470484904",
+   "Cores/bazset.Atari68K/wide.rbf_r": "212328742782effc71a607a6bea99fbef9365e05dc6cebed40dd8c5caf173ff4"
+  },
+  "packaging_source": "Atari68K/artwork/atari68k.bin",
+  "owner_approved": true
  }
 ]

@@ -1,0 +1,45 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Atari68K 1.0.0 -->
+  <name>Gauntlet II</name>
+  <setname>gaunt2</setname>
+  <rom index="0" zip="gaunt2.zip"><part>01 00 00 00 ff ff ff ff 48 ff 80 80 80 80 80 80 06 05 00 00 04 03 02 01 0e 0d 00 00 0c 0b 0a 09 45 44 00 00 43 42 41 40 4d 4c 00 00 4b 4a 49 48 00 00 00 00 00 00 00 00 54 17 12 11 00 00 00 00 01 64 00 94 00 ff ff ff ff c4 00 00 00 d4 00 ff ff ff ff 04 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="bddc3dfc" name="136043-1104.6p" />
+        <part crc="09df6e23" name="136043-1111.1a" />
+        <part crc="869330be" name="136037-112.1b" />
+        <part crc="e4c98f01" name="136043-1123.1c" offset="0x0" length="0x4000" />
+        <part crc="e4c98f01" name="136043-1123.1c" offset="0x0" length="0x4000" />
+        <part crc="33cb476e" name="136043-1113.1l" />
+        <part crc="29ef9882" name="136037-114.1mn" />
+        <part crc="c4857879" name="136043-1124.1p" offset="0x0" length="0x4000" />
+        <part crc="c4857879" name="136043-1124.1p" offset="0x0" length="0x4000" />
+        <part crc="f71e2503" name="136043-1115.2a" />
+        <part crc="11e0ac5b" name="136037-116.2b" />
+        <part crc="d9c2c2d1" name="136043-1125.2c" offset="0x0" length="0x4000" />
+        <part crc="d9c2c2d1" name="136043-1125.2c" offset="0x0" length="0x4000" />
+        <part crc="9e30b2e9" name="136043-1117.2l" />
+        <part crc="8bf3b263" name="136037-118.2mn" />
+        <part crc="a32c732a" name="136043-1126.2p" offset="0x0" length="0x4000" />
+        <part crc="a32c732a" name="136043-1126.2p" offset="0x0" length="0x4000" />
+        <part crc="46fe8743" name="136037-1307.9a" offset="0x4000" length="0x4000" />
+        <part crc="46fe8743" name="136037-1307.9a" offset="0x0" length="0x4000" />
+        <part repeat="0x14000">00</part>
+        <part crc="45dfda47" name="136043-1105.10a" />
+        <part crc="58a0a9a3" name="136043-1109.7a" offset="0x4000" length="0x4000" />
+        <part crc="58a0a9a3" name="136043-1109.7a" offset="0x0" length="0x4000" />
+        <part crc="ae301bba" name="136043-1121.6a" offset="0x4000" length="0x4000" />
+        <part crc="ae301bba" name="136043-1121.6a" offset="0x0" length="0x4000" />
+        <part crc="276e15c4" name="136037-1308.9b" offset="0x4000" length="0x4000" />
+        <part crc="276e15c4" name="136037-1308.9b" offset="0x0" length="0x4000" />
+        <part repeat="0x14000">00</part>
+        <part crc="343c029c" name="136043-1106.10b" />
+        <part crc="658f0da8" name="136043-1110.7b" offset="0x4000" length="0x4000" />
+        <part crc="658f0da8" name="136043-1110.7b" offset="0x0" length="0x4000" />
+        <part crc="e94aaa8a" name="136043-1122.6b" offset="0x4000" length="0x4000" />
+        <part crc="e94aaa8a" name="136043-1122.6b" offset="0x0" length="0x4000" />
+        <part repeat="0x4000">00</part>
+        <part crc="5c731006" name="136043-1120.16r" />
+        <part crc="dc3591e7" name="136043-1119.16s" />
+        <part crc="2964f76f" name="74s472-136037-101.7u" />
+        <part crc="4d4fec6c" name="74s472-136037-102.5l" />
+        <part crc="32ae1fa9" name="82s129-136043-1103.4r" />
+    </rom>
+</misterromdescription>

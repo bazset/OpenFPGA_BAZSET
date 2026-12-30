@@ -1,0 +1,47 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Atari68K 1.0.0 -->
+  <name>Marble Madness (Set 3)</name>
+  <setname>marble3</setname>
+  <rom index="0" zip="marble3.zip|marble.zip|atarisy1.zip"><part>05 00 00 00 7f 87 ff ff ff ff 80 80 80 80 80 80 13 14 00 00 00 00 00 00 11 12 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 49 00 ff ff ff ff 8d 00 00 00 04 00 ff ff ff ff ff ff 9d 00 02 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="7a29dc07" name="136032.104.f5" />
+        <part repeat="0x2000">00</part>
+        <part crc="2101b0ed" name="136033.118" />
+        <part crc="19f6e767" name="136033.119" />
+        <part repeat="0xC00">00</part>
+        <part crc="88d0be26" name="136032.205.l13" />
+        <part repeat="0x4000">00</part>
+        <part crc="9395804d" name="136033.201" />
+        <part crc="dafee7a2" name="136033.403" />
+        <part repeat="0x28000">00</part>
+        <part crc="f3b8745b" name="136033.107" />
+        <part crc="3c79ef05" name="136032.206.l12" />
+        <part repeat="0x4000">00</part>
+        <part crc="edd313f5" name="136033.202" />
+        <part crc="4d621731" name="136033.204" />
+        <part repeat="0x28000">00</part>
+        <part crc="e51eecaa" name="136033.108" />
+        <part repeat="0x8000">00</part>
+        <part crc="73fe2b46" name="136033.121" />
+        <part crc="03bf65c3" name="136033.122" />
+        <part crc="7a45f5c1" name="136033.137" />
+        <part crc="7e954a88" name="136033.138" />
+        <part repeat="0x200">FF</part>
+        <part crc="1eb1bb5f" name="136033.139" />
+        <part crc="8a82467b" name="136033.140" />
+        <part repeat="0x200">FF</part>
+        <part crc="52448965" name="136033.141" />
+        <part crc="b4a70e4f" name="136033.142" />
+        <part repeat="0x200">FF</part>
+        <part crc="7156e449" name="136033.143" />
+        <part crc="4c3e4c79" name="136033.144" />
+        <part repeat="0x200">FF</part>
+        <part crc="9062be7f" name="136033.145" />
+        <part crc="14566dca" name="136033.146" />
+        <part repeat="0xC400">FF</part>
+        <part crc="b6658f06" name="136033.149" />
+        <part repeat="0x4200">FF</part>
+        <part crc="84ee1c80" name="136033.151" />
+        <part repeat="0x4200">FF</part>
+        <part crc="daa02926" name="136033.153" />
+        <part repeat="0x19000">FF</part>
+    </rom>
+</misterromdescription>

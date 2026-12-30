@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Atari68K 1.0.0 -->
+  <name>Xybots (Rev 0)</name>
+  <setname>xybots0</setname>
+  <rom index="0" zip="xybots0.zip|xybots.zip"><part>06 00 00 00 ff ff f3 40 ff ff 80 80 80 80 80 80 14 0d 0f 0e 0c 0b 0a 09 13 05 07 06 04 03 02 01 00 00 00 00 00 00 00 00 12 11 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 82 00 9a 00 ff ff ff ff b2 00 00 00 ff ff ff ff ff ff 02 00 c2 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="59c028a2" name="136054-1101.5c" />
+        <part crc="315a4274" name="136054-1105.2e" />
+        <part crc="3d8c1dd2" name="136054-1106.2ef" />
+        <part crc="b7217da5" name="136054-1107.2f" />
+        <part crc="77ac65e1" name="136054-1108.2fj" />
+        <part crc="1b482c53" name="136054-1109.2jk" />
+        <part crc="99665ff4" name="136054-1110.2k" />
+        <part crc="416107ee" name="136054-1111.2l" />
+        <part repeat="0x10000">00</part>
+        <part crc="4b830ac4" name="136054-0112.17cd" />
+        <part crc="18b875f7" name="136054-0114.17b" />
+        <part crc="dcfbf8a7" name="136054-0113.19cd" />
+        <part crc="7f116360" name="136054-0115.19b" />
+        <part crc="3b9f155d" name="136054-0116.2k" />
+        <part crc="0d304e5b" name="136054-1102.12l" offset="0x0" length="0x8000" />
+        <part crc="0d304e5b" name="136054-1102.12l" offset="0x0" length="0x8000" />
+        <part crc="a514da1d" name="136054-1103.11l" />
+        <part repeat="0x10000">00</part>
+        <part crc="6b79154d" name="136054-1117.8l" />
+    </rom>
+</misterromdescription>
