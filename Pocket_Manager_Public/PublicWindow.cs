@@ -50,7 +50,9 @@ public sealed class PublicWindow:Form{
   string[] icons={"goblin","arcade","pocket","import","settings"};
   int[] pages={0,1,2,-1,3};
   for(int i=0;i<names.Length;i++){int n=pages[i];var nav=(ArcadeButton)ArcadeTheme.Button(names[i]);nav.NavIcon=ArcadeTheme.Image("nav/"+icons[i]+".png");nav.AutoSize=false;nav.SetBounds(10,62+i*45,170,37);nav.Click+=(sender,args)=>{if(n>=0){Navigate(n);return;}if(busy)return;using(var importer=new MraImportWindow(cat,rom.Text))importer.ShowDialog(this);};rail.Controls.Add(nav);}
-  var header=ArcadeTheme.Label("POCKET MANAGER",ArcadeTheme.Gold,ArcadeTheme.Font("Russo",23));header.Name="managerHeader";header.AutoEllipsis=false;top.Controls.Add(header);
+  var support=ArcadeTheme.Button("Support on Patreon",true);support.AutoSize=false;support.SetBounds(10,304,170,37);support.Click+=(s,e)=>BazsetLinks.Open(BazsetLinks.Patreon);var hub=ArcadeTheme.Button("BAZSET on GitHub");hub.AutoSize=false;hub.SetBounds(10,349,170,37);hub.Click+=(s,e)=>BazsetLinks.Open(BazsetLinks.Repo);rail.Controls.Add(support);rail.Controls.Add(hub);
+   var thanks=ArcadeTheme.Label("Enjoying these cores?\nPatreon support helps\nBAZSET make more.",ArcadeTheme.Muted,ArcadeTheme.Body(8));thanks.SetBounds(12,394,170,58);rail.Controls.Add(thanks);
+   var header=ArcadeTheme.Label("POCKET MANAGER",ArcadeTheme.Gold,ArcadeTheme.Font("Russo",23));header.Name="managerHeader";header.AutoEllipsis=false;top.Controls.Add(header);
   var titleFonts=new[]{header.Font,ArcadeTheme.Font("Russo",20),ArcadeTheme.Font("Russo",17),ArcadeTheme.Font("Russo",15)};
   Disposed+=(s,e)=>{foreach(var f in titleFonts)f.Dispose();};
   updateAll.Name="coreUpdateAllButton";updateAll.AutoSize=false;updateAll.Enabled=false;top.Controls.Add(updateAll);updateAll.Click+=async(o,e)=>await Work(false,Outdated());

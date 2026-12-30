@@ -4,7 +4,7 @@ using System.Reflection;
 [assembly: AssemblyCompany("BAZSET")]
 [assembly: AssemblyProduct("BAZSET Pocket Manager")]
 [assembly: AssemblyCopyright("BAZSET")]
-[assembly: AssemblyVersion("0.1.5.5")]
-[assembly: AssemblyFileVersion("0.1.5.5")]
+[assembly: AssemblyVersion("0.1.5.6")]
+[assembly: AssemblyFileVersion("0.1.5.6")]
 
 
