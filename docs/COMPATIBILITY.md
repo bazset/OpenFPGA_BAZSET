@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**65 released · 1 development / experimental · 66 total**
+**66 released · 1 development / experimental · 67 total**
 
 </div>
 
@@ -56,6 +56,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Konami 82](../Konami82/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.067 ns worst slack); not every set individually verified; Yie Ar Kung-Fu main set (Version J) and Tutankham II are not included yet; high scores are not saved; no DIP switch menu; Dock and players 2 to 4 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Konami82/Konami82_Pocket.zip) |
 | [Krull](../Krull/) | Released | 1.0.0 (P020) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Released | 1.0.1 (P001) | Mixed | Owner-tested P001; 76/76 timing checks passed, minimum slack +0.118 ns; Dock and multiplayer not independently verified. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip) |
+| [Leland Multicore](../Leland/) | Released | 1.0.0 | Horizontal | All six games owner-tested; timing passes; video is retimed from the arcade 65.95 Hz to 60 Hz; no save file, so settings and high scores are not kept; the operator service menu is not mapped; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Leland/Leland_Pocket.zip) |
 | [Locked 'n Loaded](../Locked_n_Loaded/) | Released | 1.0.0 (L002) | Horizontal | Owner accepted L002 for release; four internal timing corners pass. Detailed two-player, Dock and external-interface checks not independently logged. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Locked_n_Loaded/Locked_n_Loaded_Pocket.zip) |
 | [Mach Breakers](../Mach_Breakers/) | Released | 1.0.1 (P002) | Horizontal | Owner-tested P002; internal timing passes at four corners, +0.180 ns worst setup slack; memory timing uses assumed board delays; Dock and extra players not verified; high scores and settings are not saved | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/MachBreakers_Pocket.zip) |
 | [Meikyū Jima](../Meikyu_Jima/) | Released | 1.0.0 (B01/P004) | Horizontal | Owner-tested P004; timing passed; Dock/alternate-player operation not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Meikyu_Jima/MeikyuJima_Pocket.zip) |
@@ -142,6 +143,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Konami 82](../Konami82/) | 86 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Konami82/BAZSET_Konami82_ROM_Builder.exe) - [MRAs](../Konami82/mra/README.md) | Assets/konami82/common/ |
 | [Krull](../Krull/) | krull.zip | [Guide](../Krull/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/BAZSET_Kyugo_ROM_Builder.exe) · [MRAs](../Kyugo_Arcade_Collection/mra/README.md) | Assets/kyugo/common/ |
+| [Leland Multicore](../Leland/) | 6 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Leland/BAZSET_Leland_ROM_Builder.exe) - [MRAs](../Leland/mra/README.md) | Assets/leland/common/ |
 | [Locked 'n Loaded](../Locked_n_Loaded/) | `lockloadu.zip` (US; merged parent `lockload.zip` where required) | [Guide](../Locked_n_Loaded/ROM_BUILDER_GUIDE.md) | Windows GUI; LNL1 builder required (MRA raw reference only) |
 | [Mach Breakers](../Mach_Breakers/) | machbrkr.zip + namcoc75.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Mach_Breakers/BAZSET_MachBreakers_ROM_Builder.exe) · [MRAs](../Mach_Breakers/mra/README.md) | Assets/machbreakers/common/ |
 | [Meikyū Jima](../Meikyu_Jima/) | kikcubic.zip (Japan) | [Guide](../Meikyu_Jima/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |

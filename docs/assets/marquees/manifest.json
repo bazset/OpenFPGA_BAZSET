@@ -1129,5 +1129,25 @@
   "packaging_source": "SNK68/artwork/snk68.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "leland",
+  "name": "Leland Multicore",
+  "kind": "Owner-supplied Leland Multicore marquee with vehicle brand logos removed, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "383da912fa74b327226b364638d9f2be6b4db3404ba4e635687427412446951e",
+  "core_directory": "Leland",
+  "published_package": "Leland/Leland_Pocket.zip",
+  "platform_image": "Platforms/_images/leland.bin",
+  "artwork_bin_sha256": "915dc10402c4df5e078cb4d5e07720e8985d2fe676cc0758a937a4d1c7eae824",
+  "new_zip_sha256": "0d235219f4128c04557562727fca20051c779e93a912643abd411860bc5ce0ed",
+  "new_zip_bytes": 1592295,
+  "bitstream_sha256": {
+   "Cores/bazset.Leland/gen3.rbf_r": "684d78e7d8277ceb05a5fe3b6735b0c9763902dbc2b7745c4fffeefdeddd65e3",
+   "Cores/bazset.Leland/gen4.rbf_r": "044a2a71bee6136cc4acbb7ebd082e77a60c199c3635257f7b98c5b1dfa6d20a"
+  },
+  "packaging_source": "Leland/artwork/leland.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

@@ -1,0 +1,41 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "leland"
+      ],
+      "shortname": "Leland",
+      "description": "Leland Multicore",
+      "author": "bazset",
+      "url": "https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Leland",
+      "version": "1.0.0",
+      "date_release": "2026-12-30"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "gen3",
+        "id": 0,
+        "filename": "gen3.rbf_r"
+      },
+      {
+        "name": "gen4",
+        "id": 1,
+        "filename": "gen4.rbf_r"
+      }
+    ]
+  }
+}

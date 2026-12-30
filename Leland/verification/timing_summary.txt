@@ -1,0 +1,2 @@
+gen3.rbf_r: worst slack +0.125 ns, no negative slack in any reported check
+gen4.rbf_r: worst slack +0.054 ns, no negative slack in any reported check

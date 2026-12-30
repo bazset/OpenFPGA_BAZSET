@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstreams",
+  "owner_hardware_result": "Owner: \"this worked perfectly\" (T02, Analogue Pocket, 2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Leland/gen3.rbf_r": "684d78e7d8277ceb05a5fe3b6735b0c9763902dbc2b7745c4fffeefdeddd65e3",
+    "Cores/bazset.Leland/gen4.rbf_r": "044a2a71bee6136cc4acbb7ebd082e77a60c199c3635257f7b98c5b1dfa6d20a"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, menu art and icon, licence folder, MRA recipes; ROMs removed",
+  "zip_sha256": "0d235219f4128c04557562727fca20051c779e93a912643abd411860bc5ce0ed",
+  "zip_bytes": 1592295,
+  "builder_sha256": "0e7985845ef2f21362226a398ed1aea00c47065c32bea2a8fb335814555ae465",
+  "rom_outputs_verified": 6,
+  "mra_sets": 6,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.054,
+  "permissions": "Open-source licence: Arcade-Leland GPL-3.0-or-later with GPL-3.0 and MIT components; see NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots"
+  ]
+}
