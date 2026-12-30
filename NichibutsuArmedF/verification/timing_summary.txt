@@ -1,0 +1,1 @@
+armedf.rbf_r: worst slack +0.075 ns, no negative slack in any reported check

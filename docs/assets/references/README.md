@@ -165,3 +165,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Leland Multicore: Leland Multicore marquee supplied by the owner, vehicle brand logos removed.
 - Konami Scramble: multicore marquee supplied by the owner.
 - Nichibutsu M68000 Multicore: marquee supplied by the owner.
+- Nichibutsu Armed F: marquee supplied by the owner.

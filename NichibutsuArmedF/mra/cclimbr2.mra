@@ -1,0 +1,65 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu Armed F 1.0.0; from the upstream ArmedF MRA -->
+  <name>Crazy Climber 2 (Japan)</name>
+  <setname>cclimbr2</setname>
+  <rom index="0" zip="cclimbr2.zip">
+    <part>040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dbff000000000000000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="4.bin" crc="7922ea14" map="01" />
+      <part name="1.bin" crc="2ac7ed67" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="6.bin" crc="7905c992" map="01" />
+      <part name="5.bin" crc="47be6c1e" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="3.bin" crc="1fb110d6" map="01" />
+      <part name="2.bin" crc="0024c15b" map="10" />
+    </interleave>
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="7.bin" crc="cbdd3906" />
+    <part name="8.bin" crc="b2a613c0" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="17.bin" crc="e24bb2d7" />
+    <part name="18.bin" crc="56834554" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <interleave output="16">
+      <part name="15.bin" crc="4bf838be" map="01" />
+      <part name="13.bin" crc="6b6ec999" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="16.bin" crc="21a265c5" map="01" />
+      <part name="14.bin" crc="f426a4ad" map="10" />
+    </interleave>
+
+    
+    <part name="10.bin" crc="7f475266" />
+    <part repeat="0x8000"> ff</part>
+
+    
+    <part name="11.bin" crc="fe0175be" />
+    <part name="12.bin" crc="5ddf18f2" />
+    <part repeat="0x4000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part name="9.bin" crc="740d260f" />
+    <part repeat="0xc000"> ff</part>
+
+    
+    <part repeat="0x4000"> ff</part>
+
+    
+  </rom>
+</misterromdescription>

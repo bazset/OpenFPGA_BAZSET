@@ -1,0 +1,56 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu Armed F 1.0.0; from the upstream ArmedF MRA -->
+  <name>Tatakae! Big Fighter (Japan)</name>
+  <setname>bigfghtr</setname>
+  <rom index="0" zip="bigfghtr.zip|skyrobo.zip">
+    <part>030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfff000000000000000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="3.ic3" crc="e1e1f291" map="01" />
+      <part name="1.ic2" crc="1100d991" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="4.ic5" crc="2464a83b" map="01" />
+      <part name="2.ic4" crc="b47bbcd5" map="10" />
+    </interleave>
+
+    
+    <part name="5.13f" crc="d440a29f" />
+    <part name="6.15f" crc="27469a76" />
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part name="12.8a" crc="a5694ea9" />
+    <part name="11.6a" crc="10b74e2c" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <interleave output="16">
+      <part name="9.8d" crc="fe67800e" map="01" />
+      <part name="10.9d" crc="dcb828c4" map="10" />
+    </interleave>
+
+    
+    <part name="7.11c" crc="1809e79f" />
+    <part repeat="0x8000"> ff</part>
+
+    
+    <part name="8.17k" crc="0aeab61e" />
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part name="i8751.bin" crc="64a0d225" />
+    <part repeat="0xf000"> ff</part>
+
+    
+    <part repeat="0x4000"> ff</part>
+    <part repeat="0xc000"> ff</part>
+
+    
+    <part name="tf.13h" crc="81244757" />
+    <part repeat="0x3f00"> ff</part>
+
+    
+  </rom>
+</misterromdescription>

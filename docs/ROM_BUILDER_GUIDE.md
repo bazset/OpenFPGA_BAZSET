@@ -50,6 +50,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
 | [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Nichibutsu Armed F](../NichibutsuArmedF/) | `Platforms/_images/armedf.bin` | [View](assets/marquees/nichibutsuarmedf.png) |
 | [Nichibutsu M68000 Multicore](../NichibutsuM68000/) | `Platforms/_images/nichibutsu68k.bin` | [View](assets/marquees/nichibutsum68000.png) |
 | [Konami Scramble](../Konami_Scramble/) | `Platforms/_images/konami_scramble.bin` | [View](assets/marquees/konami_scramble.png) |
 | [Leland Multicore](../Leland/) | `Platforms/_images/leland.bin` | [View](assets/marquees/leland.png) |
@@ -181,6 +182,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mach Breakers](../Mach_Breakers/) — 1.0.1 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
 | [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [Nichibutsu Armed F](../NichibutsuArmedF/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/armedf/common/<set>.rom` |
 | [Nichibutsu M68000 Multicore](../NichibutsuM68000/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/nichibutsu68k/common/<set>.rom` |
 | [Konami Scramble](../Konami_Scramble/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/konami_scramble/common/<set>.rom` |
 | [Leland Multicore](../Leland/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/leland/common/<set>.rom` |

@@ -1,0 +1,59 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu Armed F 1.0.0; from the upstream ArmedF MRA -->
+  <name>Kozure Ookami (Japan)</name>
+  <setname>kozure</setname>
+  <rom index="0" zip="kozure.zip">
+    <part>010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cbff000000000000000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="kozure8.6e" crc="6bbfb1e6" map="01" />
+      <part name="kozure3.6h" crc="f9178ec8" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="kozure7.5e" crc="a7ee09bb" map="01" />
+      <part name="kozure2.5h" crc="236d820f" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="kozure6.3e" crc="9120e728" map="01" />
+      <part name="kozure1.3h" crc="345fe7a5" map="10" />
+    </interleave>
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="kozure5.15h" crc="0b510258" />
+    <part name="kozure4.14h" crc="fb8e13e6" />
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part name="kozure14.8a" crc="94a9c3d0" />
+    <part repeat="0x30000"> ff</part>
+
+    
+    <interleave output="16">
+      <part name="kozure12.8d" crc="15f4021d" map="01" />
+      <part name="kozure13.9d" crc="b3b6c753" map="10" />
+    </interleave>
+
+    
+    <part name="kozure9.11e" crc="e041356e" />
+    <part repeat="0x8000"> ff</part>
+
+    
+    <part name="kozure11.17k" crc="dba51e2d" />
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part name="kozure10.11c" crc="f48be21d" />
+    <part repeat="0xc000"> ff</part>
+
+    
+    <part name="n82s129an.11j" crc="81244757" />
+    <part repeat="0x3f00"> ff</part>
+
+    
+  </rom>
+</misterromdescription>

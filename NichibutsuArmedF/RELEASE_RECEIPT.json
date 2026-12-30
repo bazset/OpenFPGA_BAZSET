@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "build": "T04 bitstream",
+  "owner_hardware_result": "Owner: \"it works perfect now\" (T04, Analogue Pocket, 2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.NichibutsuArmedF/armedf.rbf_r": "ef6eff5d234bfcd38812481a2899b8e5055e4917f82bb2ed922fc8b7bb6506f1"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, icon, licence folder, MRA recipes; ROMs removed",
+  "zip_sha256": "655711644189325cbfdd1d52ca34ef45a16fd689d49d125585584beb675f1107",
+  "zip_bytes": 715992,
+  "builder_sha256": "89af3984d7094364267e4891d5886e222603b2391904c8cd8316e032ef23b3a3",
+  "rom_outputs_verified": 12,
+  "mra_sets": 12,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.075,
+  "permissions": "Open-source licence: va7deo/ArmedF GPL-2.0 with GPL-3.0, LGPL and T80 components; see NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate"
+  ]
+}

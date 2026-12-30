@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Nichibutsu Armed F 1.0.0
+
+- Released Nichibutsu Armed F 1.0.0 (Arcade Multi), 12 sets, owner-tested on Analogue Pocket.
+- Windows ROM Builder and 12 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NichibutsuArmedF/NichibutsuArmedF_Pocket.zip) - [Game guide](../NichibutsuArmedF/README.md)
+
 ## December 30, 2026 - Nichibutsu M68000 Multicore 1.0.0
 
 - Released Nichibutsu M68000 Multicore 1.0.0 (Arcade Multi), 10 sets, owner-tested on Analogue Pocket.

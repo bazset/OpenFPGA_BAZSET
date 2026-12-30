@@ -1,0 +1,61 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu Armed F 1.0.0; from the upstream ArmedF MRA -->
+  <name>Terra Force (US)</name>
+  <setname>terrafu</setname>
+  <rom index="0" zip="terrafu.zip|terraf.zip">
+    <part>0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008f3f000000000000000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="tf-8.6e" crc="fea6dd64" map="01" />
+      <part name="tf-3.6h" crc="02f9d05a" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="tf-7.4e" crc="fde8de7e" map="01" />
+      <part name="tf-2.4h" crc="db987414" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="tf-6.3e" crc="b91e9ba3" map="01" />
+      <part name="tf-1.3h" crc="d6e22375" map="10" />
+    </interleave>
+    <part repeat="0x30000"> ff</part>
+
+    
+    <part name="5.15h" crc="25d23dfd" />
+    <part name="4.13h" crc="b9b0fe27" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="15.8a" crc="2144d8e0" />
+    <part name="14.6a" crc="744f5c9e" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <interleave output="16">
+      <part name="tf-003.7d" crc="d74085a1" map="01" />
+      <part name="tf-002.9d" crc="148aa0c5" map="10" />
+    </interleave>
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="9.11e" crc="bc6f7cbc" />
+    <part repeat="0x8000"> ff</part>
+
+    
+    <part name="tf-001.17k" crc="eb6b4138" />
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part name="10.11c" crc="ac705812" />
+    <part repeat="0xc000"> ff</part>
+
+    
+    <part name="n82s129an.11j" crc="81244757" />
+    <part repeat="0x3f00"> ff</part>
+
+    
+  </rom>
+</misterromdescription>

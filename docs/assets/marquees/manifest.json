@@ -1187,5 +1187,24 @@
   "packaging_source": "NichibutsuM68000/artwork/nichibutsum68000.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "nichibutsuarmedf",
+  "name": "Nichibutsu Armed F",
+  "kind": "Owner-supplied Nichibutsu Armed F marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "4322e381d48da9b2fe7a43784bedefdbbcfa343dd9f8b023bcf1bd5ee2cd2419",
+  "core_directory": "NichibutsuArmedF",
+  "published_package": "NichibutsuArmedF/NichibutsuArmedF_Pocket.zip",
+  "platform_image": "Platforms/_images/armedf.bin",
+  "artwork_bin_sha256": "df9b372a69f108cf3190afcfe56fa6b1cfd9083990a07159b7893605b7bb09a9",
+  "new_zip_sha256": "655711644189325cbfdd1d52ca34ef45a16fd689d49d125585584beb675f1107",
+  "new_zip_bytes": 715992,
+  "bitstream_sha256": {
+   "Cores/bazset.NichibutsuArmedF/armedf.rbf_r": "ef6eff5d234bfcd38812481a2899b8e5055e4917f82bb2ed922fc8b7bb6506f1"
+  },
+  "packaging_source": "NichibutsuArmedF/artwork/nichibutsuarmedf.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

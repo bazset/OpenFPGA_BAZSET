@@ -1,0 +1,135 @@
+{
+ "game": "Nichibutsu Armed F",
+ "publisher": "Nichibutsu",
+ "core_version": "1.0.0",
+ "mame_version": "0.288",
+ "asset_directory": "Assets/armedf/common",
+ "variants": [
+  {
+   "title": "Armed F (Japan)",
+   "output": "armedf.rom",
+   "archives": [
+    "armedf.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"armedf.zip\">\n    <part>0200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009fcf000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"06.3d\" crc=\"0f9015e2\" map=\"01\" />\n      <part name=\"01.3f\" crc=\"816ff7c5\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"07.5d\" crc=\"5b3144a5\" map=\"01\" />\n      <part name=\"02.4f\" crc=\"fa10c29d\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"af_08.rom\" crc=\"d1d43600\" map=\"01\" />\n      <part name=\"af_03.rom\" crc=\"bbe1fe2d\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"af_04.rom\" crc=\"44d3af4f\" />\n    <part name=\"af_05.rom\" crc=\"92076cab\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"af_14.rom\" crc=\"8c5dc5a7\" />\n    <part name=\"af_13.rom\" crc=\"136a58a3\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"af_11.rom\" crc=\"b46c473c\" map=\"01\" />\n      <part name=\"af_12.rom\" crc=\"23cb6bfe\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"09.11c\" crc=\"5c6993d5\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"af_10.rom\" crc=\"c5eacb87\" />\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "fe230bdfa1e42b63be66e373eeee1922568ea478e221892909988d3dd2ae1bb1"
+  },
+  {
+   "title": "Armed F (Fillmore license)",
+   "output": "armedff.rom",
+   "archives": [
+    "armedff.zip",
+    "armedf.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"armedff.zip|armedf.zip\">\n    <part>0200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009fcf000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"af_06.rom\" crc=\"c5326603\" map=\"01\" />\n      <part name=\"af_01.rom\" crc=\"458e9542\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"af_07.rom\" crc=\"cc8517f5\" map=\"01\" />\n      <part name=\"af_02.rom\" crc=\"214ef220\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"af_08.rom\" crc=\"d1d43600\" map=\"01\" />\n      <part name=\"af_03.rom\" crc=\"bbe1fe2d\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"af_04.rom\" crc=\"44d3af4f\" />\n    <part name=\"af_05.rom\" crc=\"92076cab\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"af_14.rom\" crc=\"8c5dc5a7\" />\n    <part name=\"af_13.rom\" crc=\"136a58a3\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"af_11.rom\" crc=\"b46c473c\" map=\"01\" />\n      <part name=\"af_12.rom\" crc=\"23cb6bfe\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"af_09.rom\" crc=\"7025e92d\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"af_10.rom\" crc=\"c5eacb87\" />\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "4f060a2768cc488d37ec123eb384930251e1b1bed5fa1f00feadaa4bceb3da6c"
+  },
+  {
+   "title": "Terra Force",
+   "output": "terraf.rom",
+   "archives": [
+    "terraf.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"terraf.zip\">\n    <part>0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008f3f000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n    <part name=\"8.6e\" crc=\"fd58fa06\" map=\"01\" />\n    <part name=\"3.6h\" crc=\"54823a7d\" map=\"10\" />\n  </interleave>\n  <interleave output=\"16\">\n    <part name=\"7.4e\" crc=\"fde8de7e\" map=\"01\" />\n    <part name=\"2.4h\" crc=\"db987414\" map=\"10\" />\n  </interleave>\n  <interleave output=\"16\">\n    <part name=\"6.3e\" crc=\"a5bb8c3b\" map=\"01\" />\n    <part name=\"1.3h\" crc=\"d2de6d28\" map=\"10\" />\n  </interleave>\n  <part repeat=\"0x20000\"> ff</part>\n\n  \n  <part name=\"5.15h\" crc=\"25d23dfd\" />\n  <part name=\"4.13h\" crc=\"b9b0fe27\" />\n  <part repeat=\"0x20000\"> ff</part>\n\n  \n  <part name=\"15.8a\" crc=\"2144d8e0\" />\n  <part name=\"14.6a\" crc=\"744f5c9e\" />\n  <part repeat=\"0x20000\"> ff</part>\n\n  \n  <interleave output=\"16\">\n    <part name=\"12.7d\" crc=\"2d1f2ceb\" map=\"01\" />\n    <part name=\"13.9d\" crc=\"1d2f92d6\" map=\"10\" />\n  </interleave>\n  <part repeat=\"0x20000\"> ff</part>\n\n  \n  <part name=\"9.11e\" crc=\"bc6f7cbc\" />\n  <part repeat=\"0x8000\"> ff</part>\n\n  \n  <part name=\"11.17k\" crc=\"4407d475\" />\n\n  \n  <part repeat=\"0x10000\"> ff</part>\n\n  \n  <part repeat=\"0x10000\"> ff</part>\n\n  \n  <part name=\"10.11c\" crc=\"ac705812\" />\n  <part repeat=\"0xc000\"> ff</part>\n\n  \n  <part name=\"n82s129an.11j\" crc=\"81244757\" />\n  <part repeat=\"0x3f00\"> ff</part>\n\n  \n  </rom>",
+   "size": 1654912,
+   "sha256": "4a3446cbeca8baddd9e1ef94c2b34d81db6931c6dea6ecea9be5616800d5f7e8"
+  },
+  {
+   "title": "Terra Force (US)",
+   "output": "terrafu.rom",
+   "archives": [
+    "terrafu.zip",
+    "terraf.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"terrafu.zip|terraf.zip\">\n    <part>0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008f3f000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"tf-8.6e\" crc=\"fea6dd64\" map=\"01\" />\n      <part name=\"tf-3.6h\" crc=\"02f9d05a\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"tf-7.4e\" crc=\"fde8de7e\" map=\"01\" />\n      <part name=\"tf-2.4h\" crc=\"db987414\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"tf-6.3e\" crc=\"b91e9ba3\" map=\"01\" />\n      <part name=\"tf-1.3h\" crc=\"d6e22375\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x30000\"> ff</part>\n\n    \n    <part name=\"5.15h\" crc=\"25d23dfd\" />\n    <part name=\"4.13h\" crc=\"b9b0fe27\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"15.8a\" crc=\"2144d8e0\" />\n    <part name=\"14.6a\" crc=\"744f5c9e\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"tf-003.7d\" crc=\"d74085a1\" map=\"01\" />\n      <part name=\"tf-002.9d\" crc=\"148aa0c5\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"9.11e\" crc=\"bc6f7cbc\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"tf-001.17k\" crc=\"eb6b4138\" />\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"10.11c\" crc=\"ac705812\" />\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part name=\"n82s129an.11j\" crc=\"81244757\" />\n    <part repeat=\"0x3f00\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "bd44424bfa6fb397b272864995570d5f3609493249a31765e1abe1ae5402a1df"
+  },
+  {
+   "title": "Terra Force (Japan)",
+   "output": "terrafj.rom",
+   "archives": [
+    "terrafj.zip",
+    "terraf.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"terrafj.zip|terraf.zip\">\n    <part>0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008f3f000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"tfj-8.bin\" crc=\"b11a6fa7\" map=\"01\" />\n      <part name=\"tfj-3.bin\" crc=\"6c6aa7ed\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"tfj-7.bin\" crc=\"fde8de7e\" map=\"01\" />\n      <part name=\"tfj-2.bin\" crc=\"db987414\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"tfj-6.bin\" crc=\"4911dfbf\" map=\"01\" />\n      <part name=\"tfj-1.bin\" crc=\"93063d9a\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"5.15h\" crc=\"25d23dfd\" />\n    <part name=\"4.13h\" crc=\"b9b0fe27\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"15.8a\" crc=\"2144d8e0\" />\n    <part name=\"14.6a\" crc=\"744f5c9e\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"tfj-12.7d\" crc=\"d74085a1\" map=\"01\" />\n      <part name=\"tfj-13.9d\" crc=\"148aa0c5\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"9.11e\" crc=\"bc6f7cbc\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"11.17k\" crc=\"4407d475\" />\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"10.11c\" crc=\"ac705812\" />\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part name=\"n82s129an.11j\" crc=\"81244757\" />\n    <part repeat=\"0x3f00\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "2295eaef4b2bae1e2168e86db12c79fa08d30beda68464801d726e29ae9c1c67"
+  },
+  {
+   "title": "Legion - Spinner-87 (World ver 2.03)",
+   "output": "legion.rom",
+   "archives": [
+    "legion.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"legion.zip\">\n    <part>050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f7ef000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"lg3.bin\" crc=\"777e4935\" map=\"01\" />\n      <part name=\"lg1.bin\" crc=\"c4aeb724\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"legion.1d\" crc=\"c2e45e1e\" map=\"01\" />\n      <part name=\"legion.1b\" crc=\"c306660a\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x40000\"> ff</part>\n\n    \n    <part name=\"legion.1e\" crc=\"a9d70faf\" />\n    <part repeat=\"0x8000\"> ff</part>\n    <part name=\"legion.1f\" crc=\"f018313b\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"legion.1l\" crc=\"29b8adaa\" />\n    <part repeat=\"0x30000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"legion.1k\" crc=\"ff5a0db9\" map=\"01\" />\n      <part name=\"legion.1j\" crc=\"bae220c8\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"lg8.bin\" crc=\"e0596570\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"legion.1h\" crc=\"2ca4f7f0\" />\n    <part name=\"legion.1i\" crc=\"79f4a827\" />\n    <part repeat=\"0x4000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"lg7.bin\" crc=\"533e2b58\" />\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n\n    \n    <patch offset=\"0x508\">4e 71</patch>\n\n    \n    <patch offset=\"0x256\">00 01</patch>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "041b30aa5ad9a37961c4a3bc0529647f929f015ac2e9928d11dee78b0aada88d"
+  },
+  {
+   "title": "Chouji Meikyuu Legion (Japan ver 1.05, set 2)",
+   "output": "legionj2.rom",
+   "archives": [
+    "legionj2.zip",
+    "legion.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"legionj2.zip|legion.zip\">\n    <part>050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f7ef000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"legion.e5\" crc=\"d7efe310\" map=\"01\" />\n      <part name=\"legion.e1\" crc=\"b890da35\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"legion.1d\" crc=\"c2e45e1e\" map=\"01\" />\n      <part name=\"legion.1b\" crc=\"c306660a\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x40000\"> ff</part>\n\n    \n    <part name=\"legion.1e\" crc=\"a9d70faf\" />\n    <part repeat=\"0x8000\"> ff</part>\n    <part name=\"legion.1f\" crc=\"f018313b\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"legion.1l\" crc=\"29b8adaa\" />\n    <part repeat=\"0x30000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"legion.1k\" crc=\"ff5a0db9\" map=\"01\" />\n      <part name=\"legion.1j\" crc=\"bae220c8\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"legion.1g\" crc=\"c50b0125\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"legion.1h\" crc=\"2ca4f7f0\" />\n    <part name=\"legion.1i\" crc=\"79f4a827\" />\n    <part repeat=\"0x4000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"lg7.bin\" crc=\"533e2b58\" />\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "8bafa72c89d0fabbcc79f8a7a1771aa2440f4eb0d3b74ae34fa118586fb25995"
+  },
+  {
+   "title": "Kozure Ookami (Japan)",
+   "output": "kozure.rom",
+   "archives": [
+    "kozure.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"kozure.zip\">\n    <part>010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cbff000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"kozure8.6e\" crc=\"6bbfb1e6\" map=\"01\" />\n      <part name=\"kozure3.6h\" crc=\"f9178ec8\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"kozure7.5e\" crc=\"a7ee09bb\" map=\"01\" />\n      <part name=\"kozure2.5h\" crc=\"236d820f\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"kozure6.3e\" crc=\"9120e728\" map=\"01\" />\n      <part name=\"kozure1.3h\" crc=\"345fe7a5\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"kozure5.15h\" crc=\"0b510258\" />\n    <part name=\"kozure4.14h\" crc=\"fb8e13e6\" />\n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"kozure14.8a\" crc=\"94a9c3d0\" />\n    <part repeat=\"0x30000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"kozure12.8d\" crc=\"15f4021d\" map=\"01\" />\n      <part name=\"kozure13.9d\" crc=\"b3b6c753\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"kozure9.11e\" crc=\"e041356e\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"kozure11.17k\" crc=\"dba51e2d\" />\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"kozure10.11c\" crc=\"f48be21d\" />\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part name=\"n82s129an.11j\" crc=\"81244757\" />\n    <part repeat=\"0x3f00\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "bfca068e728878c4edd7783eff4dc03b449a0d50e4c48ebf3581b2c5fb716c1f"
+  },
+  {
+   "title": "Crazy Climber 2 (Japan)",
+   "output": "cclimbr2.rom",
+   "archives": [
+    "cclimbr2.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"cclimbr2.zip\">\n    <part>040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dbff000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"4.bin\" crc=\"7922ea14\" map=\"01\" />\n      <part name=\"1.bin\" crc=\"2ac7ed67\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"6.bin\" crc=\"7905c992\" map=\"01\" />\n      <part name=\"5.bin\" crc=\"47be6c1e\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"3.bin\" crc=\"1fb110d6\" map=\"01\" />\n      <part name=\"2.bin\" crc=\"0024c15b\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"7.bin\" crc=\"cbdd3906\" />\n    <part name=\"8.bin\" crc=\"b2a613c0\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"17.bin\" crc=\"e24bb2d7\" />\n    <part name=\"18.bin\" crc=\"56834554\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"15.bin\" crc=\"4bf838be\" map=\"01\" />\n      <part name=\"13.bin\" crc=\"6b6ec999\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"16.bin\" crc=\"21a265c5\" map=\"01\" />\n      <part name=\"14.bin\" crc=\"f426a4ad\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"10.bin\" crc=\"7f475266\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"11.bin\" crc=\"fe0175be\" />\n    <part name=\"12.bin\" crc=\"5ddf18f2\" />\n    <part repeat=\"0x4000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"9.bin\" crc=\"740d260f\" />\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "b24a1398ff17995e4b16597919a2aa18509b9b3dff5ad1ac2453bcfdacde6b06"
+  },
+  {
+   "title": "Crazy Climber 2 (Japan, Harder)",
+   "output": "cclimbr2a.rom",
+   "archives": [
+    "cclimbr2a.zip",
+    "cclimbr2.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"cclimbr2a.zip|cclimbr2.zip\">\n    <part>040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dbff000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"4a.bin\" crc=\"e1d3192c\" map=\"01\" />\n      <part name=\"1a.bin\" crc=\"3ef84974\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"6.bin\" crc=\"7905c992\" map=\"01\" />\n      <part name=\"5.bin\" crc=\"47be6c1e\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"3.bin\" crc=\"1fb110d6\" map=\"01\" />\n      <part name=\"2.bin\" crc=\"0024c15b\" map=\"10\" />\n    </interleave>\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"7.bin\" crc=\"cbdd3906\" />\n    <part name=\"8.bin\" crc=\"b2a613c0\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <part name=\"17.bin\" crc=\"e24bb2d7\" />\n    <part name=\"18.bin\" crc=\"56834554\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"15.bin\" crc=\"4bf838be\" map=\"01\" />\n      <part name=\"13.bin\" crc=\"6b6ec999\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"16.bin\" crc=\"21a265c5\" map=\"01\" />\n      <part name=\"14.bin\" crc=\"f426a4ad\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"10.bin\" crc=\"7f475266\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"11.bin\" crc=\"fe0175be\" />\n    <part name=\"12.bin\" crc=\"5ddf18f2\" />\n    <part repeat=\"0x4000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"9.bin\" crc=\"740d260f\" />\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "04c2de15b9a8bc0f08b92daee67209acad85a5ce45ac2a66fce017d1f88027d8"
+  },
+  {
+   "title": "Tatakae! Big Fighter (Japan)",
+   "output": "bigfghtr.rom",
+   "archives": [
+    "bigfghtr.zip",
+    "skyrobo.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"bigfghtr.zip|skyrobo.zip\">\n    <part>030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfff000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"3.ic3\" crc=\"e1e1f291\" map=\"01\" />\n      <part name=\"1.ic2\" crc=\"1100d991\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"4.ic5\" crc=\"2464a83b\" map=\"01\" />\n      <part name=\"2.ic4\" crc=\"b47bbcd5\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"5.13f\" crc=\"d440a29f\" />\n    <part name=\"6.15f\" crc=\"27469a76\" />\n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"12.8a\" crc=\"a5694ea9\" />\n    <part name=\"11.6a\" crc=\"10b74e2c\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"9.8d\" crc=\"fe67800e\" map=\"01\" />\n      <part name=\"10.9d\" crc=\"dcb828c4\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"7.11c\" crc=\"1809e79f\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"8.17k\" crc=\"0aeab61e\" />\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"i8751.bin\" crc=\"64a0d225\" />\n    <part repeat=\"0xf000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part name=\"tf.13h\" crc=\"81244757\" />\n    <part repeat=\"0x3f00\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "9226b93e499fe0971b235e29398ab9f8e24d0c24a6668491d9029d3486b10bef"
+  },
+  {
+   "title": "Sky Robo",
+   "output": "skyrobo.rom",
+   "archives": [
+    "skyrobo.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"skyrobo.zip\">\n    <part>030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfff000000000000000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"3\" crc=\"02d8ba9f\" map=\"01\" />\n      <part name=\"1\" crc=\"fcfd9e2e\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"4\" crc=\"37ced4b7\" map=\"01\" />\n      <part name=\"2\" crc=\"88d52f8e\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"5.13f\" crc=\"d440a29f\" />\n    <part name=\"6.15f\" crc=\"27469a76\" />\n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"12.8a\" crc=\"a5694ea9\" />\n    <part name=\"11.6a\" crc=\"10b74e2c\" />\n    <part repeat=\"0x20000\"> ff</part>\n\n    \n    <interleave output=\"16\">\n      <part name=\"9.8d\" crc=\"fe67800e\" map=\"01\" />\n      <part name=\"10.9d\" crc=\"dcb828c4\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"7\" crc=\"f556ef28\" />\n    <part repeat=\"0x8000\"> ff</part>\n\n    \n    <part name=\"8.17k\" crc=\"0aeab61e\" />\n\n    \n    <part repeat=\"0x10000\"> ff</part>\n\n    \n    <part name=\"i8751.bin\" crc=\"64a0d225\" />\n    <part repeat=\"0xf000\"> ff</part>\n\n    \n    <part repeat=\"0x4000\"> ff</part>\n    <part repeat=\"0xc000\"> ff</part>\n\n    \n    <part name=\"tf.13h\" crc=\"81244757\" />\n    <part repeat=\"0x3f00\"> ff</part>\n\n    \n  </rom>",
+   "size": 1654912,
+   "sha256": "a056c3d5dce0fedbefb10b16d29ba6a28fa57b952839c8457748ddc15ed0ca77"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu Armed F 1.0.0; from the upstream ArmedF MRA -->
+  <name>Chouji Meikyuu Legion (Japan ver 1.05, set 2)</name>
+  <setname>legionj2</setname>
+  <rom index="0" zip="legionj2.zip|legion.zip">
+    <part>050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f7ef000000000000000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="legion.e5" crc="d7efe310" map="01" />
+      <part name="legion.e1" crc="b890da35" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="legion.1d" crc="c2e45e1e" map="01" />
+      <part name="legion.1b" crc="c306660a" map="10" />
+    </interleave>
+    <part repeat="0x40000"> ff</part>
+
+    
+    <part name="legion.1e" crc="a9d70faf" />
+    <part repeat="0x8000"> ff</part>
+    <part name="legion.1f" crc="f018313b" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="legion.1l" crc="29b8adaa" />
+    <part repeat="0x30000"> ff</part>
+
+    
+    <interleave output="16">
+      <part name="legion.1k" crc="ff5a0db9" map="01" />
+      <part name="legion.1j" crc="bae220c8" map="10" />
+    </interleave>
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="legion.1g" crc="c50b0125" />
+    <part repeat="0x8000"> ff</part>
+
+    
+    <part name="legion.1h" crc="2ca4f7f0" />
+    <part name="legion.1i" crc="79f4a827" />
+    <part repeat="0x4000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part name="lg7.bin" crc="533e2b58" />
+    <part repeat="0xc000"> ff</part>
+
+    
+    <part repeat="0x4000"> ff</part>
+
+    
+  </rom>
+</misterromdescription>

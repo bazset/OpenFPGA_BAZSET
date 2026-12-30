@@ -1,0 +1,64 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu Armed F 1.0.0; from the upstream ArmedF MRA -->
+  <name>Legion - Spinner-87 (World ver 2.03)</name>
+  <setname>legion</setname>
+  <rom index="0" zip="legion.zip">
+    <part>050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f7ef000000000000000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="lg3.bin" crc="777e4935" map="01" />
+      <part name="lg1.bin" crc="c4aeb724" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="legion.1d" crc="c2e45e1e" map="01" />
+      <part name="legion.1b" crc="c306660a" map="10" />
+    </interleave>
+    <part repeat="0x40000"> ff</part>
+
+    
+    <part name="legion.1e" crc="a9d70faf" />
+    <part repeat="0x8000"> ff</part>
+    <part name="legion.1f" crc="f018313b" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="legion.1l" crc="29b8adaa" />
+    <part repeat="0x30000"> ff</part>
+
+    
+    <interleave output="16">
+      <part name="legion.1k" crc="ff5a0db9" map="01" />
+      <part name="legion.1j" crc="bae220c8" map="10" />
+    </interleave>
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="lg8.bin" crc="e0596570" />
+    <part repeat="0x8000"> ff</part>
+
+    
+    <part name="legion.1h" crc="2ca4f7f0" />
+    <part name="legion.1i" crc="79f4a827" />
+    <part repeat="0x4000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part name="lg7.bin" crc="533e2b58" />
+    <part repeat="0xc000"> ff</part>
+
+    
+    <part repeat="0x4000"> ff</part>
+
+    
+    <patch offset="0x508">4e 71</patch>
+
+    
+    <patch offset="0x256">00 01</patch>
+
+    
+  </rom>
+</misterromdescription>

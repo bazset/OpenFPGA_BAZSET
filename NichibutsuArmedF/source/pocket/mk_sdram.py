@@ -1,0 +1,27 @@
+# mk_sdram.py <base> <out> : BAZFRAME's proven ddram_sdram.sv retimed for 72 MHz (tRCD 2 clocks, tRC, tRFC, refresh)
+import sys
+s = open(sys.argv[1]).read().replace('\r\n', '\n')
+def sub(a, b, n=1):
+    global s
+    assert s.count(a) == n, (a, s.count(a))
+    s = s.replace(a, b)
+sub('module ddram_sdram #(', 'module af_sdram #(')
+sub('int INIT_N = 12000, parameter int REF_N = 370', 'int INIT_N = 18000, parameter int REF_N = 500')
+sub("logic        c_v = 1'b0, c_we = 1'b0;", "logic        c_v = 1'b0, c_we = 1'b0, c_p = 1'b0;")
+sub('!c_v && bank_t[p_ba] == 0', '!c_v && !c_p && bank_t[p_ba] == 0')
+sub('!p_go && !c_v && !wr_on', '!p_go && !c_v && !c_p && !wr_on')
+sub("c_v <= 1'b1; c_we <= p_we;", "c_p <= 1'b1; c_we <= p_we;")
+sub("        {dram_ras_n, dram_cas_n, dram_we_n} <= NOP;\n", "        {dram_ras_n, dram_cas_n, dram_we_n} <= NOP;\n        c_p <= 1'b0;\n        if (c_p) c_v <= 1'b1;\n")
+sub("p_v <= 1'b0; c_v <= 1'b0;", "p_v <= 1'b0; c_v <= 1'b0; c_p <= 1'b0;")
+sub("bank_t[p_ba] <= 4'd9;", "bank_t[p_ba] <= 4'd13;")
+sub("bank_t[p_ba] <= 4'd6;", "bank_t[p_ba] <= 4'd11;")
+sub("ref_wait <= 4'd5;", "ref_wait <= 4'd8;")
+# 72 MHz read capture: the SDRAM clock runs 9.5 ns late, and the data is taken one FPGA clock later than at 50 MHz
+sub("logic  [5:0] cap = '0;", "logic  [6:0] cap = '0;")
+sub("logic  [5:0] last = '0;", "logic  [6:0] last = '0;")
+sub("cap  <= {cap[4:0], 1'b0};", "cap  <= {cap[5:0], 1'b0};")
+sub("last <= {last[4:0], 1'b0};", "last <= {last[5:0], 1'b0};")
+sub("if (cap[2] || cap[3] || cap[4] || cap[5]) dout", "if (cap[3] || cap[4] || cap[5] || cap[6]) dout")
+sub("if (last[5]) dout_ready", "if (last[6]) dout_ready")
+sub("beats in dq_i at t+2 .. t+5", "beats in dq_i at t+3 .. t+6")
+open(sys.argv[2], 'w').write(s)

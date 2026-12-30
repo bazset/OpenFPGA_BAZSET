@@ -1,0 +1,59 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu Armed F 1.0.0; from the upstream ArmedF MRA -->
+  <name>Armed F (Japan)</name>
+  <setname>armedf</setname>
+  <rom index="0" zip="armedf.zip">
+    <part>0200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009fcf000000000000000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="06.3d" crc="0f9015e2" map="01" />
+      <part name="01.3f" crc="816ff7c5" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="07.5d" crc="5b3144a5" map="01" />
+      <part name="02.4f" crc="fa10c29d" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="af_08.rom" crc="d1d43600" map="01" />
+      <part name="af_03.rom" crc="bbe1fe2d" map="10" />
+    </interleave>
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="af_04.rom" crc="44d3af4f" />
+    <part name="af_05.rom" crc="92076cab" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <part name="af_14.rom" crc="8c5dc5a7" />
+    <part name="af_13.rom" crc="136a58a3" />
+    <part repeat="0x20000"> ff</part>
+
+    
+    <interleave output="16">
+      <part name="af_11.rom" crc="b46c473c" map="01" />
+      <part name="af_12.rom" crc="23cb6bfe" map="10" />
+    </interleave>
+
+    
+    <part name="09.11c" crc="5c6993d5" />
+    <part repeat="0x8000"> ff</part>
+
+    
+    <part name="af_10.rom" crc="c5eacb87" />
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part repeat="0x10000"> ff</part>
+
+    
+    <part repeat="0x4000"> ff</part>
+    <part repeat="0xc000"> ff</part>
+
+    
+    <part repeat="0x4000"> ff</part>
+
+    
+  </rom>
+</misterromdescription>
