@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "f72996cc36f920cedf38af6a49da49bf363acf19",
+ "revision": "cd8f1f3764532e0102f8575974e7cd92e421e1d8",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -12274,6 +12274,576 @@
    "artwork_sha256": "e16785d20e6ee50f3d3c2073063a5d69ee798babe19234cd7bdb7197c68cdc19",
    "artwork_size": 316233,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/konami82-e16785d20e6ee50f.jpg"
+  },
+  {
+   "id": "konami_scramble",
+   "title": "Konami Scramble",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/cd8f1f3764532e0102f8575974e7cd92e421e1d8/Konami_Scramble/KonamiScramble_Pocket.zip",
+   "package_sha256": "9d921aa80110aff4f75dbe2185ba30bad297685d6f072bc88aa675d4b568d014",
+   "package_size": 444761,
+   "core_ids": [
+    "bazset.KonamiScramble"
+   ],
+   "platform_ids": [
+    "konami_scramble"
+   ],
+   "files": [
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Agent Super Bond (Super Cobra conversion, not encrypted).json",
+     "sha256": "2d3cb968b4a8421d6905bd34ade6b16e9b3ec9b20b55eebd5eb7ff08f9b69cc2",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Agent Super Bond (Super Cobra conversion, not encrypted).mra",
+     "sha256": "da15123051710232283cb9259580f4f7734b293f74aa77af79b435c8bd690778",
+     "size": 1205
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Amidar (Scramble).json",
+     "sha256": "3fd5cd9adfe7e29f9b4f0e762e8314eb88e83ecd42fae9c4a2b683f821799a3b",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Amidar (Scramble).mra",
+     "sha256": "459920b1d632a6aeac3d754083b145489481d6c4229c514392655d8965a8baad",
+     "size": 1419
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Anteater.json",
+     "sha256": "bd3b339ae094ec1c03a8635feb0f5db07caacbfa4ba9f4ff59cf59d2e67a856b",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Anteater.mra",
+     "sha256": "3ca760e23c54e670bc7997ef447813a780f935b7767d81b2b3dd83180681a28d",
+     "size": 1199
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Armored Car.json",
+     "sha256": "aa010f01b47f6699bf7ee867e087eb5baa0919bdd0ebc233370f59c76c8e4a44",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Armored Car.mra",
+     "sha256": "f3c343293688cd7a612c82f7ba04235f4c72f5526ae6e468668bc194ef68994c",
+     "size": 1209
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Battle of Atlantis.json",
+     "sha256": "7905c4d4787edf5efe69b1f1be08f6059d8e8d783637c51a6b399fd222449e87",
+     "size": 254
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Battle of Atlantis.mra",
+     "sha256": "4447a3cc4525944781d502b3c1222684b3f3805dc3531c791969375a55566f57",
+     "size": 1715
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Calipso.json",
+     "sha256": "526ab6c4181026a17bfbf3e10d05cb04cf1be692375fca73ac5f3431c022fe95",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Calipso.mra",
+     "sha256": "dd690f85a7e39fd6adb9296de9611dfa78641398b36b57a860a51ab2afcbd0d9",
+     "size": 1231
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Cavelon.json",
+     "sha256": "c407d7891703ffa40662181766a09318a9f50677b257eff9504fcb2d274b0600",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Cavelon.mra",
+     "sha256": "74da459ea32e44d6026dca4c89654aece85f57c8bd9cecce9aa868b051268133",
+     "size": 1059
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Dark Planet.json",
+     "sha256": "b8877d335bf8f81b56ba40788b00d3cad96250b482ae5c60ceeacc29cf4694fa",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Dark Planet.mra",
+     "sha256": "fa629101aa69427b493a2976f75079cbcef75afa62b60289d03718b5f0bcb117",
+     "size": 1184
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Frogger (Konami Bugfixed).json",
+     "sha256": "96b1f0ac944817f264a08feecf714b92eab24a13971fc7c161e826f3fc3813aa",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Frogger (Konami Bugfixed).mra",
+     "sha256": "93dea0bd79fa65cf8e9a439caa8e2e9c1fd94e0f8c42afe2b919a63f98fe4a83",
+     "size": 1536
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Lost Tomb.json",
+     "sha256": "e52411f567ca5471f4212c3a5ee062128d43e5fb18ce711034033eee8ed8942a",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Lost Tomb.mra",
+     "sha256": "3777a34e90b54209990b88a2e44bbd8b806eef95e9e210a522d45359856fdb7e",
+     "size": 1145
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Mars.json",
+     "sha256": "dea6ab923de159766018e0df837964e370713bac165487069804d7cb2df9cab3",
+     "size": 249
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Mars.mra",
+     "sha256": "d527540cccbfddb0a6cab7e80cf9f59c4f12e30be06d7a373774a36ae7544883",
+     "size": 1470
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Mighty Monkey (Scramble Hardware) [bl].json",
+     "sha256": "7119c17f9ddb0ce5b0b2aae93e0f1251c9a620c448ba88ffeed98da496cce0d1",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Mighty Monkey (Scramble Hardware) [bl].mra",
+     "sha256": "96a885d603526c9da5a49854cffabd8c6c7d64252d34a050cf78fdaea4185bde",
+     "size": 1189
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Minefield.json",
+     "sha256": "1b64d83b21145f7500ab1b0a1862afe8a55a25d2d6ebbfc8c71ad0e4dc5139b2",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Minefield.mra",
+     "sha256": "fc75f851feb9f8bc52c06a6a2acebfac332147621eb512ffe3ae23802a421970",
+     "size": 1185
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Moon War.json",
+     "sha256": "249317314a397c979ad6dc65a362ddcc5c5f5458bb1e48a486ec70f3bd20d89d",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Moon War.mra",
+     "sha256": "ad1c452038f087373d4d3b7ffa132463587abbc7358a92a2a4f8aa4148161416",
+     "size": 1307
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Rescue.json",
+     "sha256": "8b722df74a959ebfeb68cee3e6a039422306df559ae4f09fbb9c6eb41abb8887",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Rescue.mra",
+     "sha256": "889b4743dfa768d54313c31cd086ed302d6acc98eafedbfd8219f0e32ebd34b6",
+     "size": 1277
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Scramble (Stern, Set 1).json",
+     "sha256": "8317be9aabb15c2488f3a061879a74465a7436864dc3e101350fb88f2ad03170",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Scramble (Stern, Set 1).mra",
+     "sha256": "2ecce48394e897e8ec73162de4af1852c8b4618b00b1dc83b177195b9e60eb59",
+     "size": 1449
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Speed Coin.json",
+     "sha256": "d97e41100c3c4c756f85844be8ec860ac069df843b752b9535a59bc67a26f247",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Speed Coin.mra",
+     "sha256": "1324972c9160426cd45583ed977b0086e206002f2a43d1fc1a5b94df0f4c1e71",
+     "size": 1256
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Strategy X.json",
+     "sha256": "6c0d3540b99c886ff722e7fdfd39a6d178c1c917990c817828f73ea836c55252",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Strategy X.mra",
+     "sha256": "22a91b77f976d8e66832e9c8d85f35a63af4685bf7e1de64856a9c917096f589",
+     "size": 1193
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Super Cobra.json",
+     "sha256": "f86688db54b4ebfdaa4bac9b48126ab0888c7bbd2fefbfe384e24ff1cc063edf",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Super Cobra.mra",
+     "sha256": "a85d5c373873d25309cc349521225300fb0b5e8e394ebe8e67f7d7d21277ecc1",
+     "size": 1189
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Tazz-Mania (Set 1).json",
+     "sha256": "2f38b0cdc92e9a1d1827e9d130af74133dd5d262549bb4123378ed5788466332",
+     "size": 253
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Tazz-Mania (Set 1).mra",
+     "sha256": "a819db13da1e0f86829debad9f58ea793348829488f4ca45691e6c19d47a3c2a",
+     "size": 1111
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/The End.json",
+     "sha256": "2da8cf506785244c340cd4b236659c04ae147d613395e60f86f4c6b65cea6a65",
+     "size": 251
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/The End.mra",
+     "sha256": "1f15cffa890a38a6290716de131ce31e28ab4c8d185b3488240e894230d9d438",
+     "size": 1596
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Turtles.json",
+     "sha256": "2f078596f67aa23b03608ef8d69df37f86a178a8d2c873d00a79a143094b77d9",
+     "size": 252
+    },
+    {
+     "path": "Assets/konami_scramble/bazset.KonamiScramble/Turtles.mra",
+     "sha256": "e67fe795d2e703a63267e35fde54810234f7604073bc8e8c33bd60acf782478d",
+     "size": 1183
+    },
+    {
+     "path": "Assets/konami_scramble/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/core.json",
+     "sha256": "8b23d1f645a1a3447278c02c3f543362c3cd9d345b465fb0f1959b27dcf0116e",
+     "size": 775
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/data.json",
+     "sha256": "362ecb3a6164d9ee55f5223584c7a5f63a60a30b64cd081d628081b2b8ac0fa8",
+     "size": 531
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/info.txt",
+     "sha256": "43a02a9f3e1d57ed371b746678f6adabd970f1ff43c773ea538a9832a61a7740",
+     "size": 138
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/input.json",
+     "sha256": "4bd3efdfe4b60897c3ba693101070f5f5f3d44a98f706ed4f3d95d5b4249073b",
+     "size": 913
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/licenses/COPYING.txt",
+     "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+     "size": 35823
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/licenses/LICENSE.txt",
+     "sha256": "e879788e8b902ec62974ec5069ce4ebef3e9488bdafe88ed171db1dc0db6ce52",
+     "size": 12104
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/scramble.rbf_r",
+     "sha256": "a7f7d7802ca57352a8b300497aa94e1e725b21f8d20bf613f160bbb612bbc399",
+     "size": 1120508
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.KonamiScramble/video.json",
+     "sha256": "ac9e3388c97eaa5bd961827662041e2e34fc48e56381ba0fcacc166b55558b27",
+     "size": 633
+    },
+    {
+     "path": "Platforms/_images/konami_scramble.bin",
+     "sha256": "ac35414351b0a2c3e86c0fc9d9b32d8dc6e822176d95269b750b25bd9efcb8bc",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/konami_scramble.json",
+     "sha256": "5e83bb0c8c5c1c3fd5076aa88acfc703ac18383faf9fa0cc3c24737c9372db44",
+     "size": 133
+    }
+   ],
+   "adapter": "adapters/by-sha256/3637ef9b5a46c64b6833c84c0ca09af8b5f4f842f54a86878d7572e86fb13996/konami_scramble.exe",
+   "adapter_sha256": "3637ef9b5a46c64b6833c84c0ca09af8b5f4f842f54a86878d7572e86fb13996",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Agent Super Bond (Super Cobra conversion, not encrypted)",
+     "output": "Assets/konami_scramble/common/superbona.rom",
+     "canonical_output": "Assets/konami_scramble/common/superbona.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "superbon.zip",
+      "superbona.zip"
+     ],
+     "sha256": "470b02fa0af45b470cefafcae1e58c9b5f3db6ebd591e98dc3b2228bce82f417",
+     "size": 57504
+    },
+    {
+     "title": "Amidar (Scramble)",
+     "output": "Assets/konami_scramble/common/amidars.rom",
+     "canonical_output": "Assets/konami_scramble/common/amidars.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "amidar.zip",
+      "amidars.zip"
+     ],
+     "sha256": "a723f53d25b5e01a0abaf74b3b5842ad9f6d43a7aec13f276bd9e1bf6d9c1dcf",
+     "size": 57504
+    },
+    {
+     "title": "Anteater",
+     "output": "Assets/konami_scramble/common/anteater.rom",
+     "canonical_output": "Assets/konami_scramble/common/anteater.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "anteater.zip"
+     ],
+     "sha256": "29e4faf259a65f078ee4dc12359e49754621e81f5ffa99e797c5d1d6e0108eef",
+     "size": 57504
+    },
+    {
+     "title": "Armored Car",
+     "output": "Assets/konami_scramble/common/armorcar.rom",
+     "canonical_output": "Assets/konami_scramble/common/armorcar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "armorcar.zip"
+     ],
+     "sha256": "928b005427d63f648bbf9bdb6596595333225b0047fd0ea675215d55b67b7382",
+     "size": 57504
+    },
+    {
+     "title": "Battle of Atlantis",
+     "output": "Assets/konami_scramble/common/atlantis2.rom",
+     "canonical_output": "Assets/konami_scramble/common/atlantis2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "atlantis.zip",
+      "atlantis2.zip"
+     ],
+     "sha256": "5872685c334513d7eb61aa0d0a7c85cc2eb895682cb5570be25fe2220b3cca49",
+     "size": 57504
+    },
+    {
+     "title": "Calipso",
+     "output": "Assets/konami_scramble/common/calipso.rom",
+     "canonical_output": "Assets/konami_scramble/common/calipso.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "calipso.zip"
+     ],
+     "sha256": "6d77dc7eca9b7d8a7bb014c5aad9afe0e300e036f2cc093e718dc3912c1fc979",
+     "size": 57504
+    },
+    {
+     "title": "Cavelon",
+     "output": "Assets/konami_scramble/common/cavelon.rom",
+     "canonical_output": "Assets/konami_scramble/common/cavelon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cavelon.zip"
+     ],
+     "sha256": "9303e5135d4f2c2fa69678062325637bbe49c6b733e9b09e8d1603a863b46b24",
+     "size": 57504
+    },
+    {
+     "title": "Dark Planet",
+     "output": "Assets/konami_scramble/common/darkplnt.rom",
+     "canonical_output": "Assets/konami_scramble/common/darkplnt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "darkplnt.zip"
+     ],
+     "sha256": "15e82b445ed7a6ecd170069cf0a853afab7be484df69a34e14583380aa72d4d9",
+     "size": 57504
+    },
+    {
+     "title": "Frogger (Konami Bugfixed)",
+     "output": "Assets/konami_scramble/common/frogger.rom",
+     "canonical_output": "Assets/konami_scramble/common/frogger.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "frogger.zip",
+      "froggers2.zip"
+     ],
+     "sha256": "ffed969982acb97cf14e946b968147b043c49f047f71822cdb8d48677eb29755",
+     "size": 57504
+    },
+    {
+     "title": "Lost Tomb",
+     "output": "Assets/konami_scramble/common/losttomb.rom",
+     "canonical_output": "Assets/konami_scramble/common/losttomb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "losttomb.zip"
+     ],
+     "sha256": "01cef7f98bbfdbcf56a000cffbb30e4288bfde8315b686c618d20b977e61e57a",
+     "size": 57504
+    },
+    {
+     "title": "Mars",
+     "output": "Assets/konami_scramble/common/mars.rom",
+     "canonical_output": "Assets/konami_scramble/common/mars.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mars.zip"
+     ],
+     "sha256": "858fba79052df0230fd8f235d29820b7433f91003b4d62f7a8516e71e68b5ba5",
+     "size": 57504
+    },
+    {
+     "title": "Mighty Monkey (Scramble Hardware) [bl]",
+     "output": "Assets/konami_scramble/common/mimonscr.rom",
+     "canonical_output": "Assets/konami_scramble/common/mimonscr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mimonkey.zip"
+     ],
+     "sha256": "ce6e5d21bf2b76368034cd01b3ef656c61a49bf6a012d3031457d26c1066099c",
+     "size": 57504
+    },
+    {
+     "title": "Minefield",
+     "output": "Assets/konami_scramble/common/minefld.rom",
+     "canonical_output": "Assets/konami_scramble/common/minefld.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "minefld.zip"
+     ],
+     "sha256": "34e0a9a9ceacde55b04203721d235922550e9fb0f17a69fccd9c53f46cd00bd9",
+     "size": 57504
+    },
+    {
+     "title": "Moon War",
+     "output": "Assets/konami_scramble/common/moonwar.rom",
+     "canonical_output": "Assets/konami_scramble/common/moonwar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "moonwar.zip"
+     ],
+     "sha256": "27e043f8ca407e2243f05f6e6ec67627a7fed5641e259a4b065094b3fe92d7dd",
+     "size": 57504
+    },
+    {
+     "title": "Rescue",
+     "output": "Assets/konami_scramble/common/rescue.rom",
+     "canonical_output": "Assets/konami_scramble/common/rescue.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rescue.zip"
+     ],
+     "sha256": "76afe5596ba014710b9835c28c43e9f8b9a915e1218613a593fe66d79ce74dbb",
+     "size": 57504
+    },
+    {
+     "title": "Scramble (Stern, Set 1)",
+     "output": "Assets/konami_scramble/common/scramble.rom",
+     "canonical_output": "Assets/konami_scramble/common/scramble.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "scramble.zip",
+      "scrambles.zip"
+     ],
+     "sha256": "47c1032c60558af3ccb69f719a57acb0ecae9384d669df671487355bf6631c3e",
+     "size": 57504
+    },
+    {
+     "title": "Speed Coin",
+     "output": "Assets/konami_scramble/common/spdcoin.rom",
+     "canonical_output": "Assets/konami_scramble/common/spdcoin.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spdcoin.zip"
+     ],
+     "sha256": "02d8adbde6bb91ac75a57180455209a2fa7fd76d952fd54ea32069bfa8e674f2",
+     "size": 57504
+    },
+    {
+     "title": "Strategy X",
+     "output": "Assets/konami_scramble/common/stratgyx.rom",
+     "canonical_output": "Assets/konami_scramble/common/stratgyx.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "stratgyx.zip"
+     ],
+     "sha256": "6c990ae8c6b51f8b01c65e905469f31489b86ddc4ad5693fabf45f71c17905ca",
+     "size": 57536
+    },
+    {
+     "title": "Super Cobra",
+     "output": "Assets/konami_scramble/common/scobra.rom",
+     "canonical_output": "Assets/konami_scramble/common/scobra.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "scobra.zip"
+     ],
+     "sha256": "3e5e3eaf8dfbaf787e8a6c483229035adc2179f6f7dfe181ed6ed81fb72ca977",
+     "size": 57504
+    },
+    {
+     "title": "Tazz-Mania (Set 1)",
+     "output": "Assets/konami_scramble/common/tazmania.rom",
+     "canonical_output": "Assets/konami_scramble/common/tazmania.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tazmania.zip"
+     ],
+     "sha256": "3fbfc8c3edf423783a7dafacec6c3c0508745da6e2416b5b8708755d776ac292",
+     "size": 57504
+    },
+    {
+     "title": "The End",
+     "output": "Assets/konami_scramble/common/theend.rom",
+     "canonical_output": "Assets/konami_scramble/common/theend.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "theend.zip"
+     ],
+     "sha256": "6333bd5440bcb28425d13e41e850ba77981faae7a9684ef21b2793ad70819ecb",
+     "size": 57504
+    },
+    {
+     "title": "Turtles",
+     "output": "Assets/konami_scramble/common/turtles.rom",
+     "canonical_output": "Assets/konami_scramble/common/turtles.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "turtles.zip"
+     ],
+     "sha256": "73eb437170ef98b2fa183824b42a41d762bc77567bf8734545a69e18fd0038da",
+     "size": 57504
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Konami",
+   "description": "Scramble, Super Cobra, Frogger, Amidar and more. 22 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "539aed71b8ec4708c118eec4b3b71f6addf0036365cef7b197042fc2e8b38f11",
+   "artwork_size": 379405,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/konami_scramble-539aed71b8ec4708.jpg"
   },
   {
    "id": "krull",
@@ -37126,7 +37696,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T14:04:52.783728+00:00",
+ "generated_at": "2026-12-30T14:12:12.251737+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
