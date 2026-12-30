@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Pocket Manager 0.1.5.6
+
+- A game's Details screen now has a button to its GitHub page.
+- Support on Patreon and BAZSET on GitHub buttons added.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/releases/tag/pocket-manager-public-v0.1.5.6)
+
 ## December 30, 2026 - Irem M62 1.0.3
 
 - The Pocket menu now says **Irem M62 Multicore**. Menu name only; the FPGA bitstream and your ROM files are unchanged.
