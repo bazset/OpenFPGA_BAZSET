@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "32b138a58ab267de9bfd9967ab4bc190a751bb88",
+ "revision": "3006969983c6a7618e4ce64a4c37b6b21e30418f",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -33737,6 +33737,524 @@
    "first_release_at": "2026-12-13T20:11:38+00:00"
   },
   {
+   "id": "williams",
+   "title": "Williams Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/3006969983c6a7618e4ce64a4c37b6b21e30418f/Williams/Williams_Pocket.zip",
+   "package_sha256": "809046d807846fc40fc7fa0cd92ef266cc610505aa072855b9ab79ce1fb60181",
+   "package_size": 763174,
+   "core_ids": [
+    "bazset.Williams"
+   ],
+   "platform_ids": [
+    "williamsmulti"
+   ],
+   "files": [
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Alien Arena.json",
+     "sha256": "a3416af97f8a1cec6a7bdab783e09f41fc50de535ec70778d587434b245410c7",
+     "size": 253
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Alien Arena.mra",
+     "sha256": "eb7b1f14160395ace8b49099471d863073c6f4b8ce9209e17f2e266adc987150",
+     "size": 1326
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Blaster.json",
+     "sha256": "ae3ddfc8e276b64c3ec39edbce948db94645459b049832c872ce8bfe4fd8c0fe",
+     "size": 253
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Blaster.mra",
+     "sha256": "8c9662c8a981d0e8b165d50f688842aaaee137ae913818fc5bd50a529507b5c4",
+     "size": 4737
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Bubbles.json",
+     "sha256": "0ac5b4128a34319e9f33fc250cf64971c404381dffc86351b757acb275fba145",
+     "size": 253
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Bubbles.mra",
+     "sha256": "340f15aa7229b081db431ccd813e235ef7d1adba506fdd88dbb1b1769219c4c6",
+     "size": 4351
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Colony 7.json",
+     "sha256": "5911e1f7c61e7275eb58007d83eaa630266d9b92eb160787be52dd37b634c7da",
+     "size": 253
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Colony 7.mra",
+     "sha256": "abf2f6ced38c95e565793aba53c5d6f902e6ddbe1b94f1cb8c69eb2b72da99e1",
+     "size": 1326
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Conquest.json",
+     "sha256": "03934cbc445a13fdcfbd4edeb72bc09886c982763cfc76722ec30b66cb82c412",
+     "size": 254
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Conquest.mra",
+     "sha256": "e5adb3495d8329d481bef4be69f34b45bcd3d082cf1145a30b5aab0c4c5e03ee",
+     "size": 1277
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Defender.json",
+     "sha256": "d6caf185df701852a99f14909ae76a7f73847842e42a4a326f0a41c7e495f324",
+     "size": 254
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Defender.mra",
+     "sha256": "4eac20b353651e5455e77d5f463f6d67c7bb7ff93a670a22b2d8cbcc1c5f891f",
+     "size": 1938
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Inferno.json",
+     "sha256": "14c52213f2a1ead04a093ba5ea144a4beb38a6764b1d71c120cc46ed2d8a72f8",
+     "size": 253
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Inferno.mra",
+     "sha256": "921df2ab2941a00f28a5280dd7858329df57ad0f828c4a4d3de346564e57fbd7",
+     "size": 4649
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Jin.json",
+     "sha256": "cd6d31ec59bce3009db8313f078e35ee723f6ba7c470f709d3077d3b49508172",
+     "size": 249
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Jin.mra",
+     "sha256": "b09e29f2221eac6e443826ac4abb06cf54b8d475f712f467fbdf966808ad3792",
+     "size": 1103
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Joust 2 - Survival Of The Fittest.json",
+     "sha256": "5de2c14b4961f84a3c042f75d021130ef2f4f334a1dd740b6639ec749642c716",
+     "size": 252
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Joust 2 - Survival Of The Fittest.mra",
+     "sha256": "ce2cf1210284a73700d898ade1085200ed5b620f5b48cedf291bbdd99784a0bc",
+     "size": 5571
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Joust.json",
+     "sha256": "91d53e08f6c34a2b913f858359f75bd3f15f56e7eb65ac533e184729d506c362",
+     "size": 251
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Joust.mra",
+     "sha256": "d74ea74a9d04155e0f77c6bf7e49e58145f0b68ceecd4a820025fbd4b0e847bc",
+     "size": 4336
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Lotto Fun.json",
+     "sha256": "c787e0fe4501ddaba86e9b07af69685d6b3bfde8be5f3afd69bd490a594c158a",
+     "size": 254
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Lotto Fun.mra",
+     "sha256": "24babdb43a3cdf96a7920dce9c1603eb423b1d6ffaa97ef8c93f2e6c1ae35fd5",
+     "size": 2308
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Mayday.json",
+     "sha256": "eeee79ab8a19fb66a9775755ecb9a99794b8935ca4c19694266ef28064149f0b",
+     "size": 252
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Mayday.mra",
+     "sha256": "bd5a0a68523b91675bdede96c3c2899eef241bdbdc699090abc7fb411b2d1be4",
+     "size": 1753
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Mystic Marathon.json",
+     "sha256": "83f40cc5338ac231de78aa7198a04ef98a315dcccc5bde1424a2981b6eff6e2f",
+     "size": 253
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Mystic Marathon.mra",
+     "sha256": "8431889c9f9d165ad2f43c8ce1f135a7b74a5f386fb0ec09de57e213ffebaba2",
+     "size": 4810
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/PlayBall.json",
+     "sha256": "45e5d266adb147d3cdc83fca8cbf335c52f17b224c1156c3b768353afa3304cf",
+     "size": 254
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/PlayBall.mra",
+     "sha256": "6510de3d1f98003d6e6cf2fe93b72a9db191fdb88d690855e0402bfe63c9ee7f",
+     "size": 2045
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Robotron 2084.json",
+     "sha256": "80d4b98e3fd3762f1608f54f6a13e5abacce67fd4c1fd723ddd290141758b6a2",
+     "size": 254
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Robotron 2084.mra",
+     "sha256": "7b73c94a6344f9ac6c68db38d014bb0532cb77b3a447a99816e177312eed2bcc",
+     "size": 4359
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Sinistar.json",
+     "sha256": "1f907fdff04ba49e3ddc080235e7267df7b37f5e94163a325208b98e9a282912",
+     "size": 254
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Sinistar.mra",
+     "sha256": "edcdf57f020908267009c0e3d8bbba850eca8a68fd304cac55eff7b26b48f0c5",
+     "size": 2382
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Speed Ball.json",
+     "sha256": "32871d20e592c1619b63df2accadfa6cfb21f840c500d5b2ac7ce25f2a3ef58e",
+     "size": 253
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Speed Ball.mra",
+     "sha256": "a9c880e1830fa9fafda4a0834eb81a2029ef27fbb9dc3d27ee72b391b5a62c18",
+     "size": 2013
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Splat.json",
+     "sha256": "2d87b1224a410b29365c338a0d39b9ecc21f228c13123741f85e63a69d75b1ba",
+     "size": 251
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Splat.mra",
+     "sha256": "70f6f7139c6271cd0d68fae57c69c1536199b034e5b03885ff220d54261bfb2c",
+     "size": 4369
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Stargate.json",
+     "sha256": "c10cb43769ad64085fc542b88b359ac26e31a71c09c551f7edf8f91c67112255",
+     "size": 254
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Stargate.mra",
+     "sha256": "b9810eab758e0042ea030dbb51ba1e800c4cd508d8fa992ebc3bbd63cbfce366",
+     "size": 4448
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Turkey Shoot.json",
+     "sha256": "5e49f57f5ed9e33d0ef801ebbaf9fd4fe11d5d6f3932bb43c5efc43b93a800ad",
+     "size": 252
+    },
+    {
+     "path": "Assets/williamsmulti/bazset.Williams/Turkey Shoot.mra",
+     "sha256": "18cbf5891234a20c18a34bea8cadb4ba665b360cb8b823ce23b4fa667bd5a501",
+     "size": 3800
+    },
+    {
+     "path": "Assets/williamsmulti/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Williams/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Williams/core.json",
+     "sha256": "d7409d99401c1572c1bf996ebb36c5772464c0a4ba8358923e5ec166452c86bd",
+     "size": 789
+    },
+    {
+     "path": "Cores/bazset.Williams/data.json",
+     "sha256": "e277cf9eb509f305ed4019c6bf40ddb3ed9ec1d1c2fafeecb57c94236af85a23",
+     "size": 555
+    },
+    {
+     "path": "Cores/bazset.Williams/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Williams/info.txt",
+     "sha256": "e516988270846a84fb6af7ba9225624ba259137727fe390da2a169d1b390ed01",
+     "size": 132
+    },
+    {
+     "path": "Cores/bazset.Williams/input.json",
+     "sha256": "603b8d35d62100df4a20a2d9eacd73a96eef40b4812615d0ce5bc51ed3e441a1",
+     "size": 1036
+    },
+    {
+     "path": "Cores/bazset.Williams/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Williams/licenses/LICENSE.txt",
+     "sha256": "434bf29bbacb628f6e0df7881f41417acce7d803eaf7b6dc248f36add83746f5",
+     "size": 16467
+    },
+    {
+     "path": "Cores/bazset.Williams/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Williams/video.json",
+     "sha256": "c6eaa77fb21ab16287a9c1ee5d6a4390079be879e7702d6457441c7f09490b12",
+     "size": 1243
+    },
+    {
+     "path": "Cores/bazset.Williams/williams.rbf_r",
+     "sha256": "32e6125655899f73c07e5d9db4699a73da36575c808bf2b6de9c9e33258ff64d",
+     "size": 1847124
+    },
+    {
+     "path": "Platforms/_images/williamsmulti.bin",
+     "sha256": "958fa65150641892bb7a4fa9063f511bfd4a2b4c8ab740a6b2d60d934cb74d4c",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/williamsmulti.json",
+     "sha256": "e7529f6fbf297b7feca01c3d082cdf5cb2deb1784554e8c4411d22569c400a85",
+     "size": 138
+    }
+   ],
+   "adapter": "adapters/by-sha256/10bc23d34c01c559ea8e898b9baa26ad78e3b7a6a839cecc94f3a29c82028aeb/williams.exe",
+   "adapter_sha256": "10bc23d34c01c559ea8e898b9baa26ad78e3b7a6a839cecc94f3a29c82028aeb",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Alien Arena",
+     "output": "Assets/williamsmulti/common/alienar.rom",
+     "canonical_output": "Assets/williamsmulti/common/alienar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "alienar.zip"
+     ],
+     "sha256": "588ed7e6d7456f9c32d116044152d537048216b2a3988642598ff541a5979291",
+     "size": 622592
+    },
+    {
+     "title": "Blaster",
+     "output": "Assets/williamsmulti/common/blaster.rom",
+     "canonical_output": "Assets/williamsmulti/common/blaster.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blaster.zip"
+     ],
+     "sha256": "17177fe099fd9ad343b3f66d8e9096e7f326f7a115a40cc775e660f5c4d62109",
+     "size": 622592
+    },
+    {
+     "title": "Bubbles",
+     "output": "Assets/williamsmulti/common/bubbles.rom",
+     "canonical_output": "Assets/williamsmulti/common/bubbles.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bubbles.zip"
+     ],
+     "sha256": "53f47ce01c6d7515dda6c10bf588ed4c3f963ae30770e8e0176914538305943f",
+     "size": 622592
+    },
+    {
+     "title": "Colony 7",
+     "output": "Assets/williamsmulti/common/colony7.rom",
+     "canonical_output": "Assets/williamsmulti/common/colony7.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "colony7.zip"
+     ],
+     "sha256": "d68fc38d91111847dc21df5cbc8fc705421d9a974d3d7f44134b7368d465eb16",
+     "size": 622592
+    },
+    {
+     "title": "Conquest",
+     "output": "Assets/williamsmulti/common/conquest.rom",
+     "canonical_output": "Assets/williamsmulti/common/conquest.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "conquest.zip"
+     ],
+     "sha256": "78befc3f65dccb2218ef7767e434ebae3911f1f82d0fabeb4eab94046311e422",
+     "size": 622592
+    },
+    {
+     "title": "Defender",
+     "output": "Assets/williamsmulti/common/defender.rom",
+     "canonical_output": "Assets/williamsmulti/common/defender.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "defender.zip"
+     ],
+     "sha256": "34d826b1021a912894942af3073b7e2de89f0071ed3c20b4211421e2679a4fa4",
+     "size": 622592
+    },
+    {
+     "title": "Inferno",
+     "output": "Assets/williamsmulti/common/inferno.rom",
+     "canonical_output": "Assets/williamsmulti/common/inferno.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "inferno.zip"
+     ],
+     "sha256": "6bf9fc810c7ba01592c4aa3a3a1eb140a93f409a6779dc13d76d788e84a8b902",
+     "size": 622592
+    },
+    {
+     "title": "Jin",
+     "output": "Assets/williamsmulti/common/jin.rom",
+     "canonical_output": "Assets/williamsmulti/common/jin.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "jin.zip"
+     ],
+     "sha256": "ab230a88080a7317e9ff9928f39c538ea1772d23e3c85251b47c87f46a81ee96",
+     "size": 622592
+    },
+    {
+     "title": "Joust 2 - Survival Of The Fittest",
+     "output": "Assets/williamsmulti/common/joust2.rom",
+     "canonical_output": "Assets/williamsmulti/common/joust2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "joust2.zip"
+     ],
+     "sha256": "604302f655de0ff36c79bec7d49f2ae190b5044b7bcb9277ff083b47610dcad1",
+     "size": 622592
+    },
+    {
+     "title": "Joust",
+     "output": "Assets/williamsmulti/common/joust.rom",
+     "canonical_output": "Assets/williamsmulti/common/joust.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "joust.zip"
+     ],
+     "sha256": "751bdeb5a5b2da1ce0afe5e17fc34845ec76ad82ddc8f5aaedb0ef31831fbcd8",
+     "size": 622592
+    },
+    {
+     "title": "Lotto Fun",
+     "output": "Assets/williamsmulti/common/lottofun.rom",
+     "canonical_output": "Assets/williamsmulti/common/lottofun.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lottofun.zip"
+     ],
+     "sha256": "aa9b983097576ce0fa87c0c594a8511a4581ac4cc3c82b835e6809ea056bd41c",
+     "size": 622592
+    },
+    {
+     "title": "Mayday",
+     "output": "Assets/williamsmulti/common/mayday.rom",
+     "canonical_output": "Assets/williamsmulti/common/mayday.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mayday.zip"
+     ],
+     "sha256": "a4fc9234055c53db3259c16caac029e00e4c2ae36558c4813a32ddf0a6dd49fb",
+     "size": 622592
+    },
+    {
+     "title": "Mystic Marathon",
+     "output": "Assets/williamsmulti/common/mysticm.rom",
+     "canonical_output": "Assets/williamsmulti/common/mysticm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mysticm.zip"
+     ],
+     "sha256": "9eb26799c7f9d679a583609d19ca93c415827835d61c38e4547090cc2208da65",
+     "size": 622592
+    },
+    {
+     "title": "PlayBall",
+     "output": "Assets/williamsmulti/common/playball.rom",
+     "canonical_output": "Assets/williamsmulti/common/playball.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "playball.zip"
+     ],
+     "sha256": "53d90c633fcdf320c31f30341f8a768e87a2008b20862e12cabe17f68bc2e647",
+     "size": 622592
+    },
+    {
+     "title": "Robotron 2084",
+     "output": "Assets/williamsmulti/common/robotron.rom",
+     "canonical_output": "Assets/williamsmulti/common/robotron.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "robotron.zip"
+     ],
+     "sha256": "5d9257d91fc610fe937decedb1206edd23be5b050098dab053a6f243272e3a20",
+     "size": 622592
+    },
+    {
+     "title": "Sinistar",
+     "output": "Assets/williamsmulti/common/sinistar.rom",
+     "canonical_output": "Assets/williamsmulti/common/sinistar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sinistar.zip"
+     ],
+     "sha256": "94d886edb1be8550982f616a30003e61e789dc54a57328e84f4ed759a52e5b25",
+     "size": 622592
+    },
+    {
+     "title": "Speed Ball",
+     "output": "Assets/williamsmulti/common/spdball.rom",
+     "canonical_output": "Assets/williamsmulti/common/spdball.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spdball.zip"
+     ],
+     "sha256": "f95b8ea268fff9605654de832690a73d0bb8de590ad47c599c5c70971ef210f3",
+     "size": 622592
+    },
+    {
+     "title": "Splat",
+     "output": "Assets/williamsmulti/common/splat.rom",
+     "canonical_output": "Assets/williamsmulti/common/splat.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "splat.zip"
+     ],
+     "sha256": "6f9a38f1989ca4953fcd6e856a9b4193e5297d08732cc0e57a2f0258d9f6fe32",
+     "size": 622592
+    },
+    {
+     "title": "Stargate",
+     "output": "Assets/williamsmulti/common/stargate.rom",
+     "canonical_output": "Assets/williamsmulti/common/stargate.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "stargate.zip"
+     ],
+     "sha256": "4634271ecda1b785d1d9379557c2133a8feecc893889b4662f707f4a61db27fc",
+     "size": 622592
+    },
+    {
+     "title": "Turkey Shoot",
+     "output": "Assets/williamsmulti/common/tshoot.rom",
+     "canonical_output": "Assets/williamsmulti/common/tshoot.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tshoot.zip"
+     ],
+     "sha256": "323ab021fa9a3e844efeb43247f902313d6d37dd61c26d1d94a49dc6895f6598",
+     "size": 622592
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Williams",
+   "description": "Defender, Stargate, Joust, Robotron 2084, Sinistar and more. 20 games. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "fe3b805df09289e1088daacadaef89abfb9b4657d35eae3fac5546b59e8c5e63",
+   "artwork_size": 266237,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/williams-fe3b805df09289e1.jpg"
+  },
+  {
    "id": "wizard_of_wor",
    "title": "Wizard of Wor",
    "version": "1.0.0",
@@ -33996,7 +34514,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T01:45:43.168037+00:00",
+ "generated_at": "2026-12-30T02:24:09.615088+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
