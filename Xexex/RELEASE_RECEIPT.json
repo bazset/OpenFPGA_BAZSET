@@ -7,8 +7,8 @@
   },
   "bitstream_unchanged": true,
   "metadata_changes_from_tested_pack": "version, date, link, description, About text, licence file, MRA recipes; ROMs removed",
-  "zip_sha256": "f829dc1b3a52caa398e564ff7a5c50431f8bc0e2d584136b1fd572c0644239a0",
-  "zip_bytes": 813190,
+  "zip_sha256": "241535e0e3467b5ec16a86ac519b95be4495ecaeec986ced4d21ba968f79254e",
+  "zip_bytes": 810971,
   "builder_sha256": "10576a79b8a14558edd5e92d001d59a0e25ca73ee667aa5580ae5b78b7535e51",
   "rom_outputs_verified": 4,
   "settings_outputs_verified": 4,
@@ -28,5 +28,6 @@
   "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
   "public_core_commit": "2763de4bd365c0ddf4c180f66958942c95194eeb",
   "manager_adapter_sha256": "86fac62221f485881b00a87485119b167ff4ea0cf6ae755e666df9603afb56bf",
-  "manager_install_test": "4 of 4 sets, isolated card folder, real local ROMs"
+  "manager_install_test": "4 of 4 sets, isolated card folder, real local ROMs",
+  "artwork_update": "2026-12-30: new owner marquee; only Platforms/_images/xexex.bin changed, bitstream unchanged"
 }
