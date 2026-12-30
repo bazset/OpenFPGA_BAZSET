@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "2763de4bd365c0ddf4c180f66958942c95194eeb",
+ "revision": "4ce2b27a13c48ba3702ba7170fbe657c9f22872a",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -30644,6 +30644,1363 @@
    "first_release_at": "2026-12-12T18:44:06+00:00"
   },
   {
+   "id": "sega_vic_dual",
+   "title": "Sega VIC Dual",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/4ce2b27a13c48ba3702ba7170fbe657c9f22872a/Sega_VIC_Dual/SegaVICDual_Pocket.zip",
+   "package_sha256": "fffed7476ac7f9290bb79c7897a2e77b5f7f6cd8455ba2949ee5e6f6ec3f7327",
+   "package_size": 884248,
+   "core_ids": [
+    "bazset.VICDual"
+   ],
+   "platform_ids": [
+    "vicdual"
+   ],
+   "files": [
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Alpha Fighter - Head On.json",
+     "sha256": "bc90f5780993916294cdf05b1aa0a0cf659cfd3dc036bb5c8b299aa0e7916648",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Alpha Fighter - Head On.mra",
+     "sha256": "cb59b6706c053e0f79cd812b36622d940b8f4ef808bcb673bd9df0db4bb1d691",
+     "size": 1294
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Borderline (Karateco Bootleg).json",
+     "sha256": "ffff32ef15cbb7487a5fbb57a82a90da5f0731e3acf42f7b1b9b5d0d105a49e6",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Borderline (Karateco Bootleg).mra",
+     "sha256": "93ebdda7a1d28335b0bdffad76c5c14e0eab265dd7085d1ccf46722f4664d071",
+     "size": 73378
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Borderline (Sidam Bootleg).json",
+     "sha256": "b7fb30c97af673ee56b1501cfaabd7aa132b01a42506802c142c09b9dea0ee20",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Borderline (Sidam Bootleg).mra",
+     "sha256": "9baedcf40264879b541a90b0361f373a0869c0ee64745c7d0a94431745f05c0f",
+     "size": 73603
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Borderline (Tranquillizer Gun Conversion).json",
+     "sha256": "7996fb143da812532476f83e8fdb0da1575cd863728d2257c49b59858f56a80b",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Borderline (Tranquillizer Gun Conversion).mra",
+     "sha256": "b5c56265edbebf4e8eec007f55685fac14dc0a25b7290ee496358733bcbf9f55",
+     "size": 73693
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Borderline.json",
+     "sha256": "aa60feba81d0f4a29dfe21d490f37e0c40e6a68481756701f08f6714292abe9f",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Borderline.mra",
+     "sha256": "b7c9a4c6c4b1acb08a2315fe510cb7606a4207bd3a72bbec436567f9d5aae323",
+     "size": 73617
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Bumba (Bootleg Of Head On).json",
+     "sha256": "b0176100f9c4eac55928af4648db64229ae3ba40c8852a5271f5bb0c6b4cb2df",
+     "size": 250
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Bumba (Bootleg Of Head On).mra",
+     "sha256": "9fcb9b2f8321a6f2a3244e0975c5a50e994f337145d256ecaed3e475b86f3b25",
+     "size": 15253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Car 2 (Bootleg Of Head On 2).json",
+     "sha256": "2fbb9fd31d21e0389057e4083f5853289b70932162c407be7766123b4393a61c",
+     "size": 249
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Car 2 (Bootleg Of Head On 2).mra",
+     "sha256": "fe39550fa0baf53eb4694b75cadffb63197001f84a530bb44b8f215307bbd715",
+     "size": 15304
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Car Hunt - Deep Scan.json",
+     "sha256": "07a9db454adeb047c4ee9a0ae4ee6c241d9772e07bce54db36ad3caa69b27c34",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Car Hunt - Deep Scan.mra",
+     "sha256": "c6b4aebe1bd33d321f2df55fb037b2383ae715c2c7b1e9b20376c404aeb9b40b",
+     "size": 1449
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (Cocktail).json",
+     "sha256": "82d7f4b904c392345b637214c42922ffd0349e1fb945c72c5610c8f036c50fa6",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (Cocktail).mra",
+     "sha256": "597a559ce594be5ef05d631fbdf50915deb5666313474eb4df8314d739f5032f",
+     "size": 73149
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (Head On Hardware, Set 1).json",
+     "sha256": "d287b11c1e5896aba015c89ba72c25e84dd9de5a55ec4ed40d255e7f69ac197f",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (Head On Hardware, Set 1).mra",
+     "sha256": "eef55cb39b0f8dc1a8dd5a18593dd7063e93663bfe672c954e6de674699b35b2",
+     "size": 1105
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (Head On Hardware, Set 2).json",
+     "sha256": "c0c05f864e5882208739bbd065a75fc5ac6c4b068f548b58ee8fe1d513a70406",
+     "size": 255
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (Head On Hardware, Set 2).mra",
+     "sha256": "eae0ddf9cc00ffb2124abb8c55d2e9a37e294fc5dee9a9042413140b5013fa30",
+     "size": 1108
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (ManilaMatic Bootleg).json",
+     "sha256": "4b92000480c57bd939e5fe7b897b6baf8a2243ff220d95f7c1b02677f2aee69d",
+     "size": 255
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (ManilaMatic Bootleg).mra",
+     "sha256": "27716af0fe00ed510b56d63775fceff23fdaf7669f539ce94363f38c55880aa5",
+     "size": 73102
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (Upright, PIT8253 Music).json",
+     "sha256": "2c37d04cd1276319986bff64bc6527240248d1252035574632f237a3d0491682",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival (Upright, PIT8253 Music).mra",
+     "sha256": "db76a18b0b5d5b842db0472bc05a32e3a4cfbbb06a8ec264025fa0a06490ed15",
+     "size": 73164
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival.json",
+     "sha256": "ae7e99b6ff4f5e6c68142afad0213ac19d114f81444ae326e031fca3097cc988",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Carnival.mra",
+     "sha256": "5d8d29ec8c252dc1770fd92eb7ed6f11fa7dc4b4846f414258f616f7fcf143e9",
+     "size": 73123
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Colision (Bootleg Of Head On).json",
+     "sha256": "a253f0951d623d2312f092b2ae2693f567d1912f545f55d16192e635e0435d20",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Colision (Bootleg Of Head On).mra",
+     "sha256": "99c31d5596485a54cb103e921de72d1a86102120ba37eb082e9ed6e66cee5d28",
+     "size": 15296
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Crash (Bootleg Of Head On).json",
+     "sha256": "ff0aac2509b4b1556d4ec959b1eb9649fdeaead9bac7213062ed6454645e6d20",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Crash (Bootleg Of Head On).mra",
+     "sha256": "0411a6f35461723add7eca37f51ca57200ebf67e4ac18e87b6ed55728454da6e",
+     "size": 15277
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Depthcharge (Older).json",
+     "sha256": "9ee3a49921346b9df9954d971d354a34dc3727bddd4c3ad5c3c9c20337301aef",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Depthcharge (Older).mra",
+     "sha256": "3c2f8e58b7e459ba4faee89eda7653d8585329e55d9cf2cb4c1e2b9805823260",
+     "size": 14113
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Depthcharge.json",
+     "sha256": "be78574cd587221e16b74304e4250799f41726b4189312c494fc90760485ecf1",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Depthcharge.mra",
+     "sha256": "5681f02e61442986528323dda850bc9d42d5e9ea08f8f87853de2a53a50fd3bb",
+     "size": 13747
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Digger.json",
+     "sha256": "e6066c9a1a4c9e1dcb67f0205be59eb4903a68ccb15d75e5e1416360c3e3401e",
+     "size": 251
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Digger.mra",
+     "sha256": "c7e70fed68b0a57729f54bdb3104f5cd6ff978b2be3f51010a37148e2ca92300",
+     "size": 983
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Frogs.json",
+     "sha256": "17aa39c75570778e09a96ed8e6eae826713e69e2b7d9bd460979d5fa2641f502",
+     "size": 250
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Frogs.mra",
+     "sha256": "a107eabd44ffec2cc285d8aebc27e6d6430edc8594c3e616395c82462ec89256",
+     "size": 43603
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On (1 Player).json",
+     "sha256": "89a97439220eee8cd2c0fd479e842c9ffb151b14b526b42257f5b1bf889d6cfd",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On (1 Player).mra",
+     "sha256": "93f74bf178c5a61d812dfb9c22aea82fd22ecbe4386a502140d0f2692f3b06e3",
+     "size": 15378
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On (Bootleg, Alt Maze).json",
+     "sha256": "6d268d9e3fbf9e5fa4b24303c11eaf18a58d0878d90c8e7c7be451fb2cb7073c",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On (Bootleg, Alt Maze).mra",
+     "sha256": "3810fdf10cbf3a3cbc565c77d1ce86229e6013cfd90025bb0457d10b4ba6a963",
+     "size": 15340
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On (Sidam Bootleg, Set 1).json",
+     "sha256": "bf64df627fd3b7a52966583d6ff0833fab70b5ba10922dc9807aa8d86d06b539",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On (Sidam Bootleg, Set 1).mra",
+     "sha256": "2818058b5ad9004dcb335aa6229bc665bfc45f75cfb9495e85cdd7c3b6731d6d",
+     "size": 15261
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On (Sidam Bootleg, Set 2).json",
+     "sha256": "913f65e11b1d2859a6e56eb2a8c3bd05914b95098ba4db4ec65788e3a39cb1ab",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On (Sidam Bootleg, Set 2).mra",
+     "sha256": "8d506dee56fdaf2cfba1f0869ca716893a4f3d108df709b4ef11f54b317cdc7e",
+     "size": 15305
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On 2 (Sega Slimline).json",
+     "sha256": "5e78a117c0255859f18dcd8a5929caddce1046766c0a7ae20c10c7326face203",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On 2 (Sega Slimline).mra",
+     "sha256": "5090a9afef207bd66ab8bfd77b2f21498aebf82277c12337c96083143eeba2c8",
+     "size": 15425
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On 2 (Sidam Bootleg).json",
+     "sha256": "ab3412fb96f77e37c908ecf6d6dfc36af175c3cc5a704bdd4a10a6226866936e",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On 2 (Sidam Bootleg).mra",
+     "sha256": "e372787ed845210145a952cb75cfe73c8f4868ef1aa6a0efcc12f178ad077b6a",
+     "size": 15342
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On 2.json",
+     "sha256": "729dfed55a2104f3685a5e06db64b1a9505237c15f3be33ad1ce910b4e0bf05a",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On 2.mra",
+     "sha256": "a0ba72167d0694d0faaadd3b6a2d34750458d83edf0e8ce80d75f54c5eef97fe",
+     "size": 15361
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On N.json",
+     "sha256": "bb4abc06e7bd3e311499270357a72d481b01a973fc5dfe6e8c9bc48f086c07fe",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On N.mra",
+     "sha256": "0b1e1b3bd9334f01be02886eb9f9bbb39975998141928741ca4c789d0e399fc5",
+     "size": 15359
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On.json",
+     "sha256": "33742283bec6aae3813d0feb46095a0c771ec7ad4d1a069f7ea4a8ceb62b940a",
+     "size": 251
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Head On.mra",
+     "sha256": "6a4c11a33f74b0b597700af09722637bfdb6999b64b708471551184e2c4d6e22",
+     "size": 15354
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Heiankyo Alien.json",
+     "sha256": "1e9323140c9bc39865afdb190cf0142b48550675a27aae7a707f2f72d966c254",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Heiankyo Alien.mra",
+     "sha256": "8b4f8f05e751979cf354ea404003cbe96ab88d92cc795347d4a57b554eacf7ae",
+     "size": 1385
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco - Car Hunt.json",
+     "sha256": "ee917ff1d7256fdffac08af88db73630a3ef42bbe0fbcec5f62605d60096e1b5",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco - Car Hunt.mra",
+     "sha256": "0e884ccd7cbb8f80b40ffed8174705fc64b74a87cb5e89e30af6b01fcdb7f6f5",
+     "size": 1396
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco - Deep Scan.json",
+     "sha256": "d0d581a5c29dd3677d409eebdd9bb90578939a5fa1fcf462350785e29cf4349d",
+     "size": 250
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco - Deep Scan.mra",
+     "sha256": "02d100d5838cf1fd01843869213cc2d08d7a4f13b9a5033490142b98b8d6ec22",
+     "size": 8427
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco - Head On 2 (Set 2).json",
+     "sha256": "d35a0e341c0bf3e76adac61a35e8eaf9f241048f8ce4bbee005b33fea21c5ecc",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco - Head On 2 (Set 2).mra",
+     "sha256": "7d101f9bc3010666f3a75a567172ac6cae026c58fcfb39bcdfc792ce3f13c3fa",
+     "size": 39263
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco - Head On 2.json",
+     "sha256": "66764065a2300527a0020f54785cd5d0fe2fd4c8b662906553b4c02f0a883209",
+     "size": 251
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco - Head On 2.mra",
+     "sha256": "d18ecce29e354389a8fb6ada08a7a06abde15ceae31c54e6c7529f1a75694a34",
+     "size": 39261
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco.json",
+     "sha256": "b666d874d9e8ad94d911056a8026b715518d7eb9ff2d64a6c370604986584f48",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Invinco.mra",
+     "sha256": "2b35104d5a1ea168ae1a3d4acbb9321a3b7cc2fa1ec76e1a03d78b322c25f34d",
+     "size": 8170
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Missile - Circuit (Bootleg Of Alpha Fighter - Head On).json",
+     "sha256": "e7522d5ff561fcf36bb3305bf1f6fe170fef1f55a30a476da874e65aacd6d3bc",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Missile - Circuit (Bootleg Of Alpha Fighter - Head On).mra",
+     "sha256": "333960ec72c790e8e599b4d14e2b60da1827d7a376a6e61da93bb46d48991d37",
+     "size": 1336
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/N-Sub (Cocktail).json",
+     "sha256": "164ceaa85b7dc736a25524a88a3258b2114cbb04a5acfab8739dcead6405cae9",
+     "size": 250
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/N-Sub (Cocktail).mra",
+     "sha256": "a2779fe0c9b63c796f80fd0c3c9467f4c1d79eb7942a2492c4ea2ca8e8617b21",
+     "size": 15295
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/N-Sub.json",
+     "sha256": "cf78c8ae16ec93b0f8cbae3046d3bb3cae85bcd4ae7b9cd1517769d909942db6",
+     "size": 249
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/N-Sub.mra",
+     "sha256": "ebbf0ef49113078c2dd0dfc3535da671dc219dd7579fb23702d52e90b54b710f",
+     "size": 14945
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Nostromo.json",
+     "sha256": "c91a37b16317d5aa789c430942d52d12a56440a3a3c38b3a7b8057e94c947ff8",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Nostromo.mra",
+     "sha256": "9802d7dd951c088749afc2c048a14a73b9cd4c8df90c0b5f44bcd4a478124238",
+     "size": 15257
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Pulsar.json",
+     "sha256": "aca0b7d693986eae17027fea0284a9b9ae76b4df1326daa09e04c21ec9169b82",
+     "size": 251
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Pulsar.mra",
+     "sha256": "9fdf499ad57961de941ff427a999d2596831802b1841cbdc5b809de93cd009e5",
+     "size": 106192
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Safari (Set 2, Bootleg).json",
+     "sha256": "b17231d0343095068e13faff8c9e27e5977a683b36169285c74d900205f11883",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Safari (Set 2, Bootleg).mra",
+     "sha256": "ca523b787b1a7203fb4aa33af3084146cf64d0c70b5f63034af99f0c706b32a4",
+     "size": 1020
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Safari.json",
+     "sha256": "d8b3b764a86d2b149e85719a3021bca1ee7f4a9a2f4f36fcd5a28582ce56dfe0",
+     "size": 251
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Safari.mra",
+     "sha256": "8051cc9990daa91551117480798b308596941e1ee97be023f69c67838c2b6df1",
+     "size": 1040
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Samurai (Japan).json",
+     "sha256": "33b0be3ea3a2e8132eb0ccd250a28e078535c2a70d4b7beacdc0925f9918d62f",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Samurai (Japan).mra",
+     "sha256": "923fe8efefa9bd93843ac69efba40c0da2680afcb1065266a86b75a67bed7d62",
+     "size": 1287
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Samurai.json",
+     "sha256": "a6d7080c0bb3156565a6c39b38e91da31ed555275299d8d4ab5bfbdfd3c9e7dc",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Samurai.mra",
+     "sha256": "a93ece176410b8ebe81aba1ac72764d8b4524da851a4020f65542298d26fb210",
+     "size": 1279
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack (Cocktail).json",
+     "sha256": "c3261ded943e8fcfda264d6a3109f41ad9e35d893896a632672cec0c7f3bbd02",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack (Cocktail).mra",
+     "sha256": "db39d19f48dabd535d3b04151f74022493a43680cb0e77d850ab07c306399c2c",
+     "size": 10772
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack (Upright Set 2).json",
+     "sha256": "3b935806eb46fc23cefa82422f26d67d078ae308abbff94b3e76cd23a632301d",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack (Upright Set 2).mra",
+     "sha256": "a6f375aca9adce9f78ec49f2ea111b8e5c595789f3c28539aa71df291b4ab785",
+     "size": 10775
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack (Upright Set 3).json",
+     "sha256": "e0be017b3a1b9897a5bfd66204ecc81d66407eba13e6e8da63e24e965c960703",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack (Upright Set 3).mra",
+     "sha256": "375741a3fde2c34a65d2ac15e453777015129bf2f20575bd3c91ad40f19c64db",
+     "size": 10809
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack - Head On.json",
+     "sha256": "d05c45fd9e21919f05362aa326db12d069b24a58738af6e555b35266604cdfd2",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack - Head On.mra",
+     "sha256": "5fdf1998d97be9a70948dda8ba0911179d12855c233ecfa764af7f0198c6cf90",
+     "size": 41600
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack.json",
+     "sha256": "bc25ce955ba0a0e7f9708bde70b747ec6a52a474073beafdf568cd59206d47fe",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Attack.mra",
+     "sha256": "f0ff3b9adea48c2dd586df6e964f18fbfee230b1b41048d02556ff0347e8cec2",
+     "size": 10746
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Trek (Cocktail).json",
+     "sha256": "1a99ecd780052e0074cad0be305b6aadfa69f910343e79d119560babe38a610c",
+     "size": 254
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Trek (Cocktail).mra",
+     "sha256": "f6bd916ca029e34658eabda2fda5c84057bee72275b307281c593dacfe47e042",
+     "size": 1329
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Trek.json",
+     "sha256": "e1f8388d35e7240196d043cff7896c9e49fe1ff5c82c446834865dc12f4c33e3",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Space Trek.mra",
+     "sha256": "0757adcdb098684f59c5500de8b1d403b1da6fd55f2d7fd08ee1255c558ddc0b",
+     "size": 1287
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Star Raker.json",
+     "sha256": "c71235e792d55ccd564d47e60aa516cbb1c4bb6f84253d7593ccb8e77b99233e",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Star Raker.mra",
+     "sha256": "20fc1803b86a824a40ff9655303d64c817789a2c4f08a44f40fbe49cc7376571",
+     "size": 73692
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Star Trek (Head On Hardware).json",
+     "sha256": "5e31042b0cd52a5af4f9afd2cc154e0e37ab7cf4a045c2b3dc217689689caf9a",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Star Trek (Head On Hardware).mra",
+     "sha256": "f73e50a73905a42aa8d99fbf646a4fa199773d161dbf3b6b882cd17f03442c53",
+     "size": 15263
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Sub Hunter (Gremlin - Taito).json",
+     "sha256": "1c032a70aadbe1e808e66b9ec7194c0947cf42d397d16fb56212c9d90c7bbcf1",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Sub Hunter (Gremlin - Taito).mra",
+     "sha256": "e7ba933a89d0dbe9789b7b3babb69dc81b233b339d5db2225c148ddd50e41466",
+     "size": 14080
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Super Crash (Bootleg Of Head On).json",
+     "sha256": "ac5d1fddfdf51bc72dd3bb80a43a966ffb9482576c692d415871c2d247147086",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Super Crash (Bootleg Of Head On).mra",
+     "sha256": "429dbd92319f98efae9413647896106c88ed5b0ae0f649651d8463dffcbbb456",
+     "size": 15199
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Tranquillizer Gun.json",
+     "sha256": "fa3e7d5b82cf37fd1bb29ca141d73a74a47a3b73528b0722c694ccf41bda76fb",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Tranquillizer Gun.mra",
+     "sha256": "47f5819e43ff96e3a00f006cd6366bde83101cc37c8617882aec6f14517b433e",
+     "size": 73622
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Verbena (Bootleg Of Carnival).json",
+     "sha256": "07a672249d5ff31b238c66b5df107eb3b4e579a1a6a282c656e00b9c64dda469",
+     "size": 252
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Verbena (Bootleg Of Carnival).mra",
+     "sha256": "d0175b76d9c4ee6461a117aec09e05dfcf6ddbeddffaa4bb246fa186ee67772b",
+     "size": 73093
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Wanted.json",
+     "sha256": "e9efa649662e70eb189021c24b9c514203f96690757e833ed9a55cc8ef28c563",
+     "size": 253
+    },
+    {
+     "path": "Assets/vicdual/bazset.VICDual/Wanted.mra",
+     "sha256": "680c1bf1fe03338fd16ddb5026fc32aad5604dc530143ae25d45f413dfd770ea",
+     "size": 1420
+    },
+    {
+     "path": "Assets/vicdual/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.VICDual/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.VICDual/core.json",
+     "sha256": "50f66d3c7ea9454edf26b605f7d903340c22c17c688d6075ceb9184625b359db",
+     "size": 766
+    },
+    {
+     "path": "Cores/bazset.VICDual/data.json",
+     "sha256": "983444a639c3455967ba6e6a9bf1986c0a1f4a66025f0513745bb418c223ee82",
+     "size": 531
+    },
+    {
+     "path": "Cores/bazset.VICDual/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.VICDual/info.txt",
+     "sha256": "09d6dac978efbfcbfc87ed627d4429c31c3a027d19fcfcd1423c824c158b5b35",
+     "size": 143
+    },
+    {
+     "path": "Cores/bazset.VICDual/input.json",
+     "sha256": "e9d4128f50438779f6f3ee3cc3d050e4f318e155964d72cce0148144150c9b6a",
+     "size": 804
+    },
+    {
+     "path": "Cores/bazset.VICDual/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.VICDual/licenses/COPYING.txt",
+     "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+     "size": 35823
+    },
+    {
+     "path": "Cores/bazset.VICDual/licenses/LICENSE.txt",
+     "sha256": "f8b19247c44f112f1d784b88ddd7f77f8bcc6757fd31ff981c695bbac13cfd13",
+     "size": 47277
+    },
+    {
+     "path": "Cores/bazset.VICDual/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.VICDual/vicdual.rbf_r",
+     "sha256": "94be176b0fcec2035040ab7954b0cb2dbe715ad6741f5e6eabe07b6078f7117e",
+     "size": 1465524
+    },
+    {
+     "path": "Cores/bazset.VICDual/video.json",
+     "sha256": "8da00d0070fb82c10096613d16d34f20acd432877c79e5044e8d10bb081dcc3f",
+     "size": 634
+    },
+    {
+     "path": "Platforms/_images/vicdual.bin",
+     "sha256": "191855245adb463ba069e253c8ee12f9ca1ecba0289efe13a1220741f4b883e4",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/vicdual.json",
+     "sha256": "7ee5592af78d56725288e6f47c88d7b816d0cd42169659edc9a5e9cb437153fd",
+     "size": 139
+    }
+   ],
+   "adapter": "adapters/by-sha256/36a4c004ad412fe9d28088908b219e96719adf01421cf5820500ff481b8793b7/sega_vic_dual.exe",
+   "adapter_sha256": "36a4c004ad412fe9d28088908b219e96719adf01421cf5820500ff481b8793b7",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Alpha Fighter - Head On",
+     "output": "Assets/vicdual/common/alphaho.rom",
+     "canonical_output": "Assets/vicdual/common/alphaho.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "alphaho.zip"
+     ],
+     "sha256": "b0701bf75402de342389ef6b9ca25bcac1588709729865f147fde77c9e5c64b9",
+     "size": 33952
+    },
+    {
+     "title": "Borderline",
+     "output": "Assets/vicdual/common/brdrline.rom",
+     "canonical_output": "Assets/vicdual/common/brdrline.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "brdrline.zip"
+     ],
+     "sha256": "a380e44ed82086f6a345e14560273f361c79cb0cba9c96305c6b846fc4176d6b",
+     "size": 84936
+    },
+    {
+     "title": "Car Hunt - Deep Scan",
+     "output": "Assets/vicdual/common/carhntds.rom",
+     "canonical_output": "Assets/vicdual/common/carhntds.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "carhntds.zip"
+     ],
+     "sha256": "507bc0d6d112981aa466c5e8f431944a210e5bd65dc9cc8458b9fb458a319d12",
+     "size": 33952
+    },
+    {
+     "title": "Carnival",
+     "output": "Assets/vicdual/common/carnival.rom",
+     "canonical_output": "Assets/vicdual/common/carnival.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "carnival.zip"
+     ],
+     "sha256": "bab723c3c9411b286e63a1af58e8c9f65fc5b6820dfd004a3ca958d1cd13d49b",
+     "size": 84776
+    },
+    {
+     "title": "Depthcharge",
+     "output": "Assets/vicdual/common/depthch.rom",
+     "canonical_output": "Assets/vicdual/common/depthch.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "depthch.zip"
+     ],
+     "sha256": "7414f4f976c3d232ea8493019923b69a5defe36712853918217ce4eb4fd3a220",
+     "size": 69096
+    },
+    {
+     "title": "Digger",
+     "output": "Assets/vicdual/common/digger.rom",
+     "canonical_output": "Assets/vicdual/common/digger.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "digger.zip"
+     ],
+     "sha256": "1ea98d9403877c4cc49125409ae01e7e24f171011574c0a2f1bb7a197a1540d2",
+     "size": 33952
+    },
+    {
+     "title": "Frogs",
+     "output": "Assets/vicdual/common/frogs.rom",
+     "canonical_output": "Assets/vicdual/common/frogs.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "frogs.zip"
+     ],
+     "sha256": "31178b14131a9dcebfb14dfc10620bc07baba62a2ce387c3a25fe55443dfde1c",
+     "size": 77024
+    },
+    {
+     "title": "Head On",
+     "output": "Assets/vicdual/common/headon.rom",
+     "canonical_output": "Assets/vicdual/common/headon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headon.zip"
+     ],
+     "sha256": "f53ee581fbc06d3eb874fa324b9890ca7935ef23fe0ea1e0206f8ec0e0b52c96",
+     "size": 69480
+    },
+    {
+     "title": "Head On 2",
+     "output": "Assets/vicdual/common/headon2.rom",
+     "canonical_output": "Assets/vicdual/common/headon2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headon2.zip"
+     ],
+     "sha256": "49f427b8fb3405d22c1dfd30c01734b030d025b574e076e659f605b3c98a3b24",
+     "size": 69480
+    },
+    {
+     "title": "Heiankyo Alien",
+     "output": "Assets/vicdual/common/heiankyo.rom",
+     "canonical_output": "Assets/vicdual/common/heiankyo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "heiankyo.zip"
+     ],
+     "sha256": "00c254416a78a9710e2f529bd143a918006126daa5cf9baae55deee514fd7a2a",
+     "size": 33952
+    },
+    {
+     "title": "Invinco",
+     "output": "Assets/vicdual/common/invinco.rom",
+     "canonical_output": "Assets/vicdual/common/invinco.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "invinco.zip"
+     ],
+     "sha256": "1fd4269cb4eba7cdbaa8e1cd20644f085b0f8ed1c645a87107a3ac445d656db0",
+     "size": 67552
+    },
+    {
+     "title": "Invinco - Car Hunt",
+     "output": "Assets/vicdual/common/invcarht.rom",
+     "canonical_output": "Assets/vicdual/common/invcarht.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "invcarht.zip"
+     ],
+     "sha256": "67f0fbb24f817242545d2d1f7f0bae373fa63a70dcf33b7f12933c1c3c97888b",
+     "size": 33952
+    },
+    {
+     "title": "Invinco - Deep Scan",
+     "output": "Assets/vicdual/common/invds.rom",
+     "canonical_output": "Assets/vicdual/common/invds.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "invds.zip"
+     ],
+     "sha256": "24757ff338798252906f11e3b105022da6f28a2fbca78612af4af0ef4ff39bfc",
+     "size": 67552
+    },
+    {
+     "title": "Invinco - Head On 2",
+     "output": "Assets/vicdual/common/invho2.rom",
+     "canonical_output": "Assets/vicdual/common/invho2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "invho2.zip"
+     ],
+     "sha256": "577a4033bcb881bae917ab0fda3576eb1443924837918a968a3ae52f9ef228bd",
+     "size": 75768
+    },
+    {
+     "title": "N-Sub",
+     "output": "Assets/vicdual/common/nsub.rom",
+     "canonical_output": "Assets/vicdual/common/nsub.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nsub.zip",
+      "s97269pb.zip"
+     ],
+     "sha256": "b2e10970dc178d027cd10178220c042f7fd453950f8f9c85a97d3180c3dd95cf",
+     "size": 69344
+    },
+    {
+     "title": "Nostromo",
+     "output": "Assets/vicdual/common/nostromo.rom",
+     "canonical_output": "Assets/vicdual/common/nostromo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nostromo.zip"
+     ],
+     "sha256": "01bb7a38a4e69338ed544e53fd374de6a4fceb993f72b4ee68744d59739a6b42",
+     "size": 69480
+    },
+    {
+     "title": "Pulsar",
+     "output": "Assets/vicdual/common/pulsar.rom",
+     "canonical_output": "Assets/vicdual/common/pulsar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pulsar.zip"
+     ],
+     "sha256": "1b0f0abb20ac76ab8add4a8171be9f4a1f15c8f1e632514002637bacd004cbe9",
+     "size": 93624
+    },
+    {
+     "title": "Safari",
+     "output": "Assets/vicdual/common/safari.rom",
+     "canonical_output": "Assets/vicdual/common/safari.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "safari.zip"
+     ],
+     "sha256": "3b9c59a7cdb7d99a5b3d829bfc2c4992982bf0f49411c15b806d9e9f6ace0bb4",
+     "size": 10368
+    },
+    {
+     "title": "Samurai",
+     "output": "Assets/vicdual/common/samurai.rom",
+     "canonical_output": "Assets/vicdual/common/samurai.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "samurai.zip"
+     ],
+     "sha256": "3e983abc425a30dbbd9bce25856cffba1a7ab42d2f0dcbabce437b33371dafbe",
+     "size": 33952
+    },
+    {
+     "title": "Space Attack",
+     "output": "Assets/vicdual/common/sspaceat.rom",
+     "canonical_output": "Assets/vicdual/common/sspaceat.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sspaceat.zip"
+     ],
+     "sha256": "ad4be62e24553da360b8f99e1ab44cbe825b6de191b2d9234d156c713a8cfb6b",
+     "size": 68248
+    },
+    {
+     "title": "Space Attack - Head On",
+     "output": "Assets/vicdual/common/sspacaho.rom",
+     "canonical_output": "Assets/vicdual/common/sspacaho.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sspacaho.zip"
+     ],
+     "sha256": "ece8593aeb7d91b8549dc8802b77e18186f907f26ca7d714e8036b884ba105b2",
+     "size": 76464
+    },
+    {
+     "title": "Space Trek",
+     "output": "Assets/vicdual/common/spacetrk.rom",
+     "canonical_output": "Assets/vicdual/common/spacetrk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spacetrk.zip"
+     ],
+     "sha256": "44b10f146dc29245f309e4b197a63331c0617b97522a16ab0959a915896d3cf4",
+     "size": 33952
+    },
+    {
+     "title": "Tranquillizer Gun",
+     "output": "Assets/vicdual/common/tranqgun.rom",
+     "canonical_output": "Assets/vicdual/common/tranqgun.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tranqgun.zip"
+     ],
+     "sha256": "0ba174cf3e1043433bbc01fa407fab8f2f185c9d2dd35b0d9c77787551bb25cb",
+     "size": 84936
+    },
+    {
+     "title": "Wanted",
+     "output": "Assets/vicdual/common/wantsega.rom",
+     "canonical_output": "Assets/vicdual/common/wantsega.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wantsega.zip"
+     ],
+     "sha256": "fd19f2c00f6fe0e4f7a5fbcc3814fe6915973d84c6e019e7f3937575c13aa69d",
+     "size": 33952
+    },
+    {
+     "title": "Borderline (Karateco Bootleg)",
+     "output": "Assets/vicdual/common/brdrlinb.rom",
+     "canonical_output": "Assets/vicdual/common/brdrlinb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "brdrlinb.zip",
+      "brdrline.zip"
+     ],
+     "sha256": "3d275ff3353f3397d9c37eba56bee0f339f7d9dc31a22f766361f4e4a1951149",
+     "size": 84936
+    },
+    {
+     "title": "Borderline (Sidam Bootleg)",
+     "output": "Assets/vicdual/common/brdrlins.rom",
+     "canonical_output": "Assets/vicdual/common/brdrlins.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "brdrlins.zip",
+      "brdrline.zip"
+     ],
+     "sha256": "d99b8a6f863744d3d897751ca988571bea5b1d9a109ebda24e7a4a3fbd649c26",
+     "size": 84936
+    },
+    {
+     "title": "Borderline (Tranquillizer Gun Conversion)",
+     "output": "Assets/vicdual/common/brdrlinet.rom",
+     "canonical_output": "Assets/vicdual/common/brdrlinet.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "brdrlinet.zip",
+      "brdrline.zip"
+     ],
+     "sha256": "c0f156693ffb50d0e749b7377449c40df41ed5d545dfbcfd67cde93fe9628ec6",
+     "size": 84936
+    },
+    {
+     "title": "Bumba (Bootleg Of Head On)",
+     "output": "Assets/vicdual/common/bumba.rom",
+     "canonical_output": "Assets/vicdual/common/bumba.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bumba.zip",
+      "headon.zip"
+     ],
+     "sha256": "a538c12d9985be9ed09e51ec9e861b89a7105266c92fbd2c4b6a9f9516084207",
+     "size": 69480
+    },
+    {
+     "title": "Car 2 (Bootleg Of Head On 2)",
+     "output": "Assets/vicdual/common/car2.rom",
+     "canonical_output": "Assets/vicdual/common/car2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "car2.zip",
+      "headon2.zip"
+     ],
+     "sha256": "dd20494a7bf79d9482bf247f2a9faf10a138d13936c334e3aa08b02d82dcc32c",
+     "size": 69480
+    },
+    {
+     "title": "Carnival (Cocktail)",
+     "output": "Assets/vicdual/common/carnivalc.rom",
+     "canonical_output": "Assets/vicdual/common/carnivalc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "carnivalc.zip",
+      "carnival.zip"
+     ],
+     "sha256": "44f16264e6a24e7831322fd31882f2fc4e8d57c5c851dd3b9e77826953dce7e5",
+     "size": 84776
+    },
+    {
+     "title": "Carnival (Head On Hardware, Set 1)",
+     "output": "Assets/vicdual/common/carnivalh.rom",
+     "canonical_output": "Assets/vicdual/common/carnivalh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "carnivalh.zip",
+      "carnival.zip"
+     ],
+     "sha256": "f57c4f25119c61901436adcee090f9509f18525f420ef2506c41bd9d07e3019d",
+     "size": 33952
+    },
+    {
+     "title": "Carnival (Head On Hardware, Set 2)",
+     "output": "Assets/vicdual/common/carnivalha.rom",
+     "canonical_output": "Assets/vicdual/common/carnivalha.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "carnivalha.zip",
+      "carnival.zip"
+     ],
+     "sha256": "13d7b669e9eaf8a9ce96cafa05ae175171dc92ddcf08ca8a799ac173070d8fb4",
+     "size": 33952
+    },
+    {
+     "title": "Carnival (ManilaMatic Bootleg)",
+     "output": "Assets/vicdual/common/carnivalmm.rom",
+     "canonical_output": "Assets/vicdual/common/carnivalmm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "carnivalmm.zip",
+      "carnival.zip"
+     ],
+     "sha256": "f5144d34c4094b13221007dfacbc2731057c0692e3700986ea8c0e5b8a914b31",
+     "size": 84776
+    },
+    {
+     "title": "Carnival (Upright, PIT8253 Music)",
+     "output": "Assets/vicdual/common/carnivalb.rom",
+     "canonical_output": "Assets/vicdual/common/carnivalb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "carnivalb.zip",
+      "carnival.zip"
+     ],
+     "sha256": "698f26406da7e1600d43a304c34aa51e43f24cbb6c4129e69c36e13a4ab0ba01",
+     "size": 84776
+    },
+    {
+     "title": "Colision (Bootleg Of Head On)",
+     "output": "Assets/vicdual/common/colision.rom",
+     "canonical_output": "Assets/vicdual/common/colision.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "colision.zip",
+      "headon.zip"
+     ],
+     "sha256": "9f6d865f0898e1eccb58a71233a4f40e9d3aa79512abcfbf4910443f8591f5e2",
+     "size": 69480
+    },
+    {
+     "title": "Crash (Bootleg Of Head On)",
+     "output": "Assets/vicdual/common/hocrash.rom",
+     "canonical_output": "Assets/vicdual/common/hocrash.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hocrash.zip",
+      "headon.zip"
+     ],
+     "sha256": "a59735dac4e261000b1a7ecfda3093ad85ee367620a63d97b3d5ca0da0ce32ce",
+     "size": 69480
+    },
+    {
+     "title": "Depthcharge (Older)",
+     "output": "Assets/vicdual/common/depthcho.rom",
+     "canonical_output": "Assets/vicdual/common/depthcho.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "depthcho.zip",
+      "depthch.zip"
+     ],
+     "sha256": "fc8fff4309ec95363b1e9583b1908f0215fe9c74328bbe1f4ad38449c4fbd56f",
+     "size": 69096
+    },
+    {
+     "title": "Head On (1 Player)",
+     "output": "Assets/vicdual/common/headon1.rom",
+     "canonical_output": "Assets/vicdual/common/headon1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headon1.zip",
+      "headon.zip"
+     ],
+     "sha256": "f0ccc6a3f1b90e52e0ef3591546d4468601ed91b514654f6843b0822c3bb7906",
+     "size": 69480
+    },
+    {
+     "title": "Head On (Bootleg, Alt Maze)",
+     "output": "Assets/vicdual/common/headonmz.rom",
+     "canonical_output": "Assets/vicdual/common/headonmz.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headonmz.zip",
+      "headon.zip"
+     ],
+     "sha256": "c6f1c327c9763d30ecd7dad34bf01aafb2a03625c0ef494b55ce5705fd555904",
+     "size": 69480
+    },
+    {
+     "title": "Head On (Sidam Bootleg, Set 1)",
+     "output": "Assets/vicdual/common/headons.rom",
+     "canonical_output": "Assets/vicdual/common/headons.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headons.zip",
+      "headon.zip"
+     ],
+     "sha256": "bfd2c161de4cc3344a74f202ec0e4092f3f7d018cfe55062268c4b0a266dd668",
+     "size": 69480
+    },
+    {
+     "title": "Head On (Sidam Bootleg, Set 2)",
+     "output": "Assets/vicdual/common/headonsa.rom",
+     "canonical_output": "Assets/vicdual/common/headonsa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headonsa.zip",
+      "headon.zip"
+     ],
+     "sha256": "91cb2048865d7eee09d5c57427460fc211601fe47e158e606c8a9a3e363d6e15",
+     "size": 69480
+    },
+    {
+     "title": "Head On 2 (Sega Slimline)",
+     "output": "Assets/vicdual/common/headon2sl.rom",
+     "canonical_output": "Assets/vicdual/common/headon2sl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headon2sl.zip",
+      "headon2.zip"
+     ],
+     "sha256": "f663e42507d2f476a7348e34fd56bfe8ba3bcd1706d8ebf95dd9f197718db1c0",
+     "size": 69480
+    },
+    {
+     "title": "Head On 2 (Sidam Bootleg)",
+     "output": "Assets/vicdual/common/headon2s.rom",
+     "canonical_output": "Assets/vicdual/common/headon2s.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headon2s.zip",
+      "headon2.zip"
+     ],
+     "sha256": "f4444cebe007dd5c97f5253017dc09fb5852114e69aaffdcadd615a3a3572ee2",
+     "size": 69480
+    },
+    {
+     "title": "Head On N",
+     "output": "Assets/vicdual/common/headonn.rom",
+     "canonical_output": "Assets/vicdual/common/headonn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "headonn.zip",
+      "headon.zip"
+     ],
+     "sha256": "9f7008e467d6f63f3bb692ecf8810c2e05d07668dbc7a2b5a4076132e6936069",
+     "size": 69480
+    },
+    {
+     "title": "Invinco - Head On 2 (Set 2)",
+     "output": "Assets/vicdual/common/invho2a.rom",
+     "canonical_output": "Assets/vicdual/common/invho2a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "invho2a.zip",
+      "invho2.zip"
+     ],
+     "sha256": "fa95e6ea542ac52dc75ef04e2fe98b8eccdf13e9d111826bcd59f6a712da86bc",
+     "size": 75768
+    },
+    {
+     "title": "Missile - Circuit (Bootleg Of Alpha Fighter - Head On)",
+     "output": "Assets/vicdual/common/alphahob.rom",
+     "canonical_output": "Assets/vicdual/common/alphahob.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "alphahob.zip",
+      "alphaho.zip"
+     ],
+     "sha256": "d385aa45a2ce908406db0bdde321691b2ed616a31acb935cdb2fcc8295842a1a",
+     "size": 33952
+    },
+    {
+     "title": "N-Sub (Cocktail)",
+     "output": "Assets/vicdual/common/nsubc.rom",
+     "canonical_output": "Assets/vicdual/common/nsubc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nsubc.zip",
+      "nsub.zip",
+      "s97269pb.zip"
+     ],
+     "sha256": "6f5a01d95cff4014115ffd08d85911c94e42eee6ec5876c355e44ef81a51301c",
+     "size": 69344
+    },
+    {
+     "title": "Safari (Set 2, Bootleg)",
+     "output": "Assets/vicdual/common/safaria.rom",
+     "canonical_output": "Assets/vicdual/common/safaria.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "safaria.zip",
+      "safari.zip"
+     ],
+     "sha256": "903311fa4f843565c4572e7e278a240cb14283069bba46cc09a32c48b31c0a22",
+     "size": 10368
+    },
+    {
+     "title": "Samurai (Japan)",
+     "output": "Assets/vicdual/common/samuraij.rom",
+     "canonical_output": "Assets/vicdual/common/samuraij.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "samuraij.zip",
+      "samurai.zip"
+     ],
+     "sha256": "a279754ff99abbd3d321b41220e0e94ee72302cfc07a294dc384268d5c928f49",
+     "size": 33952
+    },
+    {
+     "title": "Space Attack (Cocktail)",
+     "output": "Assets/vicdual/common/sspaceatc.rom",
+     "canonical_output": "Assets/vicdual/common/sspaceatc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sspaceatc.zip",
+      "sspaceat.zip"
+     ],
+     "sha256": "b9e261c5b54334e6ddee7cd1b3f1343dc7160359cb8d11945375c45c360bf6a1",
+     "size": 68248
+    },
+    {
+     "title": "Space Attack (Upright Set 2)",
+     "output": "Assets/vicdual/common/sspaceat2.rom",
+     "canonical_output": "Assets/vicdual/common/sspaceat2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sspaceat2.zip",
+      "sspaceat.zip"
+     ],
+     "sha256": "817329672ef22762ec2b11dd53c79341f6c56e46a01df441aa6ee2d68d5432d7",
+     "size": 68248
+    },
+    {
+     "title": "Space Attack (Upright Set 3)",
+     "output": "Assets/vicdual/common/sspaceat3.rom",
+     "canonical_output": "Assets/vicdual/common/sspaceat3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sspaceat3.zip",
+      "sspaceat.zip"
+     ],
+     "sha256": "6c13f57ffe4bcb1b63bfd87f72d6ff02a043eb28505455cea1f00f61d1e4b204",
+     "size": 68248
+    },
+    {
+     "title": "Space Trek (Cocktail)",
+     "output": "Assets/vicdual/common/spacetrkc.rom",
+     "canonical_output": "Assets/vicdual/common/spacetrkc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spacetrkc.zip",
+      "spacetrk.zip"
+     ],
+     "sha256": "b0f988ddbd4985c43de671fe3398651adc09a0b4c245b4a8f4a2739812d37304",
+     "size": 33952
+    },
+    {
+     "title": "Star Raker",
+     "output": "Assets/vicdual/common/starrkr.rom",
+     "canonical_output": "Assets/vicdual/common/starrkr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "starrkr.zip",
+      "brdrline.zip"
+     ],
+     "sha256": "0558cbad9ed9ffedf0c0cf7de86d27def3c6db806422a9987168b3297d8edf49",
+     "size": 84936
+    },
+    {
+     "title": "Star Trek (Head On Hardware)",
+     "output": "Assets/vicdual/common/startrks.rom",
+     "canonical_output": "Assets/vicdual/common/startrks.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "startrks.zip",
+      "nostromo.zip"
+     ],
+     "sha256": "455b2e62e26fe87232b89095b237ecc439b89bd0550fb3ddbf0bfe22888529d2",
+     "size": 69480
+    },
+    {
+     "title": "Sub Hunter (Gremlin - Taito)",
+     "output": "Assets/vicdual/common/subhunt.rom",
+     "canonical_output": "Assets/vicdual/common/subhunt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "subhunt.zip",
+      "depthch.zip"
+     ],
+     "sha256": "bcb5dcabacca2b60415917724de6e907038e8b265460bfbc2271bca65be9c13b",
+     "size": 69096
+    },
+    {
+     "title": "Super Crash (Bootleg Of Head On)",
+     "output": "Assets/vicdual/common/supcrash.rom",
+     "canonical_output": "Assets/vicdual/common/supcrash.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "supcrash.zip",
+      "headon.zip"
+     ],
+     "sha256": "f7f790ad5be48a1645132af34cd3da178899a64cdb843e721cc6a2bfc78dd6f7",
+     "size": 69480
+    },
+    {
+     "title": "Verbena (Bootleg Of Carnival)",
+     "output": "Assets/vicdual/common/verbena.rom",
+     "canonical_output": "Assets/vicdual/common/verbena.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "verbena.zip",
+      "carnival.zip"
+     ],
+     "sha256": "0eb60922a33c5c71076cbdefac8e9567489768db8457e4f03bbb4707c483e60b",
+     "size": 84776
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Sega",
+   "description": "Head On, Carnival, Invinco, Frogs, Depthcharge and more. 58 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "14508d0092a6de7f730f1ea08f2074247243ae56b4d9cc91e35d809492df2814",
+   "artwork_size": 183560,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/sega_vic_dual-14508d0092a6de7f.jpg"
+  },
+  {
    "id": "seicross",
    "title": "Seicross Arcade Multi",
    "version": "1.0.2",
@@ -42416,7 +43773,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T18:19:12.814898+00:00",
+ "generated_at": "2026-12-30T20:41:48.704846+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

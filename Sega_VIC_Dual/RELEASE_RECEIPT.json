@@ -19,5 +19,8 @@
   "permissions": "RodimusFVC permission held by the owner. JT49 GPL-3.0. Source published.",
   "not_done": [
     "Golden Rule 63 evidence gate"
-  ]
+  ],
+  "public_core_commit": "4ce2b27a13c48ba3702ba7170fbe657c9f22872a",
+  "manager_adapter_sha256": "36a4c004ad412fe9d28088908b219e96719adf01421cf5820500ff481b8793b7",
+  "manager_install_test": "58 of 58 sets, isolated card folder, real local ROMs"
 }
