@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "0089264d913643cbf50b0220636f4d73a643094c",
+ "revision": "32b138a58ab267de9bfd9967ab4bc190a751bb88",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -358,6 +358,849 @@
    "artwork_size": 206976,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/b_rap_boys-e7e29d22d3a63da6.jpg",
    "first_release_at": "2026-12-10T14:27:35+00:00"
+  },
+  {
+   "id": "midwaymcr",
+   "title": "Bally Midway MCR",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/32b138a58ab267de9bfd9967ab4bc190a751bb88/MidwayMCR/MidwayMCR_Pocket.zip",
+   "package_sha256": "66cb124064b1e55be872b5d29810059279c92842e674ec5e6cb41856ba2317f1",
+   "package_size": 893159,
+   "core_ids": [
+    "bazset.MidwayMCR"
+   ],
+   "platform_ids": [
+    "midwaymcr"
+   ],
+   "files": [
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Demolition Derby (Cocktail).json",
+     "sha256": "793ce37cdc4943d330cae23ca901c4fbdfebee443dd5e79f172f7beda9c9c968",
+     "size": 254
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Demolition Derby (Cocktail).mra",
+     "sha256": "1ca886e309ccabcad93e05067dba1ea3c031f7a412ca52ccfc0b64b82ca798d8",
+     "size": 2089
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Demolition Derby.json",
+     "sha256": "d17b04b7566b1261c72d3ec3fece8eedaa958f2d669e497f45ee59c7ce6a8a46",
+     "size": 253
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Demolition Derby.mra",
+     "sha256": "0ae7466a4fbf17f7ebff8ba39647dcdf67bc6050060aa06a4a48442d37742e81",
+     "size": 2102
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Discs Of Tron (Environmental, Prototype, 8-9-83).json",
+     "sha256": "44f5e8d1c487d872071506d857d7d8be4b4b7a4c2164e18db9abb5e8ac5b99b3",
+     "size": 253
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Discs Of Tron (Environmental, Prototype, 8-9-83).mra",
+     "sha256": "8b1d6d1c157eaa31a760ef7c84363d1d06d6e3f93eab029ca9839af9e988a7b6",
+     "size": 2402
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Discs Of Tron (Upright).json",
+     "sha256": "4aa94588f9db4fb230967fecb6ef1ae5ccbb8d2a4cd2e220fa27ac5e35fd3ef7",
+     "size": 251
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Discs Of Tron (Upright).mra",
+     "sha256": "ef4a7d66433591fdfcb8a60311ada7a1bc86f3d60098932c4796f86004c7553b",
+     "size": 2272
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Discs Of Tron (Upright, 9-22-83).json",
+     "sha256": "d4044078d041a99cd29eee9704c31c0454ff81fa423a193475681c3e7fcff9cf",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Discs Of Tron (Upright, 9-22-83).mra",
+     "sha256": "851a33e576ff08d558140bdf8a2579f382b5d14ca4f6f4d90e2c49378240e22d",
+     "size": 2294
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Discs Of Tron.json",
+     "sha256": "17c25ed0beb68612b4da0358b1e56b1bcd2f8e0bea6f1ff5a517d9908634ce00",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Discs Of Tron.mra",
+     "sha256": "22df93489e21b8f85bccfbd9f18120008607cacbc3b28805574afed0c8cd77d1",
+     "size": 2423
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Domino Man (Set 2).json",
+     "sha256": "8ee1661a436f7dba08a8fcba1ed552f01c2821d32d1d7b20f38089d82a7f7e7d",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Domino Man (Set 2).mra",
+     "sha256": "c7b4513642b36bb192d6f08684fa8f9ef00a1c0cc2c8d3b96287aa0f80498693",
+     "size": 1820
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Domino Man.json",
+     "sha256": "d608f927d297c5c3d82fe328c740c18f3968a8adbecacc80c8f83c40a0bb8e01",
+     "size": 251
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Domino Man.mra",
+     "sha256": "015a9e8c1b0a57173ca3a77cfb986dee849663b75f88245be10f66758b79aafe",
+     "size": 1917
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Draw Poker.json",
+     "sha256": "4b98ab5cf127eddc5e35223fde98fd6a798c6ffc9f44c7b2f7428124fa42ef30",
+     "size": 251
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Draw Poker.mra",
+     "sha256": "e2abc492806d036fe12042db4d929f1ae3197e5384cd0e52cc9197dbe968b5e7",
+     "size": 1955
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Journey.json",
+     "sha256": "d037ae6c3c0bd30905ee9c50423fb8ae93b1545bcdcbc42a764ceb62956795da",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Journey.mra",
+     "sha256": "a85a6bfbc95e218e5e244bc103055ef90a1dcdc749e64cfc3dc5286899745036",
+     "size": 2003
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Kick (Cocktail).json",
+     "sha256": "8543f67dbba1a484a107e2a6c1ce3c4efd69a29955752ba629cc85fed7137b2a",
+     "size": 250
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Kick (Cocktail).mra",
+     "sha256": "ed803f83ca88961578939a073d36facc91e93f0b0cb38186b714dba0cd548c4d",
+     "size": 2007
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Kick.json",
+     "sha256": "b3017ecd80be28a31fe018b70476d374dc978f8caddcdb063c8b3d5540db6647",
+     "size": 249
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Kick.mra",
+     "sha256": "77ab2ffaaa8df9a6105290421bab01dc13d8d0951dc71d720d5ae476b7f14cff",
+     "size": 2009
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Kickman (Upright).json",
+     "sha256": "e7e87a46119e2268a79abfa8d22bdef88de36b076c7b7fef7a8a5e75d0b82f93",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Kickman (Upright).mra",
+     "sha256": "1bad9e645ae247dd4cf7360a6e823692e0af15e32b0745b08fb3843f7fa5ebff",
+     "size": 2043
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Kozmik Kroozr.json",
+     "sha256": "6b6619666d6f51d6dfcf55a21db7e1b2aae97d75f7fe0472d49076b8e27f2ca3",
+     "size": 251
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Kozmik Kroozr.mra",
+     "sha256": "a9d95c4700752fe869f72fc554ee79bbcee97eb3867a566bbfc25b786f562f34",
+     "size": 1929
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Satan's Hollow (Set 2).json",
+     "sha256": "d04bfe84af06afd1413d0ef30e2209359557120014b2cb187ac72ce7f0df5e52",
+     "size": 253
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Satan's Hollow (Set 2).mra",
+     "sha256": "39866a757f38345fa486046248d4418a0ba58e157a7077bed69f6b495559bf8d",
+     "size": 1966
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Satan's Hollow.json",
+     "sha256": "01151278fa3980b44719d289d8c4aeec3ea747ab6a75f26024cf0a67ed2f3559",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Satan's Hollow.mra",
+     "sha256": "82598fccc3b0adb568dee42c18c6f6043f1abc001ceab26e2cd99ccae4da3494",
+     "size": 1947
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Solar Fox.json",
+     "sha256": "62b0be91997b461e60a5f2a6df04c7f7af9634c59e3a0e2c2f6956e50ca5a71e",
+     "size": 253
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Solar Fox.mra",
+     "sha256": "30a0d97c59cd7fc8dd549c46b63158795e3499b842762dfb8cfd471722d39196",
+     "size": 1983
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Budweiser, 1-12-84).json",
+     "sha256": "68cdd9a3313ee4888697fc93937b86db43b6af591a4058597a054757a194fe7e",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Budweiser, 1-12-84).mra",
+     "sha256": "32f606b8652dd18a30386b5538f2d9d89f3d2612b3cd562b4fb8f34749910475",
+     "size": 2490
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Budweiser, 1-27-84 - Alternate Graphics).json",
+     "sha256": "f5f3106b23444f8b2ba8822135e5e4179760d805a0e22ee1e532cf5e2a38029b",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Budweiser, 1-27-84 - Alternate Graphics).mra",
+     "sha256": "52164000fe6175102c2db76db0cf0a22a8500850da93bc2e331fb795039a3595",
+     "size": 2343
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Budweiser, 12-9-83).json",
+     "sha256": "d0265a6e2226c73b50cf4d05e3403167c8889acbf53a6943dc3b12e2ef865baf",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Budweiser, 12-9-83).mra",
+     "sha256": "bc6abc70963c4c67686e6e1e53ef735e18bf8c0ccffe5767b8d49affc5a0920a",
+     "size": 2490
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Root Beer).json",
+     "sha256": "198372946fd7aecaa315695d321fff974ee50f4e8cb01bcf197bdbf1dfd86dc5",
+     "size": 253
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Root Beer).mra",
+     "sha256": "3fe09a132133fa4b54065c9e0fca7911025341ba57c2a755f204f46d3e8df43f",
+     "size": 2069
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Suntory).json",
+     "sha256": "f533f1bd5b83a2e80c55e745bb30af503e940c3fbbb6668f91133ae468630633",
+     "size": 253
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper (Suntory).mra",
+     "sha256": "46e2e5f3e397ac128579b0b87faaf1f110a79a46590195724d21de9b347efc1b",
+     "size": 2085
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper.json",
+     "sha256": "f55d503514a6d750b74b85675450e42c1095b7c4c3aa340e2793f0718350a9af",
+     "size": 251
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tapper.mra",
+     "sha256": "92a6a12cd2031d92390baf7aba47bc7b9b1baa65c48022ee9f70ecbc983c26cb",
+     "size": 2456
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Timber.json",
+     "sha256": "0cb3013dafed29dfc3160ffaceae73eb9a230ea46847f6564150bfb291d1dfc0",
+     "size": 251
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Timber.mra",
+     "sha256": "a70502b820d721bf5838843e58ba8a126459a5b44bd8e2b49f0287904bb565a0",
+     "size": 2015
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (5-12).json",
+     "sha256": "17c1f6588e2d5ce0c58e888f0f7b2550f497508c0f5153addbce43fd887ba9a2",
+     "size": 250
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (5-12).mra",
+     "sha256": "c5bb7c68fbc0a7fe189b7a01caed9c1895cca3ea2371e828c72d86d67480e00d",
+     "size": 2125
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (6-15).json",
+     "sha256": "ff76ce193cf1eefd9607e36d8fbf8af6324ad83c9f76e4819b5f374961b2b177",
+     "size": 250
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (6-15).mra",
+     "sha256": "35bc6295fafc6bc2ca36e4b4111a9bc928d3cea3fe23190e5741c33bdaf85c6f",
+     "size": 2203
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (6-17).json",
+     "sha256": "8cc50eadf900124fc8c4d919bcc6d9b4843e844255bdb26ad7ad7657a0e696ee",
+     "size": 250
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (6-17).mra",
+     "sha256": "8aa0ad9fe78b4f1e7c869a3bec1b18fdd5d1e8f3e3a364bc4fb750e0c5e7c9fc",
+     "size": 2200
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (6-25).json",
+     "sha256": "5212b5be4d6d6fea9cd5bf56d43db2557ce7385b2f12c7dfb70e9068e127f73a",
+     "size": 250
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (6-25).mra",
+     "sha256": "ba140208304c4edb55386ae0832b748cfcf36436224f16c42fcc56ced5f48579",
+     "size": 2200
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (Germany).json",
+     "sha256": "a6809be2021381900655ccc5a2d229d1cc211a90ff2a61c6a885f01385560376",
+     "size": 252
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron (Germany).mra",
+     "sha256": "9b289d0fa5f1cb6bd199c40053ec13f61843e0008d3ccb762ac602daa4960981",
+     "size": 2087
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron.json",
+     "sha256": "81b11101c90f274b52bdff5cee055f6545de9ae2efccc579b0dee3664f7d958c",
+     "size": 249
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Tron.mra",
+     "sha256": "78a39099a8b091b9746d1e8ec68ce975809cc81a9b5d40ab7f5ecaba40959781",
+     "size": 2176
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Two Tigers (Tron Conversion).json",
+     "sha256": "90bd3537ca498adf07eab0ebb2b2e8eb0827f165a1d41cf3eece539ad24e9610",
+     "size": 254
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Two Tigers (Tron Conversion).mra",
+     "sha256": "256acafdc77a54a044174779a249fec16dda3afb67ae9c723b1d14e8744de6ee",
+     "size": 1909
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Two Tigers.json",
+     "sha256": "7937f9ea9274dd35747ca1149bcfd3594eb8650b25ebade553fbfc1ab97caea4",
+     "size": 253
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Two Tigers.mra",
+     "sha256": "15dda7df4557ce420fa8c04b94b1d77b8876adf1645e1bff1878144fb4f3a1db",
+     "size": 1827
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Wacko.json",
+     "sha256": "ae277fb205afafcde1c6375695d3312aa631f28220d33bcdb60b9bb30154407e",
+     "size": 250
+    },
+    {
+     "path": "Assets/midwaymcr/bazset.MidwayMCR/Wacko.mra",
+     "sha256": "a6b61384eff8a749e60aa6a0c3e39212d83921ad55b60e768f01e0af30926414",
+     "size": 1868
+    },
+    {
+     "path": "Assets/midwaymcr/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/core.json",
+     "sha256": "4013be46052052071af209b1304b04dfd7c090783a160991e5607c9b1c52d24e",
+     "size": 785
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/data.json",
+     "sha256": "93d5a81cbfa50b649fe05918d0c2817b55797648ebd198a65abdbc105ffbef9b",
+     "size": 532
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/info.txt",
+     "sha256": "9b2444613b96cd771376183014948ea61e7c4d40be13adb5fecf44b2dcdceb5b",
+     "size": 134
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/input.json",
+     "sha256": "ae16cb70d8bf3d26c4ae4f5752d426c9a2c9a0e0dcd7b0b86fe49adfa949a692",
+     "size": 1050
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/licenses/LICENSE.txt",
+     "sha256": "44c2dac60713be7cfc34e8746afb716ed132be063a4ff0e490eaedfd585d9bde",
+     "size": 17707
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/mcr.rbf_r",
+     "sha256": "adcd4d7690c2c3dad474986735bba3a9805ae95989f16a72be7cc99a7211dcff",
+     "size": 1959160
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.MidwayMCR/video.json",
+     "sha256": "7906d7f6fbc9d12b0677459f60bbd7dba3440d45a95d729fa84cd1d5f6248c0a",
+     "size": 786
+    },
+    {
+     "path": "Platforms/_images/midwaymcr.bin",
+     "sha256": "2c1356e01c4f6ccf2a9b1aadedb3b5b41ffd5510d235bdf72b8b1324ee78b09d",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/midwaymcr.json",
+     "sha256": "46dda5f431b7092737752cf76badeb8dc2aba192d6365de27bb315267bfe3f1b",
+     "size": 150
+    }
+   ],
+   "adapter": "adapters/by-sha256/f34f62feb0d0f6099a7aed7b30c727021d00032115ab656e7d26672bde3711a2/midwaymcr.exe",
+   "adapter_sha256": "f34f62feb0d0f6099a7aed7b30c727021d00032115ab656e7d26672bde3711a2",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Demolition Derby (Cocktail)",
+     "output": "Assets/midwaymcr/common/demoderbc.rom",
+     "canonical_output": "Assets/midwaymcr/common/demoderbc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "demoderbc.zip",
+      "demoderb.zip",
+      "midssio.zip"
+     ],
+     "sha256": "cbc678e32c64252f3248fd033dc46d44f3fbce6817b1b2873ffe04958dade60a",
+     "size": 262400
+    },
+    {
+     "title": "Demolition Derby",
+     "output": "Assets/midwaymcr/common/demoderb.rom",
+     "canonical_output": "Assets/midwaymcr/common/demoderb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "demoderb.zip",
+      "midssio.zip"
+     ],
+     "sha256": "3e6aa6302c57a49287338eebd385e038b45a69ed166cf0d0aba79a896aef897d",
+     "size": 262400
+    },
+    {
+     "title": "Discs Of Tron (Environmental, Prototype, 8-9-83)",
+     "output": "Assets/midwaymcr/common/dotronep.rom",
+     "canonical_output": "Assets/midwaymcr/common/dotronep.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dotronep.zip",
+      "dotron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "58dda2939459039591f21c340aafa2e0b66c5a329e51596c5914bbdcd15bed4d",
+     "size": 213248
+    },
+    {
+     "title": "Discs Of Tron (Upright)",
+     "output": "Assets/midwaymcr/common/dotron.rom",
+     "canonical_output": "Assets/midwaymcr/common/dotron.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dotron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "263539a4eaf9a9c4a9c7b3d95ad9528e49bc9ee6bcbcddce0da0f8e6dd418803",
+     "size": 196864
+    },
+    {
+     "title": "Discs Of Tron (Upright, 9-22-83)",
+     "output": "Assets/midwaymcr/common/dotrona.rom",
+     "canonical_output": "Assets/midwaymcr/common/dotrona.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dotrona.zip",
+      "dotron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "984a36c34f571a93a4fd5da7a12a6910e0eaf20584d8acab840e9da066c1a748",
+     "size": 196864
+    },
+    {
+     "title": "Discs Of Tron",
+     "output": "Assets/midwaymcr/common/dotrone.rom",
+     "canonical_output": "Assets/midwaymcr/common/dotrone.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dotrone.zip",
+      "dotron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "023f19d5288f267ed564bdd328c8882629c808e6a38c86f812be7eddd22cd444",
+     "size": 213248
+    },
+    {
+     "title": "Domino Man (Set 2)",
+     "output": "Assets/midwaymcr/common/dominoa.rom",
+     "canonical_output": "Assets/midwaymcr/common/dominoa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dominoa.zip",
+      "domino.zip",
+      "midssio.zip"
+     ],
+     "sha256": "f8df0bbaf83830f520a5da3d3d5823c95f492c635eee31954d1f1ac4afb58e7e",
+     "size": 164096
+    },
+    {
+     "title": "Domino Man",
+     "output": "Assets/midwaymcr/common/domino.rom",
+     "canonical_output": "Assets/midwaymcr/common/domino.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "domino.zip",
+      "midssio.zip"
+     ],
+     "sha256": "29b4f9481632ed50f7879b14dca99c837a0252888cda224621767475bd47b366",
+     "size": 164096
+    },
+    {
+     "title": "Draw Poker",
+     "output": "Assets/midwaymcr/common/dpoker.rom",
+     "canonical_output": "Assets/midwaymcr/common/dpoker.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dpoker.zip",
+      "midssio.zip"
+     ],
+     "sha256": "d7a9a5e1f86672dadf472ee87e5b50a8e0225f2aef47ec226eb90eca647771d1",
+     "size": 164096
+    },
+    {
+     "title": "Journey",
+     "output": "Assets/midwaymcr/common/journey.rom",
+     "canonical_output": "Assets/midwaymcr/common/journey.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "journey.zip",
+      "midssio.zip"
+     ],
+     "sha256": "c584f900c6d17a5604c774179002283c2827fed51a1f4160c4ca7face5203fe9",
+     "size": 196864
+    },
+    {
+     "title": "Kick (Cocktail)",
+     "output": "Assets/midwaymcr/common/kickc.rom",
+     "canonical_output": "Assets/midwaymcr/common/kickc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kickc.zip",
+      "kick.zip",
+      "midssio.zip"
+     ],
+     "sha256": "c4deec8ecab29e96e0d6e818c5fe3dbe84add5b481311859bc06b3f67c00b3f0",
+     "size": 164096
+    },
+    {
+     "title": "Kick",
+     "output": "Assets/midwaymcr/common/kick.rom",
+     "canonical_output": "Assets/midwaymcr/common/kick.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kick.zip",
+      "midssio.zip"
+     ],
+     "sha256": "cea05e899d6d440e86be79b2621a13f3ca34a4dfbd9e95d6e130fa78bfa802eb",
+     "size": 164096
+    },
+    {
+     "title": "Kickman (Upright)",
+     "output": "Assets/midwaymcr/common/kickman.rom",
+     "canonical_output": "Assets/midwaymcr/common/kickman.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kickman.zip",
+      "kick.zip",
+      "midssio.zip"
+     ],
+     "sha256": "8feab85953fbb4fb0ecac5b3ccd7407e79341b84ee17b27ec9f8d518918b0590",
+     "size": 164096
+    },
+    {
+     "title": "Kozmik Kroozr",
+     "output": "Assets/midwaymcr/common/kroozr.rom",
+     "canonical_output": "Assets/midwaymcr/common/kroozr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kroozr.zip",
+      "midssio.zip"
+     ],
+     "sha256": "e241fbfce52240d8b6fc93a6637d76eadebc8b98a80ee088cb84e4a530c5800f",
+     "size": 164096
+    },
+    {
+     "title": "Satan's Hollow (Set 2)",
+     "output": "Assets/midwaymcr/common/shollow2.rom",
+     "canonical_output": "Assets/midwaymcr/common/shollow2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shollow2.zip",
+      "shollow.zip",
+      "midssio.zip"
+     ],
+     "sha256": "8e8e942d511e6727b17b75e07e47e09039be09b7af1d8343356790224b9fe14b",
+     "size": 164096
+    },
+    {
+     "title": "Satan's Hollow",
+     "output": "Assets/midwaymcr/common/shollow.rom",
+     "canonical_output": "Assets/midwaymcr/common/shollow.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shollow.zip",
+      "midssio.zip"
+     ],
+     "sha256": "263dfdf573e52495fa10e60d26f3b8cbcc7684c3bb932355a1688491fb021204",
+     "size": 164096
+    },
+    {
+     "title": "Solar Fox",
+     "output": "Assets/midwaymcr/common/solarfox.rom",
+     "canonical_output": "Assets/midwaymcr/common/solarfox.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "solarfox.zip",
+      "midssio.zip"
+     ],
+     "sha256": "08c68e74adecd1ebab89cb53622e54c3d89570eb1637b6518c0eacb2a3309f22",
+     "size": 164096
+    },
+    {
+     "title": "Tapper (Budweiser, 1-12-84)",
+     "output": "Assets/midwaymcr/common/tappera.rom",
+     "canonical_output": "Assets/midwaymcr/common/tappera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tappera.zip",
+      "tapper.zip",
+      "midssio.zip"
+     ],
+     "sha256": "c11cf56402a0e8afe81c0ddbbff0d6295bfda379c89ff0b510e6fe2a8a9b98f4",
+     "size": 262400
+    },
+    {
+     "title": "Tapper (Budweiser, 1-27-84 - Alternate Graphics)",
+     "output": "Assets/midwaymcr/common/tapperg.rom",
+     "canonical_output": "Assets/midwaymcr/common/tapperg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tapperg.zip",
+      "tapper.zip",
+      "midssio.zip"
+     ],
+     "sha256": "fd126e79f4133d9c53b4ae5fade7842a5c9c22b56d6282fb1736d600246ac5e6",
+     "size": 262400
+    },
+    {
+     "title": "Tapper (Budweiser, 12-9-83)",
+     "output": "Assets/midwaymcr/common/tapperb.rom",
+     "canonical_output": "Assets/midwaymcr/common/tapperb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tapperb.zip",
+      "tapper.zip",
+      "midssio.zip"
+     ],
+     "sha256": "1b73f66bbaf8c37c951f447a98c8430454e2707359beab08fa9e2c3cb8eeadb7",
+     "size": 262400
+    },
+    {
+     "title": "Tapper (Root Beer)",
+     "output": "Assets/midwaymcr/common/rbtapper.rom",
+     "canonical_output": "Assets/midwaymcr/common/rbtapper.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rbtapper.zip",
+      "tapper.zip",
+      "midssio.zip"
+     ],
+     "sha256": "ec07eec25ff850930d7b1454dee133efd99b4a17114ae2b9339f86ec4a395651",
+     "size": 262400
+    },
+    {
+     "title": "Tapper (Suntory)",
+     "output": "Assets/midwaymcr/common/sutapper.rom",
+     "canonical_output": "Assets/midwaymcr/common/sutapper.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sutapper.zip",
+      "tapper.zip",
+      "midssio.zip"
+     ],
+     "sha256": "918b6bf01b19917b4b1fff25889d3a90cdea2cef1b3e1c12a180429ff95d15b2",
+     "size": 262400
+    },
+    {
+     "title": "Tapper",
+     "output": "Assets/midwaymcr/common/tapper.rom",
+     "canonical_output": "Assets/midwaymcr/common/tapper.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tapper.zip",
+      "midssio.zip"
+     ],
+     "sha256": "2d2c80b39816990f57f30f425b9c32fe706b24d2e1d1b99d790f8d7d18152da5",
+     "size": 262400
+    },
+    {
+     "title": "Timber",
+     "output": "Assets/midwaymcr/common/timber.rom",
+     "canonical_output": "Assets/midwaymcr/common/timber.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "timber.zip",
+      "midssio.zip"
+     ],
+     "sha256": "edb178aa5e960dee31a3a37b88ad2f3c2f58973b1502de57e8603bd4edbf19b3",
+     "size": 262400
+    },
+    {
+     "title": "Tron (5-12)",
+     "output": "Assets/midwaymcr/common/tron5.rom",
+     "canonical_output": "Assets/midwaymcr/common/tron5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tron5.zip",
+      "tron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "a8cfde7fe7748a3dc7934a6785bb02eb4497c288f2bd0ffa3bcd5fc90dbafbab",
+     "size": 164096
+    },
+    {
+     "title": "Tron (6-15)",
+     "output": "Assets/midwaymcr/common/tron4.rom",
+     "canonical_output": "Assets/midwaymcr/common/tron4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tron4.zip",
+      "tron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "f56e11a6f3fb1dd12d851f7635c6d2dd3c22de85c9107139d48435d382fe6de0",
+     "size": 164096
+    },
+    {
+     "title": "Tron (6-17)",
+     "output": "Assets/midwaymcr/common/tron3.rom",
+     "canonical_output": "Assets/midwaymcr/common/tron3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tron3.zip",
+      "tron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "2f82e17166dbe10d0d426d154e05c3d6d5d4abf37902e7cc72e24d1731203855",
+     "size": 164096
+    },
+    {
+     "title": "Tron (6-25)",
+     "output": "Assets/midwaymcr/common/tron2.rom",
+     "canonical_output": "Assets/midwaymcr/common/tron2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tron2.zip",
+      "tron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "5bdb3e299094b2ef94b2066b3ce6443205073fc57a47ed4e8b3b388fac1cb776",
+     "size": 164096
+    },
+    {
+     "title": "Tron (Germany)",
+     "output": "Assets/midwaymcr/common/tronger.rom",
+     "canonical_output": "Assets/midwaymcr/common/tronger.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tronger.zip",
+      "tron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "136580d21861f38c88f9a11652f47274f5f36c4c904024c2c33f3ad60a6a84b4",
+     "size": 164096
+    },
+    {
+     "title": "Tron",
+     "output": "Assets/midwaymcr/common/tron.rom",
+     "canonical_output": "Assets/midwaymcr/common/tron.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tron.zip",
+      "midssio.zip"
+     ],
+     "sha256": "3c430fb9a611028d031470de3060c0a92807345016178c72e93bdf9c037b182f",
+     "size": 164096
+    },
+    {
+     "title": "Two Tigers (Tron Conversion)",
+     "output": "Assets/midwaymcr/common/twotigerc.rom",
+     "canonical_output": "Assets/midwaymcr/common/twotigerc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twotigerc.zip",
+      "twotiger.zip",
+      "midssio.zip"
+     ],
+     "sha256": "127833ffe4aa09b8381bb327062d500ec75d1d2a785a5cb9d0cf4b7e143cf0ec",
+     "size": 164096
+    },
+    {
+     "title": "Two Tigers",
+     "output": "Assets/midwaymcr/common/twotiger.rom",
+     "canonical_output": "Assets/midwaymcr/common/twotiger.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twotiger.zip",
+      "midssio.zip"
+     ],
+     "sha256": "548699b7b3d9bae27236093ecf0ea65487e210f9c0539bfc098a020435983901",
+     "size": 164096
+    },
+    {
+     "title": "Wacko",
+     "output": "Assets/midwaymcr/common/wacko.rom",
+     "canonical_output": "Assets/midwaymcr/common/wacko.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "wacko.zip",
+      "midssio.zip"
+     ],
+     "sha256": "951c4679454e07faa681993d0447809d978c301f34738bcd09b0210243b066ef",
+     "size": 164096
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Bally Midway",
+   "description": "Tapper, Tron, Discs of Tron, Satan's Hollow, Journey and more. 33 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "1e03ce813bb4454c40b976347a0b419918dea722db841fcd374af5e3d138a5de",
+   "artwork_size": 279462,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/midwaymcr-1e03ce813bb4454c.jpg"
   },
   {
    "id": "blood_warrior",
@@ -33153,7 +33996,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-29T21:28:53.682992+00:00",
+ "generated_at": "2026-12-30T01:45:43.168037+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

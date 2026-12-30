@@ -20,5 +20,8 @@
   "not_done": [
     "Golden Rule 63 evidence gate",
     "gameplay screenshots and fun facts"
-  ]
+  ],
+  "public_core_commit": "32b138a58ab267de9bfd9967ab4bc190a751bb88",
+  "manager_adapter_sha256": "f34f62feb0d0f6099a7aed7b30c727021d00032115ab656e7d26672bde3711a2",
+  "manager_install_test": "33 of 33 sets, isolated card folder, real local ROMs"
 }
