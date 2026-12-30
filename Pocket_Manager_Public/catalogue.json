@@ -8379,10 +8379,10 @@
   {
    "id": "irem_m62",
    "title": "Irem M62",
-   "version": "1.0.2",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a795258fc35539b5db52ad4f4306a07a3871fdae/Irem_M62/IremM62_Pocket.zip",
-   "package_sha256": "1c0df9910a22a3c690f54da029541d7ef0ed835a0c87bf9fad0675695c7cf335",
-   "package_size": 802862,
+   "version": "1.0.3",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/7e448ebb6b4772f2556f8df470f744913713470c/Irem_M62/IremM62_Pocket.zip",
+   "package_sha256": "9ebc865cea77ecb8f18d22c5960d9472b75a7d01b987f03181a531fadc1f0b02",
+   "package_size": 801796,
    "core_ids": [
     "bazset.IremM62"
    ],
@@ -8392,8 +8392,8 @@
    "files": [
     {
      "path": "Platforms/iremm62.json",
-     "sha256": "bc19266887678489ef252ef688a7fb730aa8cfb5a3f17d54e023a06ced11fa0b",
-     "size": 133
+     "sha256": "20623aa069fee1b0650deff6ca7ac3fee971ba5c6bade9b6cb526f7a2faf0009",
+     "size": 143
     },
     {
      "path": "Cores/bazset.IremM62/audio.json",
@@ -8402,7 +8402,7 @@
     },
     {
      "path": "Cores/bazset.IremM62/core.json",
-     "sha256": "b1906e5bd0690dead0bcbefbb2a4cc762e52aed7c3fc202eb1aa7ae67e04124f",
+     "sha256": "35079a8dc67f711abbe3bb86c54aff22c8c438b807c48a0bcf615ffa60e5b9cd",
      "size": 755
     },
     {
