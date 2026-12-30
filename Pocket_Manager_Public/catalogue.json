@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "f130724828553864cc53905804715629afe3145a",
+ "revision": "f72996cc36f920cedf38af6a49da49bf363acf19",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -12603,6 +12603,235 @@
    "artwork_sha256": "cd20a281b38e036c4d96d40012608a88823257ded895e26787ecaba2635dd665",
    "artwork_size": 136764,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/kyugo_arcade_collection-cd20a281b38e036c.jpg"
+  },
+  {
+   "id": "leland",
+   "title": "Leland Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/f72996cc36f920cedf38af6a49da49bf363acf19/Leland/Leland_Pocket.zip",
+   "package_sha256": "0d235219f4128c04557562727fca20051c779e93a912643abd411860bc5ce0ed",
+   "package_size": 1592295,
+   "core_ids": [
+    "bazset.Leland"
+   ],
+   "platform_ids": [
+    "leland"
+   ],
+   "files": [
+    {
+     "path": "Assets/leland/bazset.Leland/Ataxx (rev 5).json",
+     "sha256": "5d656c3ff8d50325a29d61e1c4b1e10ff406078be625ca563d45b66586600955",
+     "size": 250
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Ataxx (rev 5).mra",
+     "sha256": "aee97ae65d2aa164e8941c1368eb5610ce5fe733afa61f55555b51be9d93e234",
+     "size": 2172
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Brute Force.json",
+     "sha256": "3ad2553ea37e6bbfd38d257e3a935b763b66d1e51d84813d285ec5a5d9de8735",
+     "size": 253
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Brute Force.mra",
+     "sha256": "6953963c99f5662e5601ccb62064927405282d41ba748c87c60812af086527ce",
+     "size": 2731
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Danny Sullivans Indy Heat (rev 1).json",
+     "sha256": "ee0d42ba5ee481ca3cbe7777d0d12325151153517d5acba3d828bfafaf986341",
+     "size": 253
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Danny Sullivans Indy Heat (rev 1).mra",
+     "sha256": "08c1af2d7a3924f017caca1df4bff341d5d8248f9c9eeb22117718722b8c1305",
+     "size": 3362
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Ironman Ivan Stewarts Super Off-Road (rev 4).json",
+     "sha256": "c8285cf69d9fdb3c668682ab9760872fee0b84ad12611ed9b220369a08e157ea",
+     "size": 252
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Ironman Ivan Stewarts Super Off-Road (rev 4).mra",
+     "sha256": "9ca730ab2db6a50caf56897a7a8f65379f86b778c67e9d540f1ebc2e2b11eec4",
+     "size": 2481
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Ironman Ivan Stewarts Super Off-Road Track-Pak (rev 4).json",
+     "sha256": "d422659d51ece0525963a0e27817e2b58603fb59d7d82602c35b75c4014da78a",
+     "size": 253
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Ironman Ivan Stewarts Super Off-Road Track-Pak (rev 4).mra",
+     "sha256": "d36187d8c9192e1565946799b047ec7c6c72cf0107c6ee535e70787a69fcc7d9",
+     "size": 2624
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Pig Out Dine Like a Swine (rev 2).json",
+     "sha256": "a0eefe088bacde5cec8c38e57a6932063af9352eb764a85d3673b7003d5ad971",
+     "size": 251
+    },
+    {
+     "path": "Assets/leland/bazset.Leland/Pig Out Dine Like a Swine (rev 2).mra",
+     "sha256": "86d606c40d083930dc3a7efe37ef3ab679252ab70e43aa0482fdf2d63d310726",
+     "size": 2689
+    },
+    {
+     "path": "Assets/leland/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Leland/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Leland/core.json",
+     "sha256": "1de96633353670ac369e16cc0d92d3e417984d68f6f9ecc58194441df515908f",
+     "size": 859
+    },
+    {
+     "path": "Cores/bazset.Leland/data.json",
+     "sha256": "ddaeda323349e8f49d1a2758b119757a68ca306b867b0b685c5f54a18c18018d",
+     "size": 556
+    },
+    {
+     "path": "Cores/bazset.Leland/gen3.rbf_r",
+     "sha256": "684d78e7d8277ceb05a5fe3b6735b0c9763902dbc2b7745c4fffeefdeddd65e3",
+     "size": 1716564
+    },
+    {
+     "path": "Cores/bazset.Leland/gen4.rbf_r",
+     "sha256": "044a2a71bee6136cc4acbb7ebd082e77a60c199c3635257f7b98c5b1dfa6d20a",
+     "size": 1922744
+    },
+    {
+     "path": "Cores/bazset.Leland/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Leland/info.txt",
+     "sha256": "3e0fa662c832c294c5ca6aeb2e6a5329e1309b846bc30e0f1781541a50d8606e",
+     "size": 140
+    },
+    {
+     "path": "Cores/bazset.Leland/input.json",
+     "sha256": "aef4ae458891b76cd0e9315a9bcbbba64555435e91e77462c1e8e93ddedb3334",
+     "size": 599
+    },
+    {
+     "path": "Cores/bazset.Leland/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Leland/licenses/LICENSE.txt",
+     "sha256": "28abc05e95fcdfc805885bdd035f18b25ee27da1385269dd9fbbd53b65ef810a",
+     "size": 110844
+    },
+    {
+     "path": "Cores/bazset.Leland/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Leland/video.json",
+     "sha256": "1c3edd4398aa889c3ffee902503eb1b79d523632c89e1d1d54b289e3d9e02a0e",
+     "size": 481
+    },
+    {
+     "path": "Platforms/_images/leland.bin",
+     "sha256": "915dc10402c4df5e078cb4d5e07720e8985d2fe676cc0758a937a4d1c7eae824",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/leland.json",
+     "sha256": "b8f9e74adcd31ee0bbfcc4643cd9d47129bdd2e9d1ba5af9570da02b9789c098",
+     "size": 134
+    }
+   ],
+   "adapter": "adapters/by-sha256/e5560958a38c551702baa17a37509bb63d160d75dbd8c13993cf22e0ca9706ae/leland.exe",
+   "adapter_sha256": "e5560958a38c551702baa17a37509bb63d160d75dbd8c13993cf22e0ca9706ae",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Ironman Ivan Stewarts Super Off-Road (rev 4)",
+     "output": "Assets/leland/common/offroad.rom",
+     "canonical_output": "Assets/leland/common/offroad.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "offroad.zip"
+     ],
+     "sha256": "d62d13d2a2652a09c30fa6722294dc39aa4ad3844c407a0d6d4b358741c8c567",
+     "size": 7340176
+    },
+    {
+     "title": "Ironman Ivan Stewarts Super Off-Road Track-Pak (rev 4)",
+     "output": "Assets/leland/common/offroadt.rom",
+     "canonical_output": "Assets/leland/common/offroadt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "offroadt.zip"
+     ],
+     "sha256": "c0521ee80fb12e2b642cf3dd8137cb50999fedded1cff27266d126e3a3bb8bfd",
+     "size": 7340176
+    },
+    {
+     "title": "Pig Out Dine Like a Swine (rev 2)",
+     "output": "Assets/leland/common/pigout.rom",
+     "canonical_output": "Assets/leland/common/pigout.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pigout.zip"
+     ],
+     "sha256": "b8bc9d770d836ae4588bc9a245107d45b24ae26d49ed9e48ea94db2bd072ff61",
+     "size": 7340176
+    },
+    {
+     "title": "Ataxx (rev 5)",
+     "output": "Assets/leland/common/ataxx.rom",
+     "canonical_output": "Assets/leland/common/ataxx.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ataxx.zip"
+     ],
+     "sha256": "c22e4f077ea77011c0dbf7266f94384bc96a926f36a0a110b47c49804d3abc7a",
+     "size": 7340304
+    },
+    {
+     "title": "Danny Sullivans Indy Heat (rev 1)",
+     "output": "Assets/leland/common/indyheat.rom",
+     "canonical_output": "Assets/leland/common/indyheat.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "indyheat.zip"
+     ],
+     "sha256": "628cf3de09391ad87646f704c46c23ab737b5e6e33d1ace03573abb2f10d51db",
+     "size": 7340304
+    },
+    {
+     "title": "Brute Force",
+     "output": "Assets/leland/common/brutforc.rom",
+     "canonical_output": "Assets/leland/common/brutforc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "brutforc.zip"
+     ],
+     "sha256": "45e424bc4b93a0086ff064ade627f432f2915a137b41ff36f048f28570db5867",
+     "size": 7340304
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Leland",
+   "description": "Super Off-Road, Track-Pak, Pig Out, Ataxx, Indy Heat and Brute Force. 6 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "2873a9e43de582cff39b2978ecdce850b0c8e29fd70494009f22d6c39c2104c1",
+   "artwork_size": 173349,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/leland-2873a9e43de582cf.jpg"
   },
   {
    "id": "locked_n_loaded",
@@ -36897,7 +37126,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T14:00:00.808871+00:00",
+ "generated_at": "2026-12-30T14:04:52.783728+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

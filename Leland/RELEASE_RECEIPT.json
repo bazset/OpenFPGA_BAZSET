@@ -20,5 +20,9 @@
   "not_done": [
     "Golden Rule 63 evidence gate",
     "gameplay screenshots"
-  ]
+  ],
+  "public_core_commit": "f72996cc36f920cedf38af6a49da49bf363acf19",
+  "manager_adapter_sha256": "e5560958a38c551702baa17a37509bb63d160d75dbd8c13993cf22e0ca9706ae",
+  "manager_install_test": "6 of 6 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }
