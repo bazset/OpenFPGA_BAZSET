@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Sega VIC Dual 1.0.0 -->
+  <name>Space Trek</name>
+  <setname>spacetrk</setname>
+  <rom index="0" zip="spacetrk.zip"><part>0f 10 00 00 f3 f3 f1 f1 fe e5 80 80 80 80 80 00 00 00 80 84 04 03 00 00 00 00 81 88 02 01 00 00 00 00 82 8b 13 05 00 00 00 00 83 8c 06 14 00 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 e5 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="9033fe50" name="u33.bin" /><part crc="08f61f0d" name="u32.bin" /><part crc="1088a8c4" name="u31.bin" /><part crc="55560cc8" name="u30.bin" /><part crc="71713958" name="u29.bin" /><part crc="7bcf5ca3" name="u28.bin" /><part crc="ad7a2065" name="u27.bin" /><part crc="6060fe77" name="u26.bin" /><part crc="75a90624" name="u8.bin" /><part crc="7b31a2ab" name="u7.bin" /><part crc="94135b33" name="u6.bin" /><part crc="cfbf2538" name="u5.bin" /><part crc="b4b95129" name="u4.bin" /><part crc="03ca1d70" name="u3.bin" /><part crc="a968584b" name="u2.bin" /><part crc="e6e300e8" name="u1.bin" /><part repeat="0x4400">00</part><part crc="aabae4cd" name="u49.bin" /></rom>
+</misterromdescription>

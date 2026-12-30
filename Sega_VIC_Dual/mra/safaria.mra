@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Sega VIC Dual 1.0.0 -->
+  <name>Safari (Set 2, Bootleg)</name>
+  <setname>safaria</setname>
+  <rom index="0" zip="safaria.zip|safari.zip"><part>02 00 00 00 ff 7e ff ff fe ff 80 00 80 80 80 80 01 02 04 03 06 07 00 05 8a 00 00 00 00 00 00 8c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7e ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f27d5961" name="hu1.22c" /><part crc="11a9cb59" name="hu2.20c" /><part crc="4fe746cb" name="hu3.19c" /><part crc="f0bad948" name="hu4.17c" /><part crc="d994f98a" name="hu5.16c" /><part crc="174b5964" name="hu6.15c" /><part crc="3e94caa1" name="hu7.13c" /><part crc="a8a5dca0" name="hu8.12c" /><part crc="0ace0939" name="hu9.11c" /><part crc="9dae33ca" name="hu10.9c" /></rom>
+</misterromdescription>

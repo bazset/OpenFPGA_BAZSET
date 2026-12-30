@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Sega VIC Dual 1.0.0 -->
+  <name>Samurai</name>
+  <setname>samurai</setname>
+  <rom index="0" zip="samurai.zip"><part>19 11 00 00 f3 f1 f1 f1 fe f1 80 80 80 80 80 00 00 00 80 84 02 01 00 00 00 00 81 88 03 04 00 00 00 00 82 8b 13 05 00 00 00 00 83 8c 00 14 00 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f1 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="a1a9cb03" name="epr-1217.u33" /><part crc="4b45d07d" name="epr-1218.u32" /><part crc="9fd4b195" name="epr-1219.u31" /><part crc="90370e13" name="epr-1220.u30" /><part crc="dcc47158" name="epr-1221.u29" /><part crc="d2fab27a" name="epr-1222.u28" /><part crc="f7e2ad95" name="epr-1223.u27" /><part crc="d46e306b" name="epr-1224.u26" /><part crc="3dd5c41f" name="epr-1225.u8" /><part crc="7c3561b1" name="epr-1226.u7" /><part crc="e72c71a4" name="epr-1227.u6" /><part crc="d76f4a56" name="epr-1228.u5" /><part crc="e0d40395" name="epr-1229.u4" /><part crc="55e9a5c4" name="epr-1230.u3" /><part repeat="0x4C00">00</part><part crc="975f5fb0" name="pr55.clr" /></rom>
+</misterromdescription>

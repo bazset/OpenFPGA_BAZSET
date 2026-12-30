@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstream",
+  "owner_hardware_result": "Owner: T01 test pack, \"this works perfect\" on Analogue Pocket (2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.VICDual/vicdual.rbf_r": "94be176b0fcec2035040ab7954b0cb2dbe715ad6741f5e6eabe07b6078f7117e"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, icon, licence folder, title artwork, MRA recipes; ROMs removed",
+  "zip_sha256": "fffed7476ac7f9290bb79c7897a2e77b5f7f6cd8455ba2949ee5e6f6ec3f7327",
+  "zip_bytes": 884248,
+  "builder_sha256": "2b0b4a4385ad7d2fb29f4ddd31e2f7b66faa4ad31fda72a867885f1561b75ed2",
+  "rom_outputs_verified": 58,
+  "mra_sets": 58,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.11,
+  "permissions": "RodimusFVC permission held by the owner. JT49 GPL-3.0. Source published.",
+  "not_done": [
+    "Golden Rule 63 evidence gate"
+  ]
+}

@@ -170,3 +170,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Tehkan Z80 Multicore: marquee supplied by the owner.
 - Atari 68K Multicore: platform artwork supplied by the BAZSET owner.
 - Xexex: marquee supplied by the BAZSET owner.
+- Sega VIC Dual: multicore marquee supplied by the owner.

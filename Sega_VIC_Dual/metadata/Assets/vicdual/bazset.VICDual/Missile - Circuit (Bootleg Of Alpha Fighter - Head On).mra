@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Sega VIC Dual 1.0.0 -->
+  <name>Missile - Circuit (Bootleg Of Alpha Fighter - Head On)</name>
+  <setname>alphahob</setname>
+  <rom index="0" zip="alphahob.zip|alphaho.zip"><part>18 11 00 00 f3 f3 f3 f3 fe e0 80 80 80 80 80 00 09 0d 80 84 02 01 00 00 0c 00 81 88 03 04 00 00 0a 00 82 8b 13 05 00 00 0b 00 83 8c 34 14 00 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 e0 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="87de1bb0" name="03.bin" /><part crc="bd6dbd8e" name="13.bin" /><part crc="4c043d8b" name="16.bin" /><part crc="10005956" name="04.bin" /><part crc="bbdaf42a" name="05.bin" /><part crc="07d4c69a" name="06.bin" /><part crc="8f766b30" name="07.bin" /><part crc="88032202" name="08.bin" /><part crc="eb8278b3" name="01.bin" /><part crc="e5f622f7" name="09.bin" /><part crc="5673be86" name="11.bin" /><part crc="939903c6" name="12.bin" /><part crc="404f120c" name="02.bin" /><part crc="be76baac" name="14.bin" /><part crc="ced0a642" name="15.bin" /><part crc="ba978bca" name="10.bin" /><part repeat="0x4400">00</part><part crc="67104ea9" name="prom.u49" /></rom>
+</misterromdescription>

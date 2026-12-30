@@ -1287,5 +1287,24 @@
    },
    "packaging_source": "Xexex/artwork/xexex.bin",
    "owner_approved": true
+ },
+ {
+  "id": "sega_vic_dual",
+  "name": "Sega VIC Dual",
+  "kind": "Owner-supplied multicore marquee (Sega VIC Dual Multicore artwork), grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "ab674791b909418723d6d7705ffe9c83d5894580a362f6af5c9bc905d2286a5f",
+  "core_directory": "Sega_VIC_Dual",
+  "published_package": "Sega_VIC_Dual/SegaVICDual_Pocket.zip",
+  "platform_image": "Platforms/_images/vicdual.bin",
+  "artwork_bin_sha256": "191855245adb463ba069e253c8ee12f9ca1ecba0289efe13a1220741f4b883e4",
+  "new_zip_sha256": "fffed7476ac7f9290bb79c7897a2e77b5f7f6cd8455ba2949ee5e6f6ec3f7327",
+  "new_zip_bytes": 884248,
+  "bitstream_sha256": {
+   "Cores/bazset.VICDual/vicdual.rbf_r": "94be176b0fcec2035040ab7954b0cb2dbe715ad6741f5e6eabe07b6078f7117e"
+  },
+  "packaging_source": "Sega_VIC_Dual/artwork/sega_vic_dual.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]
