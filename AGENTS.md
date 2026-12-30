@@ -73,6 +73,15 @@ After creation, report the issue link, inspect the New Core Issue Actions run an
 
 **BAZSET standard: validate the package first, upload second, submit only on request, and verify the outcome from the actual logs. Happy Gaming!**
 
+## Game screenshots - part of every release (owner directive 2026-12-30)
+Every new core, and every update that adds games or sets, gets its GitHub screenshots before the release commit:
+1. `python tools/fetch_mame_game_screenshots.py <CoreFolder>` (after mra/ and README.md exist).
+2. Look at the pictures: remove blank or wrong ones.
+3. `git add -f` the new images, and add docs/SCREENSHOT_SOURCE_AUDIT.tsv.
+4. Gate: `python tools/fetch_mame_game_screenshots.py --check <CoreFolder>` must report 0 errors.
+The README also carries the rest of the usual template: sourced "Did you know?" facts, playing tips and hardware notes.
+Report any set with no source image.
+
 ## 4. Arcade collection documentation standard
 
 **Owner-approved default (December 10, 2026):** the [Chack'n Pop README](Chack_n_Pop/README.md) is the canonical template for every new BAZSET Pocket GitHub entry, including development entries. Start by reading that live README and mirror its layout, presentation, content depth and navigation; substitute game-specific verified details rather than copying Chack'n Pop facts. This is the default, not an optional embellishment. Apply it when adding a core or refreshing documentation, and update the main [illustrated catalogue](README.md) and the [public arcade website](https://bazset.github.io/OpenFPGA_BAZSET/).

@@ -7,7 +7,7 @@ reads, modifies, packages, or uploads game ROMs or FPGA build artifacts.
 from pathlib import Path
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-import csv, hashlib, html, re, struct, urllib.request, xml.etree.ElementTree as ET, zlib
+import csv, hashlib, html, re, struct, sys, urllib.request, xml.etree.ElementTree as ET, zlib
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -165,8 +165,36 @@ def insert_gallery(readme, gallery):
         target = target_heading.start() if target_heading else len(readme)
     return readme[:target].rstrip() + "\n\n" + gallery + "\n\n" + readme[target:].lstrip()
 
+def check(cores, items):
+    """Release gate: every MRA set of each core is pictured, or recorded as having no source image."""
+    with (DOCS / "SCREENSHOT_SOURCE_AUDIT.tsv").open(newline="", encoding="utf-8") as handle:
+        audit = {(r["core"], r["setname"].lower()): r for r in csv.DictReader(handle, delimiter="\t")}
+    bad = [core + ": no MRA sets found" for core in cores if not any(i[0] == core for i in items)]
+    for core, name, setname in items:
+        row = audit.get((core, setname))
+        readme = (ROOT / core / "README.md").read_text(encoding="utf-8")
+        if row is None:
+            bad.append(f"{core}: {setname} was never fetched")
+        elif row["status"] != "OK":
+            print(f"NOTE {core}: no source image for {setname}")
+        elif row["path"] not in readme or not (ROOT / row["path"]).is_file():
+            bad.append(f"{core}: {setname} screenshot missing from the README or disk")
+    for line in bad:
+        print("ERROR", line)
+    print(f"Screenshot gate: {len(items)} sets, {len(bad)} errors")
+    return 1 if bad else 0
+
 def main():
-    items = collect()
+    args = sys.argv[1:]
+    cores = [a for a in args if a != "--check"]
+    if not cores:
+        sys.exit("usage: fetch_mame_game_screenshots.py [--check] CoreFolder [CoreFolder ...]")
+    items = [i for i in collect() if i[0] in cores]
+    if "--check" in args:
+        sys.exit(check(cores, items))
+    missing = [c for c in cores if not any(i[0] == c for i in items)]
+    if missing:
+        sys.exit("No MRA sets found for: " + ", ".join(missing))
     results = []
     with ThreadPoolExecutor(max_workers=12) as pool:
         futures = [pool.submit(fetch, item) for item in items]
@@ -174,12 +202,17 @@ def main():
             results.append(future.result())
     results.sort(key=lambda x: (x["core"], x["title"].casefold(), x["setname"].casefold()))
     audit = DOCS / "SCREENSHOT_SOURCE_AUDIT.tsv"
+    fetched = list(results)
+    if audit.exists():
+        with audit.open(newline="", encoding="utf-8") as handle:
+            results += [r for r in csv.DictReader(handle, delimiter="\t") if r["core"] not in cores]
+        results.sort(key=lambda x: (x["core"], x["title"].casefold(), x["setname"].casefold()))
     with audit.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=["core","title","setname","status","path","source","page","width","height","bytes","sha256"], delimiter="\t")
         writer.writeheader()
         writer.writerows(results)
     grouped = defaultdict(list)
-    for row in results:
+    for row in fetched:
         if row["status"] == "OK":
             grouped[row["core"]].append(row)
     updated = []
@@ -191,8 +224,8 @@ def main():
         text = insert_gallery(text, make_gallery(rows))
         readme.write_text(text, encoding="utf-8", newline="\n")
         updated.append(core)
-    errors = [row for row in results if row["status"] != "OK"]
-    print(f"Game/ROM sets: {len(items)} | verified screenshots: {len(results)-len(errors)} | errors: {len(errors)}")
+    errors = [row for row in fetched if row["status"] != "OK"]
+    print(f"Game/ROM sets: {len(items)} | verified screenshots: {len(fetched)-len(errors)} | errors: {len(errors)}")
     print(f"README galleries updated: {len(updated)} | source audit: {audit}")
     for row in errors:
         print("ERROR", row["core"], row["title"], row["setname"], row["status"])
