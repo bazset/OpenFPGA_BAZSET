@@ -16,7 +16,7 @@
   "roms_in_zip": false,
   "worst_setup_slack_ns": 0.203,
   "worst_slack_any_check_ns": 0.101,
-  "permissions": "GPL-3.0 (jlrh/konami-fpga, JTFRAME); source included",
+  "permissions": "GPL-3.0 (jlrh/konami-fpga); source included",
   "platform_category": "Arcade (owner asked for a single game, not a multicore)",
   "known_limits": [
     "Choosing another version from inside the running core hung on the loading squares in one test build; quit the core and open it again to change version",

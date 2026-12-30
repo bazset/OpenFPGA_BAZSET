@@ -94,7 +94,6 @@ Konami board GX067: a 68000 main CPU, a Z80 for sound, a YM2151 and a K054539 PC
 ## Source and credits
 
 - Arcade core: [jlrh/konami-fpga](https://github.com/jlrh/konami-fpga) (GPL-3.0).
-- Built on [JTFRAME / jtcores](https://github.com/jotego/jtcores) by Jose Tejada (GPL-3.0).
 - Pocket port: BAZSET. [Source](source/) · [Build notes](BUILD.md) · [Notices](NOTICE.txt)
 
 ---
