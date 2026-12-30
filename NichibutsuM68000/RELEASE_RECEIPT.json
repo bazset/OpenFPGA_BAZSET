@@ -23,5 +23,6 @@
   "public_core_commit": "a19a73320a30d5827859d68f044693fc4e9da3aa",
   "manager_adapter_sha256": "a3b1e265c8a83c7dcbe7674af11e68550689e8245def32f03f1dab16e0a28d18",
   "manager_install_test": "10 of 10 sets, isolated card folder, real local ROMs",
-  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "library_issue": "https://github.com/openfpga-library/analogue-pocket/issues/2622 - validated download; automated PR 2624 had a merge conflict, registration pending"
 }
