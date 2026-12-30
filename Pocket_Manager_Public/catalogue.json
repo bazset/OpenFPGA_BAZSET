@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "aa288d53963a72cdb0c4734617779ed3e83755bd",
+ "revision": "ed00ea9d504aa81706398bcd819b0a79ae04120b",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -12717,6 +12717,387 @@
    "artwork_sha256": "5e533c0752cc2428d15a179daca38ee3baf3933587a0b6206803de0d0a0796c2",
    "artwork_size": 379331,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/iremm75-5e533c0752cc2428.jpg"
+  },
+  {
+   "id": "kanekopandora",
+   "title": "Kaneko Pandora Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/ed00ea9d504aa81706398bcd819b0a79ae04120b/KanekoPandora/KanekoPandora_Pocket.zip",
+   "package_sha256": "cc1dc0acfcd9993f275c4132a34918bb4b1a92579cf15a3c374607c47a3c78c5",
+   "package_size": 736492,
+   "core_ids": [
+    "bazset.KanekoPandora"
+   ],
+   "platform_ids": [
+    "kpandora"
+   ],
+   "files": [
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Air Buster - Trouble Specialty Raid Unit (Japan).json",
+     "sha256": "8446fd271162dacbe20e95fe3ad6e36452138ded29f5397781e044ea6bc49e28",
+     "size": 190
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Air Buster - Trouble Specialty Raid Unit (Japan).mra",
+     "sha256": "b088d5f8f2843df1e14b566c066f80f867336af0d416e9fd58db9b4fadd1429a",
+     "size": 995
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Air Buster - Trouble Specialty Raid Unit (World).json",
+     "sha256": "debbf6e1a561f5d7697b7c293ae03c8f6c6af3a9ae3e05b9fa4ae61e2238181b",
+     "size": 189
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Air Buster - Trouble Specialty Raid Unit (World).mra",
+     "sha256": "c072df5a173c3ae03985aefb5c31144aed09b6127ad0164902179730185ee455",
+     "size": 961
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Air Buster - Trouble Specialty Raid Unit (bootleg).json",
+     "sha256": "e4b53ab47e871d2328f24dc413f10f8fd772e75d02e047ac49b8265e9687d4fb",
+     "size": 190
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Air Buster - Trouble Specialty Raid Unit (bootleg).mra",
+     "sha256": "7ca8b070a7123dc727b796f3c7c83bc5406cfe9fcb9aa3e670e276837c239cec",
+     "size": 1558
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (Japan, set 1).json",
+     "sha256": "74d865ce3221993de6ee63f334a2036b5d3931725300175007249f0a7946b6c5",
+     "size": 187
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (Japan, set 1).mra",
+     "sha256": "39d1709964a4ec6b8ebc5c4911e6b449a57c9fbd4d2964b33f88cf99ba9d1137",
+     "size": 1179
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (Japan, set 2).json",
+     "sha256": "8c473b1588ec82aac0345b025dfd27a573eb6317731c2c3343b3c0a28bae0837",
+     "size": 188
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (Japan, set 2).mra",
+     "sha256": "4d75f23edcd899781dfdca0fce804a726dd5319fa996b7bf1b8f9bb01e713367",
+     "size": 1243
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (US, set 1).json",
+     "sha256": "b566da4a9fa79ecf1843bc26c67fea75d6aa6286b674300231cb32dc8cf1729e",
+     "size": 187
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (US, set 1).mra",
+     "sha256": "1dec0ac790d5dc780e4b08feaad771c68452c0ef3cfa18e01ff061c9fc90db88",
+     "size": 1176
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (US, set 2).json",
+     "sha256": "17c69fa220e5a9ca39026ed303889e074cdb7e9749c4e44a479387bebf879743",
+     "size": 188
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (US, set 2).mra",
+     "sha256": "f1340c0ad80ebb1dd91be3781c4d8bc497554225a96ab15309800bd1ab4d0fff",
+     "size": 1182
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (World).json",
+     "sha256": "35fc48183549c72bbbfdc16142e248feee30ab2ee9f5f5debe3bee8caa761a44",
+     "size": 186
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/DJ Boy (World).mra",
+     "sha256": "345a903197029e1d2b48516ad6c6c22acfe30ee3cf09cfef2b5007979657468b",
+     "size": 1140
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit (Japan, alternate ROM format).json",
+     "sha256": "9e1a139fb79447933fb53130cffe0267f346c1400f25b1db6b0e7fba2f7b6bd7",
+     "size": 190
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit (Japan, alternate ROM format).mra",
+     "sha256": "57436583b9c3b29cd708bc50e4d2b55514fd2e18fbd2fd388dabb1144b290341",
+     "size": 1427
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit (Japan, newer).json",
+     "sha256": "1da08b7ef8cb21886849b654560304cdb97f18a805b53b050d43ca9aa7edc610",
+     "size": 189
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit (Japan, newer).mra",
+     "sha256": "6edb2c8ce27c6a78e0622bdfcbb0412ba237021c9a75a73b0dbdc9a2517e6c66",
+     "size": 1221
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit (Japan, older).json",
+     "sha256": "6387e7d2fe4ac1645408ea08a081d4c36212497fe600319f8be6c5e6864fc8fe",
+     "size": 190
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit (Japan, older).mra",
+     "sha256": "2318725041fade73c9032f2f3a6fe24157c445de8c4762ea61039a763877ccf6",
+     "size": 1590
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit (World).json",
+     "sha256": "1331d84f7545a0cf2ad0db2a597a7ff0e5476ea3023d7a606394286d2631f1dc",
+     "size": 188
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit (World).mra",
+     "sha256": "276942b61bbbff453c2aff933a969de51117fb4632aff77944a2ee51f348b017",
+     "size": 1548
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit -U.S.A. Version- (US).json",
+     "sha256": "9cfb4275f0d46e7ca0617469083f5b9e1b88a610b03794a5738b0db6192ed047",
+     "size": 189
+    },
+    {
+     "path": "Assets/kpandora/bazset.KanekoPandora/Heavy Unit -U.S.A. Version- (US).mra",
+     "sha256": "0327ba57253594862aed5c53138147b7406b88d372ee8b47a70e7cb870629739",
+     "size": 1228
+    },
+    {
+     "path": "Assets/kpandora/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/core.json",
+     "sha256": "1d76a39ee640e85c6100219839baa88e5b31b3fa97b6059973cd0031f501dd8b",
+     "size": 776
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/data.json",
+     "sha256": "aca798c345150f8561f209e62319e04185c2d57fa02a28343464bf65b009e8dd",
+     "size": 533
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/info.txt",
+     "sha256": "06f91a7232000ca7588a5f2c437e47a0d3fcbeae5c57a55b6358eab7d20bcd42",
+     "size": 136
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/input.json",
+     "sha256": "645997679178c0d8bb78005adc6e317b778310f2844644273b9836ccce7c9960",
+     "size": 700
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/kpandora.rbf_r",
+     "sha256": "2071f6372bf720d23a3c6169cfa87555111898bfdc3ed91c63dc1298d05475f4",
+     "size": 1659648
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/licenses/LICENSE.txt",
+     "sha256": "03f89e4cefbb6602c5d0317d52f391c4fe0524fe903d05b50ec3fff08246a33d",
+     "size": 36173
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.KanekoPandora/video.json",
+     "sha256": "8d5545b441db59d28ffc94e748e801d87caadd8747f290fd3b3064273201455c",
+     "size": 481
+    },
+    {
+     "path": "Platforms/_images/kpandora.bin",
+     "sha256": "51aa267c53ef39a40798adaa3a7ef34b86dcdafc64d875c8bcc53ad5ca435c56",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/kpandora.json",
+     "sha256": "caf53c3a8f7515960556ad87034d67980782fe69e0789fc9a6368b3ba4fb87ef",
+     "size": 142
+    }
+   ],
+   "adapter": "adapters/by-sha256/e961dbbdddabb072b6a6631a03ea4b45bd371d7e8cc7216f42d8c9ad0db6912a/kanekopandora.exe",
+   "adapter_sha256": "e961dbbdddabb072b6a6631a03ea4b45bd371d7e8cc7216f42d8c9ad0db6912a",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Air Buster - Trouble Specialty Raid Unit (Japan)",
+     "output": "Assets/kpandora/common/airbustrj.rom",
+     "canonical_output": "Assets/kpandora/common/airbustrj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "airbustrj.zip",
+      "airbustr.zip"
+     ],
+     "sha256": "1d54289df9fbf9a05b7c9886639370b1d08c05577d55337570a557d9df5b9be1",
+     "size": 3670032
+    },
+    {
+     "title": "Air Buster - Trouble Specialty Raid Unit (World)",
+     "output": "Assets/kpandora/common/airbustr.rom",
+     "canonical_output": "Assets/kpandora/common/airbustr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "airbustr.zip"
+     ],
+     "sha256": "f0571726bc6ec173b964140fcc993e11852911cd935c9e65ccac4cb6ab0e9f2d",
+     "size": 3670032
+    },
+    {
+     "title": "Air Buster - Trouble Specialty Raid Unit (bootleg)",
+     "output": "Assets/kpandora/common/airbustrb.rom",
+     "canonical_output": "Assets/kpandora/common/airbustrb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "airbustrb.zip",
+      "airbustr.zip"
+     ],
+     "sha256": "add5a74946c37ae8cf8f98ce6ddadfce79cdd6c33892dd0d13b66dbe72da9aca",
+     "size": 3670032
+    },
+    {
+     "title": "DJ Boy (Japan, set 1)",
+     "output": "Assets/kpandora/common/djboyj.rom",
+     "canonical_output": "Assets/kpandora/common/djboyj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "djboyj.zip",
+      "djboy.zip"
+     ],
+     "sha256": "0e90814c2698b6b5a7a978fcc08d1cef2f92d3b108263b6f0772c78ea332779f",
+     "size": 4194320
+    },
+    {
+     "title": "DJ Boy (Japan, set 2)",
+     "output": "Assets/kpandora/common/djboyja.rom",
+     "canonical_output": "Assets/kpandora/common/djboyja.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "djboyja.zip",
+      "djboy.zip"
+     ],
+     "sha256": "569105c35119c10d48b4224a0675a80154973e0479bcb90cd614f3842fa81b96",
+     "size": 4194320
+    },
+    {
+     "title": "DJ Boy (US, set 1)",
+     "output": "Assets/kpandora/common/djboyu.rom",
+     "canonical_output": "Assets/kpandora/common/djboyu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "djboyu.zip",
+      "djboy.zip"
+     ],
+     "sha256": "845bb032ad81343c44adf64a32ad5b6220ee300af95eeb8b35f7fe068280e0b8",
+     "size": 4194320
+    },
+    {
+     "title": "DJ Boy (US, set 2)",
+     "output": "Assets/kpandora/common/djboyua.rom",
+     "canonical_output": "Assets/kpandora/common/djboyua.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "djboyua.zip",
+      "djboy.zip"
+     ],
+     "sha256": "26527095280d7a0e6f09338924fc0fa26f05e61e65188754905ba70c040680ac",
+     "size": 4194320
+    },
+    {
+     "title": "DJ Boy (World)",
+     "output": "Assets/kpandora/common/djboy.rom",
+     "canonical_output": "Assets/kpandora/common/djboy.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "djboy.zip"
+     ],
+     "sha256": "d33ba505c9a4dbd8bfe4196cd7a029823de33e1d9b1f029dedea4807338bcd46",
+     "size": 4194320
+    },
+    {
+     "title": "Heavy Unit (Japan, alternate ROM format)",
+     "output": "Assets/kpandora/common/hvyunitja.rom",
+     "canonical_output": "Assets/kpandora/common/hvyunitja.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hvyunitja.zip",
+      "hvyunit.zip"
+     ],
+     "sha256": "b64c82fbbf7472b1d23e92fe4b800fa2817b88e253d4e87bab8f40923b206fce",
+     "size": 3670032
+    },
+    {
+     "title": "Heavy Unit (Japan, newer)",
+     "output": "Assets/kpandora/common/hvyunitj.rom",
+     "canonical_output": "Assets/kpandora/common/hvyunitj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hvyunitj.zip",
+      "hvyunit.zip"
+     ],
+     "sha256": "afd303719c1a3e22345d4891b7e9d25611d236c63ed492663ee2dfb4bf3404a5",
+     "size": 3670032
+    },
+    {
+     "title": "Heavy Unit (Japan, older)",
+     "output": "Assets/kpandora/common/hvyunitjo.rom",
+     "canonical_output": "Assets/kpandora/common/hvyunitjo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hvyunitjo.zip",
+      "hvyunit.zip"
+     ],
+     "sha256": "7a10ef73203658245b73816293cec1e741fec27f2f3b2933a69de62aa8923732",
+     "size": 3670032
+    },
+    {
+     "title": "Heavy Unit (World)",
+     "output": "Assets/kpandora/common/hvyunit.rom",
+     "canonical_output": "Assets/kpandora/common/hvyunit.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hvyunit.zip"
+     ],
+     "sha256": "23d801c78d05ac2f2450bcff5308f6954d2c14a644fd873bbf8538075f14503c",
+     "size": 3670032
+    },
+    {
+     "title": "Heavy Unit -U.S.A. Version- (US)",
+     "output": "Assets/kpandora/common/hvyunitu.rom",
+     "canonical_output": "Assets/kpandora/common/hvyunitu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hvyunitu.zip",
+      "hvyunit.zip"
+     ],
+     "sha256": "baa7b2cfbd513d084263211228c12bc23f6c766c8b764bcbd9f158b0b81848bb",
+     "size": 3670032
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Kaneko",
+   "description": "DJ Boy, Heavy Unit and Air Buster. 13 sets. Open source (GPL v3). Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "45869bd633ce7f63592cec370d83a0cfd96b89e20dcd6435349ad4915793fea8",
+   "artwork_size": 696563,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/kanekopandora-45869bd633ce7f63.jpg"
   },
   {
    "id": "konami82",
@@ -43961,7 +44342,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T21:37:56.303019+00:00",
+ "generated_at": "2026-12-30T23:22:52.388625+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

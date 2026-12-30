@@ -13,7 +13,7 @@
   "rom_outputs_verified": 13,
   "mra_sets": 13,
   "mra_parity": "byte-identical to builder output (mra-tools-c)",
-  "validator": "openfpga-validator 0.7.0 exit 0",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
   "roms_in_zip": false,
   "worst_setup_slack_ns": 1.967,
   "licence": "Open source, GPL-3.0-or-later; upstream https://github.com/rmonic79/rm-KanekoPandora_MiSTer",
@@ -21,5 +21,8 @@
     "Golden Rule 63 evidence gate",
     "Dock and two-player hardware check",
     "per-set hardware check"
-  ]
+  ],
+  "public_core_commit": "ed00ea9d504aa81706398bcd819b0a79ae04120b",
+  "manager_adapter_sha256": "e961dbbdddabb072b6a6631a03ea4b45bd371d7e8cc7216f42d8c9ad0db6912a",
+  "manager_install_test": "13 of 13 sets, isolated card folder, real local ROMs"
 }
