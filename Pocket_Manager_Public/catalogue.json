@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "cd8f1f3764532e0102f8575974e7cd92e421e1d8",
+ "revision": "a19a73320a30d5827859d68f044693fc4e9da3aa",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -15458,6 +15458,321 @@
    "artwork_sha256": "fb1b03dba72fd035444e0a17cffe86a829a19711f1ffa2e437d51f26eb52eb9b",
    "artwork_size": 328409,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/namcosystem1-fb1b03dba72fd035.jpg"
+  },
+  {
+   "id": "nichibutsum68000",
+   "title": "Nichibutsu M68000 Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a19a73320a30d5827859d68f044693fc4e9da3aa/NichibutsuM68000/NichibutsuM68000_Pocket.zip",
+   "package_sha256": "c39016149937d19be73293d2d0416f142ebfbf45429eed0e154f8562c03c1e53",
+   "package_size": 607947,
+   "core_ids": [
+    "bazset.NichibutsuM68000"
+   ],
+   "platform_ids": [
+    "nichibutsu68k"
+   ],
+   "files": [
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Booby Kids (Italian manufactured graphic hack - bootleg of Kid no Hore Hore Daisakusen (bootleg)) [MD].json",
+     "sha256": "d880c7072ef65b0e8bad443b9546707165492fb03e590145e241d5f921c1e22b",
+     "size": 189
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Booby Kids (Italian manufactured graphic hack - bootleg of Kid no Hore Hore Daisakusen (bootleg)) [MD].mra",
+     "sha256": "0ffd28825054ebc3c10ae6f5d4c0e05906c454b1f0e80363c19ae42fe80bbca9",
+     "size": 1833
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Kid no Hore Hore Daisakusen (bootleg set 1) [MD].json",
+     "sha256": "2681ca62f4502191882eb154386bfa1db7a0d147e14928c6db48874f04f1e732",
+     "size": 189
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Kid no Hore Hore Daisakusen (bootleg set 1) [MD].mra",
+     "sha256": "986bd5769edc03c811064bbec89b28aa5f01077e2dbb4fb26d8d99726306b779",
+     "size": 1829
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Kid no Hore Hore Daisakusen (bootleg set 2) [MD].json",
+     "sha256": "45b7f655aaaf261cb9a606d2d20d1ff4bd6e4a13cfd3cf3db40294aeadf6f71b",
+     "size": 190
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Kid no Hore Hore Daisakusen (bootleg set 2) [MD].mra",
+     "sha256": "a34abf02cfbbe69f178727595ed0010a56b5f520633bb3668dbf8d6e588d1e3b",
+     "size": 1867
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Sei Senshi Amatelass [MD].json",
+     "sha256": "8f2cf6100fb7f7570f9ab34d2fd0c0f581be196beb9722999117dfac91565002",
+     "size": 189
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Sei Senshi Amatelass [MD].mra",
+     "sha256": "bb2d4419c29345b6020f871f5d6aacc4e8bdcefba76cacf035d36dd924d84094",
+     "size": 1732
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Soldier Girl Amazon (Tecfri license) [MD].json",
+     "sha256": "2d19e574ef7d194ad1f6c660849c39fe527d54f99922945e0f7c91f81ccd4432",
+     "size": 188
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Soldier Girl Amazon (Tecfri license) [MD].mra",
+     "sha256": "1efe199e8f29d09f83a0044e9f6ed6d6e3b3b97d334ad4126a4283062553f0b3",
+     "size": 1737
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Terra Cresta (YM3526 set 2) [MD].json",
+     "sha256": "9f0e0f2371a895afa7ac530ec9f5e3c6154d2d61e53d3fce6405ad3093d76846",
+     "size": 190
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Terra Cresta (YM3526 set 2) [MD].mra",
+     "sha256": "7a403806c37899d4451610dc85e52a9b745cabe55a699f7174d0e0c0fc41dab1",
+     "size": 1990
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Terra Cresta (YM3526 set 3) [MD].json",
+     "sha256": "7665188c39428b0a835abd8e1b3871e322f18b5ad87af45a42f86a14d4c977ac",
+     "size": 190
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Alternatives/Terra Cresta (YM3526 set 3) [MD].mra",
+     "sha256": "4bd8b1decb1586f05605b1d59350d91fe80303eddd9dec15d8819afb9494ed9e",
+     "size": 1990
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Kid no Hore Hore Daisakusen [MD].json",
+     "sha256": "c2afd09b4aa393dcb1cf4649426236313641a538579d1cf91dcf7df5a33c5ae8",
+     "size": 188
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Kid no Hore Hore Daisakusen [MD].mra",
+     "sha256": "113d5c1af67aa6121f8fde6d72d0bd7dac0c89f762c9074507f72b5eb8a753a5",
+     "size": 1807
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Soldier Girl Amazon [MD].json",
+     "sha256": "5a42a39412cf9bfe7ae387a84fc6611fc6f9bd9b4b193e1fee535cb76f35b447",
+     "size": 187
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Soldier Girl Amazon [MD].mra",
+     "sha256": "1f6f5b7e9551b23eb861949f9c135620ef8fc6072bbfbda59e981ce76f5ae9fd",
+     "size": 1710
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Terra Cresta (YM3526 set 1) [MD].json",
+     "sha256": "722b677f2d100b0b060acc4ef8131d93e3faa5b5dff188900e83ef6a92d26c08",
+     "size": 189
+    },
+    {
+     "path": "Assets/nichibutsu68k/bazset.NichibutsuM68000/Terra Cresta (YM3526 set 1) [MD].mra",
+     "sha256": "dc5ec0b4e61cca4321c82f91749cfba1a2d66050182722849a66093a739ae947",
+     "size": 1673
+    },
+    {
+     "path": "Assets/nichibutsu68k/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/core.json",
+     "sha256": "a0bc4b7a25fd8e230a3c3ce3cda4359b145fb8a352cf997dd45e5f1ddca50043",
+     "size": 781
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/data.json",
+     "sha256": "6d99387b25ac556b9e44dd8883433bf7ecd2584f5c77a11f1ef63a4096665603",
+     "size": 532
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/info.txt",
+     "sha256": "147d4d5100b045af798368c3c98bc09c0d490e79a9e3bb862c8f434881b27dd5",
+     "size": 143
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/input.json",
+     "sha256": "0384320dd4f3ef1150e450be89ca86771de7c50403bc5fddb850b3759ab052a0",
+     "size": 802
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/licenses/LICENSE.txt",
+     "sha256": "b4f99e7ab148371341595286e875b6aaef6eb229405ab0bdaa518eb6ea9d355d",
+     "size": 18531
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/nm68k.rbf_r",
+     "sha256": "d95359cd27915e0f6fbc9f61c3345e84bfea095499e3a33c75c4d2b01a29d5fb",
+     "size": 1682644
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.NichibutsuM68000/video.json",
+     "sha256": "5abc355b100227833f8b726f86f6d81cd8c03c5e2fcde3305c3967a6f924e57c",
+     "size": 483
+    },
+    {
+     "path": "Platforms/_images/nichibutsu68k.bin",
+     "sha256": "b560e37368c625bf9d3f1a680be1212fda4e5cdd4215da6d2020e7b6a8c8c88f",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/nichibutsu68k.json",
+     "sha256": "261e468593cd84266b41baf734090809c481a60568a25b5a236f6b3ba83ea21a",
+     "size": 149
+    }
+   ],
+   "adapter": "adapters/by-sha256/a3b1e265c8a83c7dcbe7674af11e68550689e8245def32f03f1dab16e0a28d18/nichibutsum68000.exe",
+   "adapter_sha256": "a3b1e265c8a83c7dcbe7674af11e68550689e8245def32f03f1dab16e0a28d18",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Terra Cresta (YM3526 set 1)",
+     "output": "Assets/nichibutsu68k/common/terracre.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/terracre.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "terracre.zip"
+     ],
+     "sha256": "20d3fda9d540971f1d31e944ee821881628a191f75f7f01dce3168b10d2da7be",
+     "size": 517504
+    },
+    {
+     "title": "Terra Cresta (YM3526 set 2)",
+     "output": "Assets/nichibutsu68k/common/terracreo.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/terracreo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "terracreo.zip",
+      "terracre.zip"
+     ],
+     "sha256": "20d3fda9d540971f1d31e944ee821881628a191f75f7f01dce3168b10d2da7be",
+     "size": 517504
+    },
+    {
+     "title": "Terra Cresta (YM3526 set 3)",
+     "output": "Assets/nichibutsu68k/common/terracrea.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/terracrea.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "terracrea.zip",
+      "terracre.zip"
+     ],
+     "sha256": "d73abd221d3a60a07da48ab0dcab5a9df2231175dded8b0e6f43d08c56cac06e",
+     "size": 517504
+    },
+    {
+     "title": "Soldier Girl Amazon",
+     "output": "Assets/nichibutsu68k/common/amazon.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/amazon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "amazon.zip"
+     ],
+     "sha256": "927eba94c76c58697e87a9f82f1d83d946f544513da62fd5f5c7f88c7dc1aaf6",
+     "size": 517504
+    },
+    {
+     "title": "Soldier Girl Amazon (Tecfri license)",
+     "output": "Assets/nichibutsu68k/common/amazont.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/amazont.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "amazont.zip",
+      "amazon.zip"
+     ],
+     "sha256": "b7b10c6d2638f3b3d45f7365f94b09db00a83c0188129f70479c72ac11fe826a",
+     "size": 517504
+    },
+    {
+     "title": "Sei Senshi Amatelass",
+     "output": "Assets/nichibutsu68k/common/amatelas.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/amatelas.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "amatelas.zip",
+      "amazon.zip"
+     ],
+     "sha256": "ab14c92c6ada756c3a1b2f74c274f01ea6d6c3ad6446d1d3fcab1ccfd64afe78",
+     "size": 517504
+    },
+    {
+     "title": "Kid no Hore Hore Daisakusen",
+     "output": "Assets/nichibutsu68k/common/horekid.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/horekid.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "horekid.zip"
+     ],
+     "sha256": "b3dd779a41677f07ed6e6f0ec57234652f6b54011141415cfd87b9b914aeccfa",
+     "size": 517504
+    },
+    {
+     "title": "Kid no Hore Hore Daisakusen (bootleg set 1)",
+     "output": "Assets/nichibutsu68k/common/horekidb.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/horekidb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "horekidb.zip",
+      "horekid.zip"
+     ],
+     "sha256": "9efda91eba262dd99c986c12f5b0363a9260643b4627d5fbb015905d94de5483",
+     "size": 517504
+    },
+    {
+     "title": "Kid no Hore Hore Daisakusen (bootleg set 2)",
+     "output": "Assets/nichibutsu68k/common/horekidb2.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/horekidb2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "horekidb2.zip",
+      "horekid.zip"
+     ],
+     "sha256": "9d463c07603922ed4134dd66ff3edc86ce4063a392adec29e494ccc4b5033cfa",
+     "size": 517504
+    },
+    {
+     "title": "Booby Kids (Italian manufactured graphic hack - bootleg of Kid no Hore Hore Daisakusen (bootleg))",
+     "output": "Assets/nichibutsu68k/common/boobhack.rom",
+     "canonical_output": "Assets/nichibutsu68k/common/boobhack.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "boobhack.zip",
+      "horekid.zip"
+     ],
+     "sha256": "0139211b1debb4a7fd29f921971ec421932a626dfa14ce14319a9f4c974b7501",
+     "size": 517504
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Nichibutsu",
+   "description": "Terra Cresta, Soldier Girl Amazon and Kid no Hore Hore Daisakusen. 10 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "a08a11ebd46763fe2c84f6fa67efb4663f9bd1e8041b3e4de2912cd992f50035",
+   "artwork_size": 149339,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/nichibutsum68000-a08a11ebd46763fe.jpg"
   },
   {
    "id": "nintendo_8080",
@@ -37696,7 +38011,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T14:12:12.251737+00:00",
+ "generated_at": "2026-12-30T14:13:57.814239+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
