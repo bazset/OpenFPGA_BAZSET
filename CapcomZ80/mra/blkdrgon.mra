@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Black Dragon (Japan)</name>
+  <setname>blkdrgon</setname>
+  <rom index="0" zip="blkdrgon.zip|blktiger.zip"><part>0f 00 00 00 f7 ff ff ff 6f ff ff ff 80 80 80 00 01 02 80 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 a0 00 00 80 00 ff ff ff 01 00 00 06 a0 00 07 20 00 ff ff ff 0b 20 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff 6f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="27ccdfbc" name="bd_01.5e" />
+        <part crc="2cf54274" name="bd_06.1l" />
+        <part crc="ac7d14f1" name="bd.6k" />
+        <part repeat="0x18000">00</part>
+        <part crc="29b459e5" name="bd01.8j" />
+        <part crc="8b741e66" name="bd02.9j" />
+        <part crc="27201c75" name="bd03.11k" />
+        <part crc="e5490b68" name="bd04.11l" />
+        <part repeat="0xC00">00</part>
+        <part crc="7d39c26f" name="bd_02.6e" />
+        <part crc="d1bf3757" name="bd_03.8e" />
+        <part crc="4d1d6680" name="bd_04.9e" />
+        <part crc="c8d0c45e" name="bd_05.10e" />
+        <part crc="3821ab29" name="bd_15.2n" />
+        <part crc="22d0a4b0" name="bd_12.5b" />
+        <part crc="c8b5fc52" name="bd_11.4b" />
+        <part crc="9498c378" name="bd_14.9b" />
+        <part crc="5b0df8ce" name="bd_13.8b" />
+        <part crc="e2f17438" name="bd_08.5a" />
+        <part crc="5fccbd27" name="bd_07.4a" />
+        <part crc="fc33ccc6" name="bd_10.9a" />
+        <part crc="f449de01" name="bd_09.8a" />
+    </rom>
+</misterromdescription>

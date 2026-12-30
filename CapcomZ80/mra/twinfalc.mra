@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Twin Falcons</name>
+  <setname>twinfalc</setname>
+  <rom index="0" zip="twinfalc.zip"><part>16 00 00 00 fc ff ff ff ff ff ef ff 00 01 02 80 80 80 80 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 13 14 11 12 00 00 00 00 04 03 02 01 16 00 00 00 0c 0b 0a 09 00 00 00 00 05 06 00 00 00 00 00 00 0d 0e 00 00 00 00 00 00 00 00 00 01 00 00 01 80 00 ff ff ff ff ff ff 02 a0 00 03 20 00 ff ff ff 0b 20 00 0f 20 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 fc ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e1f20144" name="t-15.bin" />
+        <part crc="c499ff83" name="t-14.bin" offset="0x0" length="0x8000" />
+        <part crc="c499ff83" name="t-14.bin" offset="0x8000" length="0x8000" />
+        <part crc="b84bc980" name="t-1.b4" />
+        <part repeat="0xA000">00</part>
+        <part crc="8e4ca776" name="t-6.r6" offset="0x4000" length="0x4000" />
+        <part crc="8e4ca776" name="t-6.r6" offset="0x0" length="0x4000" />
+        <part crc="b678ef5b" name="t-10.y10" />
+        <part crc="d7345fb9" name="t-9.w10" offset="0x0" length="0x10000" />
+        <part crc="41428dac" name="t-8.u10" />
+        <part crc="d7345fb9" name="t-9.w10" offset="0x0" length="0x10000" />
+        <part crc="0eba10bd" name="t-13.y11" />
+        <part crc="c65050ce" name="t-12.w11" offset="0x0" length="0x10000" />
+        <part crc="51a2c65d" name="t-11.u11" />
+        <part crc="c65050ce" name="t-12.w11" offset="0x0" length="0x10000" />
+        <part crc="9c106835" name="t-2.a5" />
+        <part crc="9b421ccf" name="t-3.b5" />
+        <part crc="3a1db986" name="t-4.a7" />
+        <part crc="9bd22190" name="t-5.b7" />
+        <part crc="a8b5f750" name="t-7.y8" />
+    </rom>
+</misterromdescription>

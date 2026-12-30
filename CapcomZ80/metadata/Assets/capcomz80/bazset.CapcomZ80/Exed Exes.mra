@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Exed Exes</name>
+  <setname>exedexes</setname>
+  <rom index="0" zip="exedexes.zip"><part>05 10 00 00 ff ff ff df ff ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 c0 00 ff ff ff ff ff ff 02 a0 00 02 c0 00 03 00 00 03 80 00 04 00 00 ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 df ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="44140dbd" name="11m_ee04.bin" />
+        <part crc="bf72cfba" name="10m_ee03.bin" />
+        <part crc="7ad95e2f" name="09m_ee02.bin" />
+        <part crc="73cdf3b2" name="11e_ee01.bin" />
+        <part repeat="0x19000">00</part>
+        <part crc="712ac508" name="06l_e-06.bin" />
+        <part crc="8d0d5935" name="02d_e-02.bin" />
+        <part crc="d3c17efc" name="03d_e-03.bin" />
+        <part crc="58ba964c" name="04d_e-04.bin" />
+        <part crc="35a03579" name="06f_e-05.bin" />
+        <part crc="1dfad87a" name="l04_e-10.bin" />
+        <part crc="850064e0" name="c04_e-07.bin" />
+        <part crc="2bb68710" name="l09_e-11.bin" />
+        <part crc="173184ef" name="l10_e-12.bin" />
+        <part crc="0eaf5158" name="k06_e-08.bin" />
+        <part crc="0d968558" name="l03_e-09.bin" />
+        <part crc="1acee376" name="03e_e-01.bin" />
+        <part repeat="0x4E0">00</part>
+        <part crc="cadb75bd" name="05c_ee00.bin" />
+        <part crc="96a65c1d" name="h01_ee08.bin" />
+        <part crc="6039bdd1" name="a03_ee06.bin" />
+        <part crc="b32d8252" name="a02_ee05.bin" />
+        <part crc="bc83e265" name="j11_ee10.bin" />
+        <part crc="0e0f300d" name="j12_ee11.bin" />
+        <part crc="3625a68d" name="c01_ee07.bin" />
+        <part crc="6057c907" name="h04_ee09.bin" />
+    </rom>
+</misterromdescription>

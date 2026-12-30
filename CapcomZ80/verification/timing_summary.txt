@@ -1,0 +1,1 @@
+cz1, cz2, cz3 (.rbf_r): worst slack +0.108 ns over every bitstream, no negative slack in any reported check

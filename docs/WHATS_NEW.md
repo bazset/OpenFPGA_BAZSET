@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 29, 2026 - Capcom Z80 1.0.0
+
+- Released Capcom Z80 1.0.0 (Arcade Multi), 85 sets, owner-tested on Analogue Pocket.
+- Windows ROM Builder and 26 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/CapcomZ80/CapcomZ80_Pocket.zip) - [Game guide](../CapcomZ80/README.md)
+
 ## December 29, 2026 - Williams Multicore 1.0.0
 
 - Released Williams Multicore 1.0.0 (Arcade Multi), 20 games, owner-tested on Analogue Pocket.

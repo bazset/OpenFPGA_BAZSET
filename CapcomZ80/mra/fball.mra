@@ -1,0 +1,21 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Fire Ball</name>
+  <setname>fball</setname>
+  <rom index="0" zip="fball.zip"><part>0e 00 00 00 ff ff ff 6d ff ff ff ff 80 80 80 00 80 80 80 80 13 14 55 56 00 00 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 43 42 41 40 44 45 00 00 4b 4a 49 48 4c 4d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 02 00 00 ff ff ff ff ff ff 02 a0 00 02 e0 00 ff ff ff 06 e0 00 ff ff ff 0a e0 00 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 6d ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="6122b3dc" name="d4.bin" offset="0x0" length="0x10000" />
+        <part crc="6122b3dc" name="d4.bin" offset="0x10000" length="0x10000" />
+        <part crc="474dd19e" name="a05.bin" offset="0x0" length="0x1000" />
+        <part repeat="0x9000">00</part>
+        <part crc="be11627f" name="j03.bin" offset="0x0" length="0x4000" />
+        <part crc="89a761d2" name="e15.bin" offset="0x0" length="0x10000" />
+        <part crc="0f77b03e" name="c15.bin" offset="0x0" length="0x10000" />
+        <part crc="2169ad3e" name="b15.bin" offset="0x0" length="0x10000" />
+        <part crc="34b3f9a2" name="f15.bin" offset="0x0" length="0x10000" />
+        <part crc="ed7be8e7" name="j15.bin" />
+        <part crc="6ffb5433" name="h15.bin" />
+        <part crc="22b0d089" name="a03.bin" offset="0x0" length="0x40000" />
+        <part crc="22b0d089" name="a03.bin" offset="0x0" length="0x40000" />
+        <part crc="951d6579" name="a02.bin" />
+        <part crc="020b5261" name="a01.bin" />
+    </rom>
+</misterromdescription>

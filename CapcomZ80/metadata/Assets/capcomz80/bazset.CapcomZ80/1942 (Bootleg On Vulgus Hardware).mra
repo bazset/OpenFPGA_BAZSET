@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>1942 (Bootleg On Vulgus Hardware)</name>
+  <setname>1942iti</setname>
+  <rom index="0" zip="1942iti.zip|1942.zip"><part>04 10 00 00 ff ff ff f7 ff ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 16 00 12 11 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 01 40 00 ff ff ff ff ff ff 02 a0 00 02 c0 00 ff ff ff 03 80 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 f7 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0720ef77" name="2764.n4" />
+        <part crc="9353a860" name="2764.n5" />
+        <part crc="2b2faee6" name="2764.n6" />
+        <part crc="bd3cbb4c" name="2764.n7" />
+        <part crc="835f7b24" name="daughter_27128.3" />
+        <part crc="821c6481" name="daughter_2764.2" />
+        <part repeat="0x2000">00</part>
+        <part crc="c661c8eb" name="daughter_27128.1" />
+        <part crc="bd87f06b" name="27128.c11" />
+        <part repeat="0x11000">00</part>
+        <part crc="712ac508" name="tbp24s10n.j9" />
+        <part crc="6dbdf73c" name="bottom_tbp24s10n.e8" />
+        <part crc="e5c2e1d0" name="bottom_tbp24s10n.e9" />
+        <part crc="dc7312a1" name="tbp24s10n.e10" />
+        <part crc="6047d91b" name="tbp24s10n.d1" />
+        <part crc="f6fad943" name="bottom_tbp24s10n.j2" />
+        <part crc="4858968d" name="bottom_tbp24s10n.c9" />
+        <part crc="4921635c" name="bottom_82s129.n8" />
+        <part repeat="0x800">00</part>
+        <part crc="6ebca191" name="2764.d3" />
+        <part crc="3884d9eb" name="bottom_2764.a2" />
+        <part crc="999cf6e0" name="bottom_2764.a3" />
+        <part crc="8edb273a" name="bottom_2764.a4" />
+        <part crc="3a2726c3" name="bottom_2764.a5" />
+        <part crc="1bd3d8bb" name="bottom_2764.a6" />
+        <part crc="658f02c4" name="bottom_2764.a7" />
+        <part crc="2528bec6" name="bottom_27128.n2" />
+        <part crc="f89287aa" name="bottom_27128.n3" />
+        <part crc="024418f8" name="bottom_27128.n4" />
+        <part crc="e2c7e489" name="bottom_27128.n5" />
+    </rom>
+</misterromdescription>

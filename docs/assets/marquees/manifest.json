@@ -1089,5 +1089,26 @@
   "packaging_source": "Williams/artwork/williamsmulti.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "capcomz80",
+  "name": "Capcom Z80",
+  "kind": "Owner-supplied Capcom Z80 Multicore marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "02d2f23e47a03b87ee5aaced99f16178854fe2e11929f1c30da1debe78d037d7",
+  "core_directory": "CapcomZ80",
+  "published_package": "CapcomZ80/CapcomZ80_Pocket.zip",
+  "platform_image": "Platforms/_images/capcomz80.bin",
+  "artwork_bin_sha256": "1da3ff361aec6236dce7727c461472993c8dbf33ab8d68026df187dc977867b6",
+  "new_zip_sha256": "e475ed0acd15bbb3419d883f593829468a8ca25f00490873e0306c4673e3bcf0",
+  "new_zip_bytes": 2368445,
+  "bitstream_sha256": {
+   "Cores/bazset.CapcomZ80/cz1.rbf_r": "6823b4a97b0b3eb5dd652bb81fec3bda774ef88aeae6d31008f1de5406517aa3",
+   "Cores/bazset.CapcomZ80/cz2.rbf_r": "63c1bdf9531bee3f28fa979f4d3d1174e2dfe147e77873d45a1c487021ba15c1",
+   "Cores/bazset.CapcomZ80/cz3.rbf_r": "d95d83b66fcc5bfe7181252954724d6f497d2a186bf9f6d3d5c97200616b8f76"
+  },
+  "packaging_source": "CapcomZ80/artwork/capcomz80.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

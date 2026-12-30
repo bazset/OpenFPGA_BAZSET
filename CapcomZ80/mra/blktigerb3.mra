@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Black Tiger - Black Dragon (Mixed Bootleg)</name>
+  <setname>blktigerb3</setname>
+  <rom index="0" zip="blktigerb3.zip|blktiger.zip"><part>10 00 03 00 f7 ff ff ff 6f ff ff ff 80 80 80 00 01 02 80 80 13 14 00 00 00 16 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 a0 00 00 80 00 ff ff ff ff ff ff 06 a0 00 07 20 00 ff ff ff 0b 20 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff 6f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="47e2b21e" name="1.5e" />
+        <part crc="6dfab115" name="6.1l" />
+        <part repeat="0x19000">00</part>
+        <part crc="29b459e5" name="bd01.8j" />
+        <part crc="8b741e66" name="bd02.9j" />
+        <part crc="27201c75" name="bd03.11k" />
+        <part crc="e5490b68" name="bd04.11l" />
+        <part repeat="0xC00">00</part>
+        <part crc="7bef96e8" name="2.6e" />
+        <part crc="52c56ed1" name="3.8e" />
+        <part crc="ed6af6ec" name="4.9e" />
+        <part crc="ae59b72e" name="5.10e" />
+        <part crc="3821ab29" name="15.2n" />
+        <part crc="c4524993" name="12.5b" />
+        <part crc="7932c86f" name="11.4b" />
+        <part crc="dc49593a" name="14.9b" />
+        <part crc="7ed7a122" name="13.8b" />
+        <part crc="e2f17438" name="8.5a" />
+        <part crc="5fccbd27" name="7.4a" />
+        <part crc="fc33ccc6" name="10.9a" />
+        <part crc="f449de01" name="9.8a" />
+    </rom>
+</misterromdescription>

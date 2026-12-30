@@ -1,0 +1,30 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>1942 (Revision A, Bootleg)</name>
+  <setname>1942abl</setname>
+  <rom index="0" zip="1942abl.zip|1942.zip"><part>01 10 00 00 ff ff ff f7 ff ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 16 00 12 11 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 01 40 00 ff ff ff ff ff ff 02 a0 00 02 c0 00 ff ff ff 03 80 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 f7 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f3184f5a" name="3.bin" />
+        <part crc="835f7b24" name="5.bin" />
+        <part crc="2f456c6e" name="7.bin" />
+        <part crc="bd87f06b" name="1.bin" />
+        <part repeat="0x11000">00</part>
+        <part crc="93ab8153" name="sb-5.e8" />
+        <part crc="8ab44f7d" name="sb-6.e9" />
+        <part crc="f4ade9a4" name="sb-7.e10" />
+        <part crc="6047d91b" name="sb-0.f1" />
+        <part crc="4858968d" name="sb-4.d6" />
+        <part crc="f6fad943" name="sb-8.k3" />
+        <part crc="712ac508" name="sb-1.k6" />
+        <part crc="8bb8b3df" name="sb-2.d1" />
+        <part crc="3b0c99af" name="sb-3.d2" />
+        <part crc="4921635c" name="sb-9.m11" />
+        <part repeat="0x600">00</part>
+        <part crc="6ebca191" name="2.bin" />
+        <part crc="60329fa4" name="9.bin" />
+        <part crc="66bac116" name="11.bin" />
+        <part crc="623fcec1" name="13.bin" />
+        <part crc="df2345ef" name="14.bin" offset="0x4000" length="0x4000" />
+        <part crc="df2345ef" name="14.bin" offset="0x0" length="0x4000" />
+        <part crc="c106b1ed" name="16.bin" offset="0x4000" length="0x4000" />
+        <part crc="c106b1ed" name="16.bin" offset="0x0" length="0x4000" />
+    </rom>
+</misterromdescription>

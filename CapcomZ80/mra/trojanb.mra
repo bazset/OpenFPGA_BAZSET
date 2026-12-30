@@ -1,0 +1,35 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Trojan (Bootleg)</name>
+  <setname>trojanb</setname>
+  <rom index="0" zip="trojanb.zip|trojan.zip"><part>0b 00 00 00 ff ff ff ff fc ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 00 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 01 80 00 02 00 00 ff ff ff 02 a0 00 02 e0 00 06 e0 00 07 e0 00 0b e0 00 ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff fc ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="aad03bc7" name="4.11l" />
+        <part crc="8ad19c83" name="6.11p" />
+        <part crc="9273b264" name="5.11m" />
+        <part crc="21154797" name="2.6q" />
+        <part crc="83c715b2" name="1.3f" />
+        <part repeat="0x1000">00</part>
+        <part crc="d96bcc98" name="82s129.8g" />
+        <part crc="5052fa9d" name="82s129.4a" />
+        <part repeat="0xE00">00</part>
+        <part crc="581a2b4c" name="3.8h" />
+        <part crc="285a052b" name="13.3e" />
+        <part crc="aeb693f7" name="9.1e" />
+        <part crc="dfb0fe5c" name="12.3d" />
+        <part crc="d3a4c9d1" name="8.1d" />
+        <part crc="00f0f4fd" name="11.3b" />
+        <part crc="dff2ee02" name="7.1b" />
+        <part crc="14bfac18" name="14.3g" />
+        <part crc="71ba8a6d" name="10.1g" />
+        <part crc="6e38c6fa" name="25.12q" />
+        <part crc="14fc6cf2" name="24.12o" />
+        <part crc="862c4713" name="18.10f" />
+        <part crc="d86f8cbd" name="16.10c" />
+        <part crc="12a73b3f" name="17.10e" />
+        <part crc="bb1a2769" name="15.10b" />
+        <part crc="39daafd4" name="22.12f" />
+        <part crc="94615d2a" name="20.12c" />
+        <part crc="66c642bd" name="21.12e" />
+        <part crc="81d5ab36" name="19.12b" />
+        <part crc="eda13c0e" name="23.12h" />
+    </rom>
+</misterromdescription>

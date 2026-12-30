@@ -1,0 +1,46 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>1943 Kai- Midway Kaisen</name>
+  <setname>1943kai</setname>
+  <rom index="0" zip="1943kai.zip"><part>11 10 00 00 f7 ff ff f8 ff ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 00 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 a0 00 00 80 00 ff ff ff 01 00 00 04 a0 00 05 20 00 09 20 00 0a 20 00 0e 20 00 ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 f8 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="7d2211db" name="bmk01.12d" />
+        <part crc="25f37957" name="bmk05.4k" />
+        <part crc="cf4781bf" name="bm.7k" />
+        <part repeat="0x18000">00</part>
+        <part crc="e001ea33" name="bmk1.12a" />
+        <part crc="af34d91a" name="bmk2.13a" />
+        <part crc="43e9f6ef" name="bmk3.14a" />
+        <part crc="41878934" name="bmk5.7f" />
+        <part crc="de44b748" name="bmk10.7l" />
+        <part crc="59ea57c0" name="bmk9.6l" />
+        <part crc="8765f8b0" name="bmk12.12m" />
+        <part crc="87a8854e" name="bmk11.12l" />
+        <part crc="dad17e2d" name="bmk8.8c" />
+        <part crc="76307f8d" name="bmk7.7c" />
+        <part crc="91a8a2e1" name="bm4.12c" />
+        <part crc="0eaf5158" name="bm6.4b" />
+        <part repeat="0x400">00</part>
+        <part crc="2ebbc8c5" name="bmk02.13d" />
+        <part crc="475a6ac5" name="bmk03.14d" />
+        <part crc="884a8692" name="bmk04.5h" />
+        <part crc="6b1a0443" name="bm15.10f" />
+        <part crc="9416fe0d" name="bmk16.11f" />
+        <part crc="3d5acab9" name="bmk17.12f" />
+        <part crc="7b62da1d" name="bmk18.14f" />
+        <part crc="868ababc" name="bm19.10j" />
+        <part crc="b90364c1" name="bmk20.11j" />
+        <part crc="8c7fe74a" name="bmk21.12j" />
+        <part crc="d5ef8a0e" name="bmk22.14j" />
+        <part crc="bf186ef2" name="bmk24.14k" />
+        <part crc="a755faf1" name="bmk25.14l" />
+        <part crc="5f7e38b3" name="bmk06.10a" />
+        <part crc="ff3751fd" name="bmk07.11a" />
+        <part crc="159d51bd" name="bmk08.12a" />
+        <part crc="8683e3d2" name="bmk09.14a" />
+        <part crc="1e0d9571" name="bmk10.10c" />
+        <part crc="f1fc5ee1" name="bmk11.11c" />
+        <part crc="0f50c001" name="bmk12.12c" />
+        <part crc="fd1acf8e" name="bmk13.14c" />
+        <part crc="cf0f5a53" name="bmk14.5f" />
+        <part crc="17f77ef9" name="bmk23.8k" />
+    </rom>
+</misterromdescription>

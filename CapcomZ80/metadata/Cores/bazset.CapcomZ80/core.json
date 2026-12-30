@@ -1,0 +1,46 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "capcomz80"
+      ],
+      "shortname": "CapcomZ80",
+      "description": "Capcom Z80 Multicore",
+      "author": "bazset",
+      "url": "https://github.com/bazset/OpenFPGA_BAZSET/tree/main/CapcomZ80",
+      "version": "1.0.0",
+      "date_release": "2026-12-29"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "cz1",
+        "id": 0,
+        "filename": "cz1.rbf_r"
+      },
+      {
+        "name": "cz2",
+        "id": 1,
+        "filename": "cz2.rbf_r"
+      },
+      {
+        "name": "cz3",
+        "id": 2,
+        "filename": "cz3.rbf_r"
+      }
+    ]
+  }
+}

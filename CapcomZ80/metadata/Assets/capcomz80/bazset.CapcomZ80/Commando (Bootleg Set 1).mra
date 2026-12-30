@@ -1,0 +1,30 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Commando (Bootleg Set 1)</name>
+  <setname>commandob</setname>
+  <rom index="0" zip="commandob.zip|commando.zip"><part>06 10 02 00 ff ff ff ff 1f ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 00 12 11 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 c0 00 ff ff ff ff ff ff 02 a0 00 02 e0 00 ff ff ff 04 60 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff 1f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="348a7654" name="commandob_04_9m_27256.bin" />
+        <part crc="35486542" name="cm03.8m" />
+        <part crc="f9cc4a74" name="cm02.9f" />
+        <part repeat="0x19000">00</part>
+        <part crc="712ac508" name="vtb5.6l" />
+        <part crc="3aba15a1" name="vtb1.1d" />
+        <part crc="88865754" name="vtb2.2d" />
+        <part crc="4c14c3f6" name="vtb3.3d" />
+        <part crc="b388c246" name="vtb4.1h" />
+        <part crc="0eaf5158" name="vtb6.6e" />
+        <part repeat="0xA00">00</part>
+        <part crc="505726e0" name="vt01.5d" />
+        <part crc="7b2e1b48" name="vt11.5a" />
+        <part crc="81b417d3" name="vt12.6a" />
+        <part crc="5612dbd2" name="vt13.7a" />
+        <part crc="2b2dee36" name="vt14.8a" />
+        <part crc="de70babf" name="vt15.9a" />
+        <part crc="14178237" name="vt16.10a" />
+        <part crc="79f16e3d" name="vt05.7e" />
+        <part crc="26fee521" name="vt06.8e" />
+        <part crc="ca88bdfd" name="vt07.9e" />
+        <part crc="2019c883" name="vt08.7h" />
+        <part crc="98703982" name="vt09.8h" />
+        <part crc="f069d2f8" name="vt10.9h" />
+    </rom>
+</misterromdescription>

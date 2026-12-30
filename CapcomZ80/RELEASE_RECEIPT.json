@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstreams",
+  "owner_hardware_result": "Owner: T01 test pack, \"its working perfect\" on Analogue Pocket (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.CapcomZ80/cz1.rbf_r": "6823b4a97b0b3eb5dd652bb81fec3bda774ef88aeae6d31008f1de5406517aa3",
+    "Cores/bazset.CapcomZ80/cz2.rbf_r": "63c1bdf9531bee3f28fa979f4d3d1174e2dfe147e77873d45a1c487021ba15c1",
+    "Cores/bazset.CapcomZ80/cz3.rbf_r": "d95d83b66fcc5bfe7181252954724d6f497d2a186bf9f6d3d5c97200616b8f76"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence folder, title artwork, MRA recipes; ROMs removed",
+  "zip_sha256": "e475ed0acd15bbb3419d883f593829468a8ca25f00490873e0306c4673e3bcf0",
+  "zip_bytes": 2368445,
+  "builder_sha256": "b36cceeb08ff46a94e8f5ca87dc3e508e4ba58cf9530baea8ece4fc1ed3e7686",
+  "rom_outputs_verified": 85,
+  "mra_sets": 85,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.108,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET (asked on GitHub). Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ]
+}

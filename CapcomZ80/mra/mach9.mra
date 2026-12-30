@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Mach-9 (Bootleg Of Vulgus)</name>
+  <setname>mach9</setname>
+  <rom index="0" zip="mach9.zip|vulgus.zip"><part>03 10 00 00 ff ff ff ff 7f ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 00 12 11 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 a0 00 ff ff ff ff ff ff 02 a0 00 02 c0 00 ff ff ff 03 80 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="b3310b0c" name="02_4n.bin" />
+        <part crc="51acef76" name="03_5n.bin" />
+        <part crc="489e7f60" name="04_6n.bin" />
+        <part crc="ef3e4278" name="05_7n.bin" />
+        <part crc="6ca5ca41" name="06_8n.bin" />
+        <part crc="3bd2acf4" name="07_11c.bin" />
+        <part repeat="0x1D000">00</part>
+        <part crc="32b10521" name="82s129_9k.bin" />
+        <part crc="06a83606" name="82s129_8e.bin" />
+        <part crc="beacf13c" name="82s129_9e.bin" />
+        <part crc="8404067c" name="82s129_10e.bin" />
+        <part crc="7179080d" name="82s129_1d.bin" />
+        <part crc="d0842029" name="82s129_2j.bin" />
+        <part crc="7a1f0bd6" name="82s129_9c.bin" />
+        <part crc="4921635c" name="82s129_8n.bin" />
+        <part repeat="0x800">00</part>
+        <part crc="be556775" name="01_3d.bin" />
+        <part crc="e10aaca1" name="08_2a.bin" />
+        <part crc="9193f2f1" name="09_3a.bin" />
+        <part crc="206a13f1" name="10_4a.bin" />
+        <part crc="d729b5b7" name="11_5a.bin" />
+        <part crc="5a26b38f" name="12_6a.bin" />
+        <part crc="8033cd4f" name="13_7a.bin" />
+        <part crc="6db1b10d" name="14_2n.bin" />
+        <part repeat="0x2000">00</part>
+        <part crc="5d8c34ec" name="15_3n.bin" />
+        <part repeat="0x2000">00</part>
+        <part crc="0071a2e3" name="16_4n.bin" />
+        <part repeat="0x2000">00</part>
+        <part crc="4023a1ec" name="17_5n.bin" />
+    </rom>
+</misterromdescription>

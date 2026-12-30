@@ -50,6 +50,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
 | [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Capcom Z80](../CapcomZ80/) | `Platforms/_images/capcomz80.bin` | [View](assets/marquees/capcomz80.png) |
 | [Konami 82](../Konami82/) | `Platforms/_images/konami82.bin` | [View](assets/marquees/konami82.png) |
 | [Williams Multicore](../Williams/) | `Platforms/_images/williamsmulti.bin` | [View](assets/marquees/williamsmulti.png) |
 | [Bally Midway MCR](../MidwayMCR/) | `Platforms/_images/midwaymcr.bin` | [View](assets/marquees/midwaymcr.png) |
@@ -176,6 +177,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mach Breakers](../Mach_Breakers/) — 1.0.1 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
 | [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [Capcom Z80](../CapcomZ80/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/capcomz80/common/<set>.rom` |
 | [Konami 82](../Konami82/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/konami82/common/<set>.rom` |
 | [Williams Multicore](../Williams/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/williamsmulti/common/<set>.rom` |
 | [Bally Midway MCR](../MidwayMCR/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/midwaymcr/common/<set>.rom` |

@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Legendary Wings (Bootleg)</name>
+  <setname>lwingsb</setname>
+  <rom index="0" zip="lwingsb.zip|lwings.zip"><part>0a 90 00 00 ff ff ff ff ff ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 00 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 01 80 00 ff ff ff ff ff ff 02 a0 00 02 e0 00 ff ff ff 06 e0 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="fe8a8823" name="ic17.bin" />
+        <part crc="2a00cde8" name="ic18.bin" />
+        <part crc="ec5cc201" name="ic19.bin" />
+        <part crc="a20337a2" name="ic37.bin" />
+        <part repeat="0x9000">00</part>
+        <part crc="d96bcc98" name="63s141.15g" />
+        <part repeat="0xF00">00</part>
+        <part crc="091d923c" name="ic60.bin" />
+        <part crc="5436392c" name="ic50.bin" />
+        <part crc="ffdbdd69" name="ic49.bin" />
+        <part crc="fdd1908a" name="ic26.bin" />
+        <part crc="5c73d406" name="ic25.bin" />
+        <part crc="32e17b3c" name="ic2.bin" />
+        <part crc="52e533c1" name="ic1.bin" />
+        <part crc="99e134ba" name="ic63.bin" />
+        <part crc="c8f28777" name="ic62.bin" />
+        <part crc="163946da" name="ic99.bin" />
+        <part crc="7cc90a1d" name="ic98.bin" />
+        <part crc="bca275ac" name="ic87.bin" />
+        <part crc="3e396eda" name="ic86.bin" />
+    </rom>
+</misterromdescription>

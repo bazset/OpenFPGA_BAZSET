@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Legendary Wings (US)</name>
+  <setname>lwingsa</setname>
+  <rom index="0" zip="lwingsa.zip|lwings.zip"><part>0a 90 00 00 ff ff ff ff ff ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 00 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 01 80 00 ff ff ff ff ff ff 02 a0 00 02 e0 00 ff ff ff 06 e0 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="3069c01c" name="u13-l" />
+        <part crc="5d91c828" name="u14-k" />
+        <part crc="ec5cc201" name="lw_03.9c" />
+        <part crc="a20337a2" name="lw_04.11e" />
+        <part repeat="0x9000">00</part>
+        <part crc="d96bcc98" name="szb01.15g" />
+        <part repeat="0xF00">00</part>
+        <part crc="091d923c" name="lw_05.9h" />
+        <part crc="5436392c" name="lw_14.3e" />
+        <part crc="b491bbbb" name="lw_08.1e" />
+        <part crc="fdd1908a" name="lw_13.3d" />
+        <part crc="5c73d406" name="lw_07.1d" />
+        <part crc="32e17b3c" name="lw_12.3b" />
+        <part crc="52e533c1" name="lw_06.1b" />
+        <part crc="99e134ba" name="lw_15.3f" />
+        <part crc="c8f28777" name="lw_09.1f" />
+        <part crc="5ed1bc9b" name="lw_17.3j" />
+        <part crc="2a0790d6" name="lw_11.1j" />
+        <part crc="e8834006" name="lw_16.3h" />
+        <part crc="b693f5a5" name="lw_10.1h" />
+    </rom>
+</misterromdescription>

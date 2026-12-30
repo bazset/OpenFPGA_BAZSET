@@ -1,0 +1,37 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Hissatsu Buraiken (Japan, Rev. A)</name>
+  <setname>buraiken</setname>
+  <rom index="0" zip="buraiken.zip|avengers.zip"><part>0c 90 00 00 ff ff ff ff ff ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 00 11 12 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 01 80 00 02 00 00 02 80 00 02 a0 00 03 20 00 07 20 00 08 20 00 0c 20 00 ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="361fc614" name="av_04a.10n" />
+        <part crc="491a712c" name="av_06a.13n" />
+        <part crc="9a214b42" name="av_05.12n" />
+        <part crc="107a2e17" name="av_02.15h" />
+        <part crc="c1e5d258" name="av_01.6d" />
+        <part crc="505a0987" name="av.13k" offset="0x0" length="0xB84" />
+        <part repeat="0x1">02</part>
+        <part crc="505a0987" name="av.13k" offset="0xB85" length="0x47B" />
+        <part crc="d96bcc98" name="tbb_2bpr.7j" />
+        <part crc="5052fa9d" name="tbb_1bpr.1e" />
+        <part repeat="0xE00">00</part>
+        <part crc="efb5883e" name="av_03.8k" />
+        <part crc="9b5ff305" name="av_13.6b" />
+        <part crc="08323355" name="av_09.6a" />
+        <part crc="6d5261ba" name="av_12.4b" />
+        <part crc="a13d9f54" name="av_08.4a" />
+        <part crc="a2911d8b" name="av_11.3b" />
+        <part crc="cde78d32" name="av_07.3a" />
+        <part crc="44ac2671" name="av_14.8b" />
+        <part crc="b1a717cb" name="av_10.8a" />
+        <part crc="88a505a7" name="av_25.15n" />
+        <part crc="1f4463c8" name="av_24.13n" />
+        <part crc="3c876a17" name="av_18.7l" />
+        <part crc="4b1ff3ac" name="av_16.3l" />
+        <part crc="4eb543ef" name="av_17.5l" />
+        <part crc="8041de7f" name="av_15.2l" />
+        <part crc="bdaa8b22" name="av_22.7n" />
+        <part crc="566e3059" name="av_20.3n" />
+        <part crc="301059aa" name="av_21.5n" />
+        <part crc="a00485ec" name="av_19.2n" />
+        <part crc="c0a93ef6" name="av_23.9n" />
+    </rom>
+</misterromdescription>

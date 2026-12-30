@@ -1,0 +1,22 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>1942 (Tecfri PCB, Bootleg)</name>
+  <setname>1942p</setname>
+  <rom index="0" zip="1942p.zip|1942.zip"><part>02 10 00 00 ff ff ff f7 ff ff ff ff 80 80 00 01 02 80 80 80 13 14 00 11 00 00 00 00 04 03 02 01 12 06 00 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 01 40 00 ff ff ff ff ff ff 02 a0 00 02 c0 00 ff ff ff 03 80 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff f7 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="d8506aee" name="1.bin" />
+        <part crc="793a8fbc" name="2.bin" offset="0x0" length="0x4000" />
+        <part crc="108fda63" name="3.bin" />
+        <part crc="793a8fbc" name="2.bin" offset="0x4000" length="0x4000" />
+        <part crc="b4efd1af" name="04.bin" />
+        <part repeat="0x11000">00</part>
+        <part crc="f6fad943" name="ic22.bin" />
+        <part repeat="0xF00">00</part>
+        <part crc="6ebca191" name="8.bin" />
+        <part crc="1081b88c" name="5.bin" />
+        <part crc="2d6acd8c" name="6.bin" />
+        <part crc="30f13e78" name="7.bin" />
+        <part crc="755a4762" name="9.bin" />
+        <part crc="4a5a9084" name="10.bin" />
+        <part crc="d2ce3eb6" name="11.bin" />
+        <part crc="aaa86493" name="12.bin" />
+    </rom>
+</misterromdescription>

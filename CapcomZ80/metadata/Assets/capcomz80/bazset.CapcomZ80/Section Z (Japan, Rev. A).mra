@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET CapcomZ80 1.0.0 -->
+  <name>Section Z (Japan, Rev. A)</name>
+  <setname>sectionza</setname>
+  <rom index="0" zip="sectionza.zip|sectionz.zip"><part>09 00 00 00 ff ff ff ff 3f ff ff ff 80 80 80 00 01 80 80 80 13 14 00 00 00 00 12 11 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 01 80 00 ff ff ff ff ff ff 02 a0 00 02 e0 00 ff ff ff 06 e0 00 ff ff ff ff ff ff 02 90 00 ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 ff 3f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="98df49fd" name="sz_01a.6c" />
+        <part crc="22f161b8" name="sz_02.7c" />
+        <part crc="94547abf" name="szj_03.9c" />
+        <part crc="a6073566" name="sz_04.11e" />
+        <part repeat="0x9000">00</part>
+        <part crc="d96bcc98" name="szb01.15g" />
+        <part repeat="0xF00">00</part>
+        <part crc="3173ba2e" name="sz_05.9h" />
+        <part crc="63782e30" name="sz_14.3e" />
+        <part crc="d57d9f13" name="sz_08.1e" />
+        <part crc="1b3d4d7f" name="sz_13.3d" />
+        <part crc="f5b3a29f" name="sz_07.1d" />
+        <part crc="11d47dfd" name="sz_12.3b" />
+        <part crc="df703b68" name="sz_06.1b" />
+        <part crc="36bb9bf7" name="sz_15.3f" />
+        <part crc="da8f06c9" name="sz_09.1f" />
+        <part crc="8df7b24a" name="sz_17.3j" />
+        <part crc="685d4c54" name="sz_11.1j" />
+        <part crc="500ff2bb" name="sz_16.3h" />
+        <part crc="00b3d244" name="sz_10.1h" />
+    </rom>
+</misterromdescription>
