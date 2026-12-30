@@ -18,5 +18,9 @@
   "permissions": "TomSVR core and JTFRAME GPL-3.0; x86sv V30 by RodimusFVC used with permission to BAZSET, public licence terms not yet set.",
   "not_done": [
     "Golden Rule 63 evidence gate"
-  ]
+  ],
+  "public_core_commit": "39164f5f9ddd38b8cb733de2b9afe999794a334c",
+  "manager_adapter_sha256": "589145b233665fb62f960370cf5201ab82399e1f304e9e8501e2689e36906bb9",
+  "manager_install_test": "7 of 7 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }

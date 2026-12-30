@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "a14c7887e9c47120513b3af84d8fada5052b14d5",
+ "revision": "39164f5f9ddd38b8cb733de2b9afe999794a334c",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -5851,6 +5851,253 @@
    "artwork_size": 179884,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/dyger-108e1f593727b32f.jpg",
    "first_release_at": "2026-12-13T23:40:23+00:00"
+  },
+  {
+   "id": "dynamiteduke",
+   "title": "Dynamite Duke Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/39164f5f9ddd38b8cb733de2b9afe999794a334c/DynamiteDuke/DynamiteDuke_Pocket.zip",
+   "package_sha256": "cc232543104e6c77fec16d9ac3973386ce2f6375e957664577ec6892e8f515e3",
+   "package_size": 795941,
+   "core_ids": [
+    "bazset.DynamiteDuke"
+   ],
+   "platform_ids": [
+    "dynduke"
+   ],
+   "files": [
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (Europe, 03SEP89).json",
+     "sha256": "d7cee6ed2952ff44c3056eba53db532e278f878f3a1041fff2b0795da17e129d",
+     "size": 188
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (Europe, 03SEP89).mra",
+     "sha256": "2a2c7bd76d774cb255e90833630ba3a4539f939ee2eee3e3260bcbcb56969e0f",
+     "size": 2859
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (Europe, 25JUL89).json",
+     "sha256": "a8b5ced5fcc4fecd498bdd5c10ede763444cbe3a569186ac576eecd46b76bde7",
+     "size": 189
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (Europe, 25JUL89).mra",
+     "sha256": "da67312892420306844a1a103cf7d24f06f6f8c89079924eba15a8db2a28051a",
+     "size": 2855
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (Japan, 03SEP89).json",
+     "sha256": "cfa037b0e19d8eb2067c2ee87cd99969e5117795bdb9291b46a36ade0d6601bd",
+     "size": 189
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (Japan, 03SEP89).mra",
+     "sha256": "627048471b5ab11b3f51c31f7974bab7119ac3e25d537e94c649eca82efad8ec",
+     "size": 2853
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (Japan, 25JUL89).json",
+     "sha256": "e2f61e65d3eb165f34ad811b6ab407b18115273d54bb8bcf6571884b15c44ca0",
+     "size": 190
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (Japan, 25JUL89).mra",
+     "sha256": "7f79a4a8b5643174a03d01d556d9a12cede02bfd678c1c7c456f93ae227238af",
+     "size": 2855
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (US, 25JUL89).json",
+     "sha256": "df1895837b0f3b8696ad8d3acc16e1c4c9811775cf247f0cfc199f7c0e56cff5",
+     "size": 189
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/Dynamite Duke (US, 25JUL89).mra",
+     "sha256": "3fa48c88a75ddde496cb041507ce3240aedc61f0f702c8a6ac90c64c2c62c543",
+     "size": 2853
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/The Double Dynamites (Japan, 13NOV89).json",
+     "sha256": "8daff990eaa82491b5a2ae76dbc91f0750c6c01483371d37158a0c4c4301af81",
+     "size": 188
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/The Double Dynamites (Japan, 13NOV89).mra",
+     "sha256": "8085806aad838aacae9a9c544fa2ab66cc4b6d0b2a0f9c935dc02711603c668f",
+     "size": 2879
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/The Double Dynamites (US, 13NOV89).json",
+     "sha256": "4add92c2aab9e10dac359599ea3845ba0887da57e656e8f50264a09784d2e7da",
+     "size": 188
+    },
+    {
+     "path": "Assets/dynduke/bazset.DynamiteDuke/The Double Dynamites (US, 13NOV89).mra",
+     "sha256": "b7971e3727ec3d865f0222120d5a43e2f6024ebae592c88594195bdb1b4452ba",
+     "size": 2880
+    },
+    {
+     "path": "Assets/dynduke/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/core.json",
+     "sha256": "f2a68feea1d170980c198066d872aac30badfa30bec3fd153a77c556f518bec9",
+     "size": 777
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/data.json",
+     "sha256": "ef1b3558f58f7096b0dc18313191025e01d71e373e1a5c15416d72295c67738e",
+     "size": 533
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/dynduke.rbf_r",
+     "sha256": "c3e99c7c1fff72cea30c89afaeaec128c34fd993408cbf050187b667e349722d",
+     "size": 1526252
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/info.txt",
+     "sha256": "d042567603b99d7e963ff51a59b99c2b1468d2b83f26c1df1a756879f138fce8",
+     "size": 138
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/input.json",
+     "sha256": "73d42a368d3e5027e3cd9d1bf7ab1d592b3622310325e374918f0f7ba42a5f77",
+     "size": 694
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/licenses/LICENSE.txt",
+     "sha256": "02155360fb6355989913b056872e2f48e6ea9e3a738d1360a13016642b46a44c",
+     "size": 38361
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.DynamiteDuke/video.json",
+     "sha256": "8d5545b441db59d28ffc94e748e801d87caadd8747f290fd3b3064273201455c",
+     "size": 481
+    },
+    {
+     "path": "Platforms/_images/dynduke.bin",
+     "sha256": "f7d4badce6c36a1ec0ae9582d51f726749bd24f0abe61fa1fd30ea9663ba64ba",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/dynduke.json",
+     "sha256": "44ff1b3b8992e639959cf0a4cc26148d7598a659cc0c0f0132a6cdf34679f56a",
+     "size": 155
+    }
+   ],
+   "adapter": "adapters/by-sha256/589145b233665fb62f960370cf5201ab82399e1f304e9e8501e2689e36906bb9/dynamiteduke.exe",
+   "adapter_sha256": "589145b233665fb62f960370cf5201ab82399e1f304e9e8501e2689e36906bb9",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Dynamite Duke (Europe, 03SEP89)",
+     "output": "Assets/dynduke/common/dynduke.rom",
+     "canonical_output": "Assets/dynduke/common/dynduke.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dynduke.zip"
+     ],
+     "sha256": "98487593f97d81e66a402782cd406b5951b68847fc14bd3537da4329f93dfd8e",
+     "size": 6291460
+    },
+    {
+     "title": "Dynamite Duke (Europe, 25JUL89)",
+     "output": "Assets/dynduke/common/dyndukea.rom",
+     "canonical_output": "Assets/dynduke/common/dyndukea.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dynduke.zip"
+     ],
+     "sha256": "d38f55b5e2cf08a78e0fdfce6fd206ba802ea6fec2c0593b083f51c79d7bf16d",
+     "size": 6291460
+    },
+    {
+     "title": "Dynamite Duke (Japan, 03SEP89)",
+     "output": "Assets/dynduke/common/dyndukej.rom",
+     "canonical_output": "Assets/dynduke/common/dyndukej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dynduke.zip"
+     ],
+     "sha256": "f36893aa88669e4f7112409d163ad2defc2bac9aa918c5cf3fc19ff8572214fa",
+     "size": 6291460
+    },
+    {
+     "title": "Dynamite Duke (Japan, 25JUL89)",
+     "output": "Assets/dynduke/common/dyndukeja.rom",
+     "canonical_output": "Assets/dynduke/common/dyndukeja.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dynduke.zip"
+     ],
+     "sha256": "2338b577f3a290641136cba0cee0bf2b2e52ffcd7b47d21824c9b82523dbde75",
+     "size": 6291460
+    },
+    {
+     "title": "Dynamite Duke (US, 25JUL89)",
+     "output": "Assets/dynduke/common/dyndukeu.rom",
+     "canonical_output": "Assets/dynduke/common/dyndukeu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dynduke.zip"
+     ],
+     "sha256": "49f508f66647c72efe71c253f2904909421a9a0f91b0dd294c163ad79f848b4c",
+     "size": 6291460
+    },
+    {
+     "title": "The Double Dynamites (Japan, 13NOV89)",
+     "output": "Assets/dynduke/common/dbldynj.rom",
+     "canonical_output": "Assets/dynduke/common/dbldynj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dbldynj.zip",
+      "dynduke.zip"
+     ],
+     "sha256": "8a1bd85ef27f6b23b42a46f8246f4f64c76c60f1b313ec8e3673a851a14ada37",
+     "size": 6291460
+    },
+    {
+     "title": "The Double Dynamites (US, 13NOV89)",
+     "output": "Assets/dynduke/common/dbldynu.rom",
+     "canonical_output": "Assets/dynduke/common/dbldynu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dbldynj.zip",
+      "dynduke.zip"
+     ],
+     "sha256": "5c543ae760b021592d0dda4a17f0e78c968b100879b2ff9dc4fb7c9ba1bb26ca",
+     "size": 6291460
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Seibu Kaihatsu",
+   "description": "Dynamite Duke and The Double Dynamites in one Pocket multicore. 7 selectable sets.",
+   "artwork_sha256": "34eb0a91401cc5f60543f0bcfb28b5b0c3c193ae5d12f73989c802c4bb92f00e",
+   "artwork_size": 349256,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/dynamiteduke-34eb0a91401cc5f6.jpg"
   },
   {
    "id": "fantasia",
@@ -38367,7 +38614,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T14:51:33.037097+00:00",
+ "generated_at": "2026-12-30T14:53:59.191336+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
