@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "ed00ea9d504aa81706398bcd819b0a79ae04120b",
+ "revision": "1087e60f054a42fdc3c3d09150c8082ad03b7800",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -3369,6 +3369,1003 @@
    "artwork_sha256": "1e03ce813bb4454c40b976347a0b419918dea722db841fcd374af5e3d138a5de",
    "artwork_size": 279462,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/midwaymcr-1e03ce813bb4454c.jpg"
+  },
+  {
+   "id": "ballysente",
+   "title": "Bally/Sente SAC-1 Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/1087e60f054a42fdc3c3d09150c8082ad03b7800/BallySente/BallySente_Pocket.zip",
+   "package_sha256": "1ea5f0ccb398373a16debddce2ff6db65efa7bbbfaf43ccac059e65e440903f3",
+   "package_size": 1785212,
+   "core_ids": [
+    "bazset.BallySente"
+   ],
+   "platform_ids": [
+    "ballysente"
+   ],
+   "files": [
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Chicken Shift.json",
+     "sha256": "af776041d2119ca6bd4dc3a94e34ab0ab45b56e9fcae1396c67fb6374277f5d6",
+     "size": 251
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Chicken Shift.mra",
+     "sha256": "63fb8c4e799dd66ecb9ec77c79991b17b67ff5a34d28400721630d2a423001af",
+     "size": 1686
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Gimme A Break.json",
+     "sha256": "e0aa8c4b62bfef4bb810bf59454ab14d699d90257c332c8b13cf547d15b129d0",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Gimme A Break.mra",
+     "sha256": "fcf612ad909ff4fd57c8a688c126767e81da945a489b06030ec97f18980aba8d",
+     "size": 1239
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Goalie Ghost.json",
+     "sha256": "859f2238015490a1c26afce940b1708bf3fbd9abff9c9d71086e807b967845aa",
+     "size": 251
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Goalie Ghost.mra",
+     "sha256": "aad3c41023db4a9d9e3417f165fd0138ea406bd43efe1272979885636c2594cf",
+     "size": 1469
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Grudge Match (V00.80, Prototype).json",
+     "sha256": "1b530365bd562502b31e1829885fa99bcf4b31b1bb97d998c43e43fc4bd49f71",
+     "size": 252
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Grudge Match (V00.80, Prototype).mra",
+     "sha256": "7ed90319a97847e82af52a56251fdc43258fcfb5fb744874c934cc7ea45d2e63",
+     "size": 1089
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Grudge Match (V00.90, Italy, Location Test).json",
+     "sha256": "f915eeacdec787851bd1a8cf73c45a9e36481c26e9cefc19d094534ad98113c0",
+     "size": 252
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Grudge Match (V00.90, Italy, Location Test).mra",
+     "sha256": "fa98cafd75c9a162491ee7ed5cf6b9f46697641420728b80056376afff3c139f",
+     "size": 1164
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Grudge Match.json",
+     "sha256": "f3bfd9e280c12addde0c1a4ed1d4c75f21574093babb5c128ffe35d9720fb2ac",
+     "size": 251
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Grudge Match.mra",
+     "sha256": "cd19d4b862117acbd421ecca510e7550a6191c54c0ec6e4a065a52b77413c810",
+     "size": 1099
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Hat Trick.json",
+     "sha256": "dd1b63fda2983ca78d104d399d0b60510d5472d8db80d2102a834a6cc9567394",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Hat Trick.mra",
+     "sha256": "eee0a7a6b47ebd023fca087cb691aa36f0ce54082e4f72a55575956da85ecbcf",
+     "size": 1267
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Mini Golf (10 - 8 - 85).json",
+     "sha256": "e87a9dd1300d1af25699e2fc9edb58b95f5b02ebf649682696835b0808e75e4e",
+     "size": 254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Mini Golf (10 - 8 - 85).mra",
+     "sha256": "d3ba7eda29e892061a48d54a689110877518a776ea71c3a61fc15c8db480548d",
+     "size": 1484
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Mini Golf (11 - 25 - 85).json",
+     "sha256": "d57e946b936b0b45367aeb67a1853220826052c1c3ca8ac940eb45f14802f0b2",
+     "size": 254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Mini Golf (11 - 25 - 85).mra",
+     "sha256": "705157e34bd143801dfa9c4699d62f03dd4c06246d7e394da95363c5219d12ce",
+     "size": 1494
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Mini Golf (Cocktail, 10 - 18 - 85).json",
+     "sha256": "02548741dcd41dcd57262341f9467c73411a39955bc2fe031a83fa9ea5234d09",
+     "size": 255
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Mini Golf (Cocktail, 10 - 18 - 85).mra",
+     "sha256": "6ad052b8fe4b5d2fd9255c3c638b23e25fb3415464c7b448b4fd6beea9bfa9c9",
+     "size": 1500
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Mini Golf.json",
+     "sha256": "da66fa2b16fa66d3948b6877c0832a23a976e24cb57ead17f40f9472b83b8e22",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Mini Golf.mra",
+     "sha256": "4544dc28bfe5b4bcc2add35b3d1eeb471db52a2254ee3aca765a5aac3e893956",
+     "size": 1163
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Name That Tune (Bally, 3 - 23 - 86).json",
+     "sha256": "b1af9a27c0aff5c39980858e39c5f5eb3f0e7c548376e32c9169a52b3f4f5edb",
+     "size": 254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Name That Tune (Bally, 3 - 23 - 86).mra",
+     "sha256": "975e2e91088f4322e07fadd6b2023196d18bf76ff8952967668b9dc3f86fa635",
+     "size": 2353
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Name That Tune.json",
+     "sha256": "bfa8009c0291846447d5af3d09270cffb988588a33a59f12046e32248fe311a3",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Name That Tune.mra",
+     "sha256": "441e815db8b56013f3c30f2c5838aa8df6c4dc2a600dc25c976da18365797c90",
+     "size": 2436
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Night Stocker (8 - 27 - 86).json",
+     "sha256": "862146388f248e23110caf4a0379558e755d393133ab2ae2f743ebb55726f9fb",
+     "size": 254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Night Stocker (8 - 27 - 86).mra",
+     "sha256": "dbc770b77aa5adf5b19a129dec34c259fb4da2da87f530677f6bf48cbded211b",
+     "size": 1630
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Night Stocker.json",
+     "sha256": "6c135867b3d870e2306144f5f705b70aa9239801891523e5ab3b8225c4094c15",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Night Stocker.mra",
+     "sha256": "b4350de7de6485a7e55f1f759c13411eb517c58f2bc8f1a30b4da26faf51d4f0",
+     "size": 1613
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Off The Wall.json",
+     "sha256": "445fca38d42ac094f04ff39715f131ccb7715fdc165143e217db074633c0004f",
+     "size": 252
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Off The Wall.mra",
+     "sha256": "4921cac0f4e04e61ae69cb65e462c5f5513fa154c0b1b25f760f87ef72d613f7",
+     "size": 1723
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Rescue Raider (Stand-Alone).json",
+     "sha256": "c8a3bd7507a0a94607a01a0b2d61c471d0e13f34e60f5c0e3a04edba9d52109a",
+     "size": 254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Rescue Raider (Stand-Alone).mra",
+     "sha256": "881ee85926e120bbcadd26a5af1c13192f584f8c4ccb502846122a9447757106",
+     "size": 1124
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Rescue Raider.json",
+     "sha256": "6184988ed3d18ac686ac125d8f53bc4cbb55f746995a48a4f14cbb1917bdf076",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Rescue Raider.mra",
+     "sha256": "bee86333f959e86515fffa70efe3800e63c05aa01c3e159982539a60134102e0",
+     "size": 1089
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Sente Diagnostic Cartridge.json",
+     "sha256": "3c2830374dd07c26c79472987a89b9e4e1705171e97b7201ba4bb7a1063a4e14",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Sente Diagnostic Cartridge.mra",
+     "sha256": "d096e9750de6e9ec8271dcd19a1c9116c218be1ca4cec4aaf0c7023eaa88b8dc",
+     "size": 954
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Shrike Avenger.json",
+     "sha256": "d81749eb3de99c58dab892ecbfdc24c8503841645a7f400bb57ea8e3d6d8a897",
+     "size": 251
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Shrike Avenger.mra",
+     "sha256": "395bbd84bde4c2ce8d0ee615bd27dbf848eec1479515a138dfc2205c6b759d8a",
+     "size": 1978
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Snacks'n Jaxson.json",
+     "sha256": "dc9f102b5c3603f665586fa482e405bcede3d6cee07b3844654cb8959b7f1117",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Snacks'n Jaxson.mra",
+     "sha256": "9780f91b71de49a779278153d7e719211375f03c523fd689a562e27e17870938",
+     "size": 1476
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Snake Pit (9 - 14 - 84).json",
+     "sha256": "e2f9f366905d51f1051ba870da9f34f2a1eb6cb0543189d372302d7c7b653ab4",
+     "size": 254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Snake Pit (9 - 14 - 84).mra",
+     "sha256": "c9255787d33a180ebad40262f7c463960e7b45dcd70ad8e1b1d528cbe48a81d6",
+     "size": 1367
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Snake Pit.json",
+     "sha256": "43183d0cbd1cd54ba01d8577b3e994b31af73ab47dbb4dee93d92bc3c23571d5",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Snake Pit.mra",
+     "sha256": "deb031d7550f4c95799db0e0c91063772b01bce5c1507354f89d9e174cd780d6",
+     "size": 1484
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Spiker (5 - 5 - 86).json",
+     "sha256": "170028c7ab16a90b85de509ea05a255669665ad03f8751d1a0f32421662c1ece",
+     "size": 252
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Spiker (5 - 5 - 86).mra",
+     "sha256": "8ec3171b3d13d0e8c07dcf01fd779ad7af2cec8d04510b768d1985e4ac2ab17f",
+     "size": 1254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Spiker (Earliest).json",
+     "sha256": "0c6609b93b574c29363e18ce50baeec11fab9edcecc97936b2d77a16ac2d14a1",
+     "size": 252
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Spiker (Earliest).mra",
+     "sha256": "5912f70708f2c3dba348cd33bddd8795d150b08e25931179c55d4699bcc3c078",
+     "size": 1136
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Spiker.json",
+     "sha256": "c2588899fb41df8f97b604096fe00d46a71c154b2c9e47d083b9f5cbd3bf07d0",
+     "size": 251
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Spiker.mra",
+     "sha256": "c3231b2c3dae75b922db35928d4b1c102629e2d11e45cf6144ee66276d6ae759",
+     "size": 1228
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Stocker.json",
+     "sha256": "c841def01b9d5b63c9ec595dbc49cc513ed1da781f4c7fe54aabcede7ec1cb9b",
+     "size": 252
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Stocker.mra",
+     "sha256": "1f53fa0f786e359663fb58cc4af4ac52bf637d87b6cf03b5b0a21a516968df54",
+     "size": 1157
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Stompin' (Prototype).json",
+     "sha256": "bad2ca14338c7089bfb5defaa7d76ff256f110291b62ef3bc3473775471efdab",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Stompin' (Prototype).mra",
+     "sha256": "e3d36b8c642e576576762ce9fe5a3de6f57eb960b76cfd772e11c79ddb055627",
+     "size": 1294
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Stompin'.json",
+     "sha256": "42f08c6d81df7ced2e7c0146f06ea5f6c83c297c8b24dde89f1216e95cbae539",
+     "size": 252
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Stompin'.mra",
+     "sha256": "324161832796de9f0076e46049262294f98c141d7d246df0707ed2f9ceb09847",
+     "size": 1312
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Street Football.json",
+     "sha256": "8c7347d3a5c69e716b4c41891aadb93da08225a78a3aa10ff7d2acb9ba80ad62",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Street Football.mra",
+     "sha256": "53e7f5008398179fc12a801a785c72655b2a2243fcca2dbe51d2a064c84f633b",
+     "size": 1411
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Team Hat Trick.json",
+     "sha256": "9f1e78bb353d345dcc063328b0d0f80bdcdda8555a9b0757b3afbea3a074d47d",
+     "size": 251
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Team Hat Trick.mra",
+     "sha256": "0e71837bc2d0b3899b5e9974cb996a8bcb7748c5d8a3d1bd2c7354055da1cedf",
+     "size": 1107
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Toggle.json",
+     "sha256": "21ae0c0782fad5dc6ee1775eee1c73702d086796ed40f087864f177078d48bd4",
+     "size": 251
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Toggle.mra",
+     "sha256": "9a1c2de804c8748dbe096353483fd88222ea34ea2b7d4013cd60d8c66546d2fd",
+     "size": 1305
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (All Star Sports Edition).json",
+     "sha256": "7a46b8707b2bc67156819f24540de6e3cdd79b5bbb73d1f2fd26fe78d2f0d104",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (All Star Sports Edition).mra",
+     "sha256": "362a1006cedad3ef884dcdaf0cf38a520b0d7db43d250638051bda68365f75f2",
+     "size": 1302
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Baby Boomer Edition).json",
+     "sha256": "3c0695dd2fdfdbb5763218344f0943e15df2bcec1dffd0217a3aeb8e859178b4",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Baby Boomer Edition).mra",
+     "sha256": "f355e0ae8eeb6b2aefb533e468cee2c49666187df2c85a5bd096af751ad039b2",
+     "size": 1449
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Genus II Edition).json",
+     "sha256": "578aeec161378da8eaac2729e04bd76e0fdb9f61db8ab732b253274a47c2c6d9",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Genus II Edition).mra",
+     "sha256": "426dd8b1c47772a737e97ade8052e3364085d18cc5c4e223457810c300889737",
+     "size": 1611
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Think Tank - Genus Edition) (12 - 14 - 84).json",
+     "sha256": "aa64037a392dbbf7d84d2954c762925662b7198ce8f95279bcafbda55ec2b2c9",
+     "size": 254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Think Tank - Genus Edition) (12 - 14 - 84).mra",
+     "sha256": "75645e01c1505a01a0311d4e18ce0990396846c84411d13e81ed24df56cbc0de",
+     "size": 1829
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Think Tank - Genus Edition).json",
+     "sha256": "3a454c6c3b6b82d0575ad664d0d769d04ff3c1d34a19a5c00e442840690640fa",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Think Tank - Genus Edition).mra",
+     "sha256": "16e96c43d1a004a895f8feb7f496e392eabfa726938023480b4bca72a8ea9d73",
+     "size": 1661
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Volumen II, Spanish, Maibesa License).json",
+     "sha256": "788e7472b3677f22f4034a844ee7b90dc3ea69d331325ed9b8c633443e51736e",
+     "size": 254
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Volumen II, Spanish, Maibesa License).mra",
+     "sha256": "1960b491e5bdc5732a36a333c97d743258397d06a4b963f719da943e2ea470ec",
+     "size": 1390
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Volumen III, Spanish, Maibesa License).json",
+     "sha256": "e2b8048863f01ca675b37fa62ad43fd4b65d0e5567fda2f043a6c67284812394",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Volumen III, Spanish, Maibesa License).mra",
+     "sha256": "99a8dd11c7a04e5fb388dfdce25282b63271ca1f00073e5a647a37636f1c21f0",
+     "size": 1341
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Young Players Edition).json",
+     "sha256": "b519fd92cd5228a9b17b8f5fc9924945ba93c1b3b47a48284cb0e9f9be61128e",
+     "size": 253
+    },
+    {
+     "path": "Assets/ballysente/bazset.BallySente/Trivial Pursuit (Young Players Edition).mra",
+     "sha256": "e8f8e50365d71cf36bfcff77aeb6c92e57c9dd50844c17a2964bc60c797a70e7",
+     "size": 1433
+    },
+    {
+     "path": "Assets/ballysente/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.BallySente/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.BallySente/core.json",
+     "sha256": "3acf28b81b2eba65078ef58315996d7b905ef35b0d79f93d4e9e4d255a6cea7e",
+     "size": 874
+    },
+    {
+     "path": "Cores/bazset.BallySente/data.json",
+     "sha256": "68f18e6ce62d080306cbdce570cdff2f6c75ff5ee53271c87040ffb4de575b77",
+     "size": 532
+    },
+    {
+     "path": "Cores/bazset.BallySente/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.BallySente/info.txt",
+     "sha256": "7dc7cccab0b27b090bc23c8e71f7a4b4eb56800098e3a5e5c13833af1e8eae86",
+     "size": 144
+    },
+    {
+     "path": "Cores/bazset.BallySente/input.json",
+     "sha256": "46e995b13f5020e0eea751ac0daa97bc64a771877ed69f2ef2b78ab4326c6b0e",
+     "size": 1036
+    },
+    {
+     "path": "Cores/bazset.BallySente/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.BallySente/licenses/LICENSE.txt",
+     "sha256": "879850b6ccd225f7628643f9f6ac8c1bb894dffbdb3820563c4691530e8b19b8",
+     "size": 22991
+    },
+    {
+     "path": "Cores/bazset.BallySente/sa.rbf_r",
+     "sha256": "5bcdd8e0e2d795d1cfdad34f3e2c597c7f7544b29aafed00bfcbcbb7b8614af9",
+     "size": 1839788
+    },
+    {
+     "path": "Cores/bazset.BallySente/sh.rbf_r",
+     "sha256": "b5ac621bdcbe8da08227608003e066b1241465f50611118f9a92304fa19be71d",
+     "size": 1948316
+    },
+    {
+     "path": "Cores/bazset.BallySente/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.BallySente/video.json",
+     "sha256": "d1d944c22980255dfba13b29b0468edf226de14a36eb4e51a9129d1f1583f946",
+     "size": 481
+    },
+    {
+     "path": "Platforms/_images/ballysente.bin",
+     "sha256": "338f1babd0b6fe69d1fde97da5b78b23d51e838af59380acd99f4cc2d27a9257",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/ballysente.json",
+     "sha256": "38de6b6e5db3c5b702a9268703ef71282de50a23332c56e2268ed44b6f19f1d4",
+     "size": 140
+    }
+   ],
+   "adapter": "adapters/by-sha256/fb9e47def0ebe2dd323dbb10d736e49c4c60c3d1aabc2b830423c6f29056b3b5/ballysente.exe",
+   "adapter_sha256": "fb9e47def0ebe2dd323dbb10d736e49c4c60c3d1aabc2b830423c6f29056b3b5",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Chicken Shift",
+     "output": "Assets/ballysente/common/cshift.rom",
+     "canonical_output": "Assets/ballysente/common/cshift.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cshift.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "29fe648ef33a6083a418fa48482d9aed8e247483c155de8bc738c3908e606790",
+     "size": 393376
+    },
+    {
+     "title": "Gimme A Break",
+     "output": "Assets/ballysente/common/gimeabrk.rom",
+     "canonical_output": "Assets/ballysente/common/gimeabrk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gimeabrk.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "7f613e3ec2f4e86f1ffd1a33801a39840789b4743b8427d1b1a75a6903cd0f9b",
+     "size": 393376
+    },
+    {
+     "title": "Goalie Ghost",
+     "output": "Assets/ballysente/common/gghost.rom",
+     "canonical_output": "Assets/ballysente/common/gghost.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gghost.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "eb5e22f01a63e5c526525d48b11ad54555325fbacd7340d179fd86382d34b190",
+     "size": 393376
+    },
+    {
+     "title": "Grudge Match",
+     "output": "Assets/ballysente/common/grudge.rom",
+     "canonical_output": "Assets/ballysente/common/grudge.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "grudge.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "9513d88d2acedc6003c3f9cf7d2b28df756e4ce808f629a0b535f9ebcb3a781e",
+     "size": 393376
+    },
+    {
+     "title": "Hat Trick",
+     "output": "Assets/ballysente/common/hattrick.rom",
+     "canonical_output": "Assets/ballysente/common/hattrick.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "hattrick.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "4ecc24527a09bc0960f04321bf0cc65e06d6d86e5ed27320da569fa32e7c1eeb",
+     "size": 393376
+    },
+    {
+     "title": "Mini Golf",
+     "output": "Assets/ballysente/common/minigolf.rom",
+     "canonical_output": "Assets/ballysente/common/minigolf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "minigolf.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "634b46676ab4bead96efda3e7e26998c3cfd93b235dadd498d06f3b91e7c065c",
+     "size": 393376
+    },
+    {
+     "title": "Name That Tune",
+     "output": "Assets/ballysente/common/nametune.rom",
+     "canonical_output": "Assets/ballysente/common/nametune.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nametune.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "0f7dffa48547073b6e030b6aae334d5e024478702c76302132ff3b0da5579eaa",
+     "size": 524448
+    },
+    {
+     "title": "Night Stocker",
+     "output": "Assets/ballysente/common/nstocker.rom",
+     "canonical_output": "Assets/ballysente/common/nstocker.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nstocker.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "ede9f8853be7b9769e0fc122b9c871b643ab8b55ec036df973748936e3aa82a8",
+     "size": 393376
+    },
+    {
+     "title": "Off The Wall",
+     "output": "Assets/ballysente/common/otwalls.rom",
+     "canonical_output": "Assets/ballysente/common/otwalls.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "otwalls.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "81fcd7b765621d129b3151220011ec64a4604534be2d44a07a7f26e4f932e0d9",
+     "size": 393376
+    },
+    {
+     "title": "Rescue Raider",
+     "output": "Assets/ballysente/common/rescraid.rom",
+     "canonical_output": "Assets/ballysente/common/rescraid.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rescraid.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "8b7f1c3f49bd64b7257eef5dfd03ac86c3bdb7e9fdc0c6a66f1eaa5d96b6a83f",
+     "size": 393376
+    },
+    {
+     "title": "Sente Diagnostic Cartridge",
+     "output": "Assets/ballysente/common/sentetst.rom",
+     "canonical_output": "Assets/ballysente/common/sentetst.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sentetst.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "234f5d783467725cc3212ffcd317570014316358fe31dc7052b93319fc60d044",
+     "size": 393376
+    },
+    {
+     "title": "Shrike Avenger",
+     "output": "Assets/ballysente/common/shrike.rom",
+     "canonical_output": "Assets/ballysente/common/shrike.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "shrike.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "516f3b9ac056b00593f524b0d586eece38abe613e78832bbdafcc66acea66e4f",
+     "size": 393376
+    },
+    {
+     "title": "Snacks'n Jaxson",
+     "output": "Assets/ballysente/common/snakjack.rom",
+     "canonical_output": "Assets/ballysente/common/snakjack.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snakjack.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "f05965e3193d45735b3aba08c9b54c8dd0332a32e55467e06f39a020c1a1cbcc",
+     "size": 393376
+    },
+    {
+     "title": "Snake Pit",
+     "output": "Assets/ballysente/common/snakepit.rom",
+     "canonical_output": "Assets/ballysente/common/snakepit.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snakepit.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "9ba1f74b38831ebe11c3701d3566acc6ba31966cc5b284d9b3ffe988dd0a3793",
+     "size": 393376
+    },
+    {
+     "title": "Spiker",
+     "output": "Assets/ballysente/common/spiker.rom",
+     "canonical_output": "Assets/ballysente/common/spiker.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spiker.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "4eabecba0487d64b81a55f8b08716faa194f15fec1a110ff00a56b0a06acf6ad",
+     "size": 393376
+    },
+    {
+     "title": "Stocker",
+     "output": "Assets/ballysente/common/stocker.rom",
+     "canonical_output": "Assets/ballysente/common/stocker.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "stocker.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "95a9bb43d4a33cee63e673ffbdf26e0787102d0faf6931ad70efe695ef2221e2",
+     "size": 393376
+    },
+    {
+     "title": "Stompin'",
+     "output": "Assets/ballysente/common/stompin.rom",
+     "canonical_output": "Assets/ballysente/common/stompin.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "stompin.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "69db2812d9b6e13fc831643231f1b30e68795b54d9a286cc4a4d59fb73269596",
+     "size": 393376
+    },
+    {
+     "title": "Street Football",
+     "output": "Assets/ballysente/common/sfootbal.rom",
+     "canonical_output": "Assets/ballysente/common/sfootbal.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sfootbal.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "6ff64fdab7046ee6f2be5d8a8dbef58e4788f5dab6120dba36098e8603e80207",
+     "size": 393376
+    },
+    {
+     "title": "Team Hat Trick",
+     "output": "Assets/ballysente/common/teamht.rom",
+     "canonical_output": "Assets/ballysente/common/teamht.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "teamht.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "5e2cfb641b74904e8ff17f12faa8e711cd8f4421ef54345995fa45ba27270972",
+     "size": 393376
+    },
+    {
+     "title": "Toggle",
+     "output": "Assets/ballysente/common/toggle.rom",
+     "canonical_output": "Assets/ballysente/common/toggle.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "toggle.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "eab1e70e37aaa3ccca52691ca1bb0a11d0c9ac2a71facb3af2de89b7df4abbe1",
+     "size": 393376
+    },
+    {
+     "title": "Trivial Pursuit (All Star Sports Edition)",
+     "output": "Assets/ballysente/common/triviasp.rom",
+     "canonical_output": "Assets/ballysente/common/triviasp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "triviasp.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "4a88156a70b537964fd6cef52ed5a547d7feaecf4336fb7ad06087b0c2081d0a",
+     "size": 393376
+    },
+    {
+     "title": "Trivial Pursuit (Baby Boomer Edition)",
+     "output": "Assets/ballysente/common/triviabb.rom",
+     "canonical_output": "Assets/ballysente/common/triviabb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "triviabb.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "b541093f4daa2b14bd0cfa05ac413c09270f509dc4e1a6ec193a26a3247d9802",
+     "size": 393376
+    },
+    {
+     "title": "Trivial Pursuit (Genus II Edition)",
+     "output": "Assets/ballysente/common/triviag2.rom",
+     "canonical_output": "Assets/ballysente/common/triviag2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "triviag2.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "38e2fa47ffb9e747ede45f49f238c6abbbd7ac9e8e2c8e583991981614bfe465",
+     "size": 393376
+    },
+    {
+     "title": "Trivial Pursuit (Think Tank - Genus Edition)",
+     "output": "Assets/ballysente/common/triviag1.rom",
+     "canonical_output": "Assets/ballysente/common/triviag1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "triviag1.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "6efdd6ba236ed3e87e11f985f9736c3441fb02b73f89ec0e73e2e976ecd78d84",
+     "size": 393376
+    },
+    {
+     "title": "Trivial Pursuit (Volumen III, Spanish, Maibesa License)",
+     "output": "Assets/ballysente/common/triviaes.rom",
+     "canonical_output": "Assets/ballysente/common/triviaes.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "triviaes.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "9aa7edb5a2673d33d8551c3c0bb98b3e4cf444429d055ece8dd7ba16667acbbc",
+     "size": 393376
+    },
+    {
+     "title": "Trivial Pursuit (Young Players Edition)",
+     "output": "Assets/ballysente/common/triviayp.rom",
+     "canonical_output": "Assets/ballysente/common/triviayp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "triviayp.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "733d836ffdc2456fb657a6c913b87808dd2e20ab9317ced50b0561f66581cf5c",
+     "size": 393376
+    },
+    {
+     "title": "Grudge Match (V00.80, Prototype)",
+     "output": "Assets/ballysente/common/grudgep.rom",
+     "canonical_output": "Assets/ballysente/common/grudgep.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "grudgep.zip",
+      "grudge.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "401551efe8aeeb0f291d29c818993edbcca0ef23a7270a1eb844e89dbd6a55fe",
+     "size": 393376
+    },
+    {
+     "title": "Grudge Match (V00.90, Italy, Location Test)",
+     "output": "Assets/ballysente/common/grudgei.rom",
+     "canonical_output": "Assets/ballysente/common/grudgei.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "grudgei.zip",
+      "grudge.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "2f40ebbf51f3aaed7dc8638d8fa08a8cfe3cf9d6096ab2737cd52dc2b192e18f",
+     "size": 393376
+    },
+    {
+     "title": "Mini Golf (10 - 8 - 85)",
+     "output": "Assets/ballysente/common/minigolfb.rom",
+     "canonical_output": "Assets/ballysente/common/minigolfb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "minigolfb.zip",
+      "minigolf.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "3bbb60f24dfee2d42f4c6c3c6eb9eb927438c866760202ed76b7446be42e2fb7",
+     "size": 393376
+    },
+    {
+     "title": "Mini Golf (11 - 25 - 85)",
+     "output": "Assets/ballysente/common/minigolfa.rom",
+     "canonical_output": "Assets/ballysente/common/minigolfa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "minigolfa.zip",
+      "minigolf.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "fdf71492c4825871abab63cc80412f1af8c4ce9a6b4807824113d50acf7f6fb5",
+     "size": 393376
+    },
+    {
+     "title": "Mini Golf (Cocktail, 10 - 18 - 85)",
+     "output": "Assets/ballysente/common/minigolfct.rom",
+     "canonical_output": "Assets/ballysente/common/minigolfct.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "minigolfct.zip",
+      "minigolf.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "7cb4b782ae967703db758deb1b6a00c91b8d2101b091925628fb905f9aafa759",
+     "size": 393376
+    },
+    {
+     "title": "Name That Tune (Bally, 3 - 23 - 86)",
+     "output": "Assets/ballysente/common/nametunea.rom",
+     "canonical_output": "Assets/ballysente/common/nametunea.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nametunea.zip",
+      "nametune.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "7edeb221e8b8106401ea9e670dd90b6e133ad8e50127535e685e7e98073029a0",
+     "size": 524448
+    },
+    {
+     "title": "Night Stocker (8 - 27 - 86)",
+     "output": "Assets/ballysente/common/nstockera.rom",
+     "canonical_output": "Assets/ballysente/common/nstockera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "nstockera.zip",
+      "nstocker.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "66bf731eb57643b9c6bb095f8d829261fc85059b6a190f3d99949aa1f8d8a93f",
+     "size": 393376
+    },
+    {
+     "title": "Rescue Raider (Stand-Alone)",
+     "output": "Assets/ballysente/common/rescraida.rom",
+     "canonical_output": "Assets/ballysente/common/rescraida.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rescraida.zip",
+      "rescraid.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "002af915c87b76ec59606233449114c0acfe3691ef2f4f694634879e4bb2a6a4",
+     "size": 393376
+    },
+    {
+     "title": "Snake Pit (9 - 14 - 84)",
+     "output": "Assets/ballysente/common/snakepita.rom",
+     "canonical_output": "Assets/ballysente/common/snakepita.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "snakepita.zip",
+      "snakepit.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "8854b200d2171435fba2c8a614140a56a33c1fc7581c0a24757f508fa8d7c083",
+     "size": 393376
+    },
+    {
+     "title": "Spiker (5 - 5 - 86)",
+     "output": "Assets/ballysente/common/spikera.rom",
+     "canonical_output": "Assets/ballysente/common/spikera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spikera.zip",
+      "spiker.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "a4d2b1dcc39efb422fd8e9f3e6fe19a49fdfbccf0b6c2cb1afe9031b95cef60c",
+     "size": 393376
+    },
+    {
+     "title": "Spiker (Earliest)",
+     "output": "Assets/ballysente/common/spikerb.rom",
+     "canonical_output": "Assets/ballysente/common/spikerb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "spikerb.zip",
+      "spiker.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "e49f22cf48773ce7ef264b3537ca2677610eb41cf03807d4e8462428b4e8ea34",
+     "size": 393376
+    },
+    {
+     "title": "Stompin' (Prototype)",
+     "output": "Assets/ballysente/common/stompina.rom",
+     "canonical_output": "Assets/ballysente/common/stompina.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "stompina.zip",
+      "stompin.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "9c9c922ec6de41e2c037b6b00360a498502a75fa4714b32cc3489c7bd6a3ccbb",
+     "size": 393376
+    },
+    {
+     "title": "Trivial Pursuit (Think Tank - Genus Edition) (12 - 14 - 84)",
+     "output": "Assets/ballysente/common/triviag1a.rom",
+     "canonical_output": "Assets/ballysente/common/triviag1a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "triviag1a.zip",
+      "triviag1.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "a471f37d398201ea500bbe04adc11da548e73b1a067c1091924c53b0cabff807",
+     "size": 393376
+    },
+    {
+     "title": "Trivial Pursuit (Volumen II, Spanish, Maibesa License)",
+     "output": "Assets/ballysente/common/triviaes2.rom",
+     "canonical_output": "Assets/ballysente/common/triviaes2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "triviaes2.zip",
+      "triviaes.zip",
+      "sente6vb.zip"
+     ],
+     "sha256": "ebbc18910e17ba03de8e070568ea97a4defc59e5f3a58774743ab59d265bdd12",
+     "size": 393376
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Bally Sente",
+   "description": "Chicken Shift, Snake Pit, Mini Golf, Stocker and more Bally/Sente SAC-1 cartridges in one Pocket multicore. 40 selectable sets.",
+   "artwork_sha256": "82dc102607809f31e3eb61cef6208a494bfbb86c2954c44ef93e68b97b4297e8",
+   "artwork_size": 425853,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/ballysente-82dc102607809f31.jpg"
   },
   {
    "id": "blood_warrior",
@@ -44342,7 +45339,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T23:22:52.388625+00:00",
+ "generated_at": "2026-12-30T23:29:08.589897+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
