@@ -9,8 +9,8 @@
       "description": "Irem M62 arcade hardware",
       "author": "bazset",
       "url": "https://github.com/bazset",
-      "version": "1.0.2",
-      "date_release": "2026-12-13"
+      "version": "1.0.3",
+      "date_release": "2026-12-30"
     },
     "framework": {
       "target_product": "Analogue Pocket",

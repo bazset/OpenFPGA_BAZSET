@@ -322,8 +322,8 @@ Race classic sports cars along winding, timed courses in Kaneko's 1995 overhead 
 <em>Arcade Multi · Horizontal and vertical</em><br>
 <strong>15 selectable ROM sets</strong><br><br>
 Eleven arcade classics plus four curated regional variants, including Kung-Fu Master / Spartan X, Kid Niki, Lode Runner I–IV and Spelunker I–II. Owner-tested on Pocket.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.2-238636?style=flat-square" alt="Download Irem M62 1.0.2"></a><br>
-<sub>Build: 1.0.2 (P014) · Owner-tested; multiplayer and Dock not independently verified</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Irem_M62/IremM62_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.3-238636?style=flat-square" alt="Download Irem M62 1.0.3"></a><br>
+<sub>Build: 1.0.3 (P014) · Owner-tested; multiplayer and Dock not independently verified</sub><br><br>
 <a href="Irem_M62/">Game guide</a> · <a href="Irem_M62/#pocket-setup">Setup</a> · <a href="Irem_M62/#play-controls">Controls</a> · <a href="docs/assets/arcade/iremm62-kungfu.png">Artwork</a>
 </td>
 <td align="center" valign="top" width="50%">

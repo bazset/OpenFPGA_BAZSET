@@ -4,6 +4,10 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Irem M62 1.0.3
+
+- The Pocket menu now says **Irem M62 Multicore**. Menu name only; the FPGA bitstream and your ROM files are unchanged.
+
 ## December 30, 2026 - Dynamite Duke Multicore 1.0.0
 
 - Released Dynamite Duke Multicore 1.0.0 (Arcade Multi), 7 sets of Dynamite Duke and The Double Dynamites.

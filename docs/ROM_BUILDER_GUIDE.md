@@ -171,7 +171,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Galaxian Hardware](../Galaxian_Hardware/) — 1.0.1 | [23 selectable sets — matching archives](../Galaxian_Hardware/README.md) | `Assets/galaxianhw/common/` — use the builder’s exact generated filenames |
 | [Gorf](../Gorf/) — 1.1.0 | `gorf.zip` + `votrsc01.zip` | `Assets/gorf/common/gorf.rom` |
 | [Great 1000 Miles Rally 2](../Great_1000_Miles_Rally_2/) — 1.0.1 | `gtmr2.zip`<br>`gtmr2u.zip` + `gtmr2.zip` | `Assets/gtmr2/common/Great 1000 Miles Rally 2.rom`<br>`Assets/gtmr2/common/Great 1000 Miles Rally 2 (USA).rom` |
-| [Irem M62](../Irem_M62/) — 1.0.2 | [15 selectable sets — matching archives](../Irem_M62/README.md) | `Assets/iremm62/bazset.IremM62/roms/` — use the builder’s exact generated filenames |
+| [Irem M62](../Irem_M62/) — 1.0.3 | [15 selectable sets — matching archives](../Irem_M62/README.md) | `Assets/iremm62/bazset.IremM62/roms/` — use the builder’s exact generated filenames |
 | [Krull](../Krull/) — 1.0.0 | `krull.zip` | `Assets/krull/common/krull.rom` |
 | [Meikyū Jima](../Meikyu_Jima/) — 1.0.0 | `kikcubic.zip` | `Assets/meikyujima/bazset.MeikyuJima/roms/kikcubic.rom` |
 | [Mr. Do!](../Mr_Do/) — 1.0.0 | `mrdo.zip` | `Assets/mrdo/common/mrdo.rom` |

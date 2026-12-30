@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "tested_candidate": "P014",
   "owner_test": "works perfect (December 12, 2026)",
-  "zip_sha256": "e4a8357ca461948f6cd02341d66f877e350a63b602bcbd09a3bcf0558e228a10",
-  "zip_bytes": 844275,
+  "zip_sha256": "9ebc865cea77ecb8f18d22c5960d9472b75a7d01b987f03181a531fadc1f0b02",
+  "zip_bytes": 801796,
   "bitstream_sha256": "e9c03ad7c2e88150c3ea68862febd72f7acc7c7122ea30b74bda0d9c7b6a2439",
   "builder_sha256": "83a550354af745a3f2235978707dafaddd80ad907f55b9c42b0606aeb3da40b8",
   "artwork_bin_sha256": "3b75b23c5cf298b3b33006d58954ef1545c56755179c69bdbb1366666b56a45f",
@@ -17,5 +17,6 @@
   "curated_additions": [
     "Kaiketsu Yanchamaru (Japan)"
   ],
-  "bitstream_unchanged": true
+  "bitstream_unchanged": true,
+  "change_1_0_3": "Pocket menu name is now Irem M62 Multicore; not re-tested on hardware"
 }
