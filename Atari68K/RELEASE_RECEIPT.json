@@ -30,5 +30,9 @@
   "not_done": [
     "per-set gameplay verification",
     "Golden Rule 63 evidence gate"
-  ]
+  ],
+  "public_core_commit": "579ec91ac7e2db3c0b5a17e14b18381c17922632",
+  "manager_adapter_sha256": "4e5bce7ee4d95cef6cf79ef3aaa5d9427eb2434ecd29707b0ad1a359e5494dbb",
+  "manager_install_test": "93 of 93 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }

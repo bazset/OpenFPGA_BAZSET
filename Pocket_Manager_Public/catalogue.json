@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "8a0e1652b186403d469a90f68d1b7af85c081124",
+ "revision": "579ec91ac7e2db3c0b5a17e14b18381c17922632",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -246,6 +246,2174 @@
    "artwork_size": 190255,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/asuka_and_asuka-1af724524aef84c4.jpg",
    "first_release_at": "2026-12-11T12:51:31+00:00"
+  },
+  {
+   "id": "atari68k",
+   "title": "Atari 68K Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/579ec91ac7e2db3c0b5a17e14b18381c17922632/Atari68K/Atari68K_Pocket.zip",
+   "package_sha256": "f236af3ea666e4371d7dd4ff2dd676beddb2fb315ce8ff9630bd6cebcd04cbfc",
+   "package_size": 2929333,
+   "core_ids": [
+    "bazset.Atari68K"
+   ],
+   "platform_ids": [
+    "atari68k"
+   ],
+   "files": [
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Blasteroids (German, Rev 2).json",
+     "sha256": "030f707320059698430afa910d67687a053ca26f07510ba961398341e9289d1b",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Blasteroids (German, Rev 2).mra",
+     "sha256": "7b92ba2b696468f235d61a89077cc29d24453b433361ccc28261bd42d52bc9c8",
+     "size": 2003
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Blasteroids (Rev 2).json",
+     "sha256": "306e0e8df4f1973946764b645dced1e75eb8a042b8dd7eac7dea832cfdf296e7",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Blasteroids (Rev 2).mra",
+     "sha256": "7088b9e7005e82226011812647c25d81567a7b6265006cacc547a19e50ac8468",
+     "size": 1995
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Blasteroids (Rev 3).json",
+     "sha256": "25280e3b8131dbb04302a113b86e236f908be277ff57cbe1b70858088cae8882",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Blasteroids (Rev 3).mra",
+     "sha256": "6a3827005cc76db1f94efdf32f50557d5b8d96c7e42962c9484bd4feb94140d6",
+     "size": 1995
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Blasteroids (With Heads).json",
+     "sha256": "a5ab6f7eab29b137663f60c2ecb43635508203f4877ee483e93875ec1f191eea",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Blasteroids (With Heads).mra",
+     "sha256": "0d3be4142f2fce8c10485bb89f967098c32a438924c0fe7890ac983e8b26718b",
+     "size": 1949
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Escape From The Planet Of The Robot Monsters (Set 2).json",
+     "sha256": "1139d4cf00db6bb6d73b7735bdff853b1ea94aa5f35a9e323acfea2626a5285c",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Escape From The Planet Of The Robot Monsters (Set 2).mra",
+     "sha256": "ae599d249b4d539f39eb11b0bd60d9e9ac04d1d1b97ea7db562556cc35ba8e93",
+     "size": 2302
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Food Fight (Cocktail).json",
+     "sha256": "5ed51ca6614290cbe8db3bc5567b4ea909de5843c3e2f798e36f5230afb901d9",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Food Fight (Cocktail).mra",
+     "sha256": "446b64a53274879547d8fcc294f11162b3a3e2895379b7e41682a3b80a182e53",
+     "size": 1351
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Food Fight (Rev 1).json",
+     "sha256": "cc1d5d53b86488c54d2d75bc3d344422bed882bed295dcd13bf3352cfa7d2372",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Food Fight (Rev 1).mra",
+     "sha256": "f50968403aacf44c4397aa1a5dcc379c8ee18e966ad46ca9adfc115cc46bc278",
+     "size": 1347
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Food Fight (Rev 2).json",
+     "sha256": "873fc154c6761b34ecb33b8ee2ca9732cd56e73270ea41aa9bcc79022e6d5a73",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Food Fight (Rev 2).mra",
+     "sha256": "0d584029e1ac5672cd69efe50978ae0b3993bfb9fbffc3472960c3d05785fbc4",
+     "size": 1347
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, German, Rev 1).json",
+     "sha256": "88920372885a81072cfe50203085ca3a80a2a0bd60bfc45ec581ccba4a332aea",
+     "size": 273
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, German, Rev 1).mra",
+     "sha256": "c27fb2fe9023ea11f3eab6ea6e3c24630bb600b05bd8f55e257ec9385f9336ef",
+     "size": 2320
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, German, Rev 4).json",
+     "sha256": "3feacd63aad12e576a54213d02a445c752dd4f0c1a7e47bf4a8fc78058fd5cea",
+     "size": 272
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, German, Rev 4).mra",
+     "sha256": "a35854cbab20984f29349e5feb4575d858dabd69dd1449c1ce739e9fa90feedf",
+     "size": 2318
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, Japanese, Rev 2).json",
+     "sha256": "37872dfc2790e00c2effa5d3886e4f92d76f0f5f0d49e4fdd1aba06cfe0f64b7",
+     "size": 273
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, Japanese, Rev 2).mra",
+     "sha256": "925d766601983ad933b714dbd25aa6d1322782d1e4a306f17c47eb935cfa8db2",
+     "size": 2322
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, Japanese, Rev 5).json",
+     "sha256": "5cf0cf05e8c3ecd6342dbd902da2c5adef1aabcd052affcf07859f465ae1b6b2",
+     "size": 272
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, Japanese, Rev 5).mra",
+     "sha256": "a1e354aa2d8f2105cca58691c72345ca4f8da353a5c9cdf42781c183f68c97a1",
+     "size": 2320
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, Rev 3).json",
+     "sha256": "10f5cdb48dd6e6350b61106e77f930a3dc849faea3613b59f1e4cddf6a542edb",
+     "size": 273
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, Rev 3).mra",
+     "sha256": "08f7949e367b6c7335b5b8764103d1c15ad7419ac30b5194b8d2a9e359d3b38f",
+     "size": 2312
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, Rev 6).json",
+     "sha256": "8db55076f6ef1ed11bcadc7412c200952a8bc9c9f8837989e58718d65ac2c207",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (2 Players, Rev 6).mra",
+     "sha256": "65eac0805d90405ffba5075c0489d679e5b8ac78f34c07795f6cdcf195eaaacd",
+     "size": 2308
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (German, Rev 10).json",
+     "sha256": "837bc411e9384293f9c26371410731ed86bc1e8d87eedf57e2291316134b0679",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (German, Rev 10).mra",
+     "sha256": "185192ad42bfcc5cbf7c7a1010f684f2ccc57033733de365885d526a1db24efc",
+     "size": 2312
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (German, Rev 3).json",
+     "sha256": "1a6778d156dff93cc7619e7f5df313e07858721710e3b6b7ac00595efda50750",
+     "size": 272
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (German, Rev 3).mra",
+     "sha256": "9740f949b4bbea284d98b155adcc250316d9b681f19c867808baa4fd66a2e9ec",
+     "size": 2307
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (German, Rev 6).json",
+     "sha256": "b83b07399c096a295a73539fde67bbdc49b35c96d515ce790d48aed39c117afd",
+     "size": 272
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (German, Rev 6).mra",
+     "sha256": "f0f7f17c3e1cb16d7ebc0acbcc1f76d8546be2f65bb65840489e5d1859fab4bf",
+     "size": 2307
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (German, Rev 8).json",
+     "sha256": "e7f49700b51e0cde017e5e7b82fde079f3f9afc0242295fe21afb94f6372eaee",
+     "size": 272
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (German, Rev 8).mra",
+     "sha256": "9b8c63e96c88e4cc0160776a40e0f944b717b77674e38a0a08f8c9e84947a292",
+     "size": 2307
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Japanese, Rev 12).json",
+     "sha256": "e64b5020926f83c033e659d810005dc78f38b9bb2f23505ff4ee1db2b8795a62",
+     "size": 272
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Japanese, Rev 12).mra",
+     "sha256": "47640b56a2eeb449d30889f3bd075c239829570b6444ff1beadd96e756e7e1e4",
+     "size": 2318
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Japanese, Rev 13).json",
+     "sha256": "9b8282420dc8171b44d33cad00703491bd564309a378c633b0df50f8cb067938",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Japanese, Rev 13).mra",
+     "sha256": "5b13f54c3ccceba8970a1a72643b57068cce2f106dde9c1d5d601e6ed4c5d095",
+     "size": 2314
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 1).json",
+     "sha256": "fff18277da2ad0a1d8de8ba6284a1245d3c436c558eb0edc9e656652870f32cd",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 1).mra",
+     "sha256": "3cd6dad932f5121c22e8d6b494b6c2bf0aa6708352450bdc8c539113e48f099e",
+     "size": 2297
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 2).json",
+     "sha256": "f23a3ec2315e37b751a9f06d30ff7af1811f40a1fadcac5bdfd06cfc50de4ae5",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 2).mra",
+     "sha256": "91320671266292a1207d305c6b1c3d8e24ba7132192ea0cf3c89c3616d426ae9",
+     "size": 2297
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 4).json",
+     "sha256": "b90d6a02959cceec8d59d871e8459b5bdbd7ba651c8c23a87df80aee021fb69a",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 4).mra",
+     "sha256": "de05ba652b8b36f7acb9f3aa4d07860f1eb706b425bec85c3d7aafdd6b97ce26",
+     "size": 2297
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 5).json",
+     "sha256": "3e456760beac231fd61d52900b77feaac12681e6c25305adebc4c5096bd19289",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 5).mra",
+     "sha256": "d2c3d1a4ef0ee71aa9b8c6d50fa263ca522040bc20b14b08408979f8a15b4e11",
+     "size": 2297
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 7).json",
+     "sha256": "9f7fcbb87669bf61e9089f1e2b10bbbccc93117ea9453de3ba88025a6263ef89",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 7).mra",
+     "sha256": "f4f4b7d58e8ef55fce240bfea0b8e23f3cbea4d380efe0c38330d18f6670f3a1",
+     "size": 2297
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 9).json",
+     "sha256": "b0cc28af5f8104873f1ad4be1c8afe1af21f1f317564cea9826b3b3cdf83cc3c",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Rev 9).mra",
+     "sha256": "6e74fe2634f0bee72cd972b7978aede85d9a1e2d629c163235a95707d6f5b17b",
+     "size": 2297
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Spanish, Rev 15).json",
+     "sha256": "0107f850e736d7967f103e404fda0ac2a043c9777eeaf95a9553fb7cf483179c",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet (Spanish, Rev 15).mra",
+     "sha256": "6647a3f978c36b408b93e09a7da8c0372f944e17bed7024285e4c0bfc727eeb0",
+     "size": 2313
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet II (2 Players, German).json",
+     "sha256": "2801a400fa3f66ccff949a23850cd6150c97ac39fa34ceadf12767d544b5fc16",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet II (2 Players, German).mra",
+     "sha256": "12bc3370a6c6c1a9bf40bed8d46ba8d014d7970725fa383cd0077cc6ea65855d",
+     "size": 3328
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet II (2 Players, Rev 1).json",
+     "sha256": "cad89781f7e79b84bf8afa3209ba1ba4a031c863b1fab514226a3958d0b3908b",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet II (2 Players, Rev 1).mra",
+     "sha256": "b39c8d08881b463e492a0b40ca113585b1436845c902c6e57380f3cf92dab6ba",
+     "size": 3327
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet II (2 Players, Rev 2).json",
+     "sha256": "34a8a6de2db02f943db235a1adf4217ac9719de769a4ee79a8ca9de71c741ea3",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet II (2 Players, Rev 2).mra",
+     "sha256": "f7b56a4e2b30915097a3fa7c4bd80dc484d197fcce1067376f006b721d70707d",
+     "size": 3325
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet II (German).json",
+     "sha256": "d4b884f412dfc285b0b59aa7074b22287e22e1969e6e3afce06a3d5c3524e153",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Gauntlet II (German).mra",
+     "sha256": "606657f895e063523805feb973c39d83fbf5f3188751669b59f14ffda60e4e4c",
+     "size": 3313
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (Cocktail).json",
+     "sha256": "2e03003630545d0bd30c981d94647ce2ff5a4d86d6019157ff0434353cd16cc5",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (Cocktail).mra",
+     "sha256": "229b747e8c179a82fe2f15832b7e60049649fe98139639f23de12cd144dcc3ce",
+     "size": 3101
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (German).json",
+     "sha256": "f3da6fe5d9d395eec57ba84ad1e0f140ec8d64663872568b66076c08c8aaccb2",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (German).mra",
+     "sha256": "73959af35aaf16cf696eeeb828e3832fa517555c2a3cd69dc1b5aab589441ab3",
+     "size": 3196
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (Set 2).json",
+     "sha256": "ef8cc3d59271227e166eca001195bf9eafd0f3a60dbc9b7de4933faa8b6c2874",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (Set 2).mra",
+     "sha256": "ff089ca4ef261ff9023739aaa6847812ff765ddee00ff3ad35f7bab695e8d8ea",
+     "size": 3195
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (Set 3).json",
+     "sha256": "ba44b1a0dd1145da716d7034d71d6922fd4c463acdb015e37f05f522a86e672f",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (Set 3).mra",
+     "sha256": "cd1d8d4d1feb5a02e70b1a55d4ad24967556f7ca53ec528166af8a6b846f6a9c",
+     "size": 3171
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (Set 4).json",
+     "sha256": "23bf2b3c7f00984c3ad42e8b3f9e922932dfcb2335174b3d0bdec3416c52ecaa",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Indiana Jones And The Temple Of Doom (Set 4).mra",
+     "sha256": "6ba5b4fba19d9f474ff1ea7e42ec5df91433514dc906febaa63916e8cdab2667",
+     "size": 3195
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Germany, Version 2).json",
+     "sha256": "1115d12bbc3225caebf510c1e090c9c2af25ed60d636f8f262a9eacbfa5d9490",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Germany, Version 2).mra",
+     "sha256": "edac91fa7ba51fffe608ee655ea9cab4f97ff831f9fc4915d4b82fae632ff9f1",
+     "size": 1285
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Japan, Version 3).json",
+     "sha256": "4f0ab09c98dd5576e302e549093bfbabe61b38234e35fd9dee96e97fe7df8231",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Japan, Version 3).mra",
+     "sha256": "4b06bd8ca6fdc356cc113f856fcb5b9ce3966080eaaf77068f24fb8eec075c0d",
+     "size": 1283
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Japan, Version 4).json",
+     "sha256": "9a8611049e8e923a7addd533f21f5f924fccad188a610eab4350ea2b7430dc4c",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Japan, Version 4).mra",
+     "sha256": "b38c2aa4c9fb1c6cc7b199472e1c37c7c75dbe9c174a3a1d5dd4d6b0e6140a46",
+     "size": 1283
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Prototype Set 1).json",
+     "sha256": "1b72f5dcc1f822b319090ab970be28b3ba1d0dec4b77fd054f18462cf33856f2",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Prototype Set 1).mra",
+     "sha256": "f79d19a064ca8d7eadb0c389a0565bd75d033f6220a4d0795cbf9e2f2d59956b",
+     "size": 1139
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Prototype Set 2).json",
+     "sha256": "477f4ac2948c0986f1055c006446d84eb6a90e2dd2b9f98e747a63221d53bdf3",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Prototype Set 2).mra",
+     "sha256": "42341f3ea1163220ca4ab53ec54c02b00aaad799219a25296a9644792ff25535",
+     "size": 1139
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Version 4).json",
+     "sha256": "e613abc5c1e288872beb6a0dc8815cc1d4ccdfe2e1cba64a475b672d640a1015",
+     "size": 266
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Version 4).mra",
+     "sha256": "c299b81339778b651764615ef443495b51d1785e4819ece7132e63b341f1ad4f",
+     "size": 1274
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Version 5).json",
+     "sha256": "8cfb405e4b3302e2cbd14ad591e1506566f698ba8fd5f49e648bdcd4e9b5a969",
+     "size": 266
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Klax (Version 5).mra",
+     "sha256": "b94b40c11e4d012e4144c0498bd121f2a9990164c1660f55a283ade709292a7e",
+     "size": 1270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Marble Madness (Set 2).json",
+     "sha256": "4fe90925f9966d41faf2a213903f3b25c1e6e01f4ce6db49de3ca9a78dc12c49",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Marble Madness (Set 2).mra",
+     "sha256": "8ba19325387c18197b067059081e2343732d32472ed8061f00863d8a68afdb7a",
+     "size": 2552
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Marble Madness (Set 3).json",
+     "sha256": "7a6cdb999e33c5488281f76ee58801db273b0a35ec62a0423674c2136bbeb041",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Marble Madness (Set 3).mra",
+     "sha256": "1f6efa4bda98b79f7bcb4c127a2fab000e7680b1e370490fdec2bea864b56b72",
+     "size": 2552
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Marble Madness (Set 4).json",
+     "sha256": "08007b508effa711da24d3cace625d50e3499018be93d3b6565c0a7f8b9b38ae",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Marble Madness (Set 4).mra",
+     "sha256": "48990d7b3a6090a8c3773017a6b21e8588d9f6b94555dc65443364fc48fc23ae",
+     "size": 2752
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Marble Madness (Set 5 - LSI Cartridge).json",
+     "sha256": "c24c9cad7d26f6bf9dcf5aae5fa2cefb4a6aac181066a2a0d8da35545fea4877",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Marble Madness (Set 5 - LSI Cartridge).mra",
+     "sha256": "0ea1bcffaa3c14850deaaa0f0f12fb71daadc80f43730a76197f2777309dcc57",
+     "size": 2318
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Cockpit, German, Rev 1).json",
+     "sha256": "14c2b3e531f4e3d55097e5017565418f83f4e9812423d7659b3d3743387874de",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Cockpit, German, Rev 1).mra",
+     "sha256": "e493df2e940676495ac0618ab9a277f89ce28694fbf919b8d008b92a9681577f",
+     "size": 5468
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Cockpit, Rev 1).json",
+     "sha256": "f26125695bee4dd3104eaf37bfdad4cc7673d49f1b48066d57d6a738ef3a8d3f",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Cockpit, Rev 1).mra",
+     "sha256": "5dacd86443167523ab779fd9231986efe9c6edc643dbcc7d02a9ba37c02fefd4",
+     "size": 5559
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Cockpit, Rev 2).json",
+     "sha256": "9ed77033563298d795b7e1fb5c4a9eff3192f551f3c1a0bebe349c9aafcd1c4a",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Cockpit, Rev 2).mra",
+     "sha256": "a47b909463a7093bf4a1a179b951377c5d5aebeb1f37149ef2f8faf6e25aad0c",
+     "size": 5557
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, German, Rev ).json",
+     "sha256": "41b5be96b26ee8efff008ebb3968ef720e951f1cff5980e8091c7fbfbe9a49d0",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, German, Rev ).mra",
+     "sha256": "045792460d872440c75792735f97ed26f7331582f48eeb4796506c068b6681be",
+     "size": 5087
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, German, Rev 1).json",
+     "sha256": "6898f6e6eda7bef0955026e2a264766d6be292e27cb2f6bdce540bd2ce19d97c",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, German, Rev 1).mra",
+     "sha256": "5385b6bdc8312a7d25df3cb14207e137c78c8d1b0d475615221e2e7bba777cc1",
+     "size": 5819
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, German, Rev 2).json",
+     "sha256": "f0383163ed093a372c90edd3c7796ef902f0373e9e1122987f6c37d5423cefae",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, German, Rev 2).mra",
+     "sha256": "089c7319f220e7187755046ff864229eb62fc49bc2f16245fa93b1a7ab1842eb",
+     "size": 5819
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, German, Rev 3).json",
+     "sha256": "1156ae00e8f7fc691ce141106f262ca9e76fe4395953759e66a1d07ac735e294",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, German, Rev 3).mra",
+     "sha256": "861cc4dffdaaf35df04e56a06ecf83ecd2e460fccc524b40afaed46931e77718",
+     "size": 5569
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, Rev 1).json",
+     "sha256": "7e1ca5d62483f75df8f5aac9aee120c5b80a04fdbf913fcf80aa3eb9e774cf7f",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, Rev 1).mra",
+     "sha256": "cc4373e84db7a6e9451e51efb8c9792ac9c16ddad5136737370d2e47db39d207",
+     "size": 5809
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, Rev 2).json",
+     "sha256": "23de09cb4ba561f29a23d72e1c01df99d683e50e055a00ba8037b6753f9effc4",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, Rev 2).mra",
+     "sha256": "2dbf6846a9b50be32d141d495c28f436e181c9957af13f6a359561bd2e835f76",
+     "size": 5809
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, Rev 3).json",
+     "sha256": "c054438aa2966f8d8fbb5f85cebdafbeb9c1d449c75eab567a0cd32f8b2648cb",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Blasters (Upright, Rev 3).mra",
+     "sha256": "2956c35645d67363adb58856d3c57b94e07146b2d47d5bb016c7242997e581d1",
+     "size": 5561
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Runner (Rev 1).json",
+     "sha256": "4813713249a9b1d6e3844b6a4d680fa417851d5ca4009c5ad4067cad68f1d001",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Runner (Rev 1).mra",
+     "sha256": "554f362aa6ffb49a179b0edc9d982fe2decc64a25947ca897e6af32d73fd93cb",
+     "size": 4170
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Runner (Rev 1+).json",
+     "sha256": "ea81257073764109a970b770acbebb7a193c8476c374fa00dace286a912f7fbc",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Road Runner (Rev 1+).mra",
+     "sha256": "9d9bd7a6fa9f0a2eba30618a4e698ddcefcba9221480fa41bae77db9c78224f4",
+     "size": 4171
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Skull & Crossbones (Rev 1).json",
+     "sha256": "2f4e439f693bd421579cd5adf61c4d3b1d13a386c5acfa886599c18d189ec154",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Skull & Crossbones (Rev 1).mra",
+     "sha256": "a8e80bf188c8ae1c2fffd1059b802e204d519118f169d2b097c78d5160148193",
+     "size": 3414
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Skull & Crossbones (Rev 2).json",
+     "sha256": "d59eb4434ef125a5f81d756d18de4bc1ec701119691a0f056afcf15f9c9362a2",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Skull & Crossbones (Rev 2).mra",
+     "sha256": "811043e7db9975a709722012215edc3338b207f6294c629c84d8ad92d95700c9",
+     "size": 3414
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Skull & Crossbones (Rev 3).json",
+     "sha256": "e394b5ffb23b5a5f83ddeb8b022bf833ae401eaba750b1e04fb062565c09ef5c",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Skull & Crossbones (Rev 3).mra",
+     "sha256": "2f7fbbe7b34345cdfeed9f3db584e9bb9d9ece04157d2ee434d8fd9cb4588953",
+     "size": 3414
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Skull & Crossbones (Rev 4).json",
+     "sha256": "55d17d8d4337c0cc434937603899a47c6e235542ff234072e3ec86eaf0634072",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Skull & Crossbones (Rev 4).mra",
+     "sha256": "3ac0061f61862ad6538d5a15f752c5193f13586a8a7fa9c6760a35242f7f30b0",
+     "size": 3414
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Europe, Rev 3).json",
+     "sha256": "32cd6750feb63dda66716b5d820a04d0eb08b091c68fea8a3e81e2e1e8f29786",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Europe, Rev 3).mra",
+     "sha256": "fdf226703072adac335ef924b8a41da083c807339d65609cab0d96587740a401",
+     "size": 1970
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Europe, Rev 4).json",
+     "sha256": "ee718a8cf9ffc422f6658aa89c4afcb333a9b94682d3ec3d89ef4791aa7ce91c",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Europe, Rev 4).mra",
+     "sha256": "d634fb46f01d493b5bc97279f9b0665013fce0a456461d9448448174d8a1487e",
+     "size": 1970
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Europe, Rev 5).json",
+     "sha256": "82c74b45caeafb52b38cbe693de93b74c690ff0d33494c3759cd2ffa31b23688",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Europe, Rev 5).mra",
+     "sha256": "e56b9183ab1062b2bbc75022e92eeae844b921d3153b4130388a55c787c6e662",
+     "size": 1968
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (German, Rev 1).json",
+     "sha256": "07355bd481c4bed8010857a15e3844d84f8ded49cf9b9e2d5f6b5ee7ab354700",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (German, Rev 1).mra",
+     "sha256": "b5b22e41861cd16be387b160badf56a7e2d16b70b138edad4f826e80fd607809",
+     "size": 1968
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Rev 1).json",
+     "sha256": "04c80edfe9dce29d532da10b33681736b41c6ff05ec8b8edf60f02ce34a62464",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Rev 1).mra",
+     "sha256": "e836409ef3524773de10e0888a8016c5f02c7c5f0420ad158a42754c1facdfe3",
+     "size": 1960
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Rev 2).json",
+     "sha256": "7d184b587f5c6651f37c226bd1536c9ba5fdc6897425a04f6d8c35371fcfb578",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Rev 2).mra",
+     "sha256": "8d50f9c6c5545aa3f72ba6b51bd934bdf53edc1a8f8437c8ac475b7aae04dc94",
+     "size": 1960
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Rev 4).json",
+     "sha256": "e4b8f80e6ddf3dcf1d37ad0d5feb17d09d323736bcff23c500ee560ff517ef03",
+     "size": 270
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators (Rev 4).mra",
+     "sha256": "c19d0ae0cda70555c08b6af0005c3173722f863f606ec99196c6a8085709b18b",
+     "size": 1960
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators Part II (Rev 1).json",
+     "sha256": "8184bf185610e62c62c563e779cb2fda85ec4aa336b1d2b9f0951f2962459f42",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators Part II (Rev 1).mra",
+     "sha256": "67e07331f5c4400831f5c30c2e3ca59ac88590fe9e48b5f2f416e34aced73245",
+     "size": 4211
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators Part II (Rev 2).json",
+     "sha256": "a1551953534d0ac03b62744dd287cda5c9a1398d4138816654d97387ab54d0d8",
+     "size": 271
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Vindicators Part II (Rev 2).mra",
+     "sha256": "8d9dfef7c475d794fb94e69e2da65afa6ce40c21bcc5209717fe40a74bb084f4",
+     "size": 4211
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Xybots (French, Rev 3).json",
+     "sha256": "0e6a4c5d81a99691d07f338e28f4ecfe6d4785ace37b89e9e4658ffb93b6859a",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Xybots (French, Rev 3).mra",
+     "sha256": "9d2c74bff84329340919906b35e1f869b84e4c227927d518af8c27e488fa9656",
+     "size": 1700
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Xybots (German, Rev 3).json",
+     "sha256": "44178bcdde6a57e5a90610ad83b3603ee1ea913789cc016e8f91d64a86163645",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Xybots (German, Rev 3).mra",
+     "sha256": "87c58a526c2676858b9dc420f316c016fecf681deff13521ecf0c17c528ace23",
+     "size": 1700
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Xybots (Rev 0).json",
+     "sha256": "5041186c01f56c76782c83ef3047b52475c4b6cbaa0373c7f5cc5b25073019a8",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Xybots (Rev 0).mra",
+     "sha256": "0d4eed466af882cdabc2387d64f1533458fdb39641e72431f4e028a3d8a53e35",
+     "size": 1692
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Xybots (Rev 1).json",
+     "sha256": "6a26992abb141fbebfcc22ad03e80f6c6222b33e00f12b5244f6d6b81f31ad63",
+     "size": 268
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Alternatives/Xybots (Rev 1).mra",
+     "sha256": "6b73f5012653c1f47f2a125a5d16abff7c331164a76a11eb575cefc1cde626c6",
+     "size": 1692
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Bad Lands.json",
+     "sha256": "827ad939e5343cd74f2491b2ac8838e22ff1bcacd8119f0de1c77b52dfb4a462",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Bad Lands.mra",
+     "sha256": "1f351d880d6d8ffeb4a7d1e339b11f0428c9ca12ae0dfb261af968af9d4c9a53",
+     "size": 1371
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Blasteroids.json",
+     "sha256": "89d78786d724843d4d76823da1d6199afde090b1aaa3daed15d059893284a08b",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Blasteroids.mra",
+     "sha256": "9b7bcb400e1353644f463850680085133b66b999d49d2363a59701e80d4ad768",
+     "size": 1972
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Escape From The Planet Of The Robot Monsters.json",
+     "sha256": "c1d25901a001cd2eb199a990fbbbc2c387344af6448ab30e717a533143daacbe",
+     "size": 266
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Escape From The Planet Of The Robot Monsters.mra",
+     "sha256": "41791f7e242815fc7033a84a36efbed483e908353e207b5f2e2b22e6e0514843",
+     "size": 2259
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Food Fight.json",
+     "sha256": "33ef7190dd0d4d0603811d8dac17b495fd6c749a53069426341c6e95c87a213f",
+     "size": 266
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Food Fight.mra",
+     "sha256": "77b45201ede064a0765ebb079e5d929b4158bba8b0a5b76e56d9bd53ac98989a",
+     "size": 1327
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Gauntlet II.json",
+     "sha256": "282ee31634801ee18bf21dc3a1b46af71e1ae3ad5194aadc56a2add62c06f47f",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Gauntlet II.mra",
+     "sha256": "76f9faa135eeb5e67d2a147a4bb8f47d39517fc06c605aee5c77e654ec82c02b",
+     "size": 3291
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Gauntlet.json",
+     "sha256": "2b39ae6caedf0b4f47ff05a52547cefcd0fd9bcf29196cc25f9a2d8ea2042914",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Gauntlet.mra",
+     "sha256": "cf3226ec1d73a5d2590d3afe3f39ff21854313b9597e6cce30db10fb99f99a59",
+     "size": 2280
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Guts N' Glory.json",
+     "sha256": "af0723a6ed1493baa35fa3dcefce6281de37dfeb8b488e32337bbdd08579093d",
+     "size": 265
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Guts N' Glory.mra",
+     "sha256": "74efef452ff68d8cafaa11929ba06b8c2f7b5d57e54428e3ce0bfd3e56e63ca6",
+     "size": 2482
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Indiana Jones And The Temple Of Doom.json",
+     "sha256": "4844c6d9d9e2b39bfee9aa296dda83fe30bad4078918044ebdff26b4f0601606",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Indiana Jones And The Temple Of Doom.mra",
+     "sha256": "62e9189bf79f74e4f4585a0049057bf9f70fc58ce0277a619c8473c74898e666",
+     "size": 3172
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Klax.json",
+     "sha256": "3096d1588f484d14131af17686d020b9296e83b13b679229e9379252864d6c5b",
+     "size": 265
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Klax.mra",
+     "sha256": "9c0974947e2e79c68aba0387f5a3091cecfdb83e4cab321f0a2dfb176bc63ebb",
+     "size": 1251
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Marble Madness.json",
+     "sha256": "304438fa5a35f72099ad4151dd8430189bb698a0030f0f0a0fff5bd49ffc4413",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Marble Madness.mra",
+     "sha256": "ddd8835d2069d1bcbea6f0b5755500d1730e8ed2bcc41d76fa7f9648808d6262",
+     "size": 2731
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Peter Pack Rat.json",
+     "sha256": "80e7390a26157a9104296d9f6d1741699ebb91c20ed1f485d34d81e05ac44418",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Peter Pack Rat.mra",
+     "sha256": "71cd2794c0c08ee92ecdd3443c2663dc4d27c56768c6f68d8afdc3ce0e89e688",
+     "size": 2745
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Road Blasters.json",
+     "sha256": "f1faed9e51d83604493c3ba87e483bdb235c2573c898692ee2dfc8efb08efcd3",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Road Blasters.mra",
+     "sha256": "31c941f70775aaf5c9140cbcd1c360ce96b45069e875c0a88a60c5fe36f4a36f",
+     "size": 5529
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Road Runner.json",
+     "sha256": "3dd1f1998b5b54ca8a94e163093033ef57583d2076bea5f99abfe0b75a162cc8",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Road Runner.mra",
+     "sha256": "c2d9736f1aa478448f6efb698cef5a6fa46d4aeee0ff90262caf7190605570dc",
+     "size": 4147
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Skull & Crossbones.json",
+     "sha256": "8d7774695e697a4ef81ff099056d58fd453d66835dec8bf96c1da2493da672de",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Skull & Crossbones.mra",
+     "sha256": "965187a38fd453cbcd782a62637ae0aac4038b54a0e28f7acac2a9dbb112c88a",
+     "size": 3391
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Vindicators Part II.json",
+     "sha256": "057291236561c019e286728c4c36f69903342e63c98796de8c27dea4bfe76880",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Vindicators Part II.mra",
+     "sha256": "338b52dbe98bffe4360158d52a3d9b3a99c9ff9253e71ee8d2538ebe741b1dd6",
+     "size": 4186
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Vindicators.json",
+     "sha256": "f7325b324837dce00ba9ad1d13cfdbb58bf31832a98b87bd9c2ad75b705b3de2",
+     "size": 269
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Vindicators.mra",
+     "sha256": "ac2c18ccd6b02fe069c6abab4b7fcfbc5a7a94bb3a9e13ec04738e4c3a22de85",
+     "size": 1937
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Xybots.json",
+     "sha256": "399e31b48b29ca728c0e54458db0ab459b7220362aee559c1beae8edea87c00a",
+     "size": 267
+    },
+    {
+     "path": "Assets/atari68k/bazset.Atari68K/Xybots.mra",
+     "sha256": "e9201c9ee37f4265c468890bcef9fe4bd3036d2a2a7e421dbd0e2a4d3914033a",
+     "size": 1671
+    },
+    {
+     "path": "Assets/atari68k/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Atari68K/audio.json",
+     "sha256": "9f97f6aebacc06e1ada65fe1b328575bdc3be4e354fb9fe2ec492c27878ea28a",
+     "size": 49
+    },
+    {
+     "path": "Cores/bazset.Atari68K/core.json",
+     "sha256": "a0fed6bbf5d1edda8ef62f81d07191ee6f3f32878bbf0bbc90f2e6e6d2df595f",
+     "size": 1065
+    },
+    {
+     "path": "Cores/bazset.Atari68K/data.json",
+     "sha256": "eba4286bd5f0a2748fbb4eb8b015a023b30d753e379c42380916f948c9edbf65",
+     "size": 585
+    },
+    {
+     "path": "Cores/bazset.Atari68K/foodf.rbf_r",
+     "sha256": "cd869177348f48b2e2765017d0b01169d328bc19d5324fbaf919fa9c42e4ec3a",
+     "size": 1179608
+    },
+    {
+     "path": "Cores/bazset.Atari68K/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Atari68K/info.txt",
+     "sha256": "e131775c3ed8e65a3033cc3dc462e42e23f3ccf703c429b0c907c40ebeb9637d",
+     "size": 136
+    },
+    {
+     "path": "Cores/bazset.Atari68K/input.json",
+     "sha256": "6acf0e2465cd78f00e17d22e8f1c30e10522519d2a47ae70aad8838c3c0b82c9",
+     "size": 1079
+    },
+    {
+     "path": "Cores/bazset.Atari68K/interact.json",
+     "sha256": "4d514bbb203c696d16989de87a957cdc1b9501d9ebe50aa1f83dc2773c1638ae",
+     "size": 95
+    },
+    {
+     "path": "Cores/bazset.Atari68K/licenses/LICENSE.txt",
+     "sha256": "083213e50b07c273162b9a6aad9ee6849765fdcd1a9ad2eea22a0295ef87f278",
+     "size": 26375
+    },
+    {
+     "path": "Cores/bazset.Atari68K/main.rbf_r",
+     "sha256": "6a295a85b4c3330a82575e112ba7c05e1ffba60740137c37a77c10271310b02a",
+     "size": 1834972
+    },
+    {
+     "path": "Cores/bazset.Atari68K/main2.rbf_r",
+     "sha256": "2cdc8d738fac8054ee43db9e0c93727d8a7bcbe616a46b520be475d470484904",
+     "size": 1817440
+    },
+    {
+     "path": "Cores/bazset.Atari68K/variants.json",
+     "sha256": "6f3df78d1db8e4919851b9ed815bdf80be639c1a0222664ed504cba65f69a481",
+     "size": 77
+    },
+    {
+     "path": "Cores/bazset.Atari68K/video.json",
+     "sha256": "86bad1787f2342231ae65ee90d6f342d03426d236616369996b4d002b8aca448",
+     "size": 992
+    },
+    {
+     "path": "Cores/bazset.Atari68K/wide.rbf_r",
+     "sha256": "212328742782effc71a607a6bea99fbef9365e05dc6cebed40dd8c5caf173ff4",
+     "size": 1698612
+    },
+    {
+     "path": "Platforms/_images/atari68k.bin",
+     "sha256": "906967c3ad293850f0db68a381883ef95d7d81282db0268741812599240efbcc",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/atari68k.json",
+     "sha256": "e34704a7089ab932d8642038f4f369e8b3ffb08868fa0edd85d4acee954e5171",
+     "size": 143
+    }
+   ],
+   "adapter": "adapters/by-sha256/4e5bce7ee4d95cef6cf79ef3aaa5d9427eb2434ecd29707b0ad1a359e5494dbb/atari68k.exe",
+   "adapter_sha256": "4e5bce7ee4d95cef6cf79ef3aaa5d9427eb2434ecd29707b0ad1a359e5494dbb",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Food Fight",
+     "output": "Assets/atari68k/common/foodf.rom",
+     "canonical_output": "Assets/atari68k/common/foodf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "foodf.zip"
+     ],
+     "sha256": "d54f41e5c24701b8dca2ff94b9de4983fe05b4a366871c8f7a8c9c0eb7d45ade",
+     "size": 94592
+    },
+    {
+     "title": "Bad Lands",
+     "output": "Assets/atari68k/common/badlands.rom",
+     "canonical_output": "Assets/atari68k/common/badlands.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "badlands.zip"
+     ],
+     "sha256": "cb474bf3aa1f5610a0ebc5619780af5dbc5a41b63954a10d53608adfac952fb0",
+     "size": 917632
+    },
+    {
+     "title": "Blasteroids",
+     "output": "Assets/atari68k/common/blstroid.rom",
+     "canonical_output": "Assets/atari68k/common/blstroid.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blstroid.zip"
+     ],
+     "sha256": "8c01204027a36ab4eb4b2cab159a26ecc455f9339d03feeb92a54f607d792e09",
+     "size": 1638528
+    },
+    {
+     "title": "Blasteroids (German, Rev 2)",
+     "output": "Assets/atari68k/common/blstroidg.rom",
+     "canonical_output": "Assets/atari68k/common/blstroidg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blstroidg.zip",
+      "blstroid.zip"
+     ],
+     "sha256": "1c68fae2807a43dd72b6f5cf4f4ebe015e3a5a0ec7940f72f1357905a60af91a",
+     "size": 1638528
+    },
+    {
+     "title": "Blasteroids (Rev 2)",
+     "output": "Assets/atari68k/common/blstroid2.rom",
+     "canonical_output": "Assets/atari68k/common/blstroid2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blstroid2.zip",
+      "blstroid.zip"
+     ],
+     "sha256": "5128fdfc1612d3eb731efc4296e895022ddc0f93a342333954e9c97ced626a83",
+     "size": 1638528
+    },
+    {
+     "title": "Blasteroids (Rev 3)",
+     "output": "Assets/atari68k/common/blstroid3.rom",
+     "canonical_output": "Assets/atari68k/common/blstroid3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blstroid3.zip",
+      "blstroid.zip"
+     ],
+     "sha256": "5c69f8e0a8d5c306e55cc49dff57f478887139faf3d8c8d15cbc5d38ab66f78e",
+     "size": 1638528
+    },
+    {
+     "title": "Blasteroids (With Heads)",
+     "output": "Assets/atari68k/common/blstroidh.rom",
+     "canonical_output": "Assets/atari68k/common/blstroidh.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blstroidh.zip",
+      "blstroid.zip"
+     ],
+     "sha256": "dca91491a128d34756a16c23732de1c5409cb0c9388b1a3e8717277ed0a2da3f",
+     "size": 1638528
+    },
+    {
+     "title": "Escape From The Planet Of The Robot Monsters",
+     "output": "Assets/atari68k/common/eprom.rom",
+     "canonical_output": "Assets/atari68k/common/eprom.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eprom.zip"
+     ],
+     "sha256": "e669afab06dfa4ee73df75010816022e1621f08f1f60714512f3b5624ddf7b01",
+     "size": 1917056
+    },
+    {
+     "title": "Escape From The Planet Of The Robot Monsters (Set 2)",
+     "output": "Assets/atari68k/common/eprom2.rom",
+     "canonical_output": "Assets/atari68k/common/eprom2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eprom2.zip",
+      "eprom.zip"
+     ],
+     "sha256": "9911d451385b75ecb2a105c652804ddc4668dfd78978dc0b50c2831f8d71bdfe",
+     "size": 1917056
+    },
+    {
+     "title": "Food Fight (Cocktail)",
+     "output": "Assets/atari68k/common/foodfc.rom",
+     "canonical_output": "Assets/atari68k/common/foodfc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "foodfc.zip",
+      "foodf.zip"
+     ],
+     "sha256": "6106c3e0ba7d412ce877baed9f986e4f42aa90894752e4d9bcd306cc66ce370c",
+     "size": 94592
+    },
+    {
+     "title": "Food Fight (Rev 1)",
+     "output": "Assets/atari68k/common/foodf1.rom",
+     "canonical_output": "Assets/atari68k/common/foodf1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "foodf1.zip",
+      "foodf.zip"
+     ],
+     "sha256": "9b6a83785c9fc47ee0727ff3163a4ffda8992dfb2754bfb5c77e8fc95470041c",
+     "size": 94592
+    },
+    {
+     "title": "Food Fight (Rev 2)",
+     "output": "Assets/atari68k/common/foodf2.rom",
+     "canonical_output": "Assets/atari68k/common/foodf2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "foodf2.zip",
+      "foodf.zip"
+     ],
+     "sha256": "31afeacf14d6b9965a9f38b07dc38e3ed21e6325a6fe2462f0271dd659d04def",
+     "size": 94592
+    },
+    {
+     "title": "Gauntlet",
+     "output": "Assets/atari68k/common/gauntlet.rom",
+     "canonical_output": "Assets/atari68k/common/gauntlet.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntlet.zip"
+     ],
+     "sha256": "d0ec7d448fd89d440e49054bb2553835623971f4709c1460c82d791089203ce1",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (2 Players, German, Rev 1)",
+     "output": "Assets/atari68k/common/gauntlet2pg1.rom",
+     "canonical_output": "Assets/atari68k/common/gauntlet2pg1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntlet2pg1.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "c03a6314b3dce50ab6c2643ad71fb0a358e1ef8755e3f0c3e3e0bc6deb0e91f9",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (2 Players, German, Rev 4)",
+     "output": "Assets/atari68k/common/gauntlet2pg.rom",
+     "canonical_output": "Assets/atari68k/common/gauntlet2pg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntlet2pg.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "4e396b4cd434294c6c7ef195c1ed4ea7ec2099746bd55e2775bd1cfa7c890760",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (2 Players, Japanese, Rev 2)",
+     "output": "Assets/atari68k/common/gauntlet2pj2.rom",
+     "canonical_output": "Assets/atari68k/common/gauntlet2pj2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntlet2pj2.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "ad69621cfa5efdca3d9aec46fbfe32def194502b9396cac08d92d3393e082960",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (2 Players, Japanese, Rev 5)",
+     "output": "Assets/atari68k/common/gauntlet2pj.rom",
+     "canonical_output": "Assets/atari68k/common/gauntlet2pj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntlet2pj.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "8b5b3fc664a3f4e0cb05380b0b5b403429b24c3a87c18264b341bb4be357b41e",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (2 Players, Rev 3)",
+     "output": "Assets/atari68k/common/gauntlet2pr3.rom",
+     "canonical_output": "Assets/atari68k/common/gauntlet2pr3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntlet2pr3.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "11a1ce25d5e66a940cb59e5051e8af7b4e627ba60c08c8d38ac39071015c14ee",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (2 Players, Rev 6)",
+     "output": "Assets/atari68k/common/gauntlet2p.rom",
+     "canonical_output": "Assets/atari68k/common/gauntlet2p.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntlet2p.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "898da1a2e0815545b3b916224a1d9ff664b4cf160f35960698fbfc1dfcb3be22",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (German, Rev 10)",
+     "output": "Assets/atari68k/common/gauntletg.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletg.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "a941e74db80175c641c25acb742a5c81cd31fb44a7134617b40d7dc2dbd8310f",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (German, Rev 3)",
+     "output": "Assets/atari68k/common/gauntletgr3.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletgr3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletgr3.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "39acf92e7a487961e70564d6e58a9f3bf0b25be79c85fa8b9c4ab2ff4ccee865",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (German, Rev 6)",
+     "output": "Assets/atari68k/common/gauntletgr6.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletgr6.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletgr6.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "26ba7cc97c5d27477e7fe6bc91f0b68db5883a89c2f5cbc7204f7657b94e0c83",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (German, Rev 8)",
+     "output": "Assets/atari68k/common/gauntletgr8.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletgr8.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletgr8.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "52b9a20f2a807a86e144158d164fb0373711b72582d98f817b63726d59042987",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Japanese, Rev 12)",
+     "output": "Assets/atari68k/common/gauntletj12.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletj12.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletj12.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "718913d806d09d40570b37dc75ad264862d063a7eb03595a9d6576178868c16b",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Japanese, Rev 13)",
+     "output": "Assets/atari68k/common/gauntletj.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletj.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "579a80017c19b161da7119620405f89af070d4483b08af6e7be3b9e149fdc082",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Rev 1)",
+     "output": "Assets/atari68k/common/gauntletr1.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletr1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletr1.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "d6f06388c7de02cdf898fc51e33cbbe2d2a83a8126a7270527ff3f074f989b18",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Rev 2)",
+     "output": "Assets/atari68k/common/gauntletr2.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletr2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletr2.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "2cbc27e8cc8dd80a8168e9f7e9c452221a8bc8df7609a90cffdd5e1b6fabe6e8",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Rev 4)",
+     "output": "Assets/atari68k/common/gauntletr4.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletr4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletr4.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "3104f59858c12fcf3bf676b8bc2be2bfc925783e5466a68fdfd4291ecbd6a878",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Rev 5)",
+     "output": "Assets/atari68k/common/gauntletr5.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletr5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletr5.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "a6804269b462a6b527b55fa69bb995d0cb301cc262e99a06ad7d6f41628a3234",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Rev 7)",
+     "output": "Assets/atari68k/common/gauntletr7.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletr7.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletr7.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "84e8d0c758eed34476120b991d42102030b88c2ea892310949790199c12ba02c",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Rev 9)",
+     "output": "Assets/atari68k/common/gauntletr9.rom",
+     "canonical_output": "Assets/atari68k/common/gauntletr9.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntletr9.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "6b019fb646bc2cb2b77c914f05ec76fbe8f2f2c09f9d8f706295ae3d6b20d7a8",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet (Spanish, Rev 15)",
+     "output": "Assets/atari68k/common/gauntlets.rom",
+     "canonical_output": "Assets/atari68k/common/gauntlets.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gauntlets.zip",
+      "gauntlet.zip"
+     ],
+     "sha256": "865079c9f586f3bee4537257786c05d257ea0b1ba596da0c6fdc9e368b8fb1fe",
+     "size": 673152
+    },
+    {
+     "title": "Gauntlet II",
+     "output": "Assets/atari68k/common/gaunt2.rom",
+     "canonical_output": "Assets/atari68k/common/gaunt2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gaunt2.zip"
+     ],
+     "sha256": "1187ff5f941db9b19150618f19e8c2a485e6eaf357823fedc87c7d08173d3254",
+     "size": 869760
+    },
+    {
+     "title": "Gauntlet II (2 Players, German)",
+     "output": "Assets/atari68k/common/gaunt22pg.rom",
+     "canonical_output": "Assets/atari68k/common/gaunt22pg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gaunt22pg.zip",
+      "gaunt2.zip"
+     ],
+     "sha256": "655fdf1e14c389baf742b7c27cbc127c1934f8d8c50e08950cd9eb7dbb84a4e6",
+     "size": 869760
+    },
+    {
+     "title": "Gauntlet II (2 Players, Rev 1)",
+     "output": "Assets/atari68k/common/gaunt22p1.rom",
+     "canonical_output": "Assets/atari68k/common/gaunt22p1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gaunt22p1.zip",
+      "gaunt2.zip"
+     ],
+     "sha256": "02f0074de160c12fc42d44198be2669f8c4322493ae05675c1747e020667b5ba",
+     "size": 869760
+    },
+    {
+     "title": "Gauntlet II (2 Players, Rev 2)",
+     "output": "Assets/atari68k/common/gaunt22p.rom",
+     "canonical_output": "Assets/atari68k/common/gaunt22p.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gaunt22p.zip",
+      "gaunt2.zip"
+     ],
+     "sha256": "9e8bf50cdb7422a292373b86cfd3db5e8ace7b562bf8005be933dd944579da88",
+     "size": 869760
+    },
+    {
+     "title": "Gauntlet II (German)",
+     "output": "Assets/atari68k/common/gaunt2g.rom",
+     "canonical_output": "Assets/atari68k/common/gaunt2g.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gaunt2g.zip",
+      "gaunt2.zip"
+     ],
+     "sha256": "d5243befb0ff1ed889d7e38689ddc26d8fda9d201e9d195aa39508cfee406efe",
+     "size": 869760
+    },
+    {
+     "title": "Guts N' Glory",
+     "output": "Assets/atari68k/common/guts.rom",
+     "canonical_output": "Assets/atari68k/common/guts.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "guts.zip"
+     ],
+     "sha256": "d1d8aea787682e9f1fc6ef3be2be04a148d25eec93932ec2d778483e6b211fa0",
+     "size": 2310272
+    },
+    {
+     "title": "Indiana Jones And The Temple Of Doom",
+     "output": "Assets/atari68k/common/indytemp.rom",
+     "canonical_output": "Assets/atari68k/common/indytemp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "indytemp.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "8451d937f29d07ebe01cc65fa945665a889a7b35c32bc24661336b56312a2338",
+     "size": 1441920
+    },
+    {
+     "title": "Indiana Jones And The Temple Of Doom (Cocktail)",
+     "output": "Assets/atari68k/common/indytempc.rom",
+     "canonical_output": "Assets/atari68k/common/indytempc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "indytempc.zip",
+      "indytemp.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "2d639efc853c65bc8781c3d2645ab176574ae3d19b10f48df5f49e159bda3a38",
+     "size": 1441920
+    },
+    {
+     "title": "Indiana Jones And The Temple Of Doom (German)",
+     "output": "Assets/atari68k/common/indytempd.rom",
+     "canonical_output": "Assets/atari68k/common/indytempd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "indytempd.zip",
+      "indytemp.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "044cf7f656fac993da361a54bfe8b5fe7bd053983ffd4ced5a22e51618a308eb",
+     "size": 1441920
+    },
+    {
+     "title": "Indiana Jones And The Temple Of Doom (Set 2)",
+     "output": "Assets/atari68k/common/indytemp2.rom",
+     "canonical_output": "Assets/atari68k/common/indytemp2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "indytemp2.zip",
+      "indytemp.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "0817c56d99cfcfe0fa66447df5f9de7f5ffb354ccd3a98c40b2b20da203705eb",
+     "size": 1441920
+    },
+    {
+     "title": "Indiana Jones And The Temple Of Doom (Set 3)",
+     "output": "Assets/atari68k/common/indytemp3.rom",
+     "canonical_output": "Assets/atari68k/common/indytemp3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "indytemp3.zip",
+      "indytemp.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "844a882175581c36e69e32bc9bb1c2f7505677cd63b0e14d9d1f4f1182f8b793",
+     "size": 1441920
+    },
+    {
+     "title": "Indiana Jones And The Temple Of Doom (Set 4)",
+     "output": "Assets/atari68k/common/indytemp4.rom",
+     "canonical_output": "Assets/atari68k/common/indytemp4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "indytemp4.zip",
+      "indytemp.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "d86537945c5c1673e2d9c469dd230482696d8df2008e2982314f4fafaeffbb7d",
+     "size": 1441920
+    },
+    {
+     "title": "Klax",
+     "output": "Assets/atari68k/common/klax.rom",
+     "canonical_output": "Assets/atari68k/common/klax.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "klax.zip"
+     ],
+     "sha256": "2d382dcbfe99b00d4b35230d5a690fbfd2f9440872c4019f3161059e3b960f21",
+     "size": 786560
+    },
+    {
+     "title": "Klax (Germany, Version 2)",
+     "output": "Assets/atari68k/common/klaxd2.rom",
+     "canonical_output": "Assets/atari68k/common/klaxd2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "klaxd2.zip",
+      "klax.zip"
+     ],
+     "sha256": "95ec70ce3e37fe492779a79214a88bda51e7d8010d1fb605db24db62171c57c4",
+     "size": 786560
+    },
+    {
+     "title": "Klax (Japan, Version 3)",
+     "output": "Assets/atari68k/common/klaxj3.rom",
+     "canonical_output": "Assets/atari68k/common/klaxj3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "klaxj3.zip",
+      "klax.zip"
+     ],
+     "sha256": "26cae37e2543803c5959c4d5b1b31dd168c9092f137c6ef632becfdaefde4913",
+     "size": 786560
+    },
+    {
+     "title": "Klax (Japan, Version 4)",
+     "output": "Assets/atari68k/common/klaxj4.rom",
+     "canonical_output": "Assets/atari68k/common/klaxj4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "klaxj4.zip",
+      "klax.zip"
+     ],
+     "sha256": "8fc51be4e81e864bcb06cda7ad55c40826843fa060b3b840a9623fb1c4700cf7",
+     "size": 786560
+    },
+    {
+     "title": "Klax (Prototype Set 1)",
+     "output": "Assets/atari68k/common/klaxp1.rom",
+     "canonical_output": "Assets/atari68k/common/klaxp1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "klaxp1.zip",
+      "klax.zip"
+     ],
+     "sha256": "1980ff36b1e928eea7bbb8bd32fe9f6bcf8fe80dcfaa140058bb2c843a2a42e3",
+     "size": 606336
+    },
+    {
+     "title": "Klax (Prototype Set 2)",
+     "output": "Assets/atari68k/common/klaxp2.rom",
+     "canonical_output": "Assets/atari68k/common/klaxp2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "klaxp2.zip",
+      "klax.zip"
+     ],
+     "sha256": "8ef976d4539d8d991be290d0d2d38dccbb0aa9567494e7170d533e80d18c2e50",
+     "size": 606336
+    },
+    {
+     "title": "Klax (Version 4)",
+     "output": "Assets/atari68k/common/klax4.rom",
+     "canonical_output": "Assets/atari68k/common/klax4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "klax4.zip",
+      "klax.zip"
+     ],
+     "sha256": "4869770e6ce5627f554a4b4881089511debe6dce01351e57b169c35bb1707a45",
+     "size": 786560
+    },
+    {
+     "title": "Klax (Version 5)",
+     "output": "Assets/atari68k/common/klax5.rom",
+     "canonical_output": "Assets/atari68k/common/klax5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "klax5.zip",
+      "klax.zip"
+     ],
+     "sha256": "90f76504d6be946d35f38d019b51399b7ff9f537c1b2d2b1c703be6dbc6a2bc5",
+     "size": 786560
+    },
+    {
+     "title": "Marble Madness",
+     "output": "Assets/atari68k/common/marble.rom",
+     "canonical_output": "Assets/atari68k/common/marble.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "marble.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "e975273574ece79d87c0f3161a1eb7e38dd9d8f664fcb8e815d94dee98e0e5c5",
+     "size": 1044608
+    },
+    {
+     "title": "Marble Madness (Set 2)",
+     "output": "Assets/atari68k/common/marble2.rom",
+     "canonical_output": "Assets/atari68k/common/marble2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "marble2.zip",
+      "marble.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "bb2b14ae697929fff7c61d85232f764bab9d4473cb1d4b7dd05b212471cab95c",
+     "size": 1044608
+    },
+    {
+     "title": "Marble Madness (Set 3)",
+     "output": "Assets/atari68k/common/marble3.rom",
+     "canonical_output": "Assets/atari68k/common/marble3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "marble3.zip",
+      "marble.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "46e43ac07adad16cd799b9fadb1793692e8d0d00da19a1bee7a6e30420cef75d",
+     "size": 1044608
+    },
+    {
+     "title": "Marble Madness (Set 4)",
+     "output": "Assets/atari68k/common/marble4.rom",
+     "canonical_output": "Assets/atari68k/common/marble4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "marble4.zip",
+      "marble.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "443b7ea605d5eb961a4b1903a393a022e36c661bcc7e05c7ffaad47a1ab5990f",
+     "size": 1044608
+    },
+    {
+     "title": "Marble Madness (Set 5 - LSI Cartridge)",
+     "output": "Assets/atari68k/common/marble5.rom",
+     "canonical_output": "Assets/atari68k/common/marble5.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "marble5.zip",
+      "marble.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "46e43ac07adad16cd799b9fadb1793692e8d0d00da19a1bee7a6e30420cef75d",
+     "size": 1044608
+    },
+    {
+     "title": "Peter Pack Rat",
+     "output": "Assets/atari68k/common/peterpak.rom",
+     "canonical_output": "Assets/atari68k/common/peterpak.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "peterpak.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "9b473856383d7a81a08bd33f32c182525f54e0f6839cc7a8c4c9efa9c06e4bfb",
+     "size": 1245312
+    },
+    {
+     "title": "Road Blasters",
+     "output": "Assets/atari68k/common/roadblst.rom",
+     "canonical_output": "Assets/atari68k/common/roadblst.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "c95086101b6b10f834d3b99e0be51d4349c078dc0dd8fcc0bdf1ff2e3afe8719",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Cockpit, German, Rev 1)",
+     "output": "Assets/atari68k/common/roadblstcg.rom",
+     "canonical_output": "Assets/atari68k/common/roadblstcg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblstcg.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "e8af3f43933746af0ac7ee9bd67665c74066743b5c726af14ace13f7e93e2583",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Cockpit, Rev 1)",
+     "output": "Assets/atari68k/common/roadblstc1.rom",
+     "canonical_output": "Assets/atari68k/common/roadblstc1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblstc1.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "bb7f19ba3620fcf2b9069cb9f4ca74a932b93f28720ec1f9432dbeb810a60c2d",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Cockpit, Rev 2)",
+     "output": "Assets/atari68k/common/roadblstc.rom",
+     "canonical_output": "Assets/atari68k/common/roadblstc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblstc.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "0833581ac04ecd240d18e196163f8e05eb9a0423f19c6cecf591da00313b615d",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Upright, German, Rev )",
+     "output": "Assets/atari68k/common/roadblstgu.rom",
+     "canonical_output": "Assets/atari68k/common/roadblstgu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblstgu.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "1dc90f541c71ffa2952c58fe2cf5d89c673738cbdb3af97881056830d9261596",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Upright, German, Rev 1)",
+     "output": "Assets/atari68k/common/roadblstg1.rom",
+     "canonical_output": "Assets/atari68k/common/roadblstg1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblstg1.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "601ec2f35a77e6f076b9bcd4c815b4fcb1224be4a502c30dd323c3b2da0ffb61",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Upright, German, Rev 2)",
+     "output": "Assets/atari68k/common/roadblstg2.rom",
+     "canonical_output": "Assets/atari68k/common/roadblstg2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblstg2.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "79074b805fb87ba3d84d21800ee3cf7b7cabf8fb4ded8e528d939d06fcd9465a",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Upright, German, Rev 3)",
+     "output": "Assets/atari68k/common/roadblstg.rom",
+     "canonical_output": "Assets/atari68k/common/roadblstg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblstg.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "8b8950323f822343537a65920fafc9d8d210a92fa4a1d95fe68be311e15bdc9b",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Upright, Rev 1)",
+     "output": "Assets/atari68k/common/roadblst1.rom",
+     "canonical_output": "Assets/atari68k/common/roadblst1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblst1.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "58aee1b4ee2d5349c55d0fd8c5dba78ccebd13c127fe2fcd13a92bf94aae55ff",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Upright, Rev 2)",
+     "output": "Assets/atari68k/common/roadblst2.rom",
+     "canonical_output": "Assets/atari68k/common/roadblst2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblst2.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "c95086101b6b10f834d3b99e0be51d4349c078dc0dd8fcc0bdf1ff2e3afe8719",
+     "size": 2044032
+    },
+    {
+     "title": "Road Blasters (Upright, Rev 3)",
+     "output": "Assets/atari68k/common/roadblst3.rom",
+     "canonical_output": "Assets/atari68k/common/roadblst3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadblst3.zip",
+      "roadblst.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "e1466ced97f4010db7faf28f8d570f903a407716095418d3fa4764658274401d",
+     "size": 2044032
+    },
+    {
+     "title": "Road Runner",
+     "output": "Assets/atari68k/common/roadrunn.rom",
+     "canonical_output": "Assets/atari68k/common/roadrunn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadrunn.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "79592ab275c05f2abbd1d21151c4cea12934fa10d342c4f6944ad344ca58baf7",
+     "size": 1843328
+    },
+    {
+     "title": "Road Runner (Rev 1)",
+     "output": "Assets/atari68k/common/roadrunn1.rom",
+     "canonical_output": "Assets/atari68k/common/roadrunn1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadrunn1.zip",
+      "roadrunn.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "18eb5c8ba5bdd94b0a71b5644fa86f61e4a0920866eb9364ee76f0b349a0cca5",
+     "size": 1843328
+    },
+    {
+     "title": "Road Runner (Rev 1+)",
+     "output": "Assets/atari68k/common/roadrunn2.rom",
+     "canonical_output": "Assets/atari68k/common/roadrunn2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "roadrunn2.zip",
+      "roadrunn.zip",
+      "atarisy1.zip"
+     ],
+     "sha256": "1e290178c42214010ed4727c05ece0abe0e33944ada88f736168da7675bb63fb",
+     "size": 1843328
+    },
+    {
+     "title": "Skull & Crossbones",
+     "output": "Assets/atari68k/common/skullxbo.rom",
+     "canonical_output": "Assets/atari68k/common/skullxbo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skullxbo.zip"
+     ],
+     "sha256": "079bbb1546847bce580aca779b16fe07a2f80f51e4510de8450aa5fea04a70fc",
+     "size": 3182720
+    },
+    {
+     "title": "Skull & Crossbones (Rev 1)",
+     "output": "Assets/atari68k/common/skullxbo1.rom",
+     "canonical_output": "Assets/atari68k/common/skullxbo1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skullxbo1.zip",
+      "skullxbo.zip"
+     ],
+     "sha256": "10575aa0833d8805c7588f0adecdae46f42da13d3b8d29b60d1a5f6a7f379f10",
+     "size": 3182720
+    },
+    {
+     "title": "Skull & Crossbones (Rev 2)",
+     "output": "Assets/atari68k/common/skullxbo2.rom",
+     "canonical_output": "Assets/atari68k/common/skullxbo2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skullxbo2.zip",
+      "skullxbo.zip"
+     ],
+     "sha256": "22b1056ac474d21f6c0514f14886f072f4d5ee19800efdfe019384a122203431",
+     "size": 3182720
+    },
+    {
+     "title": "Skull & Crossbones (Rev 3)",
+     "output": "Assets/atari68k/common/skullxbo3.rom",
+     "canonical_output": "Assets/atari68k/common/skullxbo3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skullxbo3.zip",
+      "skullxbo.zip"
+     ],
+     "sha256": "fa888c4f48ba7f5c54ba82b3521cba62c87676c47a94f63ef601380485e9772a",
+     "size": 3182720
+    },
+    {
+     "title": "Skull & Crossbones (Rev 4)",
+     "output": "Assets/atari68k/common/skullxbo4.rom",
+     "canonical_output": "Assets/atari68k/common/skullxbo4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skullxbo4.zip",
+      "skullxbo.zip"
+     ],
+     "sha256": "9b82eff062b1d9694c166fa6c382d2e7526997a8ff3cd5d82dbd25123714a57d",
+     "size": 3182720
+    },
+    {
+     "title": "Vindicators",
+     "output": "Assets/atari68k/common/vindictr.rom",
+     "canonical_output": "Assets/atari68k/common/vindictr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindictr.zip"
+     ],
+     "sha256": "541b920aac6fe4207d6aa786f8e9d53822e6328061fc452324983b2670ed6c71",
+     "size": 1523840
+    },
+    {
+     "title": "Vindicators (Europe, Rev 3)",
+     "output": "Assets/atari68k/common/vindictre3.rom",
+     "canonical_output": "Assets/atari68k/common/vindictre3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindictre3.zip",
+      "vindictr.zip"
+     ],
+     "sha256": "012c0f201b8d06c71e20fb77e624b9f90e15bfe9e1fc41ba4f26b80dbc1bbeb6",
+     "size": 1523840
+    },
+    {
+     "title": "Vindicators (Europe, Rev 4)",
+     "output": "Assets/atari68k/common/vindictre4.rom",
+     "canonical_output": "Assets/atari68k/common/vindictre4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindictre4.zip",
+      "vindictr.zip"
+     ],
+     "sha256": "06f04ba5abcff3c84ad6eab36581261590a9aed3e817b92f98e641c14a630539",
+     "size": 1523840
+    },
+    {
+     "title": "Vindicators (Europe, Rev 5)",
+     "output": "Assets/atari68k/common/vindictre.rom",
+     "canonical_output": "Assets/atari68k/common/vindictre.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindictre.zip",
+      "vindictr.zip"
+     ],
+     "sha256": "67cd18cbfce6567c4fe8ca3c1a7c384752111b82b4964856cb8a178e748dd842",
+     "size": 1523840
+    },
+    {
+     "title": "Vindicators (German, Rev 1)",
+     "output": "Assets/atari68k/common/vindictrg.rom",
+     "canonical_output": "Assets/atari68k/common/vindictrg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindictrg.zip",
+      "vindictr.zip"
+     ],
+     "sha256": "d22853b9be1c0fdbe3f0aa4570a72b26a1c0a973729d95405dfe84ad7871a6f1",
+     "size": 1523840
+    },
+    {
+     "title": "Vindicators (Rev 1)",
+     "output": "Assets/atari68k/common/vindictr1.rom",
+     "canonical_output": "Assets/atari68k/common/vindictr1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindictr1.zip",
+      "vindictr.zip"
+     ],
+     "sha256": "63781b394fd033a839416ef0e8d147ddaf87f086ba7883f723703a311f64ae5e",
+     "size": 1523840
+    },
+    {
+     "title": "Vindicators (Rev 2)",
+     "output": "Assets/atari68k/common/vindictr2.rom",
+     "canonical_output": "Assets/atari68k/common/vindictr2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindictr2.zip",
+      "vindictr.zip"
+     ],
+     "sha256": "d3d2d04a29d14fb92051dc83fd146af975a7af2f1fe7974398b9dab8023606f3",
+     "size": 1523840
+    },
+    {
+     "title": "Vindicators (Rev 4)",
+     "output": "Assets/atari68k/common/vindictr4.rom",
+     "canonical_output": "Assets/atari68k/common/vindictr4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindictr4.zip",
+      "vindictr.zip"
+     ],
+     "sha256": "3d8a40e70f44b83f3a256a9730549ffe80269124ec5c4b133d753ffaadd9e186",
+     "size": 1523840
+    },
+    {
+     "title": "Vindicators Part II",
+     "output": "Assets/atari68k/common/vindctr2.rom",
+     "canonical_output": "Assets/atari68k/common/vindctr2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindctr2.zip"
+     ],
+     "sha256": "fefeceed0fc727b7e65eaafe0fd8d617bcbec9d555c1b42c951eacf010934634",
+     "size": 1394048
+    },
+    {
+     "title": "Vindicators Part II (Rev 1)",
+     "output": "Assets/atari68k/common/vindctr2r1.rom",
+     "canonical_output": "Assets/atari68k/common/vindctr2r1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindctr2r1.zip",
+      "vindctr2.zip"
+     ],
+     "sha256": "a6f5cc16853eee7d3bef707c1b43ed130664d378314e342ec6852686954af2d2",
+     "size": 1394048
+    },
+    {
+     "title": "Vindicators Part II (Rev 2)",
+     "output": "Assets/atari68k/common/vindctr2r2.rom",
+     "canonical_output": "Assets/atari68k/common/vindctr2r2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vindctr2r2.zip",
+      "vindctr2.zip"
+     ],
+     "sha256": "9b1bad53e1cecc52488c6bdb6dcbf36100a40736065a675fb3a6a590cac725f0",
+     "size": 1394048
+    },
+    {
+     "title": "Xybots",
+     "output": "Assets/atari68k/common/xybots.rom",
+     "canonical_output": "Assets/atari68k/common/xybots.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xybots.zip"
+     ],
+     "sha256": "249a31e7c45002d60e414ee7ebd5ef700cc26539822e55e87db1ad63435fa608",
+     "size": 1056896
+    },
+    {
+     "title": "Xybots (French, Rev 3)",
+     "output": "Assets/atari68k/common/xybotsf.rom",
+     "canonical_output": "Assets/atari68k/common/xybotsf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xybotsf.zip",
+      "xybots.zip"
+     ],
+     "sha256": "6b20d1fb80de12421522e942fb36e4b143403559f87ae72c8059a81128e5216c",
+     "size": 1056896
+    },
+    {
+     "title": "Xybots (German, Rev 3)",
+     "output": "Assets/atari68k/common/xybotsg.rom",
+     "canonical_output": "Assets/atari68k/common/xybotsg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xybotsg.zip",
+      "xybots.zip"
+     ],
+     "sha256": "e4eb15391b3527a6a074b35365bf36c47a2d144155938591afa355e7c5c24ac0",
+     "size": 1056896
+    },
+    {
+     "title": "Xybots (Rev 0)",
+     "output": "Assets/atari68k/common/xybots0.rom",
+     "canonical_output": "Assets/atari68k/common/xybots0.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xybots0.zip",
+      "xybots.zip"
+     ],
+     "sha256": "1e0977e3b170643bd1570726977c1520afba73caecc0988017f9417744e9a7db",
+     "size": 1056896
+    },
+    {
+     "title": "Xybots (Rev 1)",
+     "output": "Assets/atari68k/common/xybots1.rom",
+     "canonical_output": "Assets/atari68k/common/xybots1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xybots1.zip",
+      "xybots.zip"
+     ],
+     "sha256": "e66c1544ed06ebeaaca103da5edf24053a70540eee4f6d18ab327dae547156c4",
+     "size": 1056896
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Atari Games",
+   "description": "Food Fight, Gauntlet, Marble Madness, Klax, Road Blasters and more. 93 sets.",
+   "artwork_sha256": "2949673b1c86238256730f4f3fae046f5c78486c19eb7e99e2d04beef43545c5",
+   "artwork_size": 186057,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/atari68k-2949673b1c862382.jpg"
   },
   {
    "id": "b_rap_boys",
@@ -40063,7 +42231,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T17:00:52.192656+00:00",
+ "generated_at": "2026-12-30T17:02:25.055877+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
