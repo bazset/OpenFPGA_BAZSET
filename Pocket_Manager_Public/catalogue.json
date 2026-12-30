@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "3006969983c6a7618e4ce64a4c37b6b21e30418f",
+ "revision": "d19da1324abc34dffa74d50123ac4c5f3728d310",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -2422,6 +2422,1965 @@
    "artwork_size": 88605,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/cps3-90020c868ba17b1a.jpg",
    "first_release_at": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "id": "capcomz80",
+   "title": "Capcom Z80",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/d19da1324abc34dffa74d50123ac4c5f3728d310/CapcomZ80/CapcomZ80_Pocket.zip",
+   "package_sha256": "e475ed0acd15bbb3419d883f593829468a8ca25f00490873e0306c4673e3bcf0",
+   "package_size": 2368445,
+   "core_ids": [
+    "bazset.CapcomZ80"
+   ],
+   "platform_ids": [
+    "capcomz80"
+   ],
+   "files": [
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Bootleg On Vulgus Hardware).json",
+     "sha256": "40d62f03c14fb302c44c8a270e41de92351b608c0fe1a83c88e36945ad94340a",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Bootleg On Vulgus Hardware).mra",
+     "sha256": "347d862b328b518c85c978aa186a23868a7bf04773fa926d652739f43fd7064c",
+     "size": 2300
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (First Version).json",
+     "sha256": "1c21f4af3ed38503acbf94143efcf4aa598f107b9b0a536578fae747347f5897",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (First Version).mra",
+     "sha256": "e9bb8b0a30d766a90d162684f77c25828c2795c6be4bcb3f36e81640dd1d3531",
+     "size": 2128
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Revision A).json",
+     "sha256": "6dcd474c5dc30bf697d6dc383987247f9fe082d98d0d7c66c193f0ce7196d07f",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Revision A).mra",
+     "sha256": "7077f3d0bfb50b2d7340c5fcfff80235868929b7aba212aae653a2b44cc3e22f",
+     "size": 2126
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Revision A, Bootleg).json",
+     "sha256": "70649ca3633890384ff8708ab1aee591c4f755168fb5007cb0b0fa3a455d7406",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Revision A, Bootleg).mra",
+     "sha256": "ddbac1267cb115ab55b9fb7dc5c9d8df476acca897cc1111e994b8cb4861cbd0",
+     "size": 1949
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Tecfri PCB, Bootleg).json",
+     "sha256": "946b18e58b3582ba592bb572e0884cb9f03141111c619a6f7a31da5a68895d98",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Tecfri PCB, Bootleg).mra",
+     "sha256": "ec1d58bf1fc706cc9210486feaf658479d5d3a1db4ff0a9e7d260aa90d754a2e",
+     "size": 1503
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Williams Electronics License).json",
+     "sha256": "7287baab7f2a5970de5219f0107dc8607d2909e371d7867ddc3175b130344bd6",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942 (Williams Electronics License).mra",
+     "sha256": "d8f4f0b60b746ab0ede1758880682e2a1b72eb4a63fcf762f7a0aa845fef8381",
+     "size": 2143
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942.json",
+     "sha256": "064d36dcc69d251d683643631e1f617bdf003a80d28aa4fd4ed73d8da8dde3dc",
+     "size": 249
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1942.mra",
+     "sha256": "2328bc0225d2e4083afc858d1f852585396108dd0699695417985dee884c3ffe",
+     "size": 2106
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943 Kai- Midway Kaisen.json",
+     "sha256": "b271aacd5ecf624f356a889dbc240d2d69d4e9b007c8bdc8e778f3092d585320",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943 Kai- Midway Kaisen.mra",
+     "sha256": "344e99ddc57bedfb7d53a25a4d360ee24688a614df93f22ab20ff1f7e4937926",
+     "size": 2632
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Battle Of Midway (Bootleg, Hack Of Japan Set).json",
+     "sha256": "420adc09a1b27b94902565613f63bb649796042e72af405999df1296b202b611",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Battle Of Midway (Bootleg, Hack Of Japan Set).mra",
+     "sha256": "fec759ab0c0fa4322b3a752b78d166b6281ea81b318733d0b8cf66e798c68dba",
+     "size": 2381
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Midway Kaisen (Bootleg).json",
+     "sha256": "7991ce4f1d6c79171c88a80e1cce0ae499afc13a82951a702ce1a36eee9d8934",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Midway Kaisen (Bootleg).mra",
+     "sha256": "623bcc6732720f3117ae7d47291df1db06ce7b64cd6375e18e9f20fa3a28562f",
+     "size": 2931
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Midway Kaisen (Japan).json",
+     "sha256": "696bab2a7a258378352d77c78d500e6919541b9cfc12eaad45a4a858d2073187",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Midway Kaisen (Japan).mra",
+     "sha256": "75c63ee461e46480fe06088501f91059cc1be572fcfa6c93e44aa49c8d11976e",
+     "size": 2610
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Midway Kaisen (Japan, No Protection Hack).json",
+     "sha256": "9a65811f7d57633357b98744f46104fec9816c5cd07c949d449c22c198a3d529",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Midway Kaisen (Japan, No Protection Hack).mra",
+     "sha256": "1a7b47ccc88e247990542a204239d2244d26fb423433ac9ae96190a6328a78ae",
+     "size": 2637
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Midway Kaisen (Japan, Rev B).json",
+     "sha256": "f6a882c99c6121eeaa408d8e20f93d39b358652a3310289e13f5a312aa05b4f8",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- Midway Kaisen (Japan, Rev B).mra",
+     "sha256": "1d2db6969079194a5e467eed11b28287b7d882bbda72240cb0d187da716eb930",
+     "size": 2618
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- The Battle Of Midway (US).json",
+     "sha256": "43fe0d16baf2e10d3ac7a4aaa571a904790237c8d5c02d6daf793420ba0eee38",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- The Battle Of Midway (US).mra",
+     "sha256": "6a1506eda829fe06c8ffc8e2cd88f44be6a1a17f9fb5489ca94d5c41b6da9c1d",
+     "size": 2617
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- The Battle Of Midway (US, Rev C).json",
+     "sha256": "5557f33e00d974dd02369dfe0c1a50e3750b91f81779c58f39aeb1350ab71a30",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- The Battle Of Midway (US, Rev C).mra",
+     "sha256": "70450ca68cf49652327ccf177ea4b82b42559c586a5265e1baa3ab9088fea2ce",
+     "size": 2625
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- The Battle Of Midway Mark II.json",
+     "sha256": "b17b6c36c19c13bfba55053d58d96b5056b2e220e11b2e3a9cc49f73725f1383",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- The Battle Of Midway Mark II.mra",
+     "sha256": "18634fe9b64eaf9b7287433978632dfdab2e466f9ba4d9656c39451b6315bcd5",
+     "size": 2553
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- The Battle Of Midway.json",
+     "sha256": "1e51cc16d2379c5cea73b914e31690e3929a422d0f84c1a7355c5d9c58917a25",
+     "size": 249
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/1943- The Battle Of Midway.mra",
+     "sha256": "473af1b22a98d6b974442a51c1e15eeff47042be9f38378fd69e5ae74a83a567",
+     "size": 2599
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Ares No Tsubasa (Japan, Rev. A).json",
+     "sha256": "b6d8181e339652846088cf1905abe640e4a5bab850c6be771c9f3e620ad66d1e",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Ares No Tsubasa (Japan, Rev. A).mra",
+     "sha256": "b9806ca6a1bd58f7a6b275d098e5bf855a4d187d71ecc427eb303430501c6833",
+     "size": 1684
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Ares No Tsubasa (Japan, Rev. B).json",
+     "sha256": "268e2f341c92dbff4c6c0f1416fab74ec3fa8b1613ae7cae22d851fb6768015f",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Ares No Tsubasa (Japan, Rev. B).mra",
+     "sha256": "d4889329eaf98d82c03e080f39e1b51f52b563355c7fb0c9e5155c59a8355f47",
+     "size": 1682
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Avengers (US).json",
+     "sha256": "b42d4ce8aa54b6feb243adc726d98d327c88947c3c8a4411df99c42a5c076f33",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Avengers (US).mra",
+     "sha256": "d15bad74e1348013851a191a7b5786bd0a114fedb4f9df6511ff31d48f7ed1d9",
+     "size": 2260
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Avengers (US, Rev. A).json",
+     "sha256": "d529be79736633e0f32cd7ada289224e1579e37b167c6aaa09659b55d55000f7",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Avengers (US, Rev. A).mra",
+     "sha256": "74a2cb88405a67fd510f7ac2635807d2b9f9885756758c0d9d736ebaf50a1736",
+     "size": 2270
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Avengers (US, Rev. C).json",
+     "sha256": "21c3bea2933c2c397a3e518d6e4ba38a01d15f4107b6cb377a6422d3e02b5176",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Avengers (US, Rev. C).mra",
+     "sha256": "323ecff56740e482376e9941dde9ce0216c280813463d70601a61c860b8eea51",
+     "size": 2272
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Avengers.json",
+     "sha256": "0ee1ef78c160f3e5a1d757472dddc2077becf9f7d7b7875827e0be6d70652cc2",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Avengers.mra",
+     "sha256": "746a3bc2f10a2cd43667a00172dcff2586ea83c2692e0b38dc3002caf4872da4",
+     "size": 2246
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Dragon (Bootleg).json",
+     "sha256": "8cd65e2254e2e82de66f9cd6013df6db97cc99b04ed8e5cc153a8c547eb1d091",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Dragon (Bootleg).mra",
+     "sha256": "27a266fc19f3eb986fb9a85870eb331444a7e7f103d673f3777f8e8c5fc2c3d2",
+     "size": 1709
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Dragon (Japan).json",
+     "sha256": "d0db43899f21dcef3016eb62a3cad6b4e5826d915f146fe4bd59d418af9a9fa4",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Dragon (Japan).mra",
+     "sha256": "271ca1d4703339d1009dbf7b038902848aabf2f1f9d3f296df59b3e48b96be61",
+     "size": 1765
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger (Bootleg Set 1).json",
+     "sha256": "622075151e122d55719044846164dbb318e557752158d0bf36dcd3e0e60c4fae",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger (Bootleg Set 1).mra",
+     "sha256": "539820a6618d3bf7a845f584521f06fd2cb565628e84253942971f7a07327e46",
+     "size": 1737
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger (Bootleg Set 2).json",
+     "sha256": "10c4463d5caabeda52b8ee9b12d5b90312a944cd61c4e7e9c03b192449817244",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger (Bootleg Set 2).mra",
+     "sha256": "9c271b29ad4e508a4eeedc34d99d0a01b1d5e19181fb075b02df5f927be631f4",
+     "size": 1727
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger (US, Older).json",
+     "sha256": "5779881f284ba5780a9bb409ddd93b62f904249909ea7065f96ff13804472f6d",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger (US, Older).mra",
+     "sha256": "fd4fe4b3c722f2b1ac9a343351568f518024062dc5d30df4bb626cc4766e6cea",
+     "size": 1773
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger - Black Dragon (Mixed Bootleg).json",
+     "sha256": "e0c49e7ee54b5834f10b5430799a98a363d156ff2bbdbac520e518d2207392aa",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger - Black Dragon (Mixed Bootleg).mra",
+     "sha256": "9e913ff1687a49ed3006501c5969bfbb2d60838127395c071f6dae7059a12d87",
+     "size": 1692
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger.json",
+     "sha256": "0a748364ed8b7b5b524196138efcbb0e3c63d41bf5322b8787c745b068f2f8ba",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Black Tiger.mra",
+     "sha256": "1d91f7d9b64710e91efacf9d64e60b43b488cc7765e76b5e902ab535e98f1ce8",
+     "size": 1749
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (Bootleg Set 1).json",
+     "sha256": "9ffae9915e5ae21bdba7775038e41a703c0e9fe7b9bf99b0e7b0e0427d136e8e",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (Bootleg Set 1).mra",
+     "sha256": "f4fb63956490895f8eb615fd6367b54d13e2fd4b81ed8253d394782f3a666d56",
+     "size": 1868
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (Bootleg Set 2).json",
+     "sha256": "f2c46b1fe016001b7a150f8c9473163b07647299e2504ff17374bdea31cd4fbd",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (Bootleg Set 2).mra",
+     "sha256": "3c36a0fade4d11e3035e2c1279bdb0805c84d1dadb446454f0ee8532aa53b4c6",
+     "size": 1876
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (Bootleg Set 3).json",
+     "sha256": "d740271f53f73201a6048035828ad53754172c9d4ffb5f1f40a4cdb576df270f",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (Bootleg Set 3).mra",
+     "sha256": "b8064f4db13a0d7b65e7d02278675102a52e7c7fe1f9742e47720ef15ad5ac5f",
+     "size": 1874
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (US Set 1).json",
+     "sha256": "9bb79eba26dcc66a8bf9b0396aad282050e9d087415ae83b3c63ceda6968a9e6",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (US Set 1).mra",
+     "sha256": "6e2c94ae82920f1da154c29cd5aa1d5d04a582f98f62457f61d763b75d43905d",
+     "size": 1845
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (US Set 2).json",
+     "sha256": "bf1e3aed4c125967981435299993bd9657c8add33384de6d079a27d2e93d4410",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando (US Set 2).mra",
+     "sha256": "2954d9014ef7d23be8d78ae00da14ee446d4dc8c23064d517236d429802b62a3",
+     "size": 1851
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando.json",
+     "sha256": "38bac92d6f6ad7bd742b4091735766bb19f1daedb2038a27db7bf26ee4e21b3e",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Commando.mra",
+     "sha256": "d85dbf0f7f2bcca80521fe9e7d0cf91cd8fb8b1253bce230e4199a47f5491ba5",
+     "size": 1819
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Dyger (Korea, Set 2).json",
+     "sha256": "256a467c6519c2263f6dde7b01ea6df4762b36a3c1ed1c21bf3355c839d19824",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Dyger (Korea, Set 2).mra",
+     "sha256": "5c503af7a9252cae3cd705b08559c05fe1e2a053603e713120e59d7ed8c9352f",
+     "size": 1750
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Dyger.json",
+     "sha256": "677aef20735048be8ae5bf786025523a6b46300da9b1199c4cf62bfb17e7246e",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Dyger.mra",
+     "sha256": "4904eebc4b52fe75198a78f2efff1aae67315c045080d1f0dd3361e12625cab4",
+     "size": 1722
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Exed Exes.json",
+     "sha256": "3bfd0ad7b6a989453cc1faf1709df730c671e51f28fa981581cbafdf3f50520d",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Exed Exes.mra",
+     "sha256": "193d8a65ee8d3fe86660f44696affed09e74037f6f599d68ad6f4bf6ee6ca0c2",
+     "size": 2033
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Fire Ball.json",
+     "sha256": "dd3a1b9abfd64359467884c9b0d15429150809d258b68ac26392d580a1d669d3",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Fire Ball.mra",
+     "sha256": "e0071001ccc9c8065fb9026eb4cdc4846cbd8a4d19609ae419ee90ec55a40881",
+     "size": 1697
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (Germany, 1985-11-15, Censored).json",
+     "sha256": "d8758c8f6a36181dd06f912d964ac9436a1cbad1840cd76d2a078fbe921d7c1f",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (Germany, 1985-11-15, Censored).mra",
+     "sha256": "74d13e05a0fec75452d58bc6b67f5609ac9b8fe7729b49e3f6cf717b9934f77c",
+     "size": 2378
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (Japan, 1985-11-15).json",
+     "sha256": "d58138d8feeaf9a1c0048a4f4d1822f77bab31739f9aed305b1d1d795a11b402",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (Japan, 1985-11-15).mra",
+     "sha256": "bd6204d7077d19a73c7d406798cb6763876a91b21be467daf04ffdf3f15876d5",
+     "size": 2357
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (USA And Canada, 1985-11-15, Set 1).json",
+     "sha256": "963136c5eea32d5875fe9fa0a35ad581ac74885410375daa1b78327bcd790b4c",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (USA And Canada, 1985-11-15, Set 1).mra",
+     "sha256": "d5151af60359f8034389bd1aae316fc823fc6a5701c5dd98b14be94db2ccffe1",
+     "size": 2375
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (USA And Canada, 1985-11-15, Set 2).json",
+     "sha256": "b1f1246beeac722b7260d69a7c0ed3bbad6eda4140a596ed5dc9b765092b2055",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (USA And Canada, 1985-11-15, Set 2).mra",
+     "sha256": "eb1ca0976177fc546df389a262a45a694cf2edcf3b38a4bdd9fad0b2f43ff391",
+     "size": 2374
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (USA And Canada, 1986-01-20).json",
+     "sha256": "c48d6f0bc7558da4b51d0303468d1f38ce7f5dbc7942ae9595289b17b7e36e96",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (USA And Canada, 1986-01-20).mra",
+     "sha256": "16d8361bf9d538a09756845a78dfdd90fd242aa4c70eb82c03196714c06419bd",
+     "size": 2375
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (USA And Canada, 1986-04-08).json",
+     "sha256": "5fdac97796c57a46be5a761f9163aabd3aa1976ca3930e569fa9221e6f52c196",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (USA And Canada, 1986-04-08).mra",
+     "sha256": "3e1de516589a5ea4c99a6ecac4c55f62ac0a799ff33fd763caeb9fc0b7685b50",
+     "size": 2365
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (World, 1985-11-15) (Bootleg).json",
+     "sha256": "2f436ce357118397166e88ca28258b2ddd742218d79bb7452b5dc5853165822a",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke (World, 1985-11-15) (Bootleg).mra",
+     "sha256": "ee872bbdb3d9ece27e53cbbe6d0eca11c817379ade0b0bfb1732de9ee8b8873d",
+     "size": 2342
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke.json",
+     "sha256": "b234ae175e1979af91caed05e81a53d62707f921804a0b829381098562ce7a03",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Gun.Smoke.mra",
+     "sha256": "25fa907580974785bed668d1ca77f18d3501394ff537d082fba3a0e279dece5e",
+     "size": 2320
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hissatsu Buraiken (Japan, Bootleg).json",
+     "sha256": "41a3e62642ec719343191f45b3d005c7c358c0b817f8d0447406d995a739166a",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hissatsu Buraiken (Japan, Bootleg).mra",
+     "sha256": "9ce9f971d78fce0ea79696a5d9beb7ff562e260bf6132320514df0d5773e5d53",
+     "size": 2111
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hissatsu Buraiken (Japan, Rev. A).json",
+     "sha256": "2444c730dc9c2311933f7cf4823f3e103a646f5ab8ad2e382bc9ae53f36cba2d",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hissatsu Buraiken (Japan, Rev. A).mra",
+     "sha256": "6e087e9ef281c189ca155b4eb0a7a6fd9392b5f5445639316a2d61674903a1cf",
+     "size": 2278
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hyper Dyne Side Arms (Japan, 861128).json",
+     "sha256": "a8c7247df85bd60e7fb2a64c0d3e785114e14fc7c6a2e981fb3f9d6007877a3a",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hyper Dyne Side Arms (Japan, 861128).mra",
+     "sha256": "6d420f5b077af270018a0caeb8bb9fe6b07946b0fbbf6883b73de476e090e0c7",
+     "size": 2152
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hyper Dyne Side Arms (US, 861128).json",
+     "sha256": "2dfbf9d764da1701014caca069d04af0e9040d7b6442678e715b09e077bf7f0e",
+     "size": 256
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hyper Dyne Side Arms (US, 861128).mra",
+     "sha256": "dcb9220db4504cbaf44ff46542424e5d2e6724eeca7718e2f5a5fd44ecb29602",
+     "size": 2146
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hyper Dyne Side Arms (US, 861202).json",
+     "sha256": "4f178f66cd57cf5c9f17cc66552b8f0bdc05a4a007906fa286c3cfb1abc2ebb1",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hyper Dyne Side Arms (US, 861202).mra",
+     "sha256": "42f8c48f8fb982d72cbd957aa433506943562e0d65f4afc92959331bd1c0278d",
+     "size": 2150
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hyper Dyne Side Arms.json",
+     "sha256": "4948c9949f3a4d6d22514490e1af8d9f1da069f272c93428a07485e9ea4b22ae",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Hyper Dyne Side Arms.mra",
+     "sha256": "9602c67ac0c6553a2411c6aed23de7ffcccf65b4377d867734bf262ecf1d5de2",
+     "size": 2120
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Legendary Wings (Bootleg).json",
+     "sha256": "add0bfb5a9514fbb62e00a56bce072c321b9e266ff845bbcf5132068f5adcf95",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Legendary Wings (Bootleg).mra",
+     "sha256": "79cc7f19db278ada58855edb0ca910edb1a6631c1125c6d961d07538395dbf30",
+     "size": 1673
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Legendary Wings (US).json",
+     "sha256": "99e6c9b92adb0f051059b2697fbbc10b59a41e450a6aa8a666fda2556ff2a6a5",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Legendary Wings (US).mra",
+     "sha256": "96c7393105cd4275a6fcc66eb60f9b2d21712ab8db13137da81ca912e0aaf540",
+     "size": 1664
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Legendary Wings.json",
+     "sha256": "b1bb3433aebcf6ea9967f84ab18c328c3ab2e61b83ceeca3c9945824fddb28ba",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Legendary Wings.mra",
+     "sha256": "a8b76458c83534faf6f29df029945c6f65b0db4df03807b1d9a8a2d3a4b77ee0",
+     "size": 1656
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Mach-9 (Bootleg Of Vulgus).json",
+     "sha256": "7dac5ee125032d33c9559d587bb47a81219932deb4fbd1e88c76de6a2024d2c8",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Mach-9 (Bootleg Of Vulgus).mra",
+     "sha256": "2f2711fc3214f1a44fa73db4cc141dadd19ec88f4c21127dafe0e106a61347a8",
+     "size": 2186
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Mercenario (Bootleg Of Commando).json",
+     "sha256": "0953c01e09c0c9bd500918d1f5ea8cd4f3b322e4fad3a8b4268384b318bfad99",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Mercenario (Bootleg Of Commando).mra",
+     "sha256": "caf38b8c4ed7e4d940065cd2c809706e9cf5016415430f031e37aad08d3c49d1",
+     "size": 1903
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Pirate Ship Higemaru.json",
+     "sha256": "8f544e858d2df3b3f6a1dd16e9304d64176a210b4fef19a1ecc15984478a5240",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Pirate Ship Higemaru.mra",
+     "sha256": "f89d5e907aaea82bf303d5b53b91f00e8f8c90ebd03ffa14627570870600ec3a",
+     "size": 1359
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Savage Bees.json",
+     "sha256": "105b52cce693f4240df35cdb45811822f53f72893186218ec7d4ecc12c017483",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Savage Bees.mra",
+     "sha256": "9185c4ebcf7376f78d711e40e31578dd02e93cc1d02ce3f138606a6a175301df",
+     "size": 2031
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Section Z (Japan, Rev. A).json",
+     "sha256": "12e7510845cbb0db6f3861f6a9d80722749d94d75fc4d9fb107fc317afdb2c06",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Section Z (Japan, Rev. A).mra",
+     "sha256": "b2134ce31a5202785dd70863a5b5c9d8d64fc4743c9990210988cd7109952ed7",
+     "size": 1683
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Section Z.json",
+     "sha256": "66c1181e4ab2807a7e64a27b570ed3c70a6e779907f4e712d99cab1428656c82",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Section Z.mra",
+     "sha256": "51215d08db668842c946a5ebd059fbdfb00487adc09fc8abd7fec0a60b969aed",
+     "size": 1650
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Senjou No Ookami (Japan).json",
+     "sha256": "ac5e40aff8fa82fa0c146a5b7016e816376c1ba76ebd12d24261d3ed19f71d62",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Senjou No Ookami (Japan).mra",
+     "sha256": "401502a7349f1164676ab1f45ef608d01b49649a70596c177f7ebe852de737f8",
+     "size": 1850
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Space Invasion (Bootleg).json",
+     "sha256": "a013b773399f3071c8b547057a8d358e18683da321cd7ce81c5830ef0201f839",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Space Invasion (Bootleg).mra",
+     "sha256": "886faf4372c18dba61c54a6fed9bb94aeb47b32d77c96bf1b0db3f1f56e6cb42",
+     "size": 1818
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Space Invasion (Europe).json",
+     "sha256": "1442d3d859f66412989129ef3b997c3d956d25abda1880729ae4627216514569",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Space Invasion (Europe).mra",
+     "sha256": "97c2d903922a9a9e6958c9b58cd939697bd82493dd40a9044e2d72e18aac30f1",
+     "size": 1837
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Supercharger 1942.json",
+     "sha256": "d3f6df12d420e00878850c1ece713f4a7c6a39cb7d824ba2a4a9c0538515b0fe",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Supercharger 1942.mra",
+     "sha256": "ea8f53fa6ed517fe9c683c6bdcd6cf164aff3ad6842c54c4c36ff4a8eb88d6e3",
+     "size": 2172
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Tatakai No Banka (Japan).json",
+     "sha256": "2954ac71d457fb7e62c6d9ba8b4f7182b5e5d10c3380e78c7e426ed8f4ec1b65",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Tatakai No Banka (Japan).mra",
+     "sha256": "768e0a9ba8c82f89c365e4290df8fbb9b6ea67ba41227408701e3bfbc674638c",
+     "size": 2110
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Tatakai No Banka (Japan, Old Ver.).json",
+     "sha256": "b82c80461f649e7896f5bacf40a57e0b7f403a0ca6252706f0bf9ce0d03013e0",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Tatakai No Banka (Japan, Old Ver.).mra",
+     "sha256": "d5ec60ff509f049453d2c5732843dec82c0a589c8465af940b3bd61fa71f385f",
+     "size": 2122
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (Bootleg).json",
+     "sha256": "ff342f5c2a59f4d676a4abe6136c6a3153396627964a5686fc4e9871b02090b5",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (Bootleg).mra",
+     "sha256": "e7b0cd58138c175e598ca556bd4126dfbf908827d5b493f00e6fab2b7af4cd1f",
+     "size": 2028
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (Location Test).json",
+     "sha256": "20fa00814dacfa15f07b3a6d227c9b6e8470bbf04f5ad866521373617337dc8c",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (Location Test).mra",
+     "sha256": "5b609f7db90bfd68eca6f2a841ce2768734904c816d181cfa304b34bec3580b4",
+     "size": 2109
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (Romstar, Set 1).json",
+     "sha256": "32f02501749a2022e8a87392fa6bf0e28b4314aadd27339388843324e74a833e",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (Romstar, Set 1).mra",
+     "sha256": "3c706194bf6256f7f632da9c7faad181a6b00905692dfecb740ccbbc90f9a2f3",
+     "size": 2112
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (Romstar, Set 2).json",
+     "sha256": "94122d5e451a246f56c1de738f927591e23a7e9778e12648fd48d2271068ca39",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (Romstar, Set 2).mra",
+     "sha256": "8c0b02514ca3a5bfac5e401746d321a509741b38cf99dc91fe642a7282a3851c",
+     "size": 2114
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (US Set 2).json",
+     "sha256": "7e1917c0f00dd28eaf977dad7d85e2d0dfa7df0f3f1014a168200d23737d8dbb",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan (US Set 2).mra",
+     "sha256": "c1c27e9ffc37a34a9169e0418db4f9ee15f0dc9cbaf61fbd97335bbc5b0d7f8c",
+     "size": 2103
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan.json",
+     "sha256": "f6797a21783e83beb1b54576f7e5a82d39c79fe853f8c77e397958eedecd409e",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Trojan.mra",
+     "sha256": "3e8ade46e277b21c61186447b141fcbfe89b166345b6fe0ac3622fc6cc9ffa99",
+     "size": 2079
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship (Japan).json",
+     "sha256": "37a9e356b980588f05aa3f38fe39259e6e7c95d8055e809874d7d7b92b8607c1",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship (Japan).mra",
+     "sha256": "bc61430f203fc5664d83456e17482a6737d9c0ccad856779c29e8829ab651cd5",
+     "size": 1946
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship (Korea).json",
+     "sha256": "97d28eb2bf55451ed35b3e55a021f2b4fd96158404a5f49e1579933a7752e0e7",
+     "size": 254
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship (Korea).mra",
+     "sha256": "b8573e7882a2d33864192d3535d2c2a9ce0306599cf0280912d2145cd8449eef",
+     "size": 1965
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship (Korea, 88 - 9).json",
+     "sha256": "78b0f1583b0d0bbc6c70ea697e878e41c7e194d03f3793d3068e6ad555d572b4",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship (Korea, 88 - 9).mra",
+     "sha256": "5876b9a717bd46cd9c13f32d03f48f9348b4848abdf50c4948aa6fe5cd3e4ab9",
+     "size": 1956
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship (Korea, Older).json",
+     "sha256": "d1e40c0f9eb3b321e1644a9800ecd20861ee82b8e44d4b6bf6e28685a591cc0b",
+     "size": 255
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship (Korea, Older).mra",
+     "sha256": "2b309b341c26c766ff06b3fe2c4a39215cc5d106a5632ea9720d9a3f78716710",
+     "size": 1955
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship.json",
+     "sha256": "720964ac45c6b8e69fa9bfd610649f3c021b1614b17b46a540dd390d15b85afe",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Turtle Ship.mra",
+     "sha256": "5e496002bc11bcf0d0094f777ef61dacc012d41b309fd7156679b4f49edaa740",
+     "size": 1923
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Twin Falcons.json",
+     "sha256": "6c25fac539b701ac95a0e48771cbbb4cc4cf93fcf618410ddc101a0068a7c944",
+     "size": 253
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Twin Falcons.mra",
+     "sha256": "53559fa41be907b75008ddf3647509158a124505a821944ddeadbafd775979d5",
+     "size": 1883
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Vulgus (Japan).json",
+     "sha256": "10710fa2bd8b931e58d0846020eea6dbe68dd1208abf4f92d610f5dac5b55c24",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Vulgus (Japan).mra",
+     "sha256": "8358540c5c8eb4cafa30e3a4f28cc3432df1794aaa715a4115def5c9464a110f",
+     "size": 2111
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Vulgus (Set 2).json",
+     "sha256": "1debe2e180aed26a09098b3afb61492e25eee389ab5646cde4ba4e9447ae37ba",
+     "size": 252
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Vulgus (Set 2).mra",
+     "sha256": "53fbf61aa6196a470b692a74e1a7b7fe707f5bf94c9b76c50b9e03b352cbb304",
+     "size": 2087
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Vulgus.json",
+     "sha256": "129ef2194c941d5a517deebedadaccf0f44039823fcb97cefc2a4623706eca98",
+     "size": 251
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Vulgus.mra",
+     "sha256": "1ed4594461b9224a216a426b2d7a09aef94a3ddc5baa6159950e292b91df91f7",
+     "size": 2098
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Whizz.json",
+     "sha256": "1545bd5fc56ade0776fdb778ee2dd756681b58893ed873e005b22edce65534ae",
+     "size": 250
+    },
+    {
+     "path": "Assets/capcomz80/bazset.CapcomZ80/Whizz.mra",
+     "sha256": "179b4c56147ebbe77c093fd0fa3e2105902239097842836f43edc5db7a57b21c",
+     "size": 1883
+    },
+    {
+     "path": "Assets/capcomz80/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/core.json",
+     "sha256": "44f20545592f87365fcd04de6ab2e6d43b8abf297cc37d4133d2dbec51681f64",
+     "size": 957
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/cz1.rbf_r",
+     "sha256": "6823b4a97b0b3eb5dd652bb81fec3bda774ef88aeae6d31008f1de5406517aa3",
+     "size": 1887932
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/cz2.rbf_r",
+     "sha256": "63c1bdf9531bee3f28fa979f4d3d1174e2dfe147e77873d45a1c487021ba15c1",
+     "size": 1957472
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/cz3.rbf_r",
+     "sha256": "d95d83b66fcc5bfe7181252954724d6f497d2a186bf9f6d3d5c97200616b8f76",
+     "size": 1830112
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/data.json",
+     "sha256": "e56f09a06e2b9812557db0590211bf3091d810817e51ed4152c841a440a0d12d",
+     "size": 533
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/info.txt",
+     "sha256": "5eb7ea6524d5a993521978b1b0e22217c00a9534cadcd62a0482824c6a21a5ad",
+     "size": 122
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/input.json",
+     "sha256": "f3af7f401f635dcd731fa8726ea1c76aa09e7239b5a1421e8e9af3ebb7e26a2c",
+     "size": 1023
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/licenses/LICENSE.txt",
+     "sha256": "94e1f789204ca1d5cb3aee2587d3b2fe4e4b5a8b4ae020deb43e96bfc895212c",
+     "size": 28139
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.CapcomZ80/video.json",
+     "sha256": "9aa9a7fd730142e85cc72d0cc35f81668b86064ae0e50667fbedf9575a80878f",
+     "size": 1393
+    },
+    {
+     "path": "Platforms/_images/capcomz80.bin",
+     "sha256": "1da3ff361aec6236dce7727c461472993c8dbf33ab8d68026df187dc977867b6",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/capcomz80.json",
+     "sha256": "0e3955478b0d51a1a4a0976e2ddcdf2a90b02009759e34eb4fd87b98df31dd59",
+     "size": 138
+    }
+   ],
+   "adapter": "adapters/by-sha256/0490d3aceedba0c46e68af47f236796de153482544cf56268abb6137bb15dd12/capcomz80.exe",
+   "adapter_sha256": "0490d3aceedba0c46e68af47f236796de153482544cf56268abb6137bb15dd12",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "1942",
+     "output": "Assets/capcomz80/common/1942.rom",
+     "canonical_output": "Assets/capcomz80/common/1942.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1942.zip"
+     ],
+     "sha256": "b8dc82fb56c08c9c8fb7875dff03d24fdbcad93c9c2cea81c5b3758a7f2b15f7",
+     "size": 295072
+    },
+    {
+     "title": "1942 (Bootleg On Vulgus Hardware)",
+     "output": "Assets/capcomz80/common/1942iti.rom",
+     "canonical_output": "Assets/capcomz80/common/1942iti.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1942iti.zip",
+      "1942.zip"
+     ],
+     "sha256": "40bb79302798f9d7c98417c01896c30243eb4e9df2e1eea1ac4c9f55746e1dcb",
+     "size": 295072
+    },
+    {
+     "title": "1942 (First Version)",
+     "output": "Assets/capcomz80/common/1942b.rom",
+     "canonical_output": "Assets/capcomz80/common/1942b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1942b.zip",
+      "1942.zip"
+     ],
+     "sha256": "51e969851448b8d73ba59eb097146a05817af4292a0fd392faf6e5fc7a1c82c6",
+     "size": 295072
+    },
+    {
+     "title": "1942 (Revision A)",
+     "output": "Assets/capcomz80/common/1942a.rom",
+     "canonical_output": "Assets/capcomz80/common/1942a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1942a.zip",
+      "1942.zip"
+     ],
+     "sha256": "0cd7f6ad2a6697f38a6d669b3e3217d959e50568081c4a2c89b419e9611d0cb1",
+     "size": 295072
+    },
+    {
+     "title": "1942 (Revision A, Bootleg)",
+     "output": "Assets/capcomz80/common/1942abl.rom",
+     "canonical_output": "Assets/capcomz80/common/1942abl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1942abl.zip",
+      "1942.zip"
+     ],
+     "sha256": "d4ee6ed3461813d8121e1db41bc6710801e93a6fd49b1bea50609a9f89fb4d04",
+     "size": 295072
+    },
+    {
+     "title": "1942 (Tecfri PCB, Bootleg)",
+     "output": "Assets/capcomz80/common/1942p.rom",
+     "canonical_output": "Assets/capcomz80/common/1942p.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1942p.zip",
+      "1942.zip"
+     ],
+     "sha256": "7e8be6c6b8b8690166e6f2f39a3b3af2ac3d00f119ba2532dc47ecb9c42a7340",
+     "size": 295072
+    },
+    {
+     "title": "1942 (Williams Electronics License)",
+     "output": "Assets/capcomz80/common/1942w.rom",
+     "canonical_output": "Assets/capcomz80/common/1942w.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1942w.zip",
+      "1942.zip"
+     ],
+     "sha256": "3aafb403b4ced94218fa9e806a1a3c2819a49570124050f3bb79b57e8a201a86",
+     "size": 295072
+    },
+    {
+     "title": "1943 Kai- Midway Kaisen",
+     "output": "Assets/capcomz80/common/1943kai.rom",
+     "canonical_output": "Assets/capcomz80/common/1943kai.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943kai.zip"
+     ],
+     "sha256": "a8ff90e6a47b3b01eb5eb5d6459bed9ac06579a452e8260d3aef013fb610fd54",
+     "size": 991392
+    },
+    {
+     "title": "1943- Battle Of Midway (Bootleg, Hack Of Japan Set)",
+     "output": "Assets/capcomz80/common/1943b.rom",
+     "canonical_output": "Assets/capcomz80/common/1943b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943b.zip",
+      "1943.zip"
+     ],
+     "sha256": "e5aa98b404dc7bf12a116195cab6c6d0314c3169d5a5bf39ec56767b591dc0a1",
+     "size": 991392
+    },
+    {
+     "title": "1943- Midway Kaisen (Bootleg)",
+     "output": "Assets/capcomz80/common/1943bj.rom",
+     "canonical_output": "Assets/capcomz80/common/1943bj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943bj.zip",
+      "1943.zip"
+     ],
+     "sha256": "95bec3ca1630c6b40fe4c4e7e044918b7a143f5a1460d9ab25c774929cf1a5e2",
+     "size": 991392
+    },
+    {
+     "title": "1943- Midway Kaisen (Japan)",
+     "output": "Assets/capcomz80/common/1943ja.rom",
+     "canonical_output": "Assets/capcomz80/common/1943ja.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943ja.zip",
+      "1943.zip"
+     ],
+     "sha256": "4f9b1871b406c70499d5edb402e13f29b0d85f9bb82bd3219ac5095a62ea5e0a",
+     "size": 991392
+    },
+    {
+     "title": "1943- Midway Kaisen (Japan, No Protection Hack)",
+     "output": "Assets/capcomz80/common/1943jah.rom",
+     "canonical_output": "Assets/capcomz80/common/1943jah.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943jah.zip",
+      "1943.zip"
+     ],
+     "sha256": "7d89ddf7ddf8981f535d9a297e459fca7527832f30b0320099198bdf05c5f9cf",
+     "size": 991392
+    },
+    {
+     "title": "1943- Midway Kaisen (Japan, Rev B)",
+     "output": "Assets/capcomz80/common/1943j.rom",
+     "canonical_output": "Assets/capcomz80/common/1943j.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943j.zip",
+      "1943.zip"
+     ],
+     "sha256": "d3a1284207c458ab52dae12a8ab7d940dac416fd291a39ecc35015e3445534af",
+     "size": 991392
+    },
+    {
+     "title": "1943- The Battle Of Midway",
+     "output": "Assets/capcomz80/common/1943.rom",
+     "canonical_output": "Assets/capcomz80/common/1943.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943.zip"
+     ],
+     "sha256": "751d28b02e5dc8822927953d39faa1cf55660a603d46f542711c9fefd0d6391c",
+     "size": 991392
+    },
+    {
+     "title": "1943- The Battle Of Midway (US)",
+     "output": "Assets/capcomz80/common/1943ua.rom",
+     "canonical_output": "Assets/capcomz80/common/1943ua.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943ua.zip",
+      "1943.zip"
+     ],
+     "sha256": "8175b1457e15b950015fb6129a54e22f5bccf72a7ba7726388efe8092294f285",
+     "size": 991392
+    },
+    {
+     "title": "1943- The Battle Of Midway (US, Rev C)",
+     "output": "Assets/capcomz80/common/1943u.rom",
+     "canonical_output": "Assets/capcomz80/common/1943u.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943u.zip",
+      "1943.zip"
+     ],
+     "sha256": "f4fabd6cb463cd4114bdfac4cd1ff9cd94a939c69dd5698d7e5a70ebd5bd1f4a",
+     "size": 991392
+    },
+    {
+     "title": "1943- The Battle Of Midway Mark II",
+     "output": "Assets/capcomz80/common/1943mii.rom",
+     "canonical_output": "Assets/capcomz80/common/1943mii.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1943mii.zip"
+     ],
+     "sha256": "190f62149f6b9ee952014988d3d92473fcfd92230c383d1d7bba1febb029db2f",
+     "size": 991392
+    },
+    {
+     "title": "Ares No Tsubasa (Japan, Rev. A)",
+     "output": "Assets/capcomz80/common/lwingsja.rom",
+     "canonical_output": "Assets/capcomz80/common/lwingsja.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lwingsja.zip",
+      "lwings.zip"
+     ],
+     "sha256": "58945bb7cf3d955cd50bf8e731dbff81e8b3734151cdbc8502fbe492e1d6ceea",
+     "size": 581792
+    },
+    {
+     "title": "Ares No Tsubasa (Japan, Rev. B)",
+     "output": "Assets/capcomz80/common/lwingsj.rom",
+     "canonical_output": "Assets/capcomz80/common/lwingsj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lwingsj.zip",
+      "lwings.zip"
+     ],
+     "sha256": "93512c6ea4cb99246614999a422836cb2043636234cb2d28e2e503db46c60216",
+     "size": 581792
+    },
+    {
+     "title": "Avengers",
+     "output": "Assets/capcomz80/common/avengers.rom",
+     "canonical_output": "Assets/capcomz80/common/avengers.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "avengers.zip"
+     ],
+     "sha256": "540d59159274d0ee048e9f602de363d2a83a9184da9fd7782fe3f65e41ced6d8",
+     "size": 827552
+    },
+    {
+     "title": "Avengers (US)",
+     "output": "Assets/capcomz80/common/avengersc.rom",
+     "canonical_output": "Assets/capcomz80/common/avengersc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "avengersc.zip",
+      "avengers.zip"
+     ],
+     "sha256": "4ef22f94db5774d4a014f37db4b94ed4fe4ee6690f32077529ebaa0c4b6e0d43",
+     "size": 827552
+    },
+    {
+     "title": "Avengers (US, Rev. A)",
+     "output": "Assets/capcomz80/common/avengersb.rom",
+     "canonical_output": "Assets/capcomz80/common/avengersb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "avengersb.zip",
+      "avengers.zip"
+     ],
+     "sha256": "948161cd302a7704ca139c31c67a7fd329ba3aa75e18c1057f54c6a2c56d94c2",
+     "size": 827552
+    },
+    {
+     "title": "Avengers (US, Rev. C)",
+     "output": "Assets/capcomz80/common/avengersa.rom",
+     "canonical_output": "Assets/capcomz80/common/avengersa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "avengersa.zip",
+      "avengers.zip"
+     ],
+     "sha256": "92d7a2c7b8a8e5c0f0468818762a6b0e83da22d41f01ae3931739e1df6ec16f3",
+     "size": 827552
+    },
+    {
+     "title": "Black Dragon (Bootleg)",
+     "output": "Assets/capcomz80/common/blkdrgonb.rom",
+     "canonical_output": "Assets/capcomz80/common/blkdrgonb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blkdrgonb.zip",
+      "blktiger.zip"
+     ],
+     "sha256": "b77379cc00d40faf3926f4361963b656198c457628c7a7d43349ff59bbbbb39d",
+     "size": 991392
+    },
+    {
+     "title": "Black Dragon (Japan)",
+     "output": "Assets/capcomz80/common/blkdrgon.rom",
+     "canonical_output": "Assets/capcomz80/common/blkdrgon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blkdrgon.zip",
+      "blktiger.zip"
+     ],
+     "sha256": "e87fac7febaf3df2fc3adc41c4c58cb695f641133a0ea307889bb4078426fe7f",
+     "size": 991392
+    },
+    {
+     "title": "Black Tiger",
+     "output": "Assets/capcomz80/common/blktiger.rom",
+     "canonical_output": "Assets/capcomz80/common/blktiger.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blktiger.zip"
+     ],
+     "sha256": "b258a15a546017e2c6f48ebab64f028c4f23b311206213e700beedcd2cd6253a",
+     "size": 991392
+    },
+    {
+     "title": "Black Tiger (Bootleg Set 1)",
+     "output": "Assets/capcomz80/common/blktigerb1.rom",
+     "canonical_output": "Assets/capcomz80/common/blktigerb1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blktigerb1.zip",
+      "blktiger.zip"
+     ],
+     "sha256": "50a234434d42b14bfbb400fd34e1f94d87c6b7d26fab6c15352e90d5061adb82",
+     "size": 991392
+    },
+    {
+     "title": "Black Tiger (Bootleg Set 2)",
+     "output": "Assets/capcomz80/common/blktigerb2.rom",
+     "canonical_output": "Assets/capcomz80/common/blktigerb2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blktigerb2.zip",
+      "blktiger.zip"
+     ],
+     "sha256": "1863dda9e54873c5d9f8fbc27f88617bdb43a47786310b401df2cd06af6c4aa9",
+     "size": 991392
+    },
+    {
+     "title": "Black Tiger (US, Older)",
+     "output": "Assets/capcomz80/common/blktigera.rom",
+     "canonical_output": "Assets/capcomz80/common/blktigera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blktigera.zip",
+      "blktiger.zip"
+     ],
+     "sha256": "958054d0cba954b1f978de3728d5336ab3511aaa31b226a5df86661b8eda8e43",
+     "size": 991392
+    },
+    {
+     "title": "Black Tiger - Black Dragon (Mixed Bootleg)",
+     "output": "Assets/capcomz80/common/blktigerb3.rom",
+     "canonical_output": "Assets/capcomz80/common/blktigerb3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "blktigerb3.zip",
+      "blktiger.zip"
+     ],
+     "sha256": "491f73b8618bdbc3bc4fd844a29921b822d9df3167a77bf111cd6fdd0eeed0ef",
+     "size": 991392
+    },
+    {
+     "title": "Commando",
+     "output": "Assets/capcomz80/common/commando.rom",
+     "canonical_output": "Assets/capcomz80/common/commando.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "commando.zip"
+     ],
+     "sha256": "297ff940ef3e1e14aad7cd77bc9672ea7bf768b211e85d546314618755d4166d",
+     "size": 385184
+    },
+    {
+     "title": "Commando (Bootleg Set 1)",
+     "output": "Assets/capcomz80/common/commandob.rom",
+     "canonical_output": "Assets/capcomz80/common/commandob.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "commandob.zip",
+      "commando.zip"
+     ],
+     "sha256": "487a0c577f6fc38af4d9ec01401a9a4e65c47e8bc6b92ce508c85c96a1ad27bb",
+     "size": 385184
+    },
+    {
+     "title": "Commando (Bootleg Set 2)",
+     "output": "Assets/capcomz80/common/commandob2.rom",
+     "canonical_output": "Assets/capcomz80/common/commandob2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "commandob2.zip",
+      "commando.zip"
+     ],
+     "sha256": "273d02d0be114251b5501886ae1c4de6a094f04fd7df64fd6f091cba6f49104a",
+     "size": 385184
+    },
+    {
+     "title": "Commando (Bootleg Set 3)",
+     "output": "Assets/capcomz80/common/commandob3.rom",
+     "canonical_output": "Assets/capcomz80/common/commandob3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "commandob3.zip",
+      "commando.zip"
+     ],
+     "sha256": "297ff940ef3e1e14aad7cd77bc9672ea7bf768b211e85d546314618755d4166d",
+     "size": 385184
+    },
+    {
+     "title": "Commando (US Set 1)",
+     "output": "Assets/capcomz80/common/commandou.rom",
+     "canonical_output": "Assets/capcomz80/common/commandou.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "commandou.zip",
+      "commando.zip"
+     ],
+     "sha256": "646adbc1307c07df1a8aa9477e76296a02d86adea0fd6d43dcda035b47cd4883",
+     "size": 385184
+    },
+    {
+     "title": "Commando (US Set 2)",
+     "output": "Assets/capcomz80/common/commandou2.rom",
+     "canonical_output": "Assets/capcomz80/common/commandou2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "commandou2.zip",
+      "commando.zip"
+     ],
+     "sha256": "1466bab925e5688510f983b0fce85fe0608ccfca733a0827f31082b039e5ae48",
+     "size": 385184
+    },
+    {
+     "title": "Dyger",
+     "output": "Assets/capcomz80/common/dyger.rom",
+     "canonical_output": "Assets/capcomz80/common/dyger.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dyger.zip"
+     ],
+     "sha256": "5c4496c5cebb8ca78c9e0be712499b63296cd271252f204c1e72aa492bff7a32",
+     "size": 1007776
+    },
+    {
+     "title": "Dyger (Korea, Set 2)",
+     "output": "Assets/capcomz80/common/dygera.rom",
+     "canonical_output": "Assets/capcomz80/common/dygera.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dygera.zip",
+      "dyger.zip"
+     ],
+     "sha256": "41b35a9f8a865f36ed2e5834b17e96c5f79404f11aea4f06eb5d6d45918895b2",
+     "size": 1007776
+    },
+    {
+     "title": "Exed Exes",
+     "output": "Assets/capcomz80/common/exedexes.rom",
+     "canonical_output": "Assets/capcomz80/common/exedexes.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "exedexes.zip"
+     ],
+     "sha256": "edaea2b40b3f58d4431801d184b13dfafca479d9fe11eb9f2043b5af38293ee5",
+     "size": 286880
+    },
+    {
+     "title": "Fire Ball",
+     "output": "Assets/capcomz80/common/fball.rom",
+     "canonical_output": "Assets/capcomz80/common/fball.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "fball.zip"
+     ],
+     "sha256": "cbd0e85ce00599acc931423c46fed1290e1055138cbcb446401529d6b3860016",
+     "size": 1761440
+    },
+    {
+     "title": "Gun.Smoke",
+     "output": "Assets/capcomz80/common/gunsmoke.rom",
+     "canonical_output": "Assets/capcomz80/common/gunsmoke.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gunsmoke.zip"
+     ],
+     "sha256": "417c936c9c3728c1b4a30a564cfe7328a022fde2b8007761c58789ea963164ab",
+     "size": 745632
+    },
+    {
+     "title": "Gun.Smoke (Germany, 1985-11-15, Censored)",
+     "output": "Assets/capcomz80/common/gunsmokeg.rom",
+     "canonical_output": "Assets/capcomz80/common/gunsmokeg.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gunsmokeg.zip",
+      "gunsmoke.zip"
+     ],
+     "sha256": "31e6acc223db71dd8caf197136aaa3db485f3d98cc672b7474b9a87cd2bc5f0c",
+     "size": 745632
+    },
+    {
+     "title": "Gun.Smoke (Japan, 1985-11-15)",
+     "output": "Assets/capcomz80/common/gunsmokej.rom",
+     "canonical_output": "Assets/capcomz80/common/gunsmokej.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gunsmokej.zip",
+      "gunsmoke.zip"
+     ],
+     "sha256": "d166430ab18d865773b35c85eb17649ac15f2d5860232fe946a6522ed1bf47ed",
+     "size": 745632
+    },
+    {
+     "title": "Gun.Smoke (USA And Canada, 1985-11-15, Set 1)",
+     "output": "Assets/capcomz80/common/gunsmokeub.rom",
+     "canonical_output": "Assets/capcomz80/common/gunsmokeub.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gunsmokeub.zip",
+      "gunsmoke.zip"
+     ],
+     "sha256": "5adaaf17bbc4eb9a1444c712ef2e731837bfead7e74d4935a774a4e07604f876",
+     "size": 745632
+    },
+    {
+     "title": "Gun.Smoke (USA And Canada, 1985-11-15, Set 2)",
+     "output": "Assets/capcomz80/common/gunsmokeuc.rom",
+     "canonical_output": "Assets/capcomz80/common/gunsmokeuc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gunsmokeuc.zip",
+      "gunsmoke.zip"
+     ],
+     "sha256": "e893ee96eb2f8a51c7ab6079c233a12b1d93ef4c747c8938ab6803dd7b0e2552",
+     "size": 745632
+    },
+    {
+     "title": "Gun.Smoke (USA And Canada, 1986-01-20)",
+     "output": "Assets/capcomz80/common/gunsmokeua.rom",
+     "canonical_output": "Assets/capcomz80/common/gunsmokeua.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gunsmokeua.zip",
+      "gunsmoke.zip"
+     ],
+     "sha256": "4edbfe6fd3c4d67fd5ae9eb067d599b252a3c4504dbc5b1498051d3c0842eb97",
+     "size": 745632
+    },
+    {
+     "title": "Gun.Smoke (USA And Canada, 1986-04-08)",
+     "output": "Assets/capcomz80/common/gunsmokeu.rom",
+     "canonical_output": "Assets/capcomz80/common/gunsmokeu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gunsmokeu.zip",
+      "gunsmoke.zip"
+     ],
+     "sha256": "3ae83b1aa1716f9907fe8aa27962e6a4eb73224484171123b45d18958e6227e4",
+     "size": 745632
+    },
+    {
+     "title": "Gun.Smoke (World, 1985-11-15) (Bootleg)",
+     "output": "Assets/capcomz80/common/gunsmokeb.rom",
+     "canonical_output": "Assets/capcomz80/common/gunsmokeb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gunsmokeb.zip",
+      "gunsmoke.zip"
+     ],
+     "sha256": "05f91e82cfff0110525674e76b8dfc7f16b7095360f3c9e4d128c972b6abfe15",
+     "size": 745632
+    },
+    {
+     "title": "Hissatsu Buraiken (Japan, Bootleg)",
+     "output": "Assets/capcomz80/common/buraikenb.rom",
+     "canonical_output": "Assets/capcomz80/common/buraikenb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "buraikenb.zip",
+      "avengers.zip"
+     ],
+     "sha256": "1ccfaacf6da29253845a197761f058c15bb35be775125325f1ddc56483de8c83",
+     "size": 827552
+    },
+    {
+     "title": "Hissatsu Buraiken (Japan, Rev. A)",
+     "output": "Assets/capcomz80/common/buraiken.rom",
+     "canonical_output": "Assets/capcomz80/common/buraiken.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "buraiken.zip",
+      "avengers.zip"
+     ],
+     "sha256": "1dd6239b5589e8844aef66a2f0f2b9d31af4f0db32670235e5b1e1d494ea50c3",
+     "size": 827552
+    },
+    {
+     "title": "Hyper Dyne Side Arms",
+     "output": "Assets/capcomz80/common/sidearms.rom",
+     "canonical_output": "Assets/capcomz80/common/sidearms.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sidearms.zip"
+     ],
+     "sha256": "9fc9720f95f7949eedcc838870188a03834e5083096a72759bb751afe802daee",
+     "size": 778400
+    },
+    {
+     "title": "Hyper Dyne Side Arms (Japan, 861128)",
+     "output": "Assets/capcomz80/common/sidearmsj.rom",
+     "canonical_output": "Assets/capcomz80/common/sidearmsj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sidearmsj.zip",
+      "sidearms.zip"
+     ],
+     "sha256": "d0bd8f5538296e449b4731c21a247b290cc22147b0d1ee51168dc1cb73ce3da4",
+     "size": 778400
+    },
+    {
+     "title": "Hyper Dyne Side Arms (US, 861128)",
+     "output": "Assets/capcomz80/common/sidearmsur1.rom",
+     "canonical_output": "Assets/capcomz80/common/sidearmsur1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sidearmsur1.zip",
+      "sidearms.zip"
+     ],
+     "sha256": "7ea1cda4d170ff8219576aca24cd3f1bcadaf93e83cd606f36bd4ac09fc4ba9a",
+     "size": 778400
+    },
+    {
+     "title": "Hyper Dyne Side Arms (US, 861202)",
+     "output": "Assets/capcomz80/common/sidearmsu.rom",
+     "canonical_output": "Assets/capcomz80/common/sidearmsu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sidearmsu.zip",
+      "sidearms.zip"
+     ],
+     "sha256": "2428c2f2f32864c3251b81ddeeaba17f910b5029fb6ef4a836ced299dd2ba5fb",
+     "size": 778400
+    },
+    {
+     "title": "Legendary Wings",
+     "output": "Assets/capcomz80/common/lwings.rom",
+     "canonical_output": "Assets/capcomz80/common/lwings.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lwings.zip"
+     ],
+     "sha256": "1606e599b2d7bd26ab0d396b165d5750ae7981a6239819388cd720ef581178a5",
+     "size": 581792
+    },
+    {
+     "title": "Legendary Wings (Bootleg)",
+     "output": "Assets/capcomz80/common/lwingsb.rom",
+     "canonical_output": "Assets/capcomz80/common/lwingsb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lwingsb.zip",
+      "lwings.zip"
+     ],
+     "sha256": "0513b56e423a748483949eeff8bb9610f2280097b444b28cfebe6412c277197d",
+     "size": 581792
+    },
+    {
+     "title": "Legendary Wings (US)",
+     "output": "Assets/capcomz80/common/lwingsa.rom",
+     "canonical_output": "Assets/capcomz80/common/lwingsa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lwingsa.zip",
+      "lwings.zip"
+     ],
+     "sha256": "ecfcfd713cac4ca28884364376716b736e69d732a686e710c6e45e6bd49bd246",
+     "size": 581792
+    },
+    {
+     "title": "Mach-9 (Bootleg Of Vulgus)",
+     "output": "Assets/capcomz80/common/mach9.rom",
+     "canonical_output": "Assets/capcomz80/common/mach9.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mach9.zip",
+      "vulgus.zip"
+     ],
+     "sha256": "81cce5693ea20a3e89b26c1a182dc476fdf109d51f9550fc79a09125aa7bb74c",
+     "size": 286880
+    },
+    {
+     "title": "Mercenario (Bootleg Of Commando)",
+     "output": "Assets/capcomz80/common/mercenario.rom",
+     "canonical_output": "Assets/capcomz80/common/mercenario.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "mercenario.zip",
+      "commando.zip"
+     ],
+     "sha256": "43776dcbb6013bb499f72c4f8f58e1bc86e4b15d3552445bbe700bb42a9e5a8f",
+     "size": 385184
+    },
+    {
+     "title": "Pirate Ship Higemaru",
+     "output": "Assets/capcomz80/common/higemaru.rom",
+     "canonical_output": "Assets/capcomz80/common/higemaru.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "higemaru.zip"
+     ],
+     "sha256": "126d8bd70232f977a4a5a02958591b4c45fd8bfdc0a28b4c241fd5e6b8a96e2a",
+     "size": 196768
+    },
+    {
+     "title": "Savage Bees",
+     "output": "Assets/capcomz80/common/savgbees.rom",
+     "canonical_output": "Assets/capcomz80/common/savgbees.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "savgbees.zip",
+      "exedexes.zip"
+     ],
+     "sha256": "e0957a24f615468725277cd3cd5cfcd7481e8bfffc447348c92479e6ce5eda93",
+     "size": 286880
+    },
+    {
+     "title": "Section Z",
+     "output": "Assets/capcomz80/common/sectionz.rom",
+     "canonical_output": "Assets/capcomz80/common/sectionz.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sectionz.zip"
+     ],
+     "sha256": "cb9b59d523a8298b54c97e89d58f3fbcb2c51de57dc096ecfb21c101ff51f6be",
+     "size": 581792
+    },
+    {
+     "title": "Section Z (Japan, Rev. A)",
+     "output": "Assets/capcomz80/common/sectionza.rom",
+     "canonical_output": "Assets/capcomz80/common/sectionza.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sectionza.zip",
+      "sectionz.zip"
+     ],
+     "sha256": "2cf0f860e7bd1076dc5812708eee8f133b1e5a3576dd24d20f469eb6174e19b2",
+     "size": 581792
+    },
+    {
+     "title": "Senjou No Ookami (Japan)",
+     "output": "Assets/capcomz80/common/commandoj.rom",
+     "canonical_output": "Assets/capcomz80/common/commandoj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "commandoj.zip",
+      "commando.zip"
+     ],
+     "sha256": "51cffa626f66a8f66821899997717c1ef4c0f962f456becbbb11d585c1fb03ed",
+     "size": 385184
+    },
+    {
+     "title": "Space Invasion (Bootleg)",
+     "output": "Assets/capcomz80/common/sinvasnb.rom",
+     "canonical_output": "Assets/capcomz80/common/sinvasnb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sinvasnb.zip",
+      "commando.zip"
+     ],
+     "sha256": "0652febf78a983994582c295c3d00c32aa2d27051fdeaed61648943140d39ad5",
+     "size": 385184
+    },
+    {
+     "title": "Space Invasion (Europe)",
+     "output": "Assets/capcomz80/common/sinvasn.rom",
+     "canonical_output": "Assets/capcomz80/common/sinvasn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sinvasn.zip",
+      "commando.zip"
+     ],
+     "sha256": "3d6ffb957f38036c2613fd7241621a3f944e32976c22f0b5c4e037a4bd82c6f6",
+     "size": 385184
+    },
+    {
+     "title": "Supercharger 1942",
+     "output": "Assets/capcomz80/common/1942h.rom",
+     "canonical_output": "Assets/capcomz80/common/1942h.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "1942h.zip",
+      "1942.zip"
+     ],
+     "sha256": "f90b71c16dd380141135e566b4f51218cbdb26902e5e0c080ecb202e154ae22d",
+     "size": 295072
+    },
+    {
+     "title": "Tatakai No Banka (Japan)",
+     "output": "Assets/capcomz80/common/trojanj.rom",
+     "canonical_output": "Assets/capcomz80/common/trojanj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trojanj.zip",
+      "trojan.zip"
+     ],
+     "sha256": "49cc096d2cf48d48b24c8a6e726faeade4f37f9c5514c63f04812ede8ef446f5",
+     "size": 811168
+    },
+    {
+     "title": "Tatakai No Banka (Japan, Old Ver.)",
+     "output": "Assets/capcomz80/common/trojanjo.rom",
+     "canonical_output": "Assets/capcomz80/common/trojanjo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trojanjo.zip",
+      "trojan.zip"
+     ],
+     "sha256": "35c2c60f8109bc25a90a113af132f24a461981f65f2bf0ad710bba5aa6aca2ac",
+     "size": 811168
+    },
+    {
+     "title": "Trojan",
+     "output": "Assets/capcomz80/common/trojan.rom",
+     "canonical_output": "Assets/capcomz80/common/trojan.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trojan.zip"
+     ],
+     "sha256": "adadc05a4d73b3b9996b6690da148b5d87ec419b7b86322481e20512b07df9e7",
+     "size": 811168
+    },
+    {
+     "title": "Trojan (Bootleg)",
+     "output": "Assets/capcomz80/common/trojanb.rom",
+     "canonical_output": "Assets/capcomz80/common/trojanb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trojanb.zip",
+      "trojan.zip"
+     ],
+     "sha256": "06bdafdba802d224ea5a70bdf374db0b1e6c6acefc0b313347ff27a4a6dc8291",
+     "size": 811168
+    },
+    {
+     "title": "Trojan (Location Test)",
+     "output": "Assets/capcomz80/common/trojanlt.rom",
+     "canonical_output": "Assets/capcomz80/common/trojanlt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trojanlt.zip",
+      "trojan.zip"
+     ],
+     "sha256": "0f776ca2e859566a451d47d491af10fc095e9ebfc57bdeb684276a6f9973629c",
+     "size": 811168
+    },
+    {
+     "title": "Trojan (Romstar, Set 1)",
+     "output": "Assets/capcomz80/common/trojanr.rom",
+     "canonical_output": "Assets/capcomz80/common/trojanr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trojanr.zip",
+      "trojan.zip"
+     ],
+     "sha256": "8e39a70bd0b63795b8c721b09970aae1bc5aaf9a89a3559045898b4573fffca6",
+     "size": 811168
+    },
+    {
+     "title": "Trojan (Romstar, Set 2)",
+     "output": "Assets/capcomz80/common/trojanra.rom",
+     "canonical_output": "Assets/capcomz80/common/trojanra.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trojanra.zip",
+      "trojan.zip"
+     ],
+     "sha256": "59d8be79f92893b563a3516da7a5c4b60752ebc3c362c69a0c49568c1110e63f",
+     "size": 811168
+    },
+    {
+     "title": "Trojan (US Set 2)",
+     "output": "Assets/capcomz80/common/trojana.rom",
+     "canonical_output": "Assets/capcomz80/common/trojana.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "trojana.zip",
+      "trojan.zip"
+     ],
+     "sha256": "10d3b0d82773cd15a152e86871cc6b62c31c0f273e66c549dd17859a5057c3fb",
+     "size": 811168
+    },
+    {
+     "title": "Turtle Ship",
+     "output": "Assets/capcomz80/common/turtship.rom",
+     "canonical_output": "Assets/capcomz80/common/turtship.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "turtship.zip"
+     ],
+     "sha256": "11fdcf3b9927ba8616f8c11729c0d1f5aa5986cb015ec2126e9ae14f29c917f5",
+     "size": 1007776
+    },
+    {
+     "title": "Turtle Ship (Japan)",
+     "output": "Assets/capcomz80/common/turtshipj.rom",
+     "canonical_output": "Assets/capcomz80/common/turtshipj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "turtshipj.zip",
+      "turtship.zip"
+     ],
+     "sha256": "d794f00d0eee8890967b7df9146ad21bcf7301b42ca721980a40da6ea5dbf21e",
+     "size": 1007776
+    },
+    {
+     "title": "Turtle Ship (Korea)",
+     "output": "Assets/capcomz80/common/turtshipk.rom",
+     "canonical_output": "Assets/capcomz80/common/turtshipk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "turtshipk.zip",
+      "turtship.zip"
+     ],
+     "sha256": "74a58f054366bb5d886bce8ae56e8eb1fb72172ea9d787b1f0e65f12662f7570",
+     "size": 1007776
+    },
+    {
+     "title": "Turtle Ship (Korea, 88 - 9)",
+     "output": "Assets/capcomz80/common/turtshipkn.rom",
+     "canonical_output": "Assets/capcomz80/common/turtshipkn.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "turtshipkn.zip",
+      "turtship.zip"
+     ],
+     "sha256": "b6d264bae8c0ec3b29479db60c5dbc2732b54652dc8ad8ddb6aeb553c91684e5",
+     "size": 1007776
+    },
+    {
+     "title": "Turtle Ship (Korea, Older)",
+     "output": "Assets/capcomz80/common/turtshipko.rom",
+     "canonical_output": "Assets/capcomz80/common/turtshipko.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "turtshipko.zip",
+      "turtship.zip"
+     ],
+     "sha256": "531280e5339d58bed23b6b2fdd05b99f16ecb68ca74b618f0f8a061ac515b23c",
+     "size": 1007776
+    },
+    {
+     "title": "Twin Falcons",
+     "output": "Assets/capcomz80/common/twinfalc.rom",
+     "canonical_output": "Assets/capcomz80/common/twinfalc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twinfalc.zip"
+     ],
+     "sha256": "115d7cb41e572ff6cc93389f28f4bd8eb79c354b2dac5e1a7223dfd34ee926aa",
+     "size": 1024160
+    },
+    {
+     "title": "Vulgus",
+     "output": "Assets/capcomz80/common/vulgus.rom",
+     "canonical_output": "Assets/capcomz80/common/vulgus.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vulgus.zip"
+     ],
+     "sha256": "5992728dee3a061c0df2b84f5b5a933d6f192cde4586af5fb57de7de38b72dc2",
+     "size": 286880
+    },
+    {
+     "title": "Vulgus (Japan)",
+     "output": "Assets/capcomz80/common/vulgusj.rom",
+     "canonical_output": "Assets/capcomz80/common/vulgusj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vulgusj.zip",
+      "vulgus.zip"
+     ],
+     "sha256": "22fdb47771e4f9ce3dd6ff01de502f6c6358e352424255ee8a55ce38625b1036",
+     "size": 286880
+    },
+    {
+     "title": "Vulgus (Set 2)",
+     "output": "Assets/capcomz80/common/vulgusa.rom",
+     "canonical_output": "Assets/capcomz80/common/vulgusa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "vulgusa.zip",
+      "vulgus.zip"
+     ],
+     "sha256": "55332b0ab905ae9d8770046f2d06d6d0bd5137e6714733d059f1833676b7f80b",
+     "size": 286880
+    },
+    {
+     "title": "Whizz",
+     "output": "Assets/capcomz80/common/whizz.rom",
+     "canonical_output": "Assets/capcomz80/common/whizz.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "whizz.zip",
+      "twinfalc.zip"
+     ],
+     "sha256": "6e223695b15e8a6a3b391c338e4388807b08aef6a904981f0318c8090c977af4",
+     "size": 1024160
+    }
+   ],
+   "release_date": "2026-12-29",
+   "studio": "Capcom",
+   "description": "1942, 1943, Commando, Gun.Smoke, Legendary Wings, Black Tiger, Side Arms and more. 85 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "05f53db351ff9e229ee672dd2457f1ef3f5fd75274f17b1c7559f4ad4f9d58f8",
+   "artwork_size": 270888,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/capcomz80-05f53db351ff9e22.jpg"
   },
   {
    "id": "chack_n_pop",
@@ -34514,7 +36473,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T02:24:09.615088+00:00",
+ "generated_at": "2026-12-30T02:28:44.839003+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
