@@ -1,0 +1,16 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>World Cup '90 (European Hack, Different Title)</name>
+  <setname>twcup90bb</setname>
+  <rom index="0" zip="twcup90bb.zip|twcup90.zip"><part>0a 00 00 02 ff ff ff 7f ff ff ff ff 80 80 00 01 80 80 80 80 04 03 02 01 05 06 13 11 0c 0b 0a 09 0d 0e 14 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 80 01 00 00 08 00 80 09 00 80 0a 00 00 0b 00 00 0c 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="192a03dd" name="27c512.02" offset="0x0" length="0x8000" /><part crc="3d535e2f" name="27c512.04" /><part crc="3d317622" name="27c512.bin" offset="0x0" length="0x8000" /><part repeat="0x60000">00</part><part crc="192a03dd" name="27c512.02" offset="0x8000" length="0x8000" /><part crc="f54ff17a" name="27c512.03" /><part crc="9e421c4b" name="27c512.05" /><part crc="3d317622" name="27c512.bin" offset="0x8000" length="0x8000" /><interleave input="8" output="32">
+            <part crc="0c054481" name="27c256.06" offset="0x4000" length="0x4000" map="0001" />
+            <part crc="ebb3eb48" name="27256.08" offset="0x4000" length="0x4000" map="0010" />
+            <part crc="0923d9f6" name="27128.10" offset="0x0" length="0x4000" map="0100" />
+            <part crc="b8dec83e" name="27128k.20" offset="0x0" length="0x4000" map="1000" />
+        </interleave><interleave input="8" output="32">
+            <part crc="38c31817" name="ds40986_27c010.07" offset="0x0" length="0x20000" map="0001" />
+            <part crc="32e39e29" name="ds40986_27c010.09" offset="0x0" length="0x20000" map="0010" />
+            <part crc="5ccec796" name="ds40986_27c010.11" offset="0x0" length="0x20000" map="0100" />
+            <part crc="0c54a091" name="ds40986_27c010.21" offset="0x0" length="0x20000" map="1000" />
+        </interleave><interleave input="8" output="32"><part crc="516b6c09" name="27c512.18" offset="0x0" length="0x10000" map="0001" /><part crc="0da825f9" name="27c512.16" offset="0x0" length="0x10000" map="0010" /><part crc="26371c18" name="27c512.14" offset="0x0" length="0x10000" map="0100" /><part crc="6a828204" name="27c512.12" offset="0x0" length="0x10000" map="1000" /></interleave><interleave input="8" output="32"><part crc="f9df54f6" name="27c512.19" offset="0x0" length="0x10000" map="0001" /><part crc="c387c804" name="27c512.17" offset="0x0" length="0x10000" map="0010" /><part crc="77700f2d" name="27c512.15" offset="0x0" length="0x10000" map="0100" /><part crc="4706bad2" name="27c512.13" offset="0x0" length="0x10000" map="1000" /></interleave></rom>
+</misterromdescription>

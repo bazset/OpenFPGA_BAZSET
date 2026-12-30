@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Gridiron Fight</name>
+  <setname>gridiron</setname>
+  <rom index="0" zip="gridiron.zip"><part>04 00 00 03 ff ff 0f f0 ff ff ff ff 80 80 80 80 00 01 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 00 01 00 00 08 00 40 08 00 00 09 00 80 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="51612741" name="gfight1.bin" /><part crc="a678db48" name="gfight2.bin" /><part crc="8c227c33" name="gfight3.bin" /><part crc="8821415f" name="gfight4.bin" /><part crc="92ca3c07" name="gfight5.bin" /><part repeat="0x6C000">00</part><part crc="04390cca" name="gfight7.bin" /><part crc="5de6a70f" name="gfight8.bin" /><part crc="eac9dc16" name="gfight9.bin" /><part crc="61d0690f" name="gfight10.bin" /><part crc="80b09c03" name="gfight11.bin" /><part crc="1b615eae" name="gfight12.bin" /><part crc="d05d463d" name="gfight6.bin" /><part repeat="0x4000">00</part></rom>
+</misterromdescription>

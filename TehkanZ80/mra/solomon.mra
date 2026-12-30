@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Solomon's Key</name>
+  <setname>solomon</setname>
+  <rom index="0" zip="solomon.zip"><part>05 00 00 01 00 00 00 02 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 06 05 00 00 0c 0b 09 0a 0e 0d 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 08 00 00 09 00 00 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="645eb0f3" name="6.3f" /><part crc="1bf5c482" name="7.3h" offset="0x4000" length="0x4000" /><part crc="1bf5c482" name="7.3h" offset="0x0" length="0x4000" /><part repeat="0x3000">00</part><part crc="0a6cdefc" name="8.3jk" offset="0x0" length="0x1000" /><part crc="fa6e562e" name="1.3jk" /><part repeat="0x6C000">00</part><part crc="b371291c" name="12.3t" /><part crc="6f94d2af" name="11.3r" /><part crc="8310c2a1" name="10.3p" /><part crc="ab7e6c42" name="9.3m" /><part crc="80fa2be3" name="2.5lm" /><part crc="236106b4" name="3.6lm" /><part crc="088fe5d9" name="4.7lm" /><part crc="8366232a" name="5.8lm" /></rom>
+</misterromdescription>

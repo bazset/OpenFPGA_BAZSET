@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Pinball Action (Tecfri, Without External Display)</name>
+  <setname>pbactiont2</setname>
+  <rom index="0" zip="pbactiont2.zip|pbaction.zip"><part>07 90 00 00 00 00 00 40 00 ff ff ff 80 80 80 00 01 80 80 80 07 00 08 05 06 00 00 00 0f 00 10 0d 0e 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 a0 00 ff ff ff 00 00 08 00 60 08 00 60 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="01d8b452" name="16.p7" /><part crc="8a7ad290" name="15.n7" /><part crc="d7d77c67" name="14.l7" /><part crc="8b69b933" name="1.e3" /><part repeat="0x74000">00</part><part crc="9a74a8e1" name="7.s6" /><part crc="5ca6ad3c" name="8.s7" /><part crc="9f00b757" name="9.s8" /><part crc="21efe866" name="2.j5" /><part crc="7f984c80" name="3.j6" /><part crc="df69e51b" name="4.j7" /><part crc="0094cb8b" name="5.j8" /><part crc="d1795ef5" name="11.c7" /><part crc="f28df203" name="12.d7" /><part crc="af6e9817" name="13.f7" /></rom>
+</misterromdescription>

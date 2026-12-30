@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**70 released · 1 development / experimental · 71 total**
+**71 released · 1 development / experimental · 72 total**
 
 </div>
 
@@ -89,6 +89,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Technos 6502](../Technos6502/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.118 ns worst slack); not every set individually verified; high scores are not saved; no DIP switch menu; Dock and players 2 to 4 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos6502/Technos6502_Pocket.zip) |
 | [Technos 68000 Multicore](../Technos68K/) | Released | 1.0.0 | Horizontal | Owner-tested; timing passes (+1.127 ns worst setup slack); not every set individually verified; Dock and players 3 and 4 not verified; high scores are not saved; no DIP switch menu | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos68K/Technos68K_Pocket.zip) |
 | [Technos 6809](../Technos6809/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.319 ns worst setup slack); not every set individually verified; no pause; high scores are not saved; DIP switches are raw bit flips; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos6809/Technos6809_Pocket.zip) |
+| [Tehkan Z80 Multicore](../TehkanZ80/) | Released | 1.0.0 | Mixed | Owner-tested on Analogue Pocket; timing passes; not every set individually verified on hardware; Silk Worm (World, Conversion) is not included; trackball games use the D-pad or a docked left stick; no save file, so high scores are not kept; no mouse, screen flip or cabinet artwork; no DIP switch menu; player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/TehkanZ80/TehkanZ80_Pocket.zip) |
 | [The Berlin Wall](../The_Berlin_Wall/) | 🟢 Released | 1.0.0 (B01/P013) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Berlin_Wall/BerlinWall_Pocket.zip) |
 | [The Outfoxies](../The_Outfoxies/) | Released | 1.0.1 (P002) | Horizontal | Owner-tested P002; internal timing passes at four corners, +0.109 ns worst setup slack; memory timing uses assumed board delays; Dock and extra players not verified; high scores and settings are not saved | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/Outfoxies_Pocket.zip) |
 | [Toaplan 68k Multicore](../Toaplan68K/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.446 ns worst setup slack); not every set individually verified; high scores are not saved; no DIP switch menu; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toaplan68K/Toaplan68K_Pocket.zip) |
@@ -180,6 +181,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Technos 6502](../Technos6502/) | 26 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos6502/BAZSET_Technos6502_ROM_Builder.exe) - [MRAs](../Technos6502/mra/README.md) | Assets/technos6502/common/ |
 | [Technos 68000 Multicore](../Technos68K/) | 33 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos68K/BAZSET_Technos68K_ROM_Builder.exe) &middot; [MRAs](../Technos68K/mra/README.md) | Assets/technos68k/common/ |
 | [Technos 6809](../Technos6809/) | 36 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Technos6809/BAZSET_Technos6809_ROM_Builder.exe) · [MRAs](../Technos6809/mra/README.md) | Assets/technos6809/common/ |
+| [Tehkan Z80 Multicore](../TehkanZ80/) | 61 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/TehkanZ80/BAZSET_TehkanZ80_ROM_Builder.exe) - [MRAs](../TehkanZ80/mra/README.md) | Assets/tehkanz80/common/ |
 | [The Berlin Wall](../The_Berlin_Wall/) | `berlwall.zip` (World) | [Guide](../The_Berlin_Wall/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [The Outfoxies](../The_Outfoxies/) | outfxies.zip + namcoc75.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/The_Outfoxies/BAZSET_Outfoxies_ROM_Builder.exe) · [MRAs](../The_Outfoxies/mra/README.md) | Assets/outfoxies/common/ |
 | [Toaplan 68k Multicore](../Toaplan68K/) | 74 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Toaplan68K/BAZSET_Toaplan68K_ROM_Builder.exe) · [MRAs](../Toaplan68K/mra/README.md) | Assets/toaplan68k/common/ |

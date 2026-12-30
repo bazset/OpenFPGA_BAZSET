@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>All American Football (Tecmo, Japan)</name>
+  <setname>aafootb</setname>
+  <rom index="0" zip="aafootb.zip|gridiron.zip"><part>04 00 00 03 ff ff 0f f0 ff ff ff ff 80 80 80 80 00 01 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 00 09 00 80 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ef88d54b" name="1.3a" /><part crc="80c72ab4" name="2.3b" /><part crc="e19b8779" name="3.3c" /><part crc="e4d6522e" name="4.9c" /><part crc="92ca3c07" name="6.9p" /><part repeat="0x68000">00</part><part crc="04390cca" name="10.8t" /><part crc="39d6f81e" name="8.5h" /><part crc="9afaed21" name="7.5d" offset="0x0" length="0x4000" /><part crc="7f62eafa" name="9.8m" /><part crc="d05d463d" name="5.4p" /><part repeat="0x4000">00</part></rom>
+</misterromdescription>

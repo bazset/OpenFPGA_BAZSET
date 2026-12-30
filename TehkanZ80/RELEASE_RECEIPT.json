@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstreams",
+  "owner_hardware_result": "Owner: T01 test pack, \"this core works perfect\" on Analogue Pocket (2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.TehkanZ80/tz1.rbf_r": "56d934b25451a1e379edb7caa4f506327b84180cb0a245c9ea1bfd12a1a75337",
+    "Cores/bazset.TehkanZ80/tz2.rbf_r": "8a0efafcbae645ba7fcf3368f80a8ec41bb7b3da21b6e73c88dd9107afbb2b83",
+    "Cores/bazset.TehkanZ80/tz3.rbf_r": "8470bfa61c0815278c7d8eac4136d0dcb035a8c13561b1f3d7ff0ecbc5e2bab2",
+    "Cores/bazset.TehkanZ80/tz4.rbf_r": "a8dfc8add57ecd9628deb8625d5d47e8777c0e7d5c10e4338266120f80cee273",
+    "Cores/bazset.TehkanZ80/tz5.rbf_r": "b29669e50f95738f0ab4b94b94f8268b0b996fc5a06d95bf10eb621ded19e0e3"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, menu art and icon, licence folder, MRA recipes; ROMs removed",
+  "zip_sha256": "fa05ae66fd15a2fdedbab07b9c6dd1744135ef71b2fa97b03e744dd7807af3a6",
+  "zip_bytes": 3558318,
+  "builder_sha256": "e3738bedaf4adf0b8ba9a1bacae5e82a616f230431eacd65503805994e17ece7",
+  "rom_outputs_verified": 61,
+  "mra_sets": 61,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_slack_ns": {
+    "tz1": 0.109,
+    "tz2": 0.128,
+    "tz3": 0.124,
+    "tz4": 0.129,
+    "tz5": 0.042
+  },
+  "permissions": "Upstream by RodimusFVC, permissive licence in source header; permission to BAZSET confirmed by the owner.",
+  "not_done": [
+    "Golden Rule 63 evidence gate"
+  ]
+}

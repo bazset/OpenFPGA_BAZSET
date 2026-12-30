@@ -1,0 +1,669 @@
+{
+ "game": "Tehkan Z80 Multicore",
+ "publisher": "Tehkan / Tecmo and others",
+ "core_version": "1.0.0",
+ "mame_version": "0.289",
+ "asset_directory": "Assets/tehkanz80/common",
+ "variants": [
+  {
+   "title": "Back Fire",
+   "output": "backfirt.rom",
+   "archives": [
+    "backfirt.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"backfirt.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 00 40 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 06 05 00 00 00 00 00 00 0c 0b 0a 09 00 00 00 00 0e 0d 00 00 00 00 00 00 14 13 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 c0 0d 00 c0 11 00 c0 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0ab3bd4d\" name=\"4.5s\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"eb932b62\" name=\"3.5j\" /><part repeat=\"0x6C000\">00</part><part crc=\"0ab3bd4d\" name=\"4.5s\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"150b6949\" name=\"5.6s\" /><part crc=\"08ce729f\" name=\"2.3j\" /><part crc=\"8c7138bb\" name=\"10.1p\" /><part crc=\"6c03c476\" name=\"11.2p\" /><part crc=\"0bc84b4b\" name=\"12.3p\" /><part crc=\"ec149ec3\" name=\"13.4p\" /><part crc=\"409df64b\" name=\"14.1s\" /><part crc=\"6e4052c9\" name=\"15.2s\" /><part crc=\"2b6cc20e\" name=\"16.3s\" /><part crc=\"afea5323\" name=\"17.4s\" /><part crc=\"c8c25e45\" name=\"6.2c\" /><part crc=\"25fb6a57\" name=\"7.2d\" /><part crc=\"6bccac4e\" name=\"8.2e\" /><part crc=\"566a99b8\" name=\"9.2h\" /><part crc=\"7d25ad01\" name=\"1.6b\" /></rom>",
+   "size": 1458336,
+   "sha256": "7d78404bd3a6f4772a610dc7af6e1162d2385c3000793bd52557a0b2e21e4490"
+  },
+  {
+   "title": "Baluba-Louk No Densetsu",
+   "output": "baluba.rom",
+   "archives": [
+    "baluba.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"baluba.zip\"><part>01 94 00 00 00 00 00 c0 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 80 00 00 a0 00 ff ff ff 00 00 08 00 30 08 00 90 08 00 f0 08 00 20 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0e2ebe32\" name=\"0\" /><part crc=\"cde97076\" name=\"1\" /><part crc=\"441fbc64\" name=\"2\" /><part crc=\"68db8300\" name=\"07b.bin\" /><part repeat=\"0x75FE0\">00</part><part crc=\"3dda0d84\" name=\"15\" /><part crc=\"3ebc79d8\" name=\"16\" /><part crc=\"c4430deb\" name=\"17\" /><part crc=\"90f88c43\" name=\"9\" /><part crc=\"ab117070\" name=\"10\" /><part crc=\"e13b44b0\" name=\"11\" /><part crc=\"a6541c8d\" name=\"12\" /><part crc=\"afccdd18\" name=\"13\" /><part crc=\"69542e65\" name=\"14\" /><part crc=\"31e97ef9\" name=\"8\" /><part crc=\"5915c5e2\" name=\"7\" /><part crc=\"ad6881da\" name=\"6\" /><part crc=\"3b6b6e96\" name=\"5\" /><part crc=\"dd954124\" name=\"4\" /><part crc=\"7ac24983\" name=\"3\" /></rom>",
+   "size": 647328,
+   "sha256": "d9e050c63f6f19e3bb9aa447f8ed98d4891d0bae793c3656ffeaf83aa7d12b99"
+  },
+  {
+   "title": "Bomb Jack",
+   "output": "bombjack.rom",
+   "archives": [
+    "bombjack.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"bombjack.zip\"><part>02 90 00 00 00 00 f0 c0 50 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 e0 00 00 00 08 00 30 08 00 90 08 00 b0 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 50 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"c668dc30\" name=\"09_j01b.bin\" /><part crc=\"52a1e5fb\" name=\"10_l01b.bin\" /><part crc=\"b68a062a\" name=\"11_m01b.bin\" /><part crc=\"1d3ecee5\" name=\"12_n01b.bin\" /><part repeat=\"0x4000\">00</part><part crc=\"70e0244d\" name=\"13.1r\" /><part crc=\"8407917d\" name=\"01_h03t.3h\" /><part repeat=\"0x70000\">00</part><part crc=\"9f0470d5\" name=\"03_e08t.bin\" /><part crc=\"81ec12e6\" name=\"04_h08t.bin\" /><part crc=\"e87ec8b1\" name=\"05_k08t.bin\" /><part crc=\"51eebd89\" name=\"06_l08t.bin\" /><part crc=\"9dd98e9d\" name=\"07_n08t.bin\" /><part crc=\"3155ee7d\" name=\"08_r08t.bin\" /><part crc=\"398d4a02\" name=\"02_p04t.bin\" offset=\"0x0\" length=\"0x1000\" /><part crc=\"398d4a02\" name=\"02_p04t.bin\" offset=\"0x0\" length=\"0x1000\" /><part crc=\"94694097\" name=\"16_m07b.bin\" /><part crc=\"013f58f2\" name=\"15_l07b.bin\" /><part crc=\"101c858d\" name=\"14_j07b.bin\" /></rom>",
+   "size": 594080,
+   "sha256": "ab59dcf268c9c9972f808d6209abc134900b3bbf8967afa4e7b17748d06fc9b4"
+  },
+  {
+   "title": "Calorie Kun Vs Moguranian",
+   "output": "calorie.rom",
+   "archives": [
+    "calorie.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"calorie.zip\"><part>03 01 00 00 00 00 00 30 40 ff ff ff 80 80 80 00 01 80 80 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 c0 00 00 00 08 00 60 08 00 20 09 00 40 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 40 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ade792c1\" name=\"epr10072.1j\" /><part crc=\"b53e109f\" name=\"epr10073.1k\" /><part crc=\"a08da685\" name=\"epr10074.1m\" /><part crc=\"ca547036\" name=\"epr10075.4d\" /><part repeat=\"0x70000\">00</part><part crc=\"5984ea44\" name=\"epr10082.5r\" /><part crc=\"e2d45dd8\" name=\"epr10081.4r\" /><part crc=\"42edfcfe\" name=\"epr10080.3r\" /><part crc=\"5b8eecce\" name=\"epr10078.7d\" /><part crc=\"01bcb609\" name=\"epr10077.6d\" /><part crc=\"b1529782\" name=\"epr10076.5d\" /><part crc=\"3c61a42c\" name=\"epr10079.8d\" /><part crc=\"5f55527a\" name=\"epr10071.7m\" /><part crc=\"97f35a23\" name=\"epr10070.7k\" /><part crc=\"c0c3deaf\" name=\"epr10069.7j\" /></rom>",
+   "size": 655520,
+   "sha256": "027bf30a2914c9695b13d1d76843aea36d2e26c3116e6e56812a14f8495de5a3"
+  },
+  {
+   "title": "Gemini Wing",
+   "output": "gemini.rom",
+   "archives": [
+    "gemini.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gemini.zip\"><part>06 90 00 01 f0 f0 f0 f0 f0 00 00 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 06 05 00 00 00 00 00 00 0b 0c 0a 09 00 00 00 00 0e 0d 00 00 00 00 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 c0 0d 00 c0 11 00 c0 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ce71e27a\" name=\"4-5s\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"9bc79596\" name=\"gw03-5h.rom\" /><part repeat=\"0x6C000\">00</part><part crc=\"ce71e27a\" name=\"4-5s\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"216784a9\" name=\"5-6s\" /><part crc=\"7acc8d35\" name=\"gw02-3h.rom\" /><part crc=\"5e84cd4f\" name=\"gw10-1n.rom\" /><part crc=\"08b458e1\" name=\"gw11-2na.rom\" /><part crc=\"229c9714\" name=\"gw12-2nb.rom\" /><part crc=\"c5dfaf47\" name=\"gw13-3n.rom\" /><part crc=\"9c10e5b5\" name=\"gw14-1r.rom\" /><part crc=\"4cd18cfa\" name=\"gw15-2ra.rom\" /><part crc=\"f911c7be\" name=\"gw16-2rb.rom\" /><part crc=\"79a9ce25\" name=\"gw17-3r.rom\" /><part crc=\"4ea51631\" name=\"gw06-1c.rom\" /><part crc=\"da42637e\" name=\"gw07-1d.rom\" /><part crc=\"0b4e8d70\" name=\"gw08-1f.rom\" /><part crc=\"b65c5e4c\" name=\"gw09-1h.rom\" /><part crc=\"d78afa05\" name=\"gw01-6a.rom\" /></rom>",
+   "size": 1458336,
+   "sha256": "1e7fcdcf929c09886d20c905a0c9b102b7fe87f8100e7f2d674fec1d63d11083"
+  },
+  {
+   "title": "Gridiron Fight",
+   "output": "gridiron.rom",
+   "archives": [
+    "gridiron.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gridiron.zip\"><part>04 00 00 03 ff ff 0f f0 ff ff ff ff 80 80 80 80 00 01 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 00 01 00 00 08 00 40 08 00 00 09 00 80 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"51612741\" name=\"gfight1.bin\" /><part crc=\"a678db48\" name=\"gfight2.bin\" /><part crc=\"8c227c33\" name=\"gfight3.bin\" /><part crc=\"8821415f\" name=\"gfight4.bin\" /><part crc=\"92ca3c07\" name=\"gfight5.bin\" /><part repeat=\"0x6C000\">00</part><part crc=\"04390cca\" name=\"gfight7.bin\" /><part crc=\"5de6a70f\" name=\"gfight8.bin\" /><part crc=\"eac9dc16\" name=\"gfight9.bin\" /><part crc=\"61d0690f\" name=\"gfight10.bin\" /><part crc=\"80b09c03\" name=\"gfight11.bin\" /><part crc=\"1b615eae\" name=\"gfight12.bin\" /><part crc=\"d05d463d\" name=\"gfight6.bin\" /><part repeat=\"0x4000\">00</part></rom>",
+   "size": 655520,
+   "sha256": "51fdb5fdfddda76c42afb5dfeaf7ccb8c0857f9642e3674d5b3012a0b71e6431"
+  },
+  {
+   "title": "Lovely Cards",
+   "output": "lvcards.rom",
+   "archives": [
+    "lvcards.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"lvcards.zip\"><part>0b 04 00 03 ff ff ff ff ff ff ff ff 80 80 80 00 01 80 80 80 16 32 00 00 00 00 08 07 20 03 01 04 21 05 06 00 00 02 00 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 e0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0c5fbf05\" name=\"lc1.bin\" /><part crc=\"deb54548\" name=\"lc2.bin\" /><part repeat=\"0x6000\">00</part><part crc=\"45c2bea9\" name=\"lc3.bin\" /><part crc=\"dd705389\" name=\"lc4.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"ddd1e3e5\" name=\"lc5.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"2991a6ec\" name=\"lc6.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"f1b84c56\" name=\"lc7.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"dd705389\" name=\"lc4.bin\" offset=\"0x2000\" length=\"0x2000\" /><part crc=\"ddd1e3e5\" name=\"lc5.bin\" offset=\"0x2000\" length=\"0x2000\" /><part crc=\"2991a6ec\" name=\"lc6.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"f1b84c56\" name=\"lc7.bin\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x22000\">00</part><part crc=\"0c2ead4a\" name=\"3.7c\" /><part crc=\"f4bc51e2\" name=\"2.7b\" /><part crc=\"e40f2363\" name=\"1.7a\" /></rom>",
+   "size": 263072,
+   "sha256": "7b3b5cd1a7f53a4f21eac8cd34ec6498f7868449237f6f86a170ff333c461ee7"
+  },
+  {
+   "title": "Pinball Action",
+   "output": "pbaction.rom",
+   "archives": [
+    "pbaction.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"pbaction.zip\"><part>07 90 00 00 00 00 00 40 00 ff ff ff 80 80 80 00 01 80 80 80 07 00 08 05 06 00 00 00 0f 00 10 0d 0e 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 a0 00 ff ff ff 00 00 08 00 60 08 00 60 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8d6dcaae\" name=\"b-p7.bin\" /><part crc=\"d54d5402\" name=\"b-n7.bin\" /><part crc=\"e7412d68\" name=\"b-l7.bin\" /><part crc=\"0e53a91f\" name=\"a-e3.bin\" /><part repeat=\"0x74000\">00</part><part crc=\"9a74a8e1\" name=\"a-s6.bin\" /><part crc=\"5ca6ad3c\" name=\"a-s7.bin\" /><part crc=\"9f00b757\" name=\"a-s8.bin\" /><part crc=\"21efe866\" name=\"a-j5.bin\" /><part crc=\"7f984c80\" name=\"a-j6.bin\" /><part crc=\"df69e51b\" name=\"a-j7.bin\" /><part crc=\"0094cb8b\" name=\"a-j8.bin\" /><part crc=\"d1795ef5\" name=\"b-c7.bin\" /><part crc=\"f28df203\" name=\"b-d7.bin\" /><part crc=\"af6e9817\" name=\"b-f7.bin\" /></rom>",
+   "size": 639136,
+   "sha256": "7fd050939ebb837015b929a8e508556473d8e4e8b3fdb0a217ef397c19aec0d5"
+  },
+  {
+   "title": "Pontoon",
+   "output": "ponttehk.rom",
+   "archives": [
+    "ponttehk.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"ponttehk.zip\"><part>0b 04 00 03 ff ff 9f bf f6 ff ff ff 00 80 80 01 02 80 80 80 00 32 33 34 35 36 00 00 00 00 00 07 06 05 08 20 00 00 12 11 17 00 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 00 04 00 60 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff bf f6 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"1f8c1b38\" name=\"ponttehk.001\" /><part crc=\"befb4f48\" name=\"ponttehk.002\" /><part crc=\"a6a91b3d\" name=\"ponttehk.003\" /><part crc=\"976ed924\" name=\"ponttehk.004\" /><part crc=\"2b8e8ca7\" name=\"ponttehk.005\" /><part crc=\"6bc23965\" name=\"ponttehk.006\" /><part repeat=\"0x8000\">00</part><part repeat=\"0x2A000\">00</part><part crc=\"4623b7f3\" name=\"pon24s10.003\" /><part crc=\"117e1b67\" name=\"pon24s10.002\" /><part crc=\"c64ecee8\" name=\"pon24s10.001\" /></rom>",
+   "size": 263072,
+   "sha256": "c99066553e36db7ff4390ff5c63c492a4295c9216a4b9531f66e287782c88843"
+  },
+  {
+   "title": "Rygar",
+   "output": "rygar.rom",
+   "archives": [
+    "rygar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rygar.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 40 80 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 05 06 32 00 00 00 00 00 0c 0b 0a 09 00 00 00 00 0d 0e 00 00 00 00 00 00 14 13 12 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 00 08 00 c0 08 00 40 09 00 40 0b 00 40 0d 00 40 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"062cd55d\" name=\"5.5p\" /><part crc=\"7ac5191b\" name=\"cpu_5m.bin\" /><part crc=\"e4a2fa87\" name=\"cpu_4h.bin\" /><part repeat=\"0x76000\">00</part><part crc=\"ed76d606\" name=\"cpu_5j.bin\" /><part crc=\"4d482fb6\" name=\"cpu_8k.bin\" /><part crc=\"9eae5f8e\" name=\"vid_6p.bin\" /><part crc=\"5a10a396\" name=\"vid_6o.bin\" /><part crc=\"7b12cf3f\" name=\"vid_6n.bin\" /><part crc=\"3cea7eaa\" name=\"vid_6l.bin\" /><part crc=\"9840edd8\" name=\"vid_6f.bin\" /><part crc=\"ff65e074\" name=\"vid_6e.bin\" /><part crc=\"89868c85\" name=\"vid_6c.bin\" /><part crc=\"35389a7b\" name=\"vid_6b.bin\" /><part crc=\"aba6db9e\" name=\"vid_6k.bin\" /><part crc=\"ae1f2ed6\" name=\"vid_6j.bin\" /><part crc=\"46d9e7df\" name=\"vid_6h.bin\" /><part crc=\"45839c9a\" name=\"vid_6g.bin\" /><part crc=\"3cc98c5a\" name=\"cpu_1f.bin\" /></rom>",
+   "size": 1015968,
+   "sha256": "867fdf231e227cb3d4a1db39d9ee1880271bc6810fc1ba59eefa62ddac7508dc"
+  },
+  {
+   "title": "Senjyo",
+   "output": "senjyo.rom",
+   "archives": [
+    "senjyo.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"senjyo.zip\"><part>01 94 00 00 00 00 00 c0 43 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 a0 00 ff ff ff 00 00 08 00 30 08 00 80 08 00 d0 08 00 00 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 43 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"b1f3544d\" name=\"08m_05t.bin\" /><part crc=\"e34468a8\" name=\"08k_04t.bin\" /><part crc=\"c33aedee\" name=\"08j_03t.bin\" /><part crc=\"0ef4db9e\" name=\"08f_02t.bin\" /><part crc=\"c1c24455\" name=\"02h_01t.bin\" /><part crc=\"68db8300\" name=\"07b.bin\" /><part repeat=\"0x75FE0\">00</part><part crc=\"0c875994\" name=\"08h_08b.bin\" /><part crc=\"497bea8e\" name=\"08f_07b.bin\" /><part crc=\"4ef69b00\" name=\"08d_06b.bin\" /><part crc=\"0d3e00fb\" name=\"05n_16m.bin\" /><part repeat=\"0x1000\">00</part><part crc=\"93442213\" name=\"05k_15m.bin\" offset=\"0x0\" length=\"0x1000\" /><part repeat=\"0x1000\">00</part><part crc=\"93442213\" name=\"05k_15m.bin\" offset=\"0x1000\" length=\"0x1000\" /><part crc=\"d50fced3\" name=\"07n_18m.bin\" /><part repeat=\"0x1000\">00</part><part crc=\"10c3a5f0\" name=\"07k_17m.bin\" offset=\"0x0\" length=\"0x1000\" /><part repeat=\"0x1000\">00</part><part crc=\"10c3a5f0\" name=\"07k_17m.bin\" offset=\"0x1000\" length=\"0x1000\" /><part crc=\"54cb8126\" name=\"09n_20m.bin\" /><part crc=\"373e047c\" name=\"09k_19m.bin\" /><part crc=\"40127efd\" name=\"08p_13b.bin\" /><part crc=\"42648ffa\" name=\"08s_14b.bin\" /><part crc=\"ccc4680b\" name=\"08m_11b.bin\" /><part crc=\"742fafed\" name=\"08n_12b.bin\" /><part crc=\"1ee63b5c\" name=\"08j_09b.bin\" /><part crc=\"a9f41ec9\" name=\"08k_10b.bin\" /></rom>",
+   "size": 639136,
+   "sha256": "9c6233a6c2b70cc9739e16a57eb4c937efdcd15bcdcbb1701e799796c96af27e"
+  },
+  {
+   "title": "Silk Worm",
+   "output": "silkworm.rom",
+   "archives": [
+    "silkworm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"silkworm.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 80 30 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 06 05 07 00 00 00 00 00 0b 0c 0a 09 00 00 00 00 0e 0d 0f 00 00 00 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 c0 0d 00 c0 11 00 c0 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 30 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"a5277cce\" name=\"4.5s\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"b589f587\" name=\"3.5j\" /><part repeat=\"0x6C000\">00</part><part crc=\"a5277cce\" name=\"4.5s\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"a6c7bb51\" name=\"5.6s\" /><part crc=\"e80a1cd9\" name=\"2.3j\" /><part crc=\"8c7138bb\" name=\"10.1p\" /><part crc=\"6c03c476\" name=\"11.12p\" /><part crc=\"bb0f568f\" name=\"12.2p\" /><part crc=\"773ad0a4\" name=\"13.3p\" /><part crc=\"409df64b\" name=\"14.1s\" /><part crc=\"6e4052c9\" name=\"15.12s\" /><part crc=\"9292ed63\" name=\"16.2s\" /><part crc=\"3fa4563d\" name=\"17.3s\" /><part crc=\"1138d159\" name=\"6.1c\" /><part crc=\"d96214f7\" name=\"7.1d\" /><part crc=\"0494b38e\" name=\"8.1f\" /><part crc=\"8ce3cdf5\" name=\"9.1h\" /><part crc=\"5b553644\" name=\"1.6b\" /></rom>",
+   "size": 1458336,
+   "sha256": "8d249d36820e87ac6aadcb014ef9dac6f78a062ec01a3291482faaba25a3b885"
+  },
+  {
+   "title": "Solomon's Key",
+   "output": "solomon.rom",
+   "archives": [
+    "solomon.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"solomon.zip\"><part>05 00 00 01 00 00 00 02 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 06 05 00 00 0c 0b 09 0a 0e 0d 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 08 00 00 09 00 00 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"645eb0f3\" name=\"6.3f\" /><part crc=\"1bf5c482\" name=\"7.3h\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"1bf5c482\" name=\"7.3h\" offset=\"0x0\" length=\"0x4000\" /><part repeat=\"0x3000\">00</part><part crc=\"0a6cdefc\" name=\"8.3jk\" offset=\"0x0\" length=\"0x1000\" /><part crc=\"fa6e562e\" name=\"1.3jk\" /><part repeat=\"0x6C000\">00</part><part crc=\"b371291c\" name=\"12.3t\" /><part crc=\"6f94d2af\" name=\"11.3r\" /><part crc=\"8310c2a1\" name=\"10.3p\" /><part crc=\"ab7e6c42\" name=\"9.3m\" /><part crc=\"80fa2be3\" name=\"2.5lm\" /><part crc=\"236106b4\" name=\"3.6lm\" /><part crc=\"088fe5d9\" name=\"4.7lm\" /><part crc=\"8366232a\" name=\"5.8lm\" /></rom>",
+   "size": 721056,
+   "sha256": "2ad4e61ffb47f8a0c0474a1bed54f07ad3044ff0c79df08dae6e757f103b1920"
+  },
+  {
+   "title": "Star Force",
+   "output": "starforc.rom",
+   "archives": [
+    "starforc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"starforc.zip\"><part>01 94 00 00 00 00 00 c0 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 80 00 00 a0 00 ff ff ff 00 00 08 00 30 08 00 90 08 00 f0 08 00 20 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8ba27691\" name=\"3.3p\" /><part crc=\"0fc4d2d6\" name=\"2.3mn\" /><part crc=\"2735bb22\" name=\"1.3hj\" /><part crc=\"68db8300\" name=\"07b.bin\" /><part repeat=\"0x75FE0\">00</part><part crc=\"f4803339\" name=\"7.2fh\" /><part crc=\"96979684\" name=\"8.3fh\" /><part crc=\"eead1d5c\" name=\"9.3fh\" /><part crc=\"c3bda12f\" name=\"15.10jk\" /><part crc=\"9e9384fe\" name=\"14.9jk\" /><part crc=\"84603285\" name=\"13.8jk\" /><part crc=\"fdd9e38b\" name=\"12.10de\" /><part crc=\"668aea14\" name=\"11.9de\" /><part crc=\"c62a19c1\" name=\"10.8de\" /><part crc=\"6455c3ad\" name=\"18.10pq\" /><part crc=\"68c60d0f\" name=\"17.9pq\" /><part crc=\"ce20b469\" name=\"16.8pq\" /><part crc=\"5468a21d\" name=\"6.10lm\" /><part crc=\"f71717f8\" name=\"5.9lm\" /><part crc=\"dd9d68a4\" name=\"4.8lm\" /></rom>",
+   "size": 647328,
+   "sha256": "7ced351a3210538ad8024bfc4ea05e87bce55da05f07c6383526b17135137c4c"
+  },
+  {
+   "title": "Tecmo World Cup '90",
+   "output": "twcup90.rom",
+   "archives": [
+    "twcup90.zip",
+    "ym2608.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90.zip|ym2608.zip\"><part>09 00 00 01 ff ff fc ff 7f ff ff ff 80 80 80 00 01 80 80 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 40 01 00 00 08 00 80 09 00 c0 0a 00 c0 0b 00 c0 0f 00 c0 13 00 c0 17 00 c0 1b 00 c0 1d 00 e0 1d 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"4a1affbc\" name=\"ic87_01.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0x0\" length=\"0xC000\" /><part repeat=\"0x68000\">00</part><part crc=\"847d439c\" name=\"ic95_02.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"1ac02b3b\" name=\"ic56_03.bin\" /><part crc=\"c5219426\" name=\"ic85_07v.bin\" /><part crc=\"8fa1a1ff\" name=\"ic86_08v.bin\" /><part crc=\"99f8841c\" name=\"ic90_09v.bin\" /><part crc=\"8232093d\" name=\"ic87_10v.bin\" /><part crc=\"188d3789\" name=\"ic91_11v.bin\" /><interleave input=\"8\" output=\"16\"><part crc=\"da1fe922\" name=\"ic50_12v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"499dfb1b\" name=\"ic60_14v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><interleave input=\"8\" output=\"16\"><part crc=\"9ad03c2c\" name=\"ic54_13v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"d8ea5c81\" name=\"ic65_15v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><part crc=\"2fd692ed\" name=\"ic82_06.bin\" /><part crc=\"23c9e0d8\" name=\"ym2608_adpcm_rom.bin\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0xC000\" length=\"0x4000\" /></rom>",
+   "size": 1974432,
+   "sha256": "b0b48ece5e97577ea69d6d4bf2bd63b084fdf9e90613b7d708e30d873747b03f"
+  },
+  {
+   "title": "Tee'd Off",
+   "output": "teedoff.rom",
+   "archives": [
+    "teedoff.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"teedoff.zip\"><part>04 94 00 03 ff ff 0f f0 bf ff ff ff 80 80 80 80 00 01 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0e18f6ee\" name=\"1_m5m27c128_dip28.4a\" /><part crc=\"70635a77\" name=\"2_m5m27c128_dip28.4b\" /><part crc=\"2c765def\" name=\"3_m5m27c128_dip28.4d\" /><part crc=\"a21315bf\" name=\"4_hn27256g@dip28.9c\" /><part crc=\"f87a43f5\" name=\"6_m5m27c128_dip28.8r\" /><part repeat=\"0x68000\">00</part><part crc=\"4f44622c\" name=\"12_m5m27c128_dip28.8u\" /><part crc=\"363bd1ba\" name=\"8_hn27256g_dip28.5j\" /><part crc=\"6583fa5b\" name=\"7_hn27256g_dip28.5e\" /><part crc=\"1ec00cb5\" name=\"11_hn27256g_dip28.8m\" /><part crc=\"a14347f0\" name=\"9_hn27256g_dip28.8j\" /><part crc=\"90141093\" name=\"5_m5m27c256k_dip28.4r\" /></rom>",
+   "size": 704672,
+   "sha256": "302550767c72d7506529870b824b40abb6cb67d69ab97dd47aa0a44589177f90"
+  },
+  {
+   "title": "Tehkan World Cup",
+   "output": "tehkanwc.rom",
+   "archives": [
+    "tehkanwc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tehkanwc.zip\"><part>04 00 00 03 ff ff 0f ff ff ff ff ff 80 80 80 00 01 02 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"34d6d5ff\" name=\"twc-1.bin\" /><part crc=\"7017a221\" name=\"twc-2.bin\" /><part crc=\"8b662902\" name=\"twc-3.bin\" /><part crc=\"70a9f883\" name=\"twc-4.bin\" /><part crc=\"e3112be2\" name=\"twc-6.bin\" /><part repeat=\"0x68000\">00</part><part crc=\"a9e274f8\" name=\"twc-12.bin\" /><part crc=\"055a5264\" name=\"twc-8.bin\" /><part crc=\"59faebe7\" name=\"twc-7.bin\" /><part crc=\"669389fc\" name=\"twc-11.bin\" /><part crc=\"347ef108\" name=\"twc-9.bin\" /><part crc=\"444b5544\" name=\"twc-5.bin\" /><part repeat=\"0x4000\">00</part></rom>",
+   "size": 704672,
+   "sha256": "cf9a270f39aa51979111bf1bf1d0cf80ffd00c4ed47edc2194602080093e0b65"
+  },
+  {
+   "title": "Back Fire (Tecmo, Bootleg)",
+   "output": "backfirtb.rom",
+   "archives": [
+    "backfirtb.zip",
+    "backfirt.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"backfirtb.zip|backfirt.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 00 40 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 06 05 00 00 00 00 00 00 0c 0b 0a 09 00 00 00 00 0e 0d 00 00 00 00 00 00 14 13 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 06 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 c0 0d 00 40 11 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0ab3bd4d\" name=\"b5-e3.bin\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"9b2ac54f\" name=\"b2-e10.bin\" /><part repeat=\"0x6C000\">00</part><part crc=\"0ab3bd4d\" name=\"b5-e3.bin\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"150b6949\" name=\"b4-f3.bin\" /><part crc=\"08ce729f\" name=\"b3-c10.bin\" /><part crc=\"8c7138bb\" name=\"b13-p1.bin\" /><part crc=\"6c03c476\" name=\"b12-p2.bin\" /><part crc=\"0bc84b4b\" name=\"b11-p2.bin\" /><part crc=\"ec149ec3\" name=\"b10-p3.bin\" /><part crc=\"409df64b\" name=\"b17-s1.bin\" /><part crc=\"6e4052c9\" name=\"b16-s2.bin\" /><part crc=\"2b6cc20e\" name=\"b15-s2.bin\" /><part crc=\"4d29637a\" name=\"b14-s3.bin\" /><part crc=\"c8c25e45\" name=\"b6-c2.bin\" /><part crc=\"25fb6a57\" name=\"b7-d2.bin\" /><part crc=\"6bccac4e\" name=\"b8-e2.bin\" /><part crc=\"566a99b8\" name=\"b9-h2.bin\" /></rom>",
+   "size": 1392800,
+   "sha256": "7148174fb294e352e77a75d6262c6f28c1564b9fcfc4d4180888b81ea34936bf"
+  },
+  {
+   "title": "Bomb Jack (Bootleg)",
+   "output": "bombjackbl.rom",
+   "archives": [
+    "bombjackbl.zip",
+    "bombjack.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"bombjackbl.zip|bombjack.zip\"><part>02 90 00 00 00 00 f0 c0 50 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 e0 00 00 00 08 00 30 08 00 90 08 00 b0 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 50 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"c668dc30\" name=\"09.bin\" /><part crc=\"52a1e5fb\" name=\"10.bin\" /><part crc=\"b68a062a\" name=\"11.bin\" /><part crc=\"0f4d0726\" name=\"12.bin\" /><part repeat=\"0x4000\">00</part><part crc=\"9740f99b\" name=\"13.bin\" /><part crc=\"8407917d\" name=\"01.bin\" /><part repeat=\"0x70000\">00</part><part crc=\"9f0470d5\" name=\"03.bin\" /><part crc=\"81ec12e6\" name=\"04.bin\" /><part crc=\"e87ec8b1\" name=\"05.bin\" /><part crc=\"51eebd89\" name=\"06.bin\" /><part crc=\"9dd98e9d\" name=\"07.bin\" /><part crc=\"3155ee7d\" name=\"08.bin\" /><part crc=\"398d4a02\" name=\"02.bin\" offset=\"0x0\" length=\"0x1000\" /><part crc=\"398d4a02\" name=\"02.bin\" offset=\"0x0\" length=\"0x1000\" /><part crc=\"94694097\" name=\"16.bin\" /><part crc=\"013f58f2\" name=\"15.bin\" /><part crc=\"101c858d\" name=\"14.bin\" /></rom>",
+   "size": 594080,
+   "sha256": "32783decc172677a0ed251342d44c0d85b867718fd1f5d3fb265cdd88990a98e"
+  },
+  {
+   "title": "Bomb Jack (Earlier)",
+   "output": "bombjack2.rom",
+   "archives": [
+    "bombjack2.zip",
+    "bombjack.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"bombjack2.zip|bombjack.zip\"><part>02 90 00 00 00 00 f0 c0 50 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 e0 00 00 00 08 00 30 08 00 90 08 00 b0 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 50 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"c668dc30\" name=\"09_j01b.bin\" /><part crc=\"52a1e5fb\" name=\"10_l01b.bin\" /><part crc=\"b68a062a\" name=\"11_m01b.bin\" /><part crc=\"1d3ecee5\" name=\"12_n01b.bin\" /><part repeat=\"0x4000\">00</part><part crc=\"bcafdd29\" name=\"13_r01b.bin\" /><part crc=\"8407917d\" name=\"01_h03t.bin\" /><part repeat=\"0x70000\">00</part><part crc=\"9f0470d5\" name=\"03_e08t.bin\" /><part crc=\"81ec12e6\" name=\"04_h08t.bin\" /><part crc=\"e87ec8b1\" name=\"05_k08t.bin\" /><part crc=\"51eebd89\" name=\"06_l08t.bin\" /><part crc=\"9dd98e9d\" name=\"07_n08t.bin\" /><part crc=\"3155ee7d\" name=\"08_r08t.bin\" /><part crc=\"398d4a02\" name=\"02_p04t.bin\" offset=\"0x0\" length=\"0x1000\" /><part crc=\"398d4a02\" name=\"02_p04t.bin\" offset=\"0x0\" length=\"0x1000\" /><part crc=\"94694097\" name=\"16_m07b.bin\" /><part crc=\"013f58f2\" name=\"15_l07b.bin\" /><part crc=\"101c858d\" name=\"14_j07b.bin\" /></rom>",
+   "size": 594080,
+   "sha256": "8a933e05cf8f0844223cd7661d9ad5f62d10b7fd1147ae0bda22a11a814b99b8"
+  },
+  {
+   "title": "Bomb Jack (Tecfri, Spain)",
+   "output": "bombjackt.rom",
+   "archives": [
+    "bombjackt.zip",
+    "bombjack.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"bombjackt.zip|bombjack.zip\"><part>02 90 00 00 00 00 f0 c0 50 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 e0 00 00 00 08 00 60 08 00 c0 08 00 e0 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 50 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"4b59a3bb\" name=\"9.1j\" /><part crc=\"0a32506a\" name=\"12.1n\" /><part repeat=\"0x4000\">00</part><part crc=\"964ac5c5\" name=\"13.1r\" /><part crc=\"8407917d\" name=\"1.6h\" /><part repeat=\"0x70000\">00</part><part crc=\"54e1dac1\" name=\"3.1e\" /><part crc=\"05e428ab\" name=\"4.1h\" /><part crc=\"f282f29a\" name=\"5.1k\" /><part crc=\"51eebd89\" name=\"6.1l\" /><part crc=\"9dd98e9d\" name=\"7.1n\" /><part crc=\"3155ee7d\" name=\"8.1r\" /><part crc=\"de796158\" name=\"2.5n\" /><part crc=\"94694097\" name=\"16.7m\" /><part crc=\"013f58f2\" name=\"15.7k\" /><part crc=\"101c858d\" name=\"14.7j\" /></rom>",
+   "size": 606368,
+   "sha256": "890d5568a119674f380e21feb76592cfd39ef7caf6166ee112cd3a4aba8ccebd"
+  },
+  {
+   "title": "Calorie Kun Vs Moguranian (Bootleg)",
+   "output": "calorieb.rom",
+   "archives": [
+    "calorieb.zip",
+    "calorie.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"calorieb.zip|calorie.zip\"><part>03 01 00 00 00 00 00 30 40 ff ff ff 80 80 80 00 01 80 80 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 80 01 00 00 08 00 60 08 00 20 09 00 40 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 40 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"cf5fa69e\" name=\"12.bin\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"52e7263f\" name=\"13.bin\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"a08da685\" name=\"epr10074.1m\" /><part repeat=\"0x4000\">00</part><part crc=\"cf5fa69e\" name=\"12.bin\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"52e7263f\" name=\"13.bin\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"ca547036\" name=\"epr10075.4d\" /><part repeat=\"0x64000\">00</part><part crc=\"5984ea44\" name=\"epr10082.5r\" /><part crc=\"e2d45dd8\" name=\"epr10081.4r\" /><part crc=\"42edfcfe\" name=\"epr10080.3r\" /><part crc=\"5b8eecce\" name=\"epr10078.7d\" /><part crc=\"01bcb609\" name=\"epr10077.6d\" /><part crc=\"b1529782\" name=\"epr10076.5d\" /><part crc=\"3c61a42c\" name=\"epr10079.8d\" /><part crc=\"5f55527a\" name=\"epr10071.7m\" /><part crc=\"97f35a23\" name=\"epr10070.7k\" /><part crc=\"c0c3deaf\" name=\"epr10069.7j\" /></rom>",
+   "size": 655520,
+   "sha256": "25a784e578fa7a3107a55a831168549f6a511ab5cc59790c247b2012cbb3a2dc"
+  },
+  {
+   "title": "Gemini Wing (Bootleg)",
+   "output": "geminib.rom",
+   "archives": [
+    "geminib.zip",
+    "gemini.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"geminib.zip|gemini.zip\"><part>06 90 00 00 f0 f0 f0 f0 f0 00 00 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 06 05 00 00 00 00 00 00 0b 0c 0a 09 00 00 00 00 0e 0d 00 00 00 00 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 c0 0d 00 c0 11 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"cd79c5b3\" name=\"g-2.6d\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"9bc79596\" name=\"gw03-5h.rom\" /><part repeat=\"0x6C000\">00</part><part crc=\"cd79c5b3\" name=\"g-2.6d\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"5a6947a9\" name=\"gw05-6s.rom\" /><part crc=\"7acc8d35\" name=\"gw02-3h.rom\" /><part crc=\"5e84cd4f\" name=\"gw10-1n.rom\" /><part crc=\"08b458e1\" name=\"gw11-2na.rom\" /><part crc=\"229c9714\" name=\"gw12-2nb.rom\" /><part crc=\"c5dfaf47\" name=\"gw13-3n.rom\" /><part crc=\"9c10e5b5\" name=\"gw14-1r.rom\" /><part crc=\"4cd18cfa\" name=\"gw15-2ra.rom\" /><part crc=\"f911c7be\" name=\"gw16-2rb.rom\" /><part crc=\"79a9ce25\" name=\"gw17-3r.rom\" /><part crc=\"4ea51631\" name=\"gw06-1c.rom\" /><part crc=\"da42637e\" name=\"gw07-1d.rom\" /><part crc=\"0b4e8d70\" name=\"gw08-1f.rom\" /><part crc=\"b65c5e4c\" name=\"gw09-1h.rom\" /></rom>",
+   "size": 1425568,
+   "sha256": "e13b5b7fff9e3a6924e5d24282cd875a71eec85f3b5ba580860c3e3d7e2284fd"
+  },
+  {
+   "title": "Gemini Wing (Japan)",
+   "output": "geminij.rom",
+   "archives": [
+    "geminij.zip",
+    "gemini.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"geminij.zip|gemini.zip\"><part>06 90 00 01 f0 f0 f0 f0 f0 00 00 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 06 05 00 00 00 00 00 00 0b 0c 0a 09 00 00 00 00 0e 0d 00 00 00 00 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 c0 0d 00 c0 11 00 c0 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ff9de855\" name=\"gw04-5s.rom\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"9bc79596\" name=\"gw03-5h.rom\" /><part repeat=\"0x6C000\">00</part><part crc=\"ff9de855\" name=\"gw04-5s.rom\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"5a6947a9\" name=\"gw05-6s.rom\" /><part crc=\"7acc8d35\" name=\"gw02-3h.rom\" /><part crc=\"5e84cd4f\" name=\"gw10-1n.rom\" /><part crc=\"08b458e1\" name=\"gw11-2na.rom\" /><part crc=\"229c9714\" name=\"gw12-2nb.rom\" /><part crc=\"c5dfaf47\" name=\"gw13-3n.rom\" /><part crc=\"9c10e5b5\" name=\"gw14-1r.rom\" /><part crc=\"4cd18cfa\" name=\"gw15-2ra.rom\" /><part crc=\"f911c7be\" name=\"gw16-2rb.rom\" /><part crc=\"79a9ce25\" name=\"gw17-3r.rom\" /><part crc=\"4ea51631\" name=\"gw06-1c.rom\" /><part crc=\"da42637e\" name=\"gw07-1d.rom\" /><part crc=\"0b4e8d70\" name=\"gw08-1f.rom\" /><part crc=\"b65c5e4c\" name=\"gw09-1h.rom\" /><part crc=\"d78afa05\" name=\"gw01-6a.rom\" /></rom>",
+   "size": 1458336,
+   "sha256": "01d225126cbc56e126b08b4025a43c185e299f2409603fa2f40b84bb7d09e0c2"
+  },
+  {
+   "title": "All American Football (Tecmo, Japan)",
+   "output": "aafootb.rom",
+   "archives": [
+    "aafootb.zip",
+    "gridiron.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"aafootb.zip|gridiron.zip\"><part>04 00 00 03 ff ff 0f f0 ff ff ff ff 80 80 80 80 00 01 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 00 09 00 80 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ef88d54b\" name=\"1.3a\" /><part crc=\"80c72ab4\" name=\"2.3b\" /><part crc=\"e19b8779\" name=\"3.3c\" /><part crc=\"e4d6522e\" name=\"4.9c\" /><part crc=\"92ca3c07\" name=\"6.9p\" /><part repeat=\"0x68000\">00</part><part crc=\"04390cca\" name=\"10.8t\" /><part crc=\"39d6f81e\" name=\"8.5h\" /><part crc=\"9afaed21\" name=\"7.5d\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"7f62eafa\" name=\"9.8m\" /><part crc=\"d05d463d\" name=\"5.4p\" /><part repeat=\"0x4000\">00</part></rom>",
+   "size": 655520,
+   "sha256": "911495e3d56a49aee168bb246a4dc9ad5fd394dcf25053ab0159ee382f2347e3"
+  },
+  {
+   "title": "Lovely Cards (Encrypted)",
+   "output": "lvcardsa.rom",
+   "archives": [
+    "lvcardsa.zip",
+    "lvcards.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"lvcardsa.zip|lvcards.zip\"><part>0b 04 00 03 ff ff ff ff ff ff ff ff 80 80 80 00 01 80 80 80 16 32 00 00 00 00 08 07 20 03 01 04 21 05 06 00 00 02 00 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 05 00 00 00 00 00 04 00 e0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"81a25f70\" name=\"1.l4\" /><part crc=\"d1c72fc2\" name=\"2.k4\" /><part repeat=\"0x6000\">00</part><part crc=\"45cb4b4f\" name=\"3.h4\" /><part crc=\"dd705389\" name=\"4.f4\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"60841508\" name=\"5.d4\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"2991a6ec\" name=\"6.c4\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"f1b84c56\" name=\"7.a4\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"dd705389\" name=\"4.f4\" offset=\"0x2000\" length=\"0x2000\" /><part crc=\"60841508\" name=\"5.d4\" offset=\"0x2000\" length=\"0x2000\" /><part crc=\"2991a6ec\" name=\"6.c4\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"f1b84c56\" name=\"7.a4\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x22000\">00</part><part crc=\"c8ddd9d8\" name=\"7052.c7\" /><part crc=\"a7f37cb0\" name=\"7052.b7\" /><part crc=\"dcb970fd\" name=\"7052.a7\" /></rom>",
+   "size": 263072,
+   "sha256": "c85f99e0a916ff194755954b3d2b19fa3f80bb99d2aad31fc11c41613f53c9b1"
+  },
+  {
+   "title": "Lovely Poker",
+   "output": "lvpoker.rom",
+   "archives": [
+    "lvpoker.zip",
+    "lvcards.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"lvpoker.zip|lvcards.zip\"><part>0b 04 00 03 ff ff 1f bf f6 ff ff ff 80 80 80 00 01 80 80 80 16 32 33 34 00 36 08 07 20 03 01 04 21 05 06 37 00 02 11 12 17 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 04 00 e0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf f6 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ecfefa91\" name=\"lp1.bin\" /><part crc=\"06d5484f\" name=\"lp2.bin\" /><part repeat=\"0x6000\">00</part><part crc=\"05e17de8\" name=\"lp3.bin\" /><part crc=\"04fd2a6b\" name=\"lp4.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"9b5b531c\" name=\"lp5.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"2991a6ec\" name=\"lc6.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"217e9cfb\" name=\"lp7.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"04fd2a6b\" name=\"lp4.bin\" offset=\"0x2000\" length=\"0x2000\" /><part crc=\"9b5b531c\" name=\"lp5.bin\" offset=\"0x2000\" length=\"0x2000\" /><part crc=\"2991a6ec\" name=\"lc6.bin\" offset=\"0x0\" length=\"0x2000\" /><part crc=\"217e9cfb\" name=\"lp7.bin\" offset=\"0x0\" length=\"0x2000\" /><part repeat=\"0x22000\">00</part><part crc=\"0c2ead4a\" name=\"3.7c\" /><part crc=\"f4bc51e2\" name=\"2.7b\" /><part crc=\"e40f2363\" name=\"1.7a\" /></rom>",
+   "size": 263072,
+   "sha256": "f2036152386d52aac2e2573f3899a0ac570ed94343d1fcbff46d97628efebbe4"
+  },
+  {
+   "title": "Pinball Action (Set 2, Encrypted)",
+   "output": "pbaction2.rom",
+   "archives": [
+    "pbaction2.zip",
+    "pbaction.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"pbaction2.zip|pbaction.zip\"><part>07 90 00 00 00 00 00 40 00 ff ff ff 80 80 80 00 01 80 80 80 07 00 08 05 06 00 00 00 0f 00 10 0d 0e 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 06 00 00 00 00 c0 00 ff ff ff 00 00 08 00 60 08 00 60 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"f17a62eb\" name=\"14.bin\" /><part crc=\"ec3c64c6\" name=\"12.bin\" /><part crc=\"c93c851e\" name=\"13.bin\" /><part crc=\"8b69b933\" name=\"pba1.bin\" /><part repeat=\"0x72000\">00</part><part crc=\"9a74a8e1\" name=\"a-s6.bin\" /><part crc=\"5ca6ad3c\" name=\"a-s7.bin\" /><part crc=\"9f00b757\" name=\"a-s8.bin\" /><part crc=\"21efe866\" name=\"a-j5.bin\" /><part crc=\"7f984c80\" name=\"a-j6.bin\" /><part crc=\"df69e51b\" name=\"a-j7.bin\" /><part crc=\"0094cb8b\" name=\"a-j8.bin\" /><part crc=\"d1795ef5\" name=\"b-c7.bin\" /><part crc=\"f28df203\" name=\"b-d7.bin\" /><part crc=\"af6e9817\" name=\"b-f7.bin\" /></rom>",
+   "size": 639136,
+   "sha256": "c3de341ead2fad3a6265f143f22a43bafda76781f5da7eb347b5db886ea03322"
+  },
+  {
+   "title": "Pinball Action (Set 3, Encrypted)",
+   "output": "pbaction3.rom",
+   "archives": [
+    "pbaction3.zip",
+    "pbaction.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"pbaction3.zip|pbaction.zip\"><part>07 90 00 00 00 00 00 40 00 ff ff ff 80 80 80 00 01 80 80 80 07 00 08 05 06 00 00 00 0f 00 10 0d 0e 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 03 00 00 00 00 c0 00 ff ff ff 00 00 08 00 60 08 00 60 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"c8e81ece\" name=\"pinball_09.bin\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"04b56c7c\" name=\"pinball_10.bin\" /><part crc=\"8b69b933\" name=\"pinball_01.bin\" /><part repeat=\"0x72000\">00</part><part crc=\"9a74a8e1\" name=\"pinball_06.bin\" /><part crc=\"5ca6ad3c\" name=\"pinball_07.bin\" /><part crc=\"9f00b757\" name=\"pinball_08.bin\" /><part crc=\"01ba32c9\" name=\"pinball_02.bin\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"f605ae40\" name=\"pinball_03.bin\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"9e23a780\" name=\"pinball_04.bin\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"c9a4dfea\" name=\"pinball_05.bin\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"d1795ef5\" name=\"pinball_14.bin\" /><part crc=\"f28df203\" name=\"pinball_13.bin\" /><part crc=\"af6e9817\" name=\"pinball_12.bin\" /></rom>",
+   "size": 639136,
+   "sha256": "d5e218b40ab95e0bc467093339211e7232c8bf286b2e3ad17e48eca4a0365e6a"
+  },
+  {
+   "title": "Pinball Action (Set 4, Encrypted)",
+   "output": "pbaction4.rom",
+   "archives": [
+    "pbaction4.zip",
+    "pbaction.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"pbaction4.zip|pbaction.zip\"><part>07 90 00 00 00 00 00 40 00 ff ff ff 80 80 80 00 01 80 80 80 07 00 08 05 06 00 00 00 0f 00 10 0d 0e 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 03 00 00 00 00 a0 00 ff ff ff 00 00 08 00 60 08 00 60 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ad20b360\" name=\"p16.bin\" /><part crc=\"057acfe3\" name=\"c15.bin\" /><part crc=\"e7412d68\" name=\"p14.bin\" /><part crc=\"8b69b933\" name=\"p1.bin\" /><part repeat=\"0x74000\">00</part><part crc=\"9a74a8e1\" name=\"p7.bin\" /><part crc=\"5ca6ad3c\" name=\"p8.bin\" /><part crc=\"9f00b757\" name=\"p9.bin\" /><part crc=\"21efe866\" name=\"p2.bin\" /><part crc=\"7f984c80\" name=\"p3.bin\" /><part crc=\"df69e51b\" name=\"p4.bin\" /><part crc=\"0094cb8b\" name=\"p5.bin\" /><part crc=\"d1795ef5\" name=\"p11.bin\" /><part crc=\"f28df203\" name=\"p12.bin\" /><part crc=\"af6e9817\" name=\"p13.bin\" /></rom>",
+   "size": 639136,
+   "sha256": "abab630ca037500b4ff0cd84f2b79ef67a12d388bae836691dbb9ace19468a3c"
+  },
+  {
+   "title": "Pinball Action (Tecfri, With External Display)",
+   "output": "pbactiont.rom",
+   "archives": [
+    "pbactiont.zip",
+    "pbaction.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"pbactiont.zip|pbaction.zip\"><part>07 90 00 00 00 00 00 40 00 ff ff ff 80 80 80 00 01 80 80 80 07 00 08 05 06 00 00 00 0f 00 10 0d 0e 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 a0 00 00 c0 00 00 00 08 00 60 08 00 60 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"4a239ebd\" name=\"pba16.bin\" /><part crc=\"3afef03a\" name=\"pba15.bin\" /><part crc=\"c0a98c8a\" name=\"pba14.bin\" /><part crc=\"8b69b933\" name=\"pba1.bin\" /><part crc=\"2734ae60\" name=\"pba17.bin\" /><part repeat=\"0x70000\">00</part><part crc=\"9a74a8e1\" name=\"a-s6.bin\" /><part crc=\"5ca6ad3c\" name=\"a-s7.bin\" /><part crc=\"9f00b757\" name=\"a-s8.bin\" /><part crc=\"21efe866\" name=\"a-j5.bin\" /><part crc=\"7f984c80\" name=\"a-j6.bin\" /><part crc=\"df69e51b\" name=\"a-j7.bin\" /><part crc=\"0094cb8b\" name=\"a-j8.bin\" /><part crc=\"d1795ef5\" name=\"b-c7.bin\" /><part crc=\"f28df203\" name=\"b-d7.bin\" /><part crc=\"af6e9817\" name=\"b-f7.bin\" /></rom>",
+   "size": 639136,
+   "sha256": "ac32fd6a2d4c10bb760ba7d2e1863289924427f261a7c8341f881617ed00d007"
+  },
+  {
+   "title": "Pinball Action (Tecfri, Without External Display)",
+   "output": "pbactiont2.rom",
+   "archives": [
+    "pbactiont2.zip",
+    "pbaction.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"pbactiont2.zip|pbaction.zip\"><part>07 90 00 00 00 00 00 40 00 ff ff ff 80 80 80 00 01 80 80 80 07 00 08 05 06 00 00 00 0f 00 10 0d 0e 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 a0 00 ff ff ff 00 00 08 00 60 08 00 60 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"01d8b452\" name=\"16.p7\" /><part crc=\"8a7ad290\" name=\"15.n7\" /><part crc=\"d7d77c67\" name=\"14.l7\" /><part crc=\"8b69b933\" name=\"1.e3\" /><part repeat=\"0x74000\">00</part><part crc=\"9a74a8e1\" name=\"7.s6\" /><part crc=\"5ca6ad3c\" name=\"8.s7\" /><part crc=\"9f00b757\" name=\"9.s8\" /><part crc=\"21efe866\" name=\"2.j5\" /><part crc=\"7f984c80\" name=\"3.j6\" /><part crc=\"df69e51b\" name=\"4.j7\" /><part crc=\"0094cb8b\" name=\"5.j8\" /><part crc=\"d1795ef5\" name=\"11.c7\" /><part crc=\"f28df203\" name=\"12.d7\" /><part crc=\"af6e9817\" name=\"13.f7\" /></rom>",
+   "size": 639136,
+   "sha256": "7269d1f83b2cab203597bfb693374d61eaf3755a59fe15533f08ed12a5d54c30"
+  },
+  {
+   "title": "Pac-Man (Bootleg On World Cup '90 Hardware)",
+   "output": "pac90.rom",
+   "archives": [
+    "pac90.zip",
+    "puckman.zip",
+    "ym2608.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"pac90.zip|puckman.zip|ym2608.zip\"><part>09 90 00 01 ff ff ff c9 ff ff ff ff 80 80 80 00 01 80 80 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 80 00 00 40 01 ff ff ff 00 00 08 00 40 09 ff ff ff ff ff ff 00 40 0a 00 40 0b 00 40 0c 00 40 0e 00 60 0e 00 00 00 c9 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8af34306\" name=\"rom1.ic87\" /><part crc=\"bc9bfdf2\" name=\"rom2.ic67\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"1c4d17fd\" name=\"rom3.ic54\" offset=\"0x0\" length=\"0xC000\" /><part repeat=\"0x60000\">00</part><part crc=\"bc9bfdf2\" name=\"rom2.ic67\" offset=\"0xC000\" length=\"0x4000\" /><part repeat=\"0x10000\">00</part><part crc=\"70941a50\" name=\"char.ic85\" /><interleave input=\"8\" output=\"16\">\n            <part crc=\"190852ea\" name=\"sprite1.ic50\" offset=\"0x0\" length=\"0x10000\" map=\"01\" />\n            <part crc=\"33effbea\" name=\"sprite2.ic60\" offset=\"0x0\" length=\"0x10000\" map=\"10\" />\n        </interleave><part crc=\"abc61f3d\" name=\"voice.ic82\" /><part repeat=\"0x10000\">00</part><part crc=\"23c9e0d8\" name=\"ym2608_adpcm_rom.bin\" /><part crc=\"1c4d17fd\" name=\"rom3.ic54\" offset=\"0xC000\" length=\"0x4000\" /></rom>",
+   "size": 958624,
+   "sha256": "0dd723505b316b35d67748ee4d35edf75ee76b29fea154f0a97426034a2be8c0"
+  },
+  {
+   "title": "Argus No Senshi (Japan Set 1)",
+   "output": "rygarj.rom",
+   "archives": [
+    "rygarj.zip",
+    "rygar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rygarj.zip|rygar.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 40 80 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 05 06 32 00 00 00 00 00 0c 0b 0a 09 00 00 00 00 0d 0e 00 00 00 00 00 00 14 13 12 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 00 08 00 c0 08 00 40 09 00 40 0b 00 40 0d 00 40 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"b39698ba\" name=\"cpuj_5p.bin\" /><part crc=\"3f180979\" name=\"cpuj_5m.bin\" /><part crc=\"e4a2fa87\" name=\"cpu_4h.bin\" /><part repeat=\"0x76000\">00</part><part crc=\"69e44e8f\" name=\"cpuj_5j.bin\" /><part crc=\"45047707\" name=\"cpuj_8k.bin\" /><part crc=\"9eae5f8e\" name=\"vid_6p.bin\" /><part crc=\"5a10a396\" name=\"vid_6o.bin\" /><part crc=\"7b12cf3f\" name=\"vid_6n.bin\" /><part crc=\"3cea7eaa\" name=\"vid_6l.bin\" /><part crc=\"9840edd8\" name=\"vid_6f.bin\" /><part crc=\"ff65e074\" name=\"vid_6e.bin\" /><part crc=\"89868c85\" name=\"vid_6c.bin\" /><part crc=\"35389a7b\" name=\"vid_6b.bin\" /><part crc=\"aba6db9e\" name=\"vid_6k.bin\" /><part crc=\"ae1f2ed6\" name=\"vid_6j.bin\" /><part crc=\"46d9e7df\" name=\"vid_6h.bin\" /><part crc=\"45839c9a\" name=\"vid_6g.bin\" /><part crc=\"3cc98c5a\" name=\"cpu_1f.bin\" /></rom>",
+   "size": 1015968,
+   "sha256": "ae3768e1f72550559335bdb81992a52ac44fb76ed2befeecb19eed3db71e7c14"
+  },
+  {
+   "title": "Argus No Senshi (Japan Set 2)",
+   "output": "rygarj2.rom",
+   "archives": [
+    "rygarj2.zip",
+    "rygar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rygarj2.zip|rygar.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 40 80 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 05 06 32 00 00 00 00 00 0c 0b 0a 09 00 00 00 00 0d 0e 00 00 00 00 00 00 14 13 12 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 00 08 00 c0 08 00 40 09 00 40 0b 00 40 0d 00 40 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"c5d9af81\" name=\"5.5p\" /><part crc=\"af5d4a2a\" name=\"4.5m\" /><part crc=\"e4a2fa87\" name=\"cpu_4h.bin\" /><part repeat=\"0x76000\">00</part><part crc=\"69e44e8f\" name=\"cpuj_5j.bin\" /><part crc=\"45047707\" name=\"cpuj_8k.bin\" /><part crc=\"9eae5f8e\" name=\"vid_6p.bin\" /><part crc=\"5a10a396\" name=\"vid_6o.bin\" /><part crc=\"7b12cf3f\" name=\"vid_6n.bin\" /><part crc=\"3cea7eaa\" name=\"vid_6l.bin\" /><part crc=\"9840edd8\" name=\"vid_6f.bin\" /><part crc=\"ff65e074\" name=\"vid_6e.bin\" /><part crc=\"89868c85\" name=\"vid_6c.bin\" /><part crc=\"35389a7b\" name=\"vid_6b.bin\" /><part crc=\"aba6db9e\" name=\"vid_6k.bin\" /><part crc=\"ae1f2ed6\" name=\"vid_6j.bin\" /><part crc=\"46d9e7df\" name=\"vid_6h.bin\" /><part crc=\"45839c9a\" name=\"vid_6g.bin\" /><part crc=\"3cc98c5a\" name=\"cpu_1f.bin\" /></rom>",
+   "size": 1015968,
+   "sha256": "be028724875e38bdc8c70c768263923944c4c71b1abfb7e94fdd53c050ef9454"
+  },
+  {
+   "title": "Rygar (US Set 2)",
+   "output": "rygar2.rom",
+   "archives": [
+    "rygar2.zip",
+    "rygar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rygar2.zip|rygar.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 40 80 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 05 06 32 00 00 00 00 00 0c 0b 0a 09 00 00 00 00 0d 0e 00 00 00 00 00 00 14 13 12 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 00 08 00 c0 08 00 40 09 00 40 0b 00 40 0d 00 40 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"151ffc0b\" name=\"5p.bin\" /><part crc=\"7ac5191b\" name=\"cpu_5m.bin\" /><part crc=\"e4a2fa87\" name=\"cpu_4h.bin\" /><part repeat=\"0x76000\">00</part><part crc=\"ed76d606\" name=\"cpu_5j.bin\" /><part crc=\"4d482fb6\" name=\"cpu_8k.bin\" /><part crc=\"9eae5f8e\" name=\"vid_6p.bin\" /><part crc=\"5a10a396\" name=\"vid_6o.bin\" /><part crc=\"7b12cf3f\" name=\"vid_6n.bin\" /><part crc=\"3cea7eaa\" name=\"vid_6l.bin\" /><part crc=\"9840edd8\" name=\"vid_6f.bin\" /><part crc=\"ff65e074\" name=\"vid_6e.bin\" /><part crc=\"89868c85\" name=\"vid_6c.bin\" /><part crc=\"35389a7b\" name=\"vid_6b.bin\" /><part crc=\"aba6db9e\" name=\"vid_6k.bin\" /><part crc=\"ae1f2ed6\" name=\"vid_6j.bin\" /><part crc=\"46d9e7df\" name=\"vid_6h.bin\" /><part crc=\"45839c9a\" name=\"vid_6g.bin\" /><part crc=\"3cc98c5a\" name=\"cpu_1f.bin\" /></rom>",
+   "size": 1015968,
+   "sha256": "c166aa28e97e684000fe6dc5e5c61cfceb6e37d402b1877d884b10e0ef06f1b2"
+  },
+  {
+   "title": "Rygar (US Set 3 Old Version)",
+   "output": "rygar3.rom",
+   "archives": [
+    "rygar3.zip",
+    "rygar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rygar3.zip|rygar.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 40 80 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 05 06 32 00 00 00 00 00 0c 0b 0a 09 00 00 00 00 0d 0e 00 00 00 00 00 00 14 13 12 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 00 08 00 c0 08 00 40 09 00 40 0b 00 40 0d 00 40 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 80 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"e79c054a\" name=\"cpu_5p.bin\" /><part crc=\"7ac5191b\" name=\"cpu_5m.bin\" /><part crc=\"e4a2fa87\" name=\"cpu_4h.bin\" /><part repeat=\"0x76000\">00</part><part crc=\"ed76d606\" name=\"cpu_5j.bin\" /><part crc=\"4d482fb6\" name=\"cpu_8k.bin\" /><part crc=\"9eae5f8e\" name=\"vid_6p.bin\" /><part crc=\"5a10a396\" name=\"vid_6o.bin\" /><part crc=\"7b12cf3f\" name=\"vid_6n.bin\" /><part crc=\"3cea7eaa\" name=\"vid_6l.bin\" /><part crc=\"9840edd8\" name=\"vid_6f.bin\" /><part crc=\"ff65e074\" name=\"vid_6e.bin\" /><part crc=\"89868c85\" name=\"vid_6c.bin\" /><part crc=\"35389a7b\" name=\"vid_6b.bin\" /><part crc=\"aba6db9e\" name=\"vid_6k.bin\" /><part crc=\"ae1f2ed6\" name=\"vid_6j.bin\" /><part crc=\"46d9e7df\" name=\"vid_6h.bin\" /><part crc=\"45839c9a\" name=\"vid_6g.bin\" /><part crc=\"3cc98c5a\" name=\"cpu_1f.bin\" /></rom>",
+   "size": 1015968,
+   "sha256": "62642616f457ea8e0a346e6e012c92c18c8da2d4a59b8d19d6e8087929a2e9eb"
+  },
+  {
+   "title": "Silk Worm (Bootleg, Set 1)",
+   "output": "silkwormb.rom",
+   "archives": [
+    "silkwormb.zip",
+    "silkworm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"silkwormb.zip|silkworm.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 fe 80 60 80 80 80 80 80 80 00 01 03 04 02 01 00 00 00 00 06 05 07 00 00 00 00 00 0b 0c 0a 09 00 00 00 00 0e 0d 0f 00 00 00 00 00 13 14 12 11 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 40 0d 00 40 11 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 60 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"3d86fd58\" name=\"e3.4\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"b7a3fb80\" name=\"e2.3\" /><part repeat=\"0x6C000\">00</part><part crc=\"3d86fd58\" name=\"e3.4\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"a6c7bb51\" name=\"silkworm.5\" /><part crc=\"e80a1cd9\" name=\"silkworm.2\" /><part crc=\"8c7138bb\" name=\"silkworm.10\" /><part crc=\"c0c4687d\" name=\"e10.11\" /><part repeat=\"0x8000\">00</part><part crc=\"bb0f568f\" name=\"silkworm.12\" /><part crc=\"fc472811\" name=\"e12.13\" /><part crc=\"409df64b\" name=\"silkworm.14\" /><part crc=\"b02acdb6\" name=\"e14.15\" /><part repeat=\"0x8000\">00</part><part crc=\"caf7b25e\" name=\"e15.16\" /><part repeat=\"0x10000\">00</part><part crc=\"7ec93873\" name=\"e16.17\" /><part crc=\"1138d159\" name=\"silkworm.6\" /><part crc=\"d96214f7\" name=\"silkworm.7\" /><part crc=\"0494b38e\" name=\"silkworm.8\" /><part crc=\"8ce3cdf5\" name=\"silkworm.9\" /></rom>",
+   "size": 1392800,
+   "sha256": "7ce00ec9302dadc1e24fd4d398312bbbdb897a384b140f81f992cb0b5cb37397"
+  },
+  {
+   "title": "Silk Worm (Bootleg, Set 2)",
+   "output": "silkwormb2.rom",
+   "archives": [
+    "silkwormb2.zip",
+    "silkworm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"silkwormb2.zip|silkworm.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 fe 80 60 80 80 80 80 80 80 00 01 03 04 02 01 00 00 00 00 06 05 07 00 00 00 00 00 0b 0c 0a 09 00 00 00 00 0e 0d 0f 00 00 00 00 00 13 14 12 11 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 40 0d 00 40 11 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 60 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"a10f2414\" name=\"280100_pc-4.4\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"5a880df9\" name=\"280100_pc-3.3\" /><part repeat=\"0x6C000\">00</part><part crc=\"a10f2414\" name=\"280100_pc-4.4\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"a6c7bb51\" name=\"280100_pc-5.5\" /><part crc=\"e80a1cd9\" name=\"280100_pc-2.2\" /><part crc=\"8c7138bb\" name=\"280100_pc-10.10\" /><part crc=\"c0c4687d\" name=\"280100_pc-11.11\" /><part repeat=\"0x8000\">00</part><part crc=\"bb0f568f\" name=\"280100_pc-12.12\" /><part crc=\"fc472811\" name=\"280100_pc-13.13\" /><part crc=\"409df64b\" name=\"280100_pc-14.14\" /><part crc=\"b02acdb6\" name=\"280100_pc-15.15\" /><part repeat=\"0x8000\">00</part><part crc=\"caf7b25e\" name=\"280100_pc-16.16\" /><part repeat=\"0x10000\">00</part><part crc=\"7ec93873\" name=\"280100_pc-17.17\" /><part crc=\"1138d159\" name=\"280100_pc-6.6\" /><part crc=\"d96214f7\" name=\"280100_pc-7.7\" /><part crc=\"0494b38e\" name=\"280100_pc-8.8\" /><part crc=\"8ce3cdf5\" name=\"280100_pc-9.9\" /></rom>",
+   "size": 1392800,
+   "sha256": "2f4caab22a3a8f9d4085d95870c9e935b3af6413e5164050266deeb2a2c66e27"
+  },
+  {
+   "title": "Silk Worm (Japan)",
+   "output": "silkwormj.rom",
+   "archives": [
+    "silkwormj.zip",
+    "silkworm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"silkwormj.zip|silkworm.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 80 30 ff 80 80 80 80 80 00 01 80 03 04 02 01 00 00 00 00 06 05 07 00 00 00 00 00 0b 0c 0a 09 00 00 00 00 0e 0d 0f 00 00 00 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 c0 0d 00 c0 11 00 c0 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 30 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6df3df22\" name=\"silkwormj.4\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"b79848d0\" name=\"silkwormj.3\" /><part repeat=\"0x6C000\">00</part><part crc=\"6df3df22\" name=\"silkwormj.4\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"a6c7bb51\" name=\"silkworm.5\" /><part crc=\"e80a1cd9\" name=\"silkworm.2\" /><part crc=\"8c7138bb\" name=\"silkworm.10\" /><part crc=\"6c03c476\" name=\"silkworm.11\" /><part crc=\"bb0f568f\" name=\"silkworm.12\" /><part crc=\"773ad0a4\" name=\"silkworm.13\" /><part crc=\"409df64b\" name=\"silkworm.14\" /><part crc=\"6e4052c9\" name=\"silkworm.15\" /><part crc=\"9292ed63\" name=\"silkworm.16\" /><part crc=\"3fa4563d\" name=\"silkworm.17\" /><part crc=\"1138d159\" name=\"silkworm.6\" /><part crc=\"d96214f7\" name=\"silkworm.7\" /><part crc=\"0494b38e\" name=\"silkworm.8\" /><part crc=\"8ce3cdf5\" name=\"silkworm.9\" /><part crc=\"5b553644\" name=\"silkworm.1\" /></rom>",
+   "size": 1458336,
+   "sha256": "a17bafa294874b845f8b4368189dc93f7845841a73003559e6743cca2625c957"
+  },
+  {
+   "title": "Silk Worm (Prototype)",
+   "output": "silkwormp.rom",
+   "archives": [
+    "silkwormp.zip",
+    "silkworm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"silkwormp.zip|silkworm.zip\"><part>06 00 00 01 f0 f0 f0 f0 f0 fe 80 60 80 80 80 80 80 80 00 01 03 04 02 01 00 00 00 00 06 05 07 00 00 00 00 00 0b 0c 0a 09 00 00 00 00 0e 0d 0f 00 00 00 00 00 13 14 12 11 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 00 00 c0 00 00 00 08 00 40 09 00 c0 09 00 c0 0d 00 c0 11 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 60 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"5e2a39cc\" name=\"silkworm_pr4ma.4\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"c67c5644\" name=\"silkworm_sound.3\" /><part repeat=\"0x6C000\">00</part><part crc=\"5e2a39cc\" name=\"silkworm_pr4ma.4\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"a6c7bb51\" name=\"silkworm.5\" /><part crc=\"1acc54be\" name=\"sw.2\" /><part crc=\"8c7138bb\" name=\"silkworm.10\" /><part crc=\"6c03c476\" name=\"silkworm.11\" /><part crc=\"bb0f568f\" name=\"silkworm.12\" /><part crc=\"773ad0a4\" name=\"silkworm.13\" /><part crc=\"409df64b\" name=\"silkworm.14\" /><part crc=\"6e4052c9\" name=\"silkworm.15\" /><part crc=\"9292ed63\" name=\"silkworm.16\" /><part crc=\"3fa4563d\" name=\"silkworm.17\" /><part crc=\"1138d159\" name=\"silkworm.6\" /><part crc=\"d96214f7\" name=\"silkworm.7\" /><part crc=\"0494b38e\" name=\"silkworm.8\" /><part crc=\"8ce3cdf5\" name=\"silkworm.9\" /></rom>",
+   "size": 1425568,
+   "sha256": "7b031313694c011f534f3f2822a8dd43a8c17140a508d1bb47ad767aee982c4e"
+  },
+  {
+   "title": "Solomon No Kagi (Japan)",
+   "output": "solomonj.rom",
+   "archives": [
+    "solomonj.zip",
+    "solomon.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"solomonj.zip|solomon.zip\"><part>05 00 00 01 00 00 00 02 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 06 05 00 00 0c 0b 09 0a 0e 0d 00 00 13 14 11 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 08 00 00 09 00 00 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"e4d421ff\" name=\"slmn_06.bin\" /><part crc=\"d52d7e38\" name=\"slmn_07.bin\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"d52d7e38\" name=\"slmn_07.bin\" offset=\"0x0\" length=\"0x4000\" /><part repeat=\"0x3000\">00</part><part crc=\"b924d162\" name=\"slmn_08.bin\" /><part crc=\"fa6e562e\" name=\"slmn_01.bin\" /><part repeat=\"0x6C000\">00</part><part crc=\"aa26dfcb\" name=\"slmn_12.bin\" /><part crc=\"6f94d2af\" name=\"slmn_11.bin\" /><part crc=\"8310c2a1\" name=\"slmn_10.bin\" /><part crc=\"ab7e6c42\" name=\"slmn_09.bin\" /><part crc=\"80fa2be3\" name=\"slmn_02.bin\" /><part crc=\"236106b4\" name=\"slmn_03.bin\" /><part crc=\"088fe5d9\" name=\"slmn_04.bin\" /><part crc=\"8366232a\" name=\"slmn_05.bin\" /></rom>",
+   "size": 721056,
+   "sha256": "9428e6e1bc7a41d1be1c144fbf71df19e536d11c60ec6ea8f6530abe0e8675d1"
+  },
+  {
+   "title": "Mega Force (US)",
+   "output": "megaforcu.rom",
+   "archives": [
+    "megaforcu.zip",
+    "starforc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"megaforcu.zip|starforc.zip\"><part>01 94 00 00 00 00 00 c0 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 80 00 00 a0 00 ff ff ff 00 00 08 00 30 08 00 90 08 00 f0 08 00 20 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"d3ea82ec\" name=\"mf3.3p\" /><part crc=\"aa320718\" name=\"mf2.3mn\" /><part crc=\"2735bb22\" name=\"1.3hj\" /><part crc=\"68db8300\" name=\"07b.bin\" /><part repeat=\"0x75FE0\">00</part><part crc=\"43ef8d20\" name=\"7.2f\" /><part crc=\"c36fb746\" name=\"8.3f\" /><part crc=\"62e7c9ec\" name=\"9.4f\" /><part crc=\"c3bda12f\" name=\"15.10jk\" /><part crc=\"9e9384fe\" name=\"14.9jk\" /><part crc=\"84603285\" name=\"13.8jk\" /><part crc=\"fdd9e38b\" name=\"12.10de\" /><part crc=\"668aea14\" name=\"11.9de\" /><part crc=\"c62a19c1\" name=\"10.8de\" /><part crc=\"6455c3ad\" name=\"18.10pq\" /><part crc=\"68c60d0f\" name=\"17.9pq\" /><part crc=\"ce20b469\" name=\"16.8pq\" /><part crc=\"5468a21d\" name=\"6.10lm\" /><part crc=\"f71717f8\" name=\"5.9lm\" /><part crc=\"dd9d68a4\" name=\"4.8lm\" /></rom>",
+   "size": 647328,
+   "sha256": "ef2981c244d580e7b3d9dbb1229cdcda65aa56d27f573236a635424e8c5995e2"
+  },
+  {
+   "title": "Mega Force (World)",
+   "output": "megaforc.rom",
+   "archives": [
+    "megaforc.zip",
+    "starforc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"megaforc.zip|starforc.zip\"><part>01 94 00 00 00 00 00 c0 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 80 00 00 a0 00 ff ff ff 00 00 08 00 30 08 00 90 08 00 f0 08 00 20 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8ba27691\" name=\"3.3p\" /><part crc=\"0fc4d2d6\" name=\"2.3mn\" /><part crc=\"2735bb22\" name=\"1.3hj\" /><part crc=\"68db8300\" name=\"07b.bin\" /><part repeat=\"0x75FE0\">00</part><part crc=\"43ef8d20\" name=\"7.2f\" /><part crc=\"c36fb746\" name=\"8.3f\" /><part crc=\"62e7c9ec\" name=\"9.4f\" /><part crc=\"c3bda12f\" name=\"15.10jk\" /><part crc=\"9e9384fe\" name=\"14.9jk\" /><part crc=\"84603285\" name=\"13.8jk\" /><part crc=\"fdd9e38b\" name=\"12.10de\" /><part crc=\"668aea14\" name=\"11.9de\" /><part crc=\"c62a19c1\" name=\"10.8de\" /><part crc=\"6455c3ad\" name=\"18.10pq\" /><part crc=\"68c60d0f\" name=\"17.9pq\" /><part crc=\"ce20b469\" name=\"16.8pq\" /><part crc=\"5468a21d\" name=\"6.10lm\" /><part crc=\"f71717f8\" name=\"5.9lm\" /><part crc=\"dd9d68a4\" name=\"4.8lm\" /></rom>",
+   "size": 647328,
+   "sha256": "c567a3cedb01d111711509a0a91935f668fd9cf7803d7a4db07153604554b79d"
+  },
+  {
+   "title": "Star Force (Encrypted, Bootleg)",
+   "output": "starforcb.rom",
+   "archives": [
+    "starforcb.zip",
+    "starforc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"starforcb.zip|starforc.zip\"><part>01 94 00 00 00 00 00 c0 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 02 01 00 00 00 00 80 00 00 a0 00 00 a1 00 00 00 08 00 30 08 00 90 08 00 f0 08 00 20 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"e81e8b7d\" name=\"a2.8m\" /><part crc=\"7e98f0ab\" name=\"a3.8k\" /><part crc=\"285bc599\" name=\"a4.8j\" /><part crc=\"74d328b1\" name=\"a5.8f\" /><part crc=\"5ab0e2fa\" name=\"a0.2e\" /><part crc=\"68db8300\" name=\"a18s030.7b\" /><part repeat=\"0xE0\">00</part><part crc=\"a439a677\" name=\"tbp21s10n.bin\" /><part crc=\"d74eb481\" name=\"tbp18s030n.bin\" /><part repeat=\"0x75DE0\">00</part><part crc=\"f4803339\" name=\"b8.8h\" /><part crc=\"96979684\" name=\"b7.8f\" /><part crc=\"eead1d5c\" name=\"b6.8d\" /><part crc=\"c3bda12f\" name=\"c17.8a\" /><part crc=\"9e9384fe\" name=\"c16.7a\" /><part crc=\"84603285\" name=\"c15.6a\" /><part crc=\"fdd9e38b\" name=\"c20.8k\" /><part crc=\"668aea14\" name=\"c19.7k\" /><part crc=\"c62a19c1\" name=\"c18.6k\" /><part crc=\"6455c3ad\" name=\"c5.8n\" /><part crc=\"68c60d0f\" name=\"c4.7n\" /><part crc=\"ce20b469\" name=\"c3.6n\" /><part crc=\"1cfc88a8\" name=\"b13.8p\" /><part crc=\"902060b4\" name=\"b14.8r\" /><part crc=\"7676b970\" name=\"b11.8m\" /><part crc=\"6f4a5d67\" name=\"b12.8n\" /><part crc=\"e7d51959\" name=\"b9.8j\" /><part crc=\"6ea27bec\" name=\"b10.8l\" /></rom>",
+   "size": 647328,
+   "sha256": "eeed48e8dcea06c5dde649da9df2b2fecdb267f4c28d36db96edfa052e83e30e"
+  },
+  {
+   "title": "Star Force (Encrypted, Set 1)",
+   "output": "starforce.rom",
+   "archives": [
+    "starforce.zip",
+    "starforc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"starforce.zip|starforc.zip\"><part>01 94 00 00 00 00 00 c0 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 03 01 00 00 00 00 80 00 00 a0 00 ff ff ff 00 00 08 00 30 08 00 90 08 00 f0 08 00 20 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"825f7ebe\" name=\"starfore.005\" /><part crc=\"fbcecb65\" name=\"starfore.004\" /><part crc=\"9f8013b9\" name=\"starfore.003\" /><part crc=\"f8111eba\" name=\"starfore.002\" /><part crc=\"2735bb22\" name=\"1.3hj\" /><part crc=\"68db8300\" name=\"07b.bin\" /><part repeat=\"0x75FE0\">00</part><part crc=\"f4803339\" name=\"7.2fh\" /><part crc=\"96979684\" name=\"8.3fh\" /><part crc=\"eead1d5c\" name=\"9.3fh\" /><part crc=\"c3bda12f\" name=\"15.10jk\" /><part crc=\"9e9384fe\" name=\"14.9jk\" /><part crc=\"84603285\" name=\"13.8jk\" /><part crc=\"fdd9e38b\" name=\"12.10de\" /><part crc=\"668aea14\" name=\"11.9de\" /><part crc=\"c62a19c1\" name=\"10.8de\" /><part crc=\"6455c3ad\" name=\"18.10pq\" /><part crc=\"68c60d0f\" name=\"17.9pq\" /><part crc=\"ce20b469\" name=\"16.8pq\" /><part crc=\"5468a21d\" name=\"6.10lm\" /><part crc=\"f71717f8\" name=\"5.9lm\" /><part crc=\"dd9d68a4\" name=\"4.8lm\" /></rom>",
+   "size": 647328,
+   "sha256": "47da48f74a7a199fb9c7759275d8acc4a6199989026f4efd6d59a685a0c7cce9"
+  },
+  {
+   "title": "Star Force (Encrypted, Set 2)",
+   "output": "starforca.rom",
+   "archives": [
+    "starforca.zip",
+    "starforc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"starforca.zip|starforc.zip\"><part>01 94 00 00 00 00 00 c0 00 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 00 00 00 00 80 00 00 a0 00 ff ff ff 00 00 08 00 30 08 00 90 08 00 f0 08 00 50 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"7691bbd4\" name=\"5.bin\" /><part crc=\"32f3c34e\" name=\"4.bin\" /><part crc=\"5e99cfa0\" name=\"3.bin\" /><part crc=\"311c6e59\" name=\"2.bin\" /><part crc=\"2735bb22\" name=\"1.3hj\" /><part crc=\"68db8300\" name=\"prom.bin\" /><part repeat=\"0x75FE0\">00</part><part crc=\"f4803339\" name=\"8.bin\" /><part crc=\"96979684\" name=\"7.bin\" /><part crc=\"eead1d5c\" name=\"6.bin\" /><part crc=\"c3bda12f\" name=\"17.bin\" /><part crc=\"9e9384fe\" name=\"16.bin\" /><part crc=\"84603285\" name=\"15.bin\" /><part crc=\"fdd9e38b\" name=\"20.bin\" /><part crc=\"668aea14\" name=\"19.bin\" /><part crc=\"c62a19c1\" name=\"18.bin\" /><part crc=\"ce6bbc11\" name=\"sw5.bin\" /><part crc=\"f5b4b629\" name=\"sw4.bin\" /><part crc=\"0965346d\" name=\"sw3.bin\" /><part crc=\"1cfc88a8\" name=\"13.bin\" /><part crc=\"902060b4\" name=\"14.bin\" /><part crc=\"7676b970\" name=\"11.bin\" /><part crc=\"6f4a5d67\" name=\"12.bin\" /><part crc=\"e7d51959\" name=\"9.bin\" /><part crc=\"6ea27bec\" name=\"10.bin\" /></rom>",
+   "size": 659616,
+   "sha256": "24ac52756f7f92ea2113b12c3af4e01d020a8209fd72e19b9d3feb09ce118c98"
+  },
+  {
+   "title": "Euro League (Gaelco Bootleg, Modular System)",
+   "output": "eurogael.rom",
+   "archives": [
+    "eurogael.zip",
+    "twcup90.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"eurogael.zip|twcup90.zip\"><part>0a 00 00 02 ff ff ff 7f ff ff ff ff 80 80 00 01 80 80 80 80 04 03 02 01 05 06 13 11 0c 0b 0a 09 0d 0e 14 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 80 00 00 80 01 00 00 08 00 80 09 00 80 0a 00 00 0b 00 00 0d 00 00 15 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"74acc161\" name=\"3z-1_fu301.ic17\" offset=\"0x0\" length=\"0x8000\" /><part crc=\"348195fa\" name=\"3z-1_fu303.ic19\" /><part crc=\"712566ca\" name=\"system2_fu101.ic6\" offset=\"0x0\" length=\"0x8000\" /><part repeat=\"0x60000\">00</part><part crc=\"74acc161\" name=\"3z-1_fu301.ic17\" offset=\"0x8000\" length=\"0x8000\" /><part crc=\"f54ff17a\" name=\"3z-1_fu302.ic15\" /><part crc=\"9e421c4b\" name=\"3z-1_fu304.ic16\" /><part crc=\"712566ca\" name=\"system2_fu101.ic6\" offset=\"0x8000\" length=\"0x8000\" /><interleave input=\"8\" output=\"32\">\n            <part crc=\"1659529a\" name=\"r1_fu404.ic14\" offset=\"0x0\" length=\"0x8000\" map=\"0001\" />\n            <part crc=\"f1effd53\" name=\"r1_fu403.ic15\" offset=\"0x0\" length=\"0x8000\" map=\"0010\" />\n            <part crc=\"da7f3ce3\" name=\"r1_fu402.ic16\" offset=\"0x0\" length=\"0x8000\" map=\"0100\" />\n            <part crc=\"b93201e0\" name=\"r1_fu401.ic17\" offset=\"0x0\" length=\"0x8000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\"><part crc=\"44031f34\" name=\"r2_fu4a04.ic14\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"995df90d\" name=\"r2_fu4a03.ic15\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"e625de0c\" name=\"r2_fu4a02.ic16\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"1bcdd99d\" name=\"r2_fu4a01.ic17\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave><interleave input=\"8\" output=\"32\"><part crc=\"d54704d2\" name=\"r3_fu4b04.ic14\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"cc9dab0b\" name=\"r3_fu4b03.ic15\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"1e5c0fda\" name=\"r3_fu4b02.ic16\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"adc7feda\" name=\"r3_fu4b01.ic17\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave><interleave input=\"8\" output=\"32\"><part crc=\"516b6c09\" name=\"r4_fu504.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"0da825f9\" name=\"r4_fu503.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"26371c18\" name=\"r4_fu502.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"d5a60096\" name=\"r4_fu501.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave><interleave input=\"8\" output=\"32\"><part crc=\"f36390a9\" name=\"r4_fu5a04.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"228429d8\" name=\"r4_fu5a03.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"75aa9b86\" name=\"r4_fu5a02.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"36bbf467\" name=\"r4_fu5a01.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave></rom>",
+   "size": 1900704,
+   "sha256": "c45cb2bdb6e4e99de32fdf0de1e5163c872fe3136899894d71994048b2ee34be"
+  },
+  {
+   "title": "Euro League (Italian Hack Of Tecmo World Cup '90, Set 1)",
+   "output": "twcup90b1.rom",
+   "archives": [
+    "twcup90b1.zip",
+    "twcup90.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90b1.zip|twcup90.zip\"><part>0a 00 00 02 ff ff ff 7f ff ff ff ff 80 80 00 01 80 80 80 80 04 03 02 01 05 06 13 11 0c 0b 0a 09 0d 0e 14 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 80 01 00 00 08 00 80 09 00 80 0a 00 00 0b 00 00 0c 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"192a03dd\" name=\"a02.bin\" offset=\"0x0\" length=\"0x8000\" /><part crc=\"3d535e2f\" name=\"a04.bin\" /><part crc=\"3d317622\" name=\"a01.bin\" offset=\"0x0\" length=\"0x8000\" /><part repeat=\"0x60000\">00</part><part crc=\"192a03dd\" name=\"a02.bin\" offset=\"0x8000\" length=\"0x8000\" /><part crc=\"f54ff17a\" name=\"a03.bin\" /><part crc=\"9e421c4b\" name=\"a05.bin\" /><part crc=\"3d317622\" name=\"a01.bin\" offset=\"0x8000\" length=\"0x8000\" /><interleave input=\"8\" output=\"32\">\n            <part crc=\"3b5387b7\" name=\"a06.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0001\" />\n            <part crc=\"c622a5a3\" name=\"a08.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0010\" />\n            <part crc=\"0923d9f6\" name=\"a10.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0100\" />\n            <part crc=\"b8dec83e\" name=\"a20.bin\" offset=\"0x0\" length=\"0x4000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\">\n            <part crc=\"38c31817\" name=\"a07.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0001\" />\n            <part crc=\"32e39e29\" name=\"a09.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0010\" />\n            <part crc=\"5ccec796\" name=\"a11.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0100\" />\n            <part crc=\"0c54a091\" name=\"a21.bin\" offset=\"0x0\" length=\"0x20000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\"><part crc=\"516b6c09\" name=\"152_a18.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"0da825f9\" name=\"150_a16.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"26371c18\" name=\"148_a14.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"d5a60096\" name=\"146_a12.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave><interleave input=\"8\" output=\"32\"><part crc=\"f36390a9\" name=\"153_a19.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"228429d8\" name=\"151_a17.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"75aa9b86\" name=\"149_a15.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"36bbf467\" name=\"147_a13.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave></rom>",
+   "size": 1835168,
+   "sha256": "449aa141ba8d2f338e3a67937513f4e1cd8a5731627646c4f8bf021a47e84246"
+  },
+  {
+   "title": "Euro League (Italian Hack Of Tecmo World Cup '90, Set 2)",
+   "output": "twcup90ba.rom",
+   "archives": [
+    "twcup90ba.zip",
+    "twcup90.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90ba.zip|twcup90.zip\"><part>0a 00 00 02 ff ff ff 7f ff ff ff ff 80 80 00 01 80 80 80 80 04 03 02 01 05 06 13 11 0c 0b 0a 09 0d 0e 14 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 80 01 00 00 08 00 80 09 00 80 0a 00 00 0b 00 00 0c 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"192a03dd\" name=\"a02.bin\" offset=\"0x0\" length=\"0x8000\" /><part crc=\"3d535e2f\" name=\"a04.bin\" /><part crc=\"3d317622\" name=\"a01.bin\" offset=\"0x0\" length=\"0x8000\" /><part repeat=\"0x60000\">00</part><part crc=\"192a03dd\" name=\"a02.bin\" offset=\"0x8000\" length=\"0x8000\" /><part crc=\"f54ff17a\" name=\"a03.bin\" /><part crc=\"c70d8c13\" name=\"el_ic98_27c512_05.bin\" /><part crc=\"3d317622\" name=\"a01.bin\" offset=\"0x8000\" length=\"0x8000\" /><interleave input=\"8\" output=\"32\">\n            <part crc=\"3b5387b7\" name=\"a06.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0001\" />\n            <part crc=\"c622a5a3\" name=\"a08.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0010\" />\n            <part crc=\"0923d9f6\" name=\"a10.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0100\" />\n            <part crc=\"b8dec83e\" name=\"a20.bin\" offset=\"0x0\" length=\"0x4000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\">\n            <part crc=\"38c31817\" name=\"a07.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0001\" />\n            <part crc=\"32e39e29\" name=\"a09.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0010\" />\n            <part crc=\"5ccec796\" name=\"a11.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0100\" />\n            <part crc=\"0c54a091\" name=\"a21.bin\" offset=\"0x0\" length=\"0x20000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\"><part crc=\"516b6c09\" name=\"152_a18.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"0da825f9\" name=\"150_a16.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"26371c18\" name=\"148_a14.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"d5a60096\" name=\"146_a12.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave><interleave input=\"8\" output=\"32\"><part crc=\"f36390a9\" name=\"153_a19.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"228429d8\" name=\"151_a17.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"75aa9b86\" name=\"149_a15.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"36bbf467\" name=\"147_a13.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave></rom>",
+   "size": 1835168,
+   "sha256": "9408dececfad918c388a8c00a199d5f806bd98c6fc1718ac56ecea8ef2d705da"
+  },
+  {
+   "title": "Euro League (Italian Hack Of Tecmo World Cup '90, Set 3)",
+   "output": "twcup90b3.rom",
+   "archives": [
+    "twcup90b3.zip",
+    "twcup90.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90b3.zip|twcup90.zip\"><part>0a 00 00 02 ff ff ff 7f ff ff ff ff 80 80 00 01 80 80 80 80 04 03 02 01 05 06 13 11 0c 0b 0a 09 0d 0e 14 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 80 01 00 00 08 00 80 09 00 80 0a 00 00 0b 00 00 0c 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"1e6e94c9\" name=\"03.bin\" offset=\"0x0\" length=\"0x8000\" /><part crc=\"3d535e2f\" name=\"05.bin\" /><part crc=\"3d317622\" name=\"01.bin\" offset=\"0x0\" length=\"0x8000\" /><part repeat=\"0x60000\">00</part><part crc=\"1e6e94c9\" name=\"03.bin\" offset=\"0x8000\" length=\"0x8000\" /><part crc=\"f54ff17a\" name=\"02.bin\" /><part crc=\"9e421c4b\" name=\"04.bin\" /><part crc=\"3d317622\" name=\"01.bin\" offset=\"0x8000\" length=\"0x8000\" /><interleave input=\"8\" output=\"32\">\n            <part crc=\"b82d19ba\" name=\"07.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0001\" />\n            <part crc=\"0a488017\" name=\"09.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0010\" />\n            <part crc=\"cf0dec64\" name=\"11.bin\" offset=\"0x0\" length=\"0x4000\" map=\"0100\" />\n            <part crc=\"11489cc6\" name=\"13.bin\" offset=\"0x0\" length=\"0x4000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\">\n            <part crc=\"38c31817\" name=\"06.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0001\" />\n            <part crc=\"32e39e29\" name=\"08.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0010\" />\n            <part crc=\"5ccec796\" name=\"10.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0100\" />\n            <part crc=\"0c54a091\" name=\"12.bin\" offset=\"0x0\" length=\"0x20000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\"><part crc=\"516b6c09\" name=\"15.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"0da825f9\" name=\"17.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"26371c18\" name=\"19.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"d5a60096\" name=\"21.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave><interleave input=\"8\" output=\"32\"><part crc=\"f36390a9\" name=\"14.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"228429d8\" name=\"16.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"75aa9b86\" name=\"18.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"36bbf467\" name=\"20.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave></rom>",
+   "size": 1835168,
+   "sha256": "13f981bd906d38202b65d48ba0c2f97310a5725c6ee7c6af2675bd563f9ecd4a"
+  },
+  {
+   "title": "Tecmo World Cup '90 (Europe Set 1)",
+   "output": "twcup90a.rom",
+   "archives": [
+    "twcup90a.zip",
+    "twcup90.zip",
+    "ym2608.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90a.zip|twcup90.zip|ym2608.zip\"><part>09 00 00 01 ff ff fc ff 7f ff ff ff 80 80 80 00 01 80 80 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 40 01 00 00 08 00 80 09 00 c0 0a 00 c0 0b 00 c0 0f 00 c0 13 00 c0 17 00 c0 1b 00 c0 1d 00 e0 1d 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"d1804e1a\" name=\"wc90-1.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0x0\" length=\"0xC000\" /><part repeat=\"0x68000\">00</part><part crc=\"847d439c\" name=\"ic95_02.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"1ac02b3b\" name=\"ic56_03.bin\" /><part crc=\"c5219426\" name=\"ic85_07v.bin\" /><part crc=\"8fa1a1ff\" name=\"ic86_08v.bin\" /><part crc=\"99f8841c\" name=\"ic90_09v.bin\" /><part crc=\"8232093d\" name=\"ic87_10v.bin\" /><part crc=\"188d3789\" name=\"ic91_11v.bin\" /><interleave input=\"8\" output=\"16\"><part crc=\"da1fe922\" name=\"ic50_12v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"499dfb1b\" name=\"ic60_14v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><interleave input=\"8\" output=\"16\"><part crc=\"9ad03c2c\" name=\"ic54_13v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"d8ea5c81\" name=\"ic65_15v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><part crc=\"2fd692ed\" name=\"ic82_06.bin\" /><part crc=\"23c9e0d8\" name=\"ym2608_adpcm_rom.bin\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0xC000\" length=\"0x4000\" /></rom>",
+   "size": 1974432,
+   "sha256": "4e82766acae5ebc95bb1e7026bd045dada5553ee24d6de331d884367c09d6f30"
+  },
+  {
+   "title": "Tecmo World Cup '90 (Europe Set 2)",
+   "output": "twcup90b.rom",
+   "archives": [
+    "twcup90b.zip",
+    "twcup90.zip",
+    "ym2608.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90b.zip|twcup90.zip|ym2608.zip\"><part>09 00 00 01 ff ff fc ff 7f ff ff ff 80 80 80 00 01 80 80 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 40 01 00 00 08 00 80 09 00 c0 0a 00 c0 0b 00 c0 0f 00 c0 13 00 c0 17 00 c0 1b 00 c0 1d 00 e0 1d 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"d024a971\" name=\"ic87-1b.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0x0\" length=\"0xC000\" /><part repeat=\"0x68000\">00</part><part crc=\"847d439c\" name=\"ic95_02.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"1ac02b3b\" name=\"ic56_03.bin\" /><part crc=\"c5219426\" name=\"ic85_07v.bin\" /><part crc=\"8fa1a1ff\" name=\"ic86_08v.bin\" /><part crc=\"99f8841c\" name=\"ic90_09v.bin\" /><part crc=\"8232093d\" name=\"ic87_10v.bin\" /><part crc=\"188d3789\" name=\"ic91_11v.bin\" /><interleave input=\"8\" output=\"16\"><part crc=\"da1fe922\" name=\"ic50_12v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"499dfb1b\" name=\"ic60_14v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><interleave input=\"8\" output=\"16\"><part crc=\"9ad03c2c\" name=\"ic54_13v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"d8ea5c81\" name=\"ic65_15v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><part crc=\"2fd692ed\" name=\"ic82_06.bin\" /><part crc=\"23c9e0d8\" name=\"ym2608_adpcm_rom.bin\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0xC000\" length=\"0x4000\" /></rom>",
+   "size": 1974432,
+   "sha256": "8126cc9d29364bfd22ba399db016ac3ed88fa41b0fed7f95d5e4afe480617868"
+  },
+  {
+   "title": "Tecmo World Cup '90 (Europe Set 3)",
+   "output": "twcup90c.rom",
+   "archives": [
+    "twcup90c.zip",
+    "twcup90.zip",
+    "ym2608.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90c.zip|twcup90.zip|ym2608.zip\"><part>09 00 00 01 ff ff fc ff 7f ff ff ff 80 80 80 00 01 80 80 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 40 01 00 00 08 00 80 09 00 c0 0a 00 c0 0b 00 c0 0f 00 c0 13 00 c0 17 00 c0 1b 00 c0 1d 00 e0 1d 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"f588bb33\" name=\"ic87_01.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0x0\" length=\"0xC000\" /><part repeat=\"0x68000\">00</part><part crc=\"847d439c\" name=\"ic95_02.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"1ac02b3b\" name=\"ic56_03.bin\" /><part crc=\"c5219426\" name=\"ic85_07v.bin\" /><part crc=\"8fa1a1ff\" name=\"ic86_08v.bin\" /><part crc=\"99f8841c\" name=\"ic90_09v.bin\" /><part crc=\"8232093d\" name=\"ic87_10v.bin\" /><part crc=\"188d3789\" name=\"ic91_11v.bin\" /><interleave input=\"8\" output=\"16\"><part crc=\"da1fe922\" name=\"ic50_12v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"499dfb1b\" name=\"ic60_14v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><interleave input=\"8\" output=\"16\"><part crc=\"9ad03c2c\" name=\"ic54_13v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"d8ea5c81\" name=\"ic65_15v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><part crc=\"2fd692ed\" name=\"ic82_06.bin\" /><part crc=\"23c9e0d8\" name=\"ym2608_adpcm_rom.bin\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0xC000\" length=\"0x4000\" /></rom>",
+   "size": 1974432,
+   "sha256": "860daf301802215ddf77c4ecf69a0f0716b0f397fea75b051c241ffa32567ef7"
+  },
+  {
+   "title": "Tecmo World Cup '90 (Trackball Set 1)",
+   "output": "twcup90t.rom",
+   "archives": [
+    "twcup90t.zip",
+    "twcup90.zip",
+    "ym2608.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90t.zip|twcup90.zip|ym2608.zip\"><part>09 00 00 01 ff ff fc ff 7f ff ff ff 80 80 80 00 01 80 80 80 01 02 03 04 05 06 00 00 09 0a 0b 0c 0d 0e 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 80 00 00 40 01 00 00 08 00 80 09 00 c0 0a 00 c0 0b 00 c0 0f 00 c0 13 00 c0 17 00 c0 1b 00 c0 1d 00 e0 1d 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"b6f51a68\" name=\"wc90a-1.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0x0\" length=\"0xC000\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0x0\" length=\"0xC000\" /><part repeat=\"0x68000\">00</part><part crc=\"c50f2a98\" name=\"wc90a-2.bin\" /><part crc=\"dc6eaf00\" name=\"ic67_04.bin\" offset=\"0xC000\" length=\"0x4000\" /><part crc=\"8c7a9542\" name=\"wc90a-3.bin\" /><part crc=\"c5219426\" name=\"ic85_07v.bin\" /><part crc=\"8fa1a1ff\" name=\"ic86_08v.bin\" /><part crc=\"99f8841c\" name=\"ic90_09v.bin\" /><part crc=\"8232093d\" name=\"ic87_10v.bin\" /><part crc=\"188d3789\" name=\"ic91_11v.bin\" /><interleave input=\"8\" output=\"16\"><part crc=\"da1fe922\" name=\"ic50_12v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"499dfb1b\" name=\"ic60_14v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><interleave input=\"8\" output=\"16\"><part crc=\"9ad03c2c\" name=\"ic54_13v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"01\" /><part crc=\"d8ea5c81\" name=\"ic65_15v.bin\" offset=\"0x0\" length=\"0x20000\" map=\"10\" /></interleave><part crc=\"2fd692ed\" name=\"ic82_06.bin\" /><part crc=\"23c9e0d8\" name=\"ym2608_adpcm_rom.bin\" /><part crc=\"27c348b3\" name=\"ic54_05.bin\" offset=\"0xC000\" length=\"0x4000\" /></rom>",
+   "size": 1974432,
+   "sha256": "7481d705dab25f238028b1223c7fb1c0e889c5555f62b2daa936f27e7981b060"
+  },
+  {
+   "title": "World Cup '90 (European Hack, Different Title)",
+   "output": "twcup90bb.rom",
+   "archives": [
+    "twcup90bb.zip",
+    "twcup90.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90bb.zip|twcup90.zip\"><part>0a 00 00 02 ff ff ff 7f ff ff ff ff 80 80 00 01 80 80 80 80 04 03 02 01 05 06 13 11 0c 0b 0a 09 0d 0e 14 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 80 01 00 00 08 00 80 09 00 80 0a 00 00 0b 00 00 0c 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"192a03dd\" name=\"27c512.02\" offset=\"0x0\" length=\"0x8000\" /><part crc=\"3d535e2f\" name=\"27c512.04\" /><part crc=\"3d317622\" name=\"27c512.bin\" offset=\"0x0\" length=\"0x8000\" /><part repeat=\"0x60000\">00</part><part crc=\"192a03dd\" name=\"27c512.02\" offset=\"0x8000\" length=\"0x8000\" /><part crc=\"f54ff17a\" name=\"27c512.03\" /><part crc=\"9e421c4b\" name=\"27c512.05\" /><part crc=\"3d317622\" name=\"27c512.bin\" offset=\"0x8000\" length=\"0x8000\" /><interleave input=\"8\" output=\"32\">\n            <part crc=\"0c054481\" name=\"27c256.06\" offset=\"0x4000\" length=\"0x4000\" map=\"0001\" />\n            <part crc=\"ebb3eb48\" name=\"27256.08\" offset=\"0x4000\" length=\"0x4000\" map=\"0010\" />\n            <part crc=\"0923d9f6\" name=\"27128.10\" offset=\"0x0\" length=\"0x4000\" map=\"0100\" />\n            <part crc=\"b8dec83e\" name=\"27128k.20\" offset=\"0x0\" length=\"0x4000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\">\n            <part crc=\"38c31817\" name=\"ds40986_27c010.07\" offset=\"0x0\" length=\"0x20000\" map=\"0001\" />\n            <part crc=\"32e39e29\" name=\"ds40986_27c010.09\" offset=\"0x0\" length=\"0x20000\" map=\"0010\" />\n            <part crc=\"5ccec796\" name=\"ds40986_27c010.11\" offset=\"0x0\" length=\"0x20000\" map=\"0100\" />\n            <part crc=\"0c54a091\" name=\"ds40986_27c010.21\" offset=\"0x0\" length=\"0x20000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\"><part crc=\"516b6c09\" name=\"27c512.18\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"0da825f9\" name=\"27c512.16\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"26371c18\" name=\"27c512.14\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"6a828204\" name=\"27c512.12\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave><interleave input=\"8\" output=\"32\"><part crc=\"f9df54f6\" name=\"27c512.19\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"c387c804\" name=\"27c512.17\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"77700f2d\" name=\"27c512.15\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"4706bad2\" name=\"27c512.13\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave></rom>",
+   "size": 1835168,
+   "sha256": "7b0669593dfec2000a397faa503b4fa6d72211b64a40953cb26232f5bd30c36a"
+  },
+  {
+   "title": "Worldcup '90 (Hack)",
+   "output": "twcup90b2.rom",
+   "archives": [
+    "twcup90b2.zip",
+    "twcup90.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twcup90b2.zip|twcup90.zip\"><part>0a 00 00 02 ff ff ff 7f ff ff ff ff 80 80 00 01 80 80 80 80 04 03 02 01 05 06 13 11 0c 0b 0a 09 0d 0e 14 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 80 01 00 00 08 00 00 09 00 00 0a 00 80 0a 00 80 0b 00 80 13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"84cb2bf5\" name=\"a02\" /><part crc=\"3d535e2f\" name=\"a04.bin\" /><part crc=\"3d317622\" name=\"a01.bin\" offset=\"0x0\" length=\"0x8000\" /><part repeat=\"0x68000\">00</part><part crc=\"68156be5\" name=\"a03.bin\" /><part crc=\"9e421c4b\" name=\"a05.bin\" /><part crc=\"3d317622\" name=\"a01.bin\" offset=\"0x8000\" length=\"0x8000\" /><interleave input=\"8\" output=\"32\">\n            <part crc=\"0c054481\" name=\"a06\" offset=\"0x4000\" length=\"0x4000\" map=\"0001\" />\n            <part crc=\"ebb3eb48\" name=\"a08\" offset=\"0x4000\" length=\"0x4000\" map=\"0010\" />\n            <part crc=\"c0232af8\" name=\"a10\" offset=\"0x4000\" length=\"0x4000\" map=\"0100\" />\n            <part crc=\"a36e17fb\" name=\"a20\" offset=\"0x4000\" length=\"0x4000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\">\n            <part crc=\"38c31817\" name=\"a07.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0001\" />\n            <part crc=\"32e39e29\" name=\"a09.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0010\" />\n            <part crc=\"5ccec796\" name=\"a11.bin\" offset=\"0x0\" length=\"0x20000\" map=\"0100\" />\n            <part crc=\"0c54a091\" name=\"a21.bin\" offset=\"0x0\" length=\"0x20000\" map=\"1000\" />\n        </interleave><interleave input=\"8\" output=\"32\"><part crc=\"516b6c09\" name=\"152_a18.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"0da825f9\" name=\"150_a16.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"26371c18\" name=\"148_a14.bin\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"d5a60096\" name=\"146_a12.bin\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave><interleave input=\"8\" output=\"32\"><part crc=\"8caa2745\" name=\"153_a19\" offset=\"0x0\" length=\"0x10000\" map=\"0001\" /><part crc=\"af98778e\" name=\"151_a17\" offset=\"0x0\" length=\"0x10000\" map=\"0010\" /><part crc=\"b2423962\" name=\"149_a15\" offset=\"0x0\" length=\"0x10000\" map=\"0100\" /><part crc=\"5b16fd48\" name=\"147_a13\" offset=\"0x0\" length=\"0x10000\" map=\"1000\" /></interleave></rom>",
+   "size": 1802400,
+   "sha256": "525a7376baa75af7b5b70233c1201e2ecb72ea2094b0bba1da00c228249fda6c"
+  },
+  {
+   "title": "Tee'd Off (Japan)",
+   "output": "teedoffj.rom",
+   "archives": [
+    "teedoffj.zip",
+    "teedoff.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"teedoffj.zip|teedoff.zip\"><part>04 94 00 03 ff ff 0f f0 bf ff ff ff 80 80 80 80 00 01 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"cc2aebc5\" name=\"to-1.4a\" /><part crc=\"f7c9f138\" name=\"to-2.4b\" /><part crc=\"a0f0a6da\" name=\"to-3.4d\" /><part crc=\"e922cbd2\" name=\"to-4.9c\" /><part crc=\"d8dfe1c8\" name=\"to-6.8r\" /><part repeat=\"0x68000\">00</part><part crc=\"4f44622c\" name=\"12_m5m27c128_dip28.8u\" /><part crc=\"363bd1ba\" name=\"8_hn27256g_dip28.5j\" /><part crc=\"6583fa5b\" name=\"7_hn27256g_dip28.5e\" /><part crc=\"1ec00cb5\" name=\"11_hn27256g_dip28.8m\" /><part crc=\"a14347f0\" name=\"9_hn27256g_dip28.8j\" /><part crc=\"e5e4246b\" name=\"to-5.4r\" /></rom>",
+   "size": 704672,
+   "sha256": "4e49f1cef04d123971fbb736281b1bc6d1db0b08e20b4b72a68f687de5c193da"
+  },
+  {
+   "title": "Tehkan World Cup (1986 Year Hack)",
+   "output": "tehkanwch.rom",
+   "archives": [
+    "tehkanwch.zip",
+    "tehkanwc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tehkanwch.zip|tehkanwc.zip\"><part>04 00 00 03 ff ff 0f ff ff ff ff ff 00 80 80 80 01 02 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"dd3f789b\" name=\"worldcup_3.bin\" /><part crc=\"7017a221\" name=\"worldcup_2.bin\" /><part crc=\"8b662902\" name=\"worldcup_1.bin\" /><part crc=\"70a9f883\" name=\"worldcup_6.bin\" /><part crc=\"e3112be2\" name=\"worldcup_5.bin\" /><part repeat=\"0x68000\">00</part><part crc=\"a9e274f8\" name=\"worldcup_9.bin\" /><part crc=\"055a5264\" name=\"worldcup_7.bin\" /><part crc=\"59faebe7\" name=\"worldcup_8.bin\" /><part crc=\"669389fc\" name=\"worldcup_10.bin\" /><part crc=\"4ea7586f\" name=\"worldcup_11.bin\" /><part crc=\"444b5544\" name=\"worldcup_4.bin\" /><part repeat=\"0x4000\">00</part></rom>",
+   "size": 704672,
+   "sha256": "e8d36668eee8447a3963cae15f48223e2e5c9c865ccd1799c748348b52829584"
+  },
+  {
+   "title": "Tehkan World Cup (Set 2, Bootleg)",
+   "output": "tehkanwcb.rom",
+   "archives": [
+    "tehkanwcb.zip",
+    "tehkanwc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tehkanwcb.zip|tehkanwc.zip\"><part>04 00 00 03 ff ff 0f ff ff ff ff ff 80 80 80 00 01 02 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ac9d851b\" name=\"e-1.3-18.ic32\" /><part crc=\"65b53d99\" name=\"e-2.3-17.ic31\" /><part crc=\"12064bfc\" name=\"e-3.3-15.ic30\" /><part crc=\"70a9f883\" name=\"e-4.9-17.ic100\" /><part crc=\"e3112be2\" name=\"e-6.8-3.ic83\" /><part repeat=\"0x68000\">00</part><part crc=\"a9e274f8\" name=\"e-12.8c.ic233\" /><part crc=\"055a5264\" name=\"e-8.5n.ic191\" /><part crc=\"59faebe7\" name=\"e-7.5r.ic193\" /><part crc=\"669389fc\" name=\"e-11.8k.ic238\" /><part crc=\"347ef108\" name=\"e-9.8n.ic240\" /><part crc=\"444b5544\" name=\"e-5.4-3.ic35\" /><part repeat=\"0x4000\">00</part></rom>",
+   "size": 704672,
+   "sha256": "de82ec09962f92bb04dc3b27221176d9448885b16facac69b6f9b0be6d838d4a"
+  },
+  {
+   "title": "Tehkan World Cup (Set 4, Earlier)",
+   "output": "tehkanwcd.rom",
+   "archives": [
+    "tehkanwcd.zip",
+    "tehkanwc.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tehkanwcd.zip|tehkanwc.zip\"><part>04 00 00 03 ff ff 0f ff ff ff ff ff 00 80 80 80 01 02 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"2218d00f\" name=\"1.bin\" /><part crc=\"dbb39858\" name=\"2.bin\" /><part crc=\"9c69c64a\" name=\"3.bin\" /><part crc=\"19533319\" name=\"4.bin\" /><part crc=\"e3112be2\" name=\"twc-6.bin\" /><part repeat=\"0x68000\">00</part><part crc=\"a9e274f8\" name=\"twc-12.bin\" /><part crc=\"055a5264\" name=\"twc-8.bin\" /><part crc=\"59faebe7\" name=\"twc-7.bin\" /><part crc=\"669389fc\" name=\"twc-11.bin\" /><part crc=\"347ef108\" name=\"twc-9.bin\" /><part crc=\"444b5544\" name=\"twc-5.bin\" /><part repeat=\"0x4000\">00</part></rom>",
+   "size": 704672,
+   "sha256": "344e6e857ef2495693edb765c91d2cf782d95232dfa3c181b8c5e1e309681b7a"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Pinball Action (Set 2, Encrypted)</name>
+  <setname>pbaction2</setname>
+  <rom index="0" zip="pbaction2.zip|pbaction.zip"><part>07 90 00 00 00 00 00 40 00 ff ff ff 80 80 80 00 01 80 80 80 07 00 08 05 06 00 00 00 0f 00 10 0d 0e 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 06 00 00 00 00 c0 00 ff ff ff 00 00 08 00 60 08 00 60 09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 40 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f17a62eb" name="14.bin" /><part crc="ec3c64c6" name="12.bin" /><part crc="c93c851e" name="13.bin" /><part crc="8b69b933" name="pba1.bin" /><part repeat="0x72000">00</part><part crc="9a74a8e1" name="a-s6.bin" /><part crc="5ca6ad3c" name="a-s7.bin" /><part crc="9f00b757" name="a-s8.bin" /><part crc="21efe866" name="a-j5.bin" /><part crc="7f984c80" name="a-j6.bin" /><part crc="df69e51b" name="a-j7.bin" /><part crc="0094cb8b" name="a-j8.bin" /><part crc="d1795ef5" name="b-c7.bin" /><part crc="f28df203" name="b-d7.bin" /><part crc="af6e9817" name="b-f7.bin" /></rom>
+</misterromdescription>

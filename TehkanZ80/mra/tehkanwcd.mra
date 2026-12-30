@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Tehkan World Cup (Set 4, Earlier)</name>
+  <setname>tehkanwcd</setname>
+  <rom index="0" zip="tehkanwcd.zip|tehkanwc.zip"><part>04 00 00 03 ff ff 0f ff ff ff ff ff 00 80 80 80 01 02 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="2218d00f" name="1.bin" /><part crc="dbb39858" name="2.bin" /><part crc="9c69c64a" name="3.bin" /><part crc="19533319" name="4.bin" /><part crc="e3112be2" name="twc-6.bin" /><part repeat="0x68000">00</part><part crc="a9e274f8" name="twc-12.bin" /><part crc="055a5264" name="twc-8.bin" /><part crc="59faebe7" name="twc-7.bin" /><part crc="669389fc" name="twc-11.bin" /><part crc="347ef108" name="twc-9.bin" /><part crc="444b5544" name="twc-5.bin" /><part repeat="0x4000">00</part></rom>
+</misterromdescription>

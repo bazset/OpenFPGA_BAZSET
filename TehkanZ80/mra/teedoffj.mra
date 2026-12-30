@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Tee'd Off (Japan)</name>
+  <setname>teedoffj</setname>
+  <rom index="0" zip="teedoffj.zip|teedoff.zip"><part>04 94 00 03 ff ff 0f f0 bf ff ff ff 80 80 80 80 00 01 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 bf ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="cc2aebc5" name="to-1.4a" /><part crc="f7c9f138" name="to-2.4b" /><part crc="a0f0a6da" name="to-3.4d" /><part crc="e922cbd2" name="to-4.9c" /><part crc="d8dfe1c8" name="to-6.8r" /><part repeat="0x68000">00</part><part crc="4f44622c" name="12_m5m27c128_dip28.8u" /><part crc="363bd1ba" name="8_hn27256g_dip28.5j" /><part crc="6583fa5b" name="7_hn27256g_dip28.5e" /><part crc="1ec00cb5" name="11_hn27256g_dip28.8m" /><part crc="a14347f0" name="9_hn27256g_dip28.8j" /><part crc="e5e4246b" name="to-5.4r" /></rom>
+</misterromdescription>

@@ -1225,5 +1225,28 @@
   "packaging_source": "DynamiteDuke/artwork/dynamiteduke.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "tehkanz80",
+  "name": "Tehkan Z80 Multicore",
+  "kind": "Owner-supplied Tehkan Z80 marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "b58971d599a5f24d83cac1d87d4c73d502547bc45faad142296cb5ed41a85cb0",
+  "core_directory": "TehkanZ80",
+  "published_package": "TehkanZ80/TehkanZ80_Pocket.zip",
+  "platform_image": "Platforms/_images/tehkanz80.bin",
+  "artwork_bin_sha256": "d2c8ff35849020cb9c300905910bdc4e937142d00d798c0ede9b48af7251b786",
+  "new_zip_sha256": "fa05ae66fd15a2fdedbab07b9c6dd1744135ef71b2fa97b03e744dd7807af3a6",
+  "new_zip_bytes": 3558318,
+  "bitstream_sha256": {
+   "Cores/bazset.TehkanZ80/tz1.rbf_r": "56d934b25451a1e379edb7caa4f506327b84180cb0a245c9ea1bfd12a1a75337",
+   "Cores/bazset.TehkanZ80/tz2.rbf_r": "8a0efafcbae645ba7fcf3368f80a8ec41bb7b3da21b6e73c88dd9107afbb2b83",
+   "Cores/bazset.TehkanZ80/tz3.rbf_r": "8470bfa61c0815278c7d8eac4136d0dcb035a8c13561b1f3d7ff0ecbc5e2bab2",
+   "Cores/bazset.TehkanZ80/tz4.rbf_r": "a8dfc8add57ecd9628deb8625d5d47e8777c0e7d5c10e4338266120f80cee273",
+   "Cores/bazset.TehkanZ80/tz5.rbf_r": "b29669e50f95738f0ab4b94b94f8268b0b996fc5a06d95bf10eb621ded19e0e3"
+  },
+  "packaging_source": "TehkanZ80/artwork/tehkanz80.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

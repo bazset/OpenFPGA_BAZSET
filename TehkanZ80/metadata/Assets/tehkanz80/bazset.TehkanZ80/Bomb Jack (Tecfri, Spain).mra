@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Bomb Jack (Tecfri, Spain)</name>
+  <setname>bombjackt</setname>
+  <rom index="0" zip="bombjackt.zip|bombjack.zip"><part>02 90 00 00 00 00 f0 c0 50 ff ff ff 80 80 80 00 01 80 80 80 04 03 01 02 05 00 00 00 0c 0b 09 0a 0d 00 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 e0 00 00 00 08 00 60 08 00 c0 08 00 e0 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 50 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="4b59a3bb" name="9.1j" /><part crc="0a32506a" name="12.1n" /><part repeat="0x4000">00</part><part crc="964ac5c5" name="13.1r" /><part crc="8407917d" name="1.6h" /><part repeat="0x70000">00</part><part crc="54e1dac1" name="3.1e" /><part crc="05e428ab" name="4.1h" /><part crc="f282f29a" name="5.1k" /><part crc="51eebd89" name="6.1l" /><part crc="9dd98e9d" name="7.1n" /><part crc="3155ee7d" name="8.1r" /><part crc="de796158" name="2.5n" /><part crc="94694097" name="16.7m" /><part crc="013f58f2" name="15.7k" /><part crc="101c858d" name="14.7j" /></rom>
+</misterromdescription>

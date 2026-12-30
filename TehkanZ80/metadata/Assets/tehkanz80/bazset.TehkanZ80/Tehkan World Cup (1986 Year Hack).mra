@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Tehkan World Cup (1986 Year Hack)</name>
+  <setname>tehkanwch</setname>
+  <rom index="0" zip="tehkanwch.zip|tehkanwc.zip"><part>04 00 00 03 ff ff 0f ff ff ff ff ff 00 80 80 80 01 02 80 80 00 00 00 00 00 05 00 00 00 00 00 00 00 0d 00 00 11 12 13 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c0 00 00 40 01 00 00 08 00 40 08 00 40 09 00 40 0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="dd3f789b" name="worldcup_3.bin" /><part crc="7017a221" name="worldcup_2.bin" /><part crc="8b662902" name="worldcup_1.bin" /><part crc="70a9f883" name="worldcup_6.bin" /><part crc="e3112be2" name="worldcup_5.bin" /><part repeat="0x68000">00</part><part crc="a9e274f8" name="worldcup_9.bin" /><part crc="055a5264" name="worldcup_7.bin" /><part crc="59faebe7" name="worldcup_8.bin" /><part crc="669389fc" name="worldcup_10.bin" /><part crc="4ea7586f" name="worldcup_11.bin" /><part crc="444b5544" name="worldcup_4.bin" /><part repeat="0x4000">00</part></rom>
+</misterromdescription>

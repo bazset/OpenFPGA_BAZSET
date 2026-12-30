@@ -1,0 +1,5 @@
+tz1.rbf_r: worst slack +0.109 ns, no negative slack in any reported check
+tz2.rbf_r: worst slack +0.128 ns, no negative slack in any reported check
+tz3.rbf_r: worst slack +0.124 ns, no negative slack in any reported check
+tz4.rbf_r: worst slack +0.129 ns, no negative slack in any reported check
+tz5.rbf_r: worst slack +0.042 ns, no negative slack in any reported check

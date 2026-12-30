@@ -1,0 +1,16 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Tehkan Z80 Multicore 1.0.0 -->
+  <name>Euro League (Italian Hack Of Tecmo World Cup '90, Set 2)</name>
+  <setname>twcup90ba</setname>
+  <rom index="0" zip="twcup90ba.zip|twcup90.zip"><part>0a 00 00 02 ff ff ff 7f ff ff ff ff 80 80 00 01 80 80 80 80 04 03 02 01 05 06 13 11 0c 0b 0a 09 0d 0e 14 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 80 01 00 00 08 00 80 09 00 80 0a 00 00 0b 00 00 0c 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="192a03dd" name="a02.bin" offset="0x0" length="0x8000" /><part crc="3d535e2f" name="a04.bin" /><part crc="3d317622" name="a01.bin" offset="0x0" length="0x8000" /><part repeat="0x60000">00</part><part crc="192a03dd" name="a02.bin" offset="0x8000" length="0x8000" /><part crc="f54ff17a" name="a03.bin" /><part crc="c70d8c13" name="el_ic98_27c512_05.bin" /><part crc="3d317622" name="a01.bin" offset="0x8000" length="0x8000" /><interleave input="8" output="32">
+            <part crc="3b5387b7" name="a06.bin" offset="0x0" length="0x4000" map="0001" />
+            <part crc="c622a5a3" name="a08.bin" offset="0x0" length="0x4000" map="0010" />
+            <part crc="0923d9f6" name="a10.bin" offset="0x0" length="0x4000" map="0100" />
+            <part crc="b8dec83e" name="a20.bin" offset="0x0" length="0x4000" map="1000" />
+        </interleave><interleave input="8" output="32">
+            <part crc="38c31817" name="a07.bin" offset="0x0" length="0x20000" map="0001" />
+            <part crc="32e39e29" name="a09.bin" offset="0x0" length="0x20000" map="0010" />
+            <part crc="5ccec796" name="a11.bin" offset="0x0" length="0x20000" map="0100" />
+            <part crc="0c54a091" name="a21.bin" offset="0x0" length="0x20000" map="1000" />
+        </interleave><interleave input="8" output="32"><part crc="516b6c09" name="152_a18.bin" offset="0x0" length="0x10000" map="0001" /><part crc="0da825f9" name="150_a16.bin" offset="0x0" length="0x10000" map="0010" /><part crc="26371c18" name="148_a14.bin" offset="0x0" length="0x10000" map="0100" /><part crc="d5a60096" name="146_a12.bin" offset="0x0" length="0x10000" map="1000" /></interleave><interleave input="8" output="32"><part crc="f36390a9" name="153_a19.bin" offset="0x0" length="0x10000" map="0001" /><part crc="228429d8" name="151_a17.bin" offset="0x0" length="0x10000" map="0010" /><part crc="75aa9b86" name="149_a15.bin" offset="0x0" length="0x10000" map="0100" /><part crc="36bbf467" name="147_a13.bin" offset="0x0" length="0x10000" map="1000" /></interleave></rom>
+</misterromdescription>
