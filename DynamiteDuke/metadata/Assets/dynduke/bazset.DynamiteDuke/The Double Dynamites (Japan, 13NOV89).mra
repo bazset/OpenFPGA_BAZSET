@@ -1,0 +1,65 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Dynamite Duke 1.0.0 -->
+  <name>The Double Dynamites (Japan, 13NOV89)</name>
+  <setname>dbldynj</setname>
+  <rom index="0" zip="dbldynj.zip|dynduke.zip">
+    <part>01 00 00 00</part>
+        <interleave output="16">
+            <part name="1.cd8" crc="a5e2a95a" map="01" />
+            <part name="2.cd7" crc="7e51af22" map="10" />
+        </interleave>
+        <interleave output="16">
+            <part name="3x.e8" crc="633db1fe" map="01" />
+            <part name="4x.e7" crc="dc9ee263" map="10" />
+        </interleave>
+        <interleave output="16">
+            <part name="5x.p8" crc="ea56d719" map="01" />
+            <part name="6x.p7" crc="9ffa0ecd" map="10" />
+        </interleave>
+        <part name="8x.w8" crc="f4066081" />
+        <part name="8x.w8" crc="f4066081" length="0x8000" />
+        <part repeat="0x8000">FF</part>
+        <part name="7.x10" crc="9cbc7b41" />
+        <interleave output="32">
+            <part name="9x.5k" crc="913709e3" map="0021" />
+            <part name="10x.34k" crc="405daacb" map="2100" />
+        </interleave>
+        <part repeat="0x48000">FF</part>
+        <interleave output="64">
+            <part name="dd.a2" crc="598f343f" map="00000021" />
+            <part name="dd.c2" crc="cc341b42" map="00002100" />
+            <part name="dd.de3" crc="44a4cb62" map="00210000" />
+            <part name="dd.de3" crc="44a4cb62" map="21000000" />
+        </interleave>
+        <interleave output="64">
+            <part name="dd.b2" crc="41a9088d" map="00000021" />
+            <part name="dd.d2" crc="4752b4d7" map="00002100" />
+            <part name="dd.ef3" crc="aa8aee1a" map="00210000" />
+            <part name="dd.ef3" crc="aa8aee1a" map="21000000" />
+        </interleave>
+        <interleave output="32">
+            <part name="dd.mn3" crc="2ee0ca98" map="0021" />
+            <part name="dd.n45" crc="85d918e1" map="2100" />
+        </interleave>
+        <interleave output="32">
+            <part name="dd.mn4" crc="6c71e2df" map="0021" />
+            <part name="dd.mn5" crc="e71e34df" map="2100" />
+        </interleave>
+        <interleave output="16">
+            <part name="dd.n1" crc="cf1db927" map="01" />
+            <part name="dd.n2" crc="5328150f" map="10" />
+        </interleave>
+        <interleave output="16">
+            <part name="dd.m1" crc="80776452" map="01" />
+            <part name="dd.m2" crc="ff61a573" map="10" />
+        </interleave>
+        <interleave output="16">
+            <part name="dd.e1" crc="84a0b87c" map="01" />
+            <part name="dd.e2" crc="a9585df2" map="10" />
+        </interleave>
+        <interleave output="16">
+            <part name="dd.f1" crc="9aed24ba" map="01" />
+            <part name="dd.f2" crc="3eb5783f" map="10" />
+        </interleave>
+    </rom>
+</misterromdescription>

@@ -1,0 +1,2 @@
+README.upstream.md is TomSVR's original text. Its V30 section describes the CPU the original uses.
+This Pocket build does not contain it: it uses the x86sv V30 by Rodimus in cores/dynduke/hdl/x86sv.

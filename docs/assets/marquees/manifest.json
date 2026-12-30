@@ -1206,5 +1206,24 @@
   "packaging_source": "NichibutsuArmedF/artwork/nichibutsuarmedf.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "dynamiteduke",
+  "name": "Dynamite Duke Multicore",
+  "kind": "Owner-supplied Dynamite Duke Multicore marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "de92dba830d9ee24b29c7df5259e2c78b71dddd5013c1f8614b4925ad6ca4239",
+  "core_directory": "DynamiteDuke",
+  "published_package": "DynamiteDuke/DynamiteDuke_Pocket.zip",
+  "platform_image": "Platforms/_images/dynduke.bin",
+  "artwork_bin_sha256": "f7d4badce6c36a1ec0ae9582d51f726749bd24f0abe61fa1fd30ea9663ba64ba",
+  "new_zip_sha256": "cc232543104e6c77fec16d9ac3973386ce2f6375e957664577ec6892e8f515e3",
+  "new_zip_bytes": 795941,
+  "bitstream_sha256": {
+   "Cores/bazset.DynamiteDuke/dynduke.rbf_r": "c3e99c7c1fff72cea30c89afaeaec128c34fd993408cbf050187b667e349722d"
+  },
+  "packaging_source": "DynamiteDuke/artwork/dynamiteduke.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Dynamite Duke Multicore 1.0.0
+
+- Released Dynamite Duke Multicore 1.0.0 (Arcade Multi), 7 sets of Dynamite Duke and The Double Dynamites.
+- Windows ROM Builder and 7 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/DynamiteDuke/DynamiteDuke_Pocket.zip) - [Game guide](../DynamiteDuke/README.md)
+
 ## December 30, 2026 - Nichibutsu Armed F 1.0.0
 
 - Released Nichibutsu Armed F 1.0.0 (Arcade Multi), 12 sets, owner-tested on Analogue Pocket.

@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**69 released · 1 development / experimental · 70 total**
+**70 released · 1 development / experimental · 71 total**
 
 </div>
 
@@ -45,6 +45,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Dooyong Arcade](../Dooyong_Arcade/) | Released | 1.0.1 (P004) | Horizontal and vertical | Owner-tested; formal timing failed (-10.791 ns); Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dooyong_Arcade/Dooyong_Arcade_Pocket.zip) |
 | [Dragon Gun](../Dragon_Gun/) | Released | 1.0.0 (Q205) | Horizontal | Owner-tested; four internal timing corners pass. Detailed board/region checklist not independently recorded. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dragon_Gun/Dragon_Gun_Pocket.zip) |
 | [Dyger](../Dyger/) | Released | 1.0.0 | Vertical (ROT270) | Owner-tested; substituted PROMs | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Dyger/Dyger_Pocket.zip) |
+| [Dynamite Duke Multicore](../DynamiteDuke/) | Released | 1.0.0 | Horizontal | Timing passes; in simulation Dynamite Duke reaches Mission 1 with sprites and sound and The Double Dynamites boots to title; the other sets were not simulated; per-set hardware results are not recorded; no save file, so high scores are not kept; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/DynamiteDuke/DynamiteDuke_Pocket.zip) |
 | [EXPRO-02 Arcade Collection](../Fantasia/) | 🟢 Released | 1.0.0 (P037) | Horizontal and vertical | 34 profiles; native builder and real-MAME MRA+EXP2 parity 34/34; 34 offline MRA recipes; no ROMs; owner-tested on Pocket; known issue: Fantasia CONTINUE text upside down | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Fantasia/EXPRO02_Pocket.zip) |
 | [Galaxian Hardware](../Galaxian_Hardware/) | Released | 1.0.1 (P117, branding only) | Vertical | Owner-tested; 23/23 exact-ROM simulated startup; Dock not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Galaxian_Hardware/Galaxian_Hardware_Pocket.zip) |
 | [Gals Panic II](../Gals_Panic_II/) | Released | 1.0.1 | Vertical | Known issues: percentage can be wrong; some backgrounds fail to load; timing not closed, crashes possible; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/GalsPanicII_Pocket.zip) |
@@ -135,6 +136,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Dooyong Arcade](../Dooyong_Arcade/) | 25 MAME 0.289 variants, see game guide | [Guide](../Dooyong_Arcade/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Dragon Gun](../Dragon_Gun/) | US/Japan authenticated DGR2. **Requires a MAME 0.290 or newer ROM set** | [Guide](../Dragon_Gun/ROM_BUILDER_GUIDE.md) | Windows GUI; builder-only MRA (custom preprocessing required) |
 | [Dyger](../Dyger/) | dyger.zip, turtship.zip | [Guide](../Dyger/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
+| [Dynamite Duke Multicore](../DynamiteDuke/) | 7 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/DynamiteDuke/BAZSET_DynamiteDuke_ROM_Builder.exe) - [MRAs](../DynamiteDuke/mra/README.md) | Assets/dynduke/common/ |
 | [EXPRO-02 Arcade Collection](../Fantasia/) | 34 B96 source recipes; user-owned MAME ZIPs; missw02 exact u81/u80 CRCs verified | [Guide](../Fantasia/README.md) / [MRA + EXP2 recipes](../Fantasia/mra/README.md) | Native Windows GUI and pinned mra-tools-c/EXP2 wrapper real-MAME parity 34/34 |
 | [Galaxian Hardware](../Galaxian_Hardware/) | 23 selectable sets (21 named titles); [exact set list](../Galaxian_Hardware/#games) | [Controls](../Galaxian_Hardware/#play-controls) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Gals Panic II](../Gals_Panic_II/) | Parent / regional MAME archives | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Gals_Panic_II/BAZSET_GP2_Pocket_ROM_Builder_P024_Memguard_InstallSafe.exe) · [MRAs](../Gals_Panic_II/mra/README.md) | Assets/gp2_bazset/common/ |

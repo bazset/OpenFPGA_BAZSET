@@ -166,3 +166,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Konami Scramble: multicore marquee supplied by the owner.
 - Nichibutsu M68000 Multicore: marquee supplied by the owner.
 - Nichibutsu Armed F: marquee supplied by the owner.
+- Dynamite Duke Multicore: Dynamite Duke Multicore marquee supplied by the owner.

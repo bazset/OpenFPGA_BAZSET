@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstream",
+  "owner_hardware_result": "not recorded; release requested by owner 2026-12-30",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.DynamiteDuke/dynduke.rbf_r": "c3e99c7c1fff72cea30c89afaeaec128c34fd993408cbf050187b667e349722d"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, menu art and icon, licence file, MRA recipes; ROMs removed",
+  "zip_sha256": "cc232543104e6c77fec16d9ac3973386ce2f6375e957664577ec6892e8f515e3",
+  "zip_bytes": 795941,
+  "builder_sha256": "f1451a100aa6a0e194d8dac1306a1995c47d51f1b50586a077d44486ddec853d",
+  "rom_outputs_verified": 7,
+  "mra_sets": 7,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.103,
+  "permissions": "TomSVR core and JTFRAME GPL-3.0; x86sv V30 by RodimusFVC used with permission to BAZSET, public licence terms not yet set.",
+  "not_done": [
+    "Golden Rule 63 evidence gate"
+  ]
+}
