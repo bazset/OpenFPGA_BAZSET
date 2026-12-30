@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Timber</name>
+  <setname>timber</setname>
+  <rom index="0" zip="timber.zip|midssio.zip"><part>1c 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="377032ab" name="timpg0.bin" />
+        <part crc="fd772836" name="timpg1.bin" />
+        <part crc="632989f9" name="timpg2.bin" />
+        <part crc="dae8a0dc" name="timpg3.bin" />
+        <part repeat="0x2000">00</part>
+        <part crc="c615dc3e" name="tima7.bin" />
+        <part crc="83841c87" name="tima8.bin" />
+        <part crc="22bcdcd3" name="tima9.bin" />
+        <part repeat="0x1040">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="b1cb2651" name="timbg1.bin" />
+        <part crc="2ae352c4" name="timbg0.bin" />
+        <part crc="81de4a73" name="timfg1.bin" />
+        <part crc="7f3a4f59" name="timfg0.bin" />
+        <part crc="37c03272" name="timfg3.bin" />
+        <part crc="e2c2885c" name="timfg2.bin" />
+        <part crc="eb636216" name="timfg5.bin" />
+        <part crc="b7105eb7" name="timfg4.bin" />
+        <part crc="d9c27475" name="timfg7.bin" />
+        <part crc="244778e8" name="timfg6.bin" />
+    </rom>
+</misterromdescription>

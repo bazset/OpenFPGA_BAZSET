@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Domino Man (Set 2)</name>
+  <setname>dominoa</setname>
+  <rom index="0" zip="dominoa.zip|domino.zip|midssio.zip"><part>10 01 00 00 ff ff ff 3e ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 03 04 01 02 00 00 00 00 0b 0c 09 0a 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3e ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="c7b6331e" name="d2" />
+        <part crc="81115c86" name="d3" />
+        <part crc="5cf32c55" name="d4" />
+        <part crc="4f89b68c" name="d5" />
+        <part repeat="0x8000">00</part>
+        <part crc="fa982dcc" name="a7" />
+        <part crc="72839019" name="a8" />
+        <part crc="ad760da7" name="a9" />
+        <part crc="958c7287" name="a10" />
+        <part repeat="0x40">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="9163007f" name="g3" />
+        <part crc="28615c56" name="g4" />
+        <part repeat="0x4000">00</part>
+        <part crc="0b1f9f9e" name="e1" />
+        <part crc="16aa4b9b" name="d1" />
+        <part crc="4a8e76b8" name="b1" />
+        <part crc="1f39257e" name="a1" />
+    </rom>
+</misterromdescription>

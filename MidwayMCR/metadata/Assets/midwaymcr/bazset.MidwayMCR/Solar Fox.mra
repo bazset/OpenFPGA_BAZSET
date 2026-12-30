@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Solar Fox</name>
+  <setname>solarfox</setname>
+  <rom index="0" zip="solarfox.zip|midssio.zip"><part>01 95 00 00 ff ff ff ef ff ff ff ff 80 80 80 00 80 80 80 80 11 12 06 0e 05 15 2f 16 04 03 02 01 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 00 01 01 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="8c40f6eb" name="sfcpu.3b" />
+        <part crc="4d47bd7e" name="sfcpu.4b" />
+        <part crc="b52c3bd5" name="sfcpu.5b" />
+        <part crc="bd5d25ba" name="sfcpu.4d" />
+        <part crc="dd57d817" name="sfcpu.5d" />
+        <part crc="bd993cd9" name="sfcpu.6d" />
+        <part crc="8ad8731d" name="sfcpu.7d" />
+        <part repeat="0x9000">00</part>
+        <part crc="cdecf83a" name="sfsnd.7a" />
+        <part crc="cb7788cb" name="sfsnd.8a" />
+        <part crc="304896ce" name="sfsnd.9a" />
+        <part repeat="0x1040">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="ba019a60" name="sfcpu.4g" />
+        <part crc="7ff0364e" name="sfcpu.5g" />
+        <part repeat="0x6000">00</part>
+        <part crc="9d9b5d7e" name="sfvid.1a" />
+        <part crc="78801e83" name="sfvid.1b" />
+        <part crc="4d8445cf" name="sfvid.1d" />
+        <part crc="3da25495" name="sfvid.1e" />
+    </rom>
+</misterromdescription>

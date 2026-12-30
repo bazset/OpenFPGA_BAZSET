@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "build": "T03 bitstream",
+  "owner_hardware_result": "Owner: T03 test pack, \"release it, it is working good\" on Analogue Pocket (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.MidwayMCR/mcr.rbf_r": "adcd4d7690c2c3dad474986735bba3a9805ae95989f16a72be7cc99a7211dcff"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence folder, title artwork, MRA recipes; ROMs removed",
+  "zip_sha256": "66cb124064b1e55be872b5d29810059279c92842e674ec5e6cb41856ba2317f1",
+  "zip_bytes": 893159,
+  "builder_sha256": "c763a3fc918a5b719ad98856c996ac020e75a37b974639f040d93e00d782fefa",
+  "rom_outputs_verified": 33,
+  "mra_sets": 33,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.117,
+  "permissions": "Core by RodimusFVC; permission given to BAZSET. Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ]
+}

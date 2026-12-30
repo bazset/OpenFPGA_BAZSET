@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Tron (6-25)</name>
+  <setname>tron2</setname>
+  <rom index="0" zip="tron2.zip|tron.zip|midssio.zip"><part>0a 90 00 00 ff 00 ff 80 00 ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 0b 0c 09 0a 00 00 00 00 00 00 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 91 00 99 00 00 40 00 40 0a 00 0a 00 00 00 00 80 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5151770b" name="scpu-pga_lctn-c2_tron_jun_25.c2" />
+        <part crc="8ddf8717" name="scpu-pgb_lctn-c3_tron_jun_25.c3" />
+        <part crc="4241e3a0" name="scpu-pgc_lctn-c4_tron_jun_25.c4" />
+        <part crc="035d2fe7" name="scpu-pgd_lctn-c5_tron_jun_25.c5" />
+        <part crc="24c185d8" name="scpu-pge_lctn-c6_tron_jun_25.c6" />
+        <part crc="38c4bbaf" name="scpu-pgf_lctn-c7_tron_jun_25.c7" />
+        <part repeat="0x4000">00</part>
+        <part crc="765e6eba" name="ssi-0a_lctn-a7_tron.a7" />
+        <part crc="1b90ccdd" name="ssi-0b_lctn-a8_tron.a8" />
+        <part crc="3a4bc629" name="ssi-0c_lctn-a9_tron.a9" />
+        <part repeat="0x1040">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="1a9ed2f5" name="scpu-bgg_lctn-g3_tron.g3" />
+        <part crc="3220f974" name="scpu-bgh_lctn-g4_tron.g4" />
+        <part repeat="0x4000">00</part>
+        <part crc="bc036d1d" name="vga_lctn-e1_tron.e1" />
+        <part crc="58ee14d3" name="vgb_lctn-dc1_tron.dc1" />
+        <part crc="3329f9d4" name="vgc_lctn-cb1_tron.cb1" />
+        <part crc="9743f873" name="vgd_lctn-a1_tron.a1" />
+    </rom>
+</misterromdescription>

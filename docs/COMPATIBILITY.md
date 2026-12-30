@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**61 released · 1 development / experimental · 62 total**
+**62 released · 1 development / experimental · 63 total**
 
 </div>
 
@@ -31,6 +31,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | --- | --- | --- | --- | --- | --- |
 | [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) | 🟢 Released | 1.0.3 (P011) | Vertical | Four owner-tested game families, five selectable sets; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Asuka_and_Asuka/Asuka_Pocket.zip) |
 | [B.Rap Boys](../B_Rap_Boys/) | 🟢 Released | M15 (0.1.1-m15) | Horizontal | Three-player mapping documented; external controllers not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/B_Rap_Boys/BRapBoys_Pocket.zip) |
+| [Bally Midway MCR](../MidwayMCR/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.117 ns worst slack); not every set individually verified; Solar Fox (Cabaret) is not included; 480-line interlaced picture modes show half the vertical detail; no Journey or Two Tigers tape music; high scores and game settings are not saved; no DIP switch menu; Dock and players 2 to 4 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/MidwayMCR/MidwayMCR_Pocket.zip) |
 | [Blood Warrior](../Blood_Warrior/) | 🟢 Released | R16 (0.1.1) | Horizontal | Multiplayer not independently verified on Pocket | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Blood_Warrior/BloodWarrior_Pocket.zip) |
 | [Bonk's Adventure](../Bonks_Adventure/) | Released | 1.0.0 (B01/P001) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonks_Adventure/BonksAdventure_Pocket.zip) |
 | [Bonze Adventure](../Bonze_Adventure/) | 🟢 Released | 1.0.1 (P011) | Horizontal | Owner-tested; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Bonze_Adventure/BonzeAdventure_Pocket.zip) |
@@ -113,6 +114,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | --- | --- | --- | --- |
 | [Asuka Shoot 'em Up Collection](../Asuka_and_Asuka/) |asuka.zip, earthjkr.zip, galmedes.zip, asukaj.zip, mofflott.zip | [Guide](../Asuka_and_Asuka/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [B.Rap Boys](../B_Rap_Boys/) | `brapboys.zip (World)` | [Guide](../B_Rap_Boys/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
+| [Bally Midway MCR](../MidwayMCR/) | 33 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/MidwayMCR/BAZSET_MidwayMCR_ROM_Builder.exe) - [MRAs](../MidwayMCR/mra/README.md) | Assets/midwaymcr/common/ |
 | [Blood Warrior](../Blood_Warrior/) | `bloodwar.zip`, `oedfight.zip` (parent `bloodwar.zip` if needed) | [Guide](../Blood_Warrior/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Bonk's Adventure](../Bonks_Adventure/) | `bonkadv.zip` (World) | [Guide](../Bonks_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |
 | [Bonze Adventure](../Bonze_Adventure/) |`bonzeadv.zip` and `cchip.zip`, jigkmgri.zip | [Guide](../Bonze_Adventure/README.md) | Included; [setup](ROM_BUILDER_GUIDE.md) |

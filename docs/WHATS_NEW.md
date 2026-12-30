@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 29, 2026 - Bally Midway MCR 1.0.0
+
+- Released Bally Midway MCR 1.0.0 (Arcade Multi), 33 sets, owner-tested on Analogue Pocket.
+- Windows ROM Builder and 33 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/MidwayMCR/MidwayMCR_Pocket.zip) - [Game guide](../MidwayMCR/README.md)
+
 ## December 29, 2026 - Mach Breakers 1.0.1
 
 - Fixed the black screen when starting the core again after Quit Core (issue #6). Owner-tested on Analogue Pocket.

@@ -1,0 +1,391 @@
+{
+ "game": "Bally Midway MCR",
+ "publisher": "Bally Midway",
+ "core_version": "1.0.0",
+ "mame_version": "0.289",
+ "asset_directory": "Assets/midwaymcr/common",
+ "variants": [
+  {
+   "title": "Demolition Derby (Cocktail)",
+   "output": "demoderbc.rom",
+   "archives": [
+    "demoderbc.zip",
+    "demoderb.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"demoderbc.zip|demoderb.zip|midssio.zip\"><part>22 00 00 00 ff 03 03 ff ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 16 15 00 05 06 00 00 00 00 00 00 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 17 2c 2b 2d 2a 30 31 32 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 14 09 24 41 49 00 00 00 40 40 00 0a 0a 00 00 00 00 00 ff ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8781b367\" name=\"dd_pro0\" />\n        <part crc=\"4c713bfe\" name=\"dd_pro1\" />\n        <part crc=\"c2cbd2a4\" name=\"dd_pro2\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"eca33b2c\" name=\"tcs_u5.bin\" />\n        <part crc=\"3490289a\" name=\"tcs_u4.bin\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"cf80be19\" name=\"demo_derby_bg_06f.6f\" />\n        <part crc=\"4e173e52\" name=\"demo_derby_bg_15f.5f\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"e57a4de6\" name=\"demo_derby_fg0_a4.a4\" />\n        <part crc=\"55aa667f\" name=\"demo_derby_fg4_a3.a3\" />\n        <part crc=\"70259651\" name=\"demo_derby_fg1_a6.a6\" />\n        <part crc=\"5fe99007\" name=\"demo_derby_fg5_a5.a5\" />\n        <part crc=\"6cab7b95\" name=\"demo_derby_fg2_a8.a8\" />\n        <part crc=\"abfb9a8b\" name=\"demo_derby_fg6_a7.a7\" />\n        <part crc=\"801d9b86\" name=\"demo_derby_fg3_a10.a10\" />\n        <part crc=\"0ec3f60a\" name=\"demo_derby_fg7_a9.a9\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "cbc678e32c64252f3248fd033dc46d44f3fbce6817b1b2873ffe04958dade60a"
+  },
+  {
+   "title": "Demolition Derby",
+   "output": "demoderb.rom",
+   "archives": [
+    "demoderb.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"demoderb.zip|midssio.zip\"><part>21 00 00 00 ff 03 03 ff ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 16 15 00 05 06 00 00 00 00 00 00 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 17 2c 2b 2d 2a 30 31 32 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 14 09 24 41 49 00 00 00 40 40 00 0a 0a 00 00 00 00 00 ff ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"be7da2f3\" name=\"demo_drby_pro_0\" />\n        <part crc=\"c6f6604c\" name=\"demo_drby_pro_1\" />\n        <part crc=\"fa93b9d9\" name=\"demo_drby_pro_2\" />\n        <part crc=\"4e964883\" name=\"demo_drby_pro_3\" />\n        <part crc=\"eca33b2c\" name=\"tcs_u5.bin\" />\n        <part crc=\"3490289a\" name=\"tcs_u4.bin\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"cf80be19\" name=\"demo_derby_bg_06f.6f\" />\n        <part crc=\"4e173e52\" name=\"demo_derby_bg_15f.5f\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"e57a4de6\" name=\"demo_derby_fg0_a4.a4\" />\n        <part crc=\"55aa667f\" name=\"demo_derby_fg4_a3.a3\" />\n        <part crc=\"70259651\" name=\"demo_derby_fg1_a6.a6\" />\n        <part crc=\"5fe99007\" name=\"demo_derby_fg5_a5.a5\" />\n        <part crc=\"6cab7b95\" name=\"demo_derby_fg2_a8.a8\" />\n        <part crc=\"abfb9a8b\" name=\"demo_derby_fg6_a7.a7\" />\n        <part crc=\"801d9b86\" name=\"demo_derby_fg3_a10.a10\" />\n        <part crc=\"0ec3f60a\" name=\"demo_derby_fg7_a9.a9\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "3e6aa6302c57a49287338eebd385e038b45a69ed166cf0d0aba79a896aef897d"
+  },
+  {
+   "title": "Discs Of Tron (Environmental, Prototype, 8-9-83)",
+   "output": "dotronep.rom",
+   "archives": [
+    "dotronep.zip",
+    "dotron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"dotronep.zip|dotron.zip|midssio.zip\"><part>20 02 00 00 ff 80 7f ff ff ff ff ff 80 80 00 01 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 07 08 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 33 08 14 b1 00 00 00 00 40 00 00 0a 00 00 00 00 00 00 7f ff ff ff 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"a997e93d\" name=\"pgm0_8-9.1c\" />\n        <part crc=\"31e5c11e\" name=\"pgm1_8-9.2c\" />\n        <part crc=\"5162fe8d\" name=\"pgm2_8-9.3c\" />\n        <part crc=\"4e7085e1\" name=\"pgm3_8-9.4c\" />\n        <part crc=\"872160b3\" name=\"0_8-9.a7\" />\n        <part crc=\"d9c3d4ca\" name=\"1_8-9.a8\" />\n        <part crc=\"78cc8bad\" name=\"2_8-9.a9\" />\n        <part crc=\"b369ec5a\" name=\"3_8-9.a10\" />\n        <part repeat=\"0x20\">00</part>\n        <part crc=\"fb58b867\" name=\"1f26.u2\" />\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"40167124\" name=\"bg0_8-9.6f\" />\n        <part crc=\"bb2d7a5d\" name=\"bg1_8-9.5f\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"1e689f9c\" name=\"cp4_fg7-8-9-83.a7\" />\n        <part crc=\"172685ee\" name=\"cp3_fg8-8-9-83.a8\" />\n        <part crc=\"4326041b\" name=\"cp6_fg5-8-9-83.a5\" />\n        <part crc=\"1df69f11\" name=\"cp5_fg6-8-9-83.a6\" />\n        <part crc=\"7587a8fd\" name=\"cp8_fg3-8-9-83.a3\" />\n        <part crc=\"6e1af64f\" name=\"cp7_fg4-8-9-83.a4\" />\n        <part crc=\"759f36a7\" name=\"cp10_fg1.a1\" />\n        <part crc=\"80ba9553\" name=\"cp9_fg2-8-9-83.a2\" />\n        <part repeat=\"0x1000\">00</part>\n        <part crc=\"c3d0f762\" name=\"pre_aug_19.u3\" />\n        <part crc=\"7ca79b43\" name=\"pre.u4\" />\n        <part crc=\"24e9618e\" name=\"pre.u5\" />\n    </rom>",
+   "size": 213248,
+   "sha256": "58dda2939459039591f21c340aafa2e0b66c5a329e51596c5914bbdcd15bed4d"
+  },
+  {
+   "title": "Discs Of Tron (Upright)",
+   "output": "dotron.rom",
+   "archives": [
+    "dotron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"dotron.zip|midssio.zip\"><part>1d 02 00 00 ff 80 ff ff ff ff ff ff 80 80 00 01 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 07 08 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 14 b1 00 00 00 00 40 00 00 0a 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"40d00195\" name=\"disc_tron_uprt_pg0_10-4-83.1c\" />\n        <part crc=\"5a7d1300\" name=\"disc_tron_uprt_pg1_10-4-83.2c\" />\n        <part crc=\"cb89c9be\" name=\"disc_tron_uprt_pg2_10-4-83.3c\" />\n        <part crc=\"5098faf4\" name=\"disc_tron_uprt_pg3_10-4-83.4c\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"7fb54293\" name=\"disc_tron_uprt_snd0_10-4-83.a7\" />\n        <part crc=\"edef7326\" name=\"disc_tron_uprt_snd1_10-4-83.a8\" />\n        <part crc=\"e8ef6519\" name=\"disc_tron_uprt_snd2_9-22-83.a9\" />\n        <part crc=\"6b5aeb02\" name=\"disc_tron_uprt_snd3_9-22-83.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"40167124\" name=\"loc-bg2.6f\" />\n        <part crc=\"bb2d7a5d\" name=\"loc-bg1.5f\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"57a2b1ff\" name=\"loc-g.cp4\" />\n        <part crc=\"3bb4d475\" name=\"loc-h.cp3\" />\n        <part crc=\"ce957f1a\" name=\"loc-e.cp6\" />\n        <part crc=\"d26053ce\" name=\"loc-f.cp5\" />\n        <part crc=\"ef45d146\" name=\"loc-c.cp8\" />\n        <part crc=\"5e8a3ef3\" name=\"loc-d.cp7\" />\n        <part crc=\"b35f5374\" name=\"loc-a.cp0\" />\n        <part crc=\"565a5c48\" name=\"loc-b.cp9\" />\n    </rom>",
+   "size": 196864,
+   "sha256": "263539a4eaf9a9c4a9c7b3d95ad9528e49bc9ee6bcbcddce0da0f8e6dd418803"
+  },
+  {
+   "title": "Discs Of Tron (Upright, 9-22-83)",
+   "output": "dotrona.rom",
+   "archives": [
+    "dotrona.zip",
+    "dotron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"dotrona.zip|dotron.zip|midssio.zip\"><part>1e 02 00 00 ff 80 ff ff ff ff ff ff 80 80 00 01 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 07 08 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 14 b1 00 00 00 00 40 00 00 0a 00 00 00 00 00 00 ff ff ff ff 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ba0da15f\" name=\"disc_tron_uprt_pg0_9-22-83.1c\" />\n        <part crc=\"dc300191\" name=\"disc_tron_uprt_pg1_9-22-83.2c\" />\n        <part crc=\"ab0b3800\" name=\"disc_tron_uprt_pg2_9-22-83.3c\" />\n        <part crc=\"f98c9f8e\" name=\"disc_tron_uprt_pg3_9-22-83.4c\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"6d39bf19\" name=\"disc_tron_uprt_snd0_9-22-83.a7\" />\n        <part crc=\"ac872e1d\" name=\"disc_tron_uprt_snd1_9-22-83.a8\" />\n        <part crc=\"e8ef6519\" name=\"disc_tron_uprt_snd2_9-22-83.a9\" />\n        <part crc=\"6b5aeb02\" name=\"disc_tron_uprt_snd3_9-22-83.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"40167124\" name=\"loc-bg2.6f\" />\n        <part crc=\"bb2d7a5d\" name=\"loc-bg1.5f\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"57a2b1ff\" name=\"loc-g.cp4\" />\n        <part crc=\"3bb4d475\" name=\"loc-h.cp3\" />\n        <part crc=\"ce957f1a\" name=\"loc-e.cp6\" />\n        <part crc=\"d26053ce\" name=\"loc-f.cp5\" />\n        <part crc=\"ef45d146\" name=\"loc-c.cp8\" />\n        <part crc=\"5e8a3ef3\" name=\"loc-d.cp7\" />\n        <part crc=\"b35f5374\" name=\"loc-a.cp0\" />\n        <part crc=\"565a5c48\" name=\"loc-b.cp9\" />\n    </rom>",
+   "size": 196864,
+   "sha256": "984a36c34f571a93a4fd5da7a12a6910e0eaf20584d8acab840e9da066c1a748"
+  },
+  {
+   "title": "Discs Of Tron",
+   "output": "dotrone.rom",
+   "archives": [
+    "dotrone.zip",
+    "dotron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"dotrone.zip|dotron.zip|midssio.zip\"><part>1f 02 00 00 ff 80 7f ff ff ff ff ff 80 80 00 01 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 07 08 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 33 08 14 b1 00 00 00 00 40 00 00 0a 00 00 00 00 00 00 7f ff ff ff 00 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"eee31b8c\" name=\"loc-cpu1\" />\n        <part crc=\"75ba6ad3\" name=\"loc-cpu2\" />\n        <part crc=\"94bb1a0e\" name=\"loc-cpu3\" />\n        <part crc=\"c137383c\" name=\"loc-cpu4\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"2de6a8a8\" name=\"ssi_o_loc-a_disc_of_tron_aug_19\" />\n        <part crc=\"4097663e\" name=\"ssi_o_loc-b_disc_of_tron_aug_19\" />\n        <part crc=\"f576b9e7\" name=\"ssi_o_loc-c_disc_of_tron_aug_19\" />\n        <part crc=\"74b0059e\" name=\"ssi_o_loc-d_disc_of_tron_aug_19\" />\n        <part repeat=\"0x20\">00</part>\n        <part crc=\"fb58b867\" name=\"edotlamp.u2\" />\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"40167124\" name=\"loc-bg2.6f\" />\n        <part crc=\"bb2d7a5d\" name=\"loc-bg1.5f\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"57a2b1ff\" name=\"loc-g.cp4\" />\n        <part crc=\"3bb4d475\" name=\"loc-h.cp3\" />\n        <part crc=\"ce957f1a\" name=\"loc-e.cp6\" />\n        <part crc=\"d26053ce\" name=\"loc-f.cp5\" />\n        <part crc=\"ef45d146\" name=\"loc-c.cp8\" />\n        <part crc=\"5e8a3ef3\" name=\"loc-d.cp7\" />\n        <part crc=\"b35f5374\" name=\"loc-a.cp0\" />\n        <part crc=\"565a5c48\" name=\"loc-b.cp9\" />\n        <part repeat=\"0x1000\">00</part>\n        <part crc=\"c3d0f762\" name=\"pre.u3\" />\n        <part crc=\"7ca79b43\" name=\"pre.u4\" />\n        <part crc=\"24e9618e\" name=\"pre.u5\" />\n    </rom>",
+   "size": 213248,
+   "sha256": "023f19d5288f267ed564bdd328c8882629c808e6a38c86f812be7eddd22cd444"
+  },
+  {
+   "title": "Domino Man (Set 2)",
+   "output": "dominoa.rom",
+   "archives": [
+    "dominoa.zip",
+    "domino.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"dominoa.zip|domino.zip|midssio.zip\"><part>10 01 00 00 ff ff ff 3e ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 03 04 01 02 00 00 00 00 0b 0c 09 0a 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3e ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"c7b6331e\" name=\"d2\" />\n        <part crc=\"81115c86\" name=\"d3\" />\n        <part crc=\"5cf32c55\" name=\"d4\" />\n        <part crc=\"4f89b68c\" name=\"d5\" />\n        <part repeat=\"0x8000\">00</part>\n        <part crc=\"fa982dcc\" name=\"a7\" />\n        <part crc=\"72839019\" name=\"a8\" />\n        <part crc=\"ad760da7\" name=\"a9\" />\n        <part crc=\"958c7287\" name=\"a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"9163007f\" name=\"g3\" />\n        <part crc=\"28615c56\" name=\"g4\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"0b1f9f9e\" name=\"e1\" />\n        <part crc=\"16aa4b9b\" name=\"d1\" />\n        <part crc=\"4a8e76b8\" name=\"b1\" />\n        <part crc=\"1f39257e\" name=\"a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "f8df0bbaf83830f520a5da3d3d5823c95f492c635eee31954d1f1ac4afb58e7e"
+  },
+  {
+   "title": "Domino Man",
+   "output": "domino.rom",
+   "archives": [
+    "domino.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"domino.zip|midssio.zip\"><part>0f 01 00 00 ff ff ff 3e ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 03 04 01 02 00 00 00 00 0b 0c 09 0a 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 3e ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"3bf3bb1c\" name=\"dmanpg0.bin\" />\n        <part crc=\"85cf1d69\" name=\"dmanpg1.bin\" />\n        <part crc=\"7dd2177a\" name=\"dmanpg2.bin\" />\n        <part crc=\"f2e0aa44\" name=\"dmanpg3.bin\" />\n        <part repeat=\"0x8000\">00</part>\n        <part crc=\"fa982dcc\" name=\"dm-a7.snd\" />\n        <part crc=\"72839019\" name=\"dm-a8.snd\" />\n        <part crc=\"ad760da7\" name=\"dm-a9.snd\" />\n        <part crc=\"958c7287\" name=\"dm-a10.snd\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"9163007f\" name=\"dmanbg0.bin\" />\n        <part crc=\"28615c56\" name=\"dmanbg1.bin\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"0b1f9f9e\" name=\"dmanfg0.bin\" />\n        <part crc=\"16aa4b9b\" name=\"dmanfg1.bin\" />\n        <part crc=\"4a8e76b8\" name=\"dmanfg2.bin\" />\n        <part crc=\"1f39257e\" name=\"dmanfg3.bin\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "29b4f9481632ed50f7879b14dca99c837a0252888cda224621767475bd47b366"
+  },
+  {
+   "title": "Draw Poker",
+   "output": "dpoker.rom",
+   "archives": [
+    "dpoker.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"dpoker.zip|midssio.zip\"><part>06 00 00 00 ff ff ff 67 ff ff ff ff 80 80 80 00 80 80 80 80 11 00 00 00 35 36 12 00 05 06 07 08 20 13 33 21 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 37 00 38 39 3a 3b 00 00 16 2f 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 00 01 03 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 67 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"2a76ded2\" name=\"vppp.b3\" />\n        <part crc=\"d6948faa\" name=\"vppp.b4\" />\n        <part crc=\"a49916e5\" name=\"vppp.b5\" />\n        <part crc=\"c496934f\" name=\"vppp.d4\" />\n        <part crc=\"84f4bd38\" name=\"vppp.d5\" />\n        <part crc=\"b0023bf1\" name=\"vppp.d6\" />\n        <part crc=\"a4012f5a\" name=\"vppp.d7\" />\n        <part repeat=\"0x9000\">00</part>\n        <part crc=\"f78b2283\" name=\"vssp.a7\" />\n        <part crc=\"3f531bd0\" name=\"vssp.a8\" />\n        <part repeat=\"0x2000\">FF</part>\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"9fe9aad8\" name=\"vpbg.g4\" />\n        <part crc=\"d43aeaae\" name=\"vpbg.g5\" />\n        <part repeat=\"0x6000\">00</part>\n        <part crc=\"acb3b469\" name=\"vpfg.e1\" />\n        <part crc=\"c661cace\" name=\"vpfg.d1\" />\n        <part crc=\"cdba9a7d\" name=\"vpfg.b1\" />\n        <part crc=\"d76ec7dd\" name=\"vpfg.a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "d7a9a5e1f86672dadf472ee87e5b50a8e0225f2aef47ec226eb90eca647771d1"
+  },
+  {
+   "title": "Journey",
+   "output": "journey.rom",
+   "archives": [
+    "journey.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"journey.zip|midssio.zip\"><part>15 91 00 00 ff ff ff fd ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 03 04 01 02 00 00 00 00 0b 0c 09 0a 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 02 01 19 07 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fd ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"f2618913\" name=\"d2\" />\n        <part crc=\"2f290d2e\" name=\"d3\" />\n        <part crc=\"cc6c0150\" name=\"d4\" />\n        <part crc=\"c3023931\" name=\"d5\" />\n        <part crc=\"5d445c99\" name=\"d6\" />\n        <part repeat=\"0x6000\">00</part>\n        <part crc=\"2524a2aa\" name=\"a\" />\n        <part crc=\"b8e35814\" name=\"b\" />\n        <part crc=\"09c488cf\" name=\"c\" />\n        <part crc=\"3d627bee\" name=\"d\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"c14558de\" name=\"g3\" />\n        <part crc=\"9104c1d0\" name=\"g4\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"4ca2bb2d\" name=\"a7\" />\n        <part crc=\"4fb7925d\" name=\"a8\" />\n        <part crc=\"560c474f\" name=\"a5\" />\n        <part crc=\"b1f31583\" name=\"a6\" />\n        <part crc=\"f295afda\" name=\"a3\" />\n        <part crc=\"765876a7\" name=\"a4\" />\n        <part crc=\"4af986f8\" name=\"a1\" />\n        <part crc=\"b30cd2a7\" name=\"a2\" />\n    </rom>",
+   "size": 196864,
+   "sha256": "c584f900c6d17a5604c774179002283c2827fed51a1f4160c4ca7face5203fe9"
+  },
+  {
+   "title": "Kick (Cocktail)",
+   "output": "kickc.rom",
+   "archives": [
+    "kickc.zip",
+    "kick.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"kickc.zip|kick.zip|midssio.zip\"><part>05 90 00 00 ff 00 ff be ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 00 01 02 02 11 19 00 00 00 04 04 00 32 32 00 00 00 00 00 be ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"22fa42ed\" name=\"1200-a.b3\" />\n        <part crc=\"afaca819\" name=\"1300-b.b4\" />\n        <part crc=\"6054ee56\" name=\"1400-c.b5\" />\n        <part crc=\"263af0f3\" name=\"1500-d.d4\" />\n        <part crc=\"eaaa78a7\" name=\"1600-e.d5\" />\n        <part crc=\"c06c880f\" name=\"1700-f.d6\" />\n        <part repeat=\"0xA000\">00</part>\n        <part crc=\"9e35c02e\" name=\"4200-a.a7\" />\n        <part crc=\"ca2b7c28\" name=\"4300-b.a8\" />\n        <part crc=\"d1901551\" name=\"4400-c.a9\" />\n        <part crc=\"d36ddcdc\" name=\"4500-d.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"acdae4f6\" name=\"1000-g.g4\" />\n        <part crc=\"dbb18c96\" name=\"1100-h.g5\" />\n        <part repeat=\"0x6000\">00</part>\n        <part crc=\"74b409d7\" name=\"2600-a.1e\" />\n        <part crc=\"78eda36c\" name=\"2700-b.1d\" />\n        <part crc=\"c93e0170\" name=\"2800-c.1b\" />\n        <part crc=\"91e59383\" name=\"2900-d.1a\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "c4deec8ecab29e96e0d6e818c5fe3dbe84add5b481311859bc06b3f67c00b3f0"
+  },
+  {
+   "title": "Kick",
+   "output": "kick.rom",
+   "archives": [
+    "kick.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"kick.zip|midssio.zip\"><part>03 92 00 00 ff 00 ff fe ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 00 01 02 02 11 00 00 00 00 04 00 00 32 00 00 00 00 00 00 fe ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"65924917\" name=\"1200a-v2.b3\" />\n        <part crc=\"27929f52\" name=\"1300b-v2.b4\" />\n        <part crc=\"69107ce6\" name=\"1400c-v2.b5\" />\n        <part crc=\"04a23aa1\" name=\"1500d-v2.d4\" />\n        <part crc=\"1d2834c0\" name=\"1600e-v2.d5\" />\n        <part crc=\"ddf84ce1\" name=\"1700f-v2.d6\" />\n        <part repeat=\"0xA000\">00</part>\n        <part crc=\"9e35c02e\" name=\"4200-a.a7\" />\n        <part crc=\"ca2b7c28\" name=\"4300-b.a8\" />\n        <part crc=\"d1901551\" name=\"4400-c.a9\" />\n        <part crc=\"d36ddcdc\" name=\"4500-d.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"b4d120f3\" name=\"1800g-v2.g4\" />\n        <part crc=\"c3ba4893\" name=\"1900h-v2.g5\" />\n        <part repeat=\"0x6000\">00</part>\n        <part crc=\"2c5d6b55\" name=\"2600a-v2.1e\" />\n        <part crc=\"565ea97d\" name=\"2700b-v2.1d\" />\n        <part crc=\"f3be56a1\" name=\"2800c-v2.1b\" />\n        <part crc=\"77da795e\" name=\"2900d-v2.1a\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "cea05e899d6d440e86be79b2621a13f3ca34a4dfbd9e95d6e130fa78bfa802eb"
+  },
+  {
+   "title": "Kickman (Upright)",
+   "output": "kickman.rom",
+   "archives": [
+    "kickman.zip",
+    "kick.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"kickman.zip|kick.zip|midssio.zip\"><part>04 92 00 00 ff 00 ff fe ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 00 01 02 02 11 00 00 00 00 04 00 00 32 00 00 00 00 00 00 fe ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"d8cd9f0f\" name=\"1200-a-ur.b3\" />\n        <part crc=\"4dee27bb\" name=\"1300-b-ur.b4\" />\n        <part crc=\"06f070c9\" name=\"1400-c-ur.b5\" />\n        <part crc=\"8d95b740\" name=\"1500-d-ur.d4\" />\n        <part crc=\"f24bc0d7\" name=\"1600-e-ur.d5\" />\n        <part crc=\"672361fc\" name=\"1700-f-ur.d6\" />\n        <part repeat=\"0xA000\">00</part>\n        <part crc=\"9e35c02e\" name=\"4200-a.a7\" />\n        <part crc=\"ca2b7c28\" name=\"4300-b.a8\" />\n        <part crc=\"d1901551\" name=\"4400-c.a9\" />\n        <part crc=\"d36ddcdc\" name=\"4500-d.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"b4d120f3\" name=\"1800g-v2.g4\" />\n        <part crc=\"c3ba4893\" name=\"1900h-v2.g5\" />\n        <part repeat=\"0x6000\">00</part>\n        <part crc=\"2c5d6b55\" name=\"2600a-v2.1e\" />\n        <part crc=\"565ea97d\" name=\"2700b-v2.1d\" />\n        <part crc=\"f3be56a1\" name=\"2800c-v2.1b\" />\n        <part crc=\"77da795e\" name=\"2900d-v2.1a\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "8feab85953fbb4fb0ecac5b3ccd7407e79341b84ee17b27ec9f8d518918b0590"
+  },
+  {
+   "title": "Kozmik Kroozr",
+   "output": "kroozr.rom",
+   "archives": [
+    "kroozr.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"kroozr.zip|midssio.zip\"><part>14 00 00 00 ff 80 64 bf 64 ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 21 06 04 91 04 05 30 98 33 80 80 0a 34 34 00 00 00 00 bf ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"61e02045\" name=\"kozmkcpu.2d\" />\n        <part crc=\"caabed57\" name=\"kozmkcpu.3d\" />\n        <part crc=\"2bc83fc7\" name=\"kozmkcpu.4d\" />\n        <part crc=\"a0ec38c1\" name=\"kozmkcpu.5d\" />\n        <part crc=\"7044f2b6\" name=\"kozmkcpu.6d\" />\n        <part repeat=\"0x6000\">00</part>\n        <part crc=\"6736e433\" name=\"kozmksnd.7a\" />\n        <part crc=\"ea9cd919\" name=\"kozmksnd.8a\" />\n        <part crc=\"9dfa7994\" name=\"kozmksnd.9a\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"eda6ed2d\" name=\"kozmkcpu.3g\" />\n        <part crc=\"ddde894b\" name=\"kozmkcpu.4g\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"ca60e2cc\" name=\"kozmkvid.1e\" />\n        <part crc=\"4e23b35b\" name=\"kozmkvid.1d\" />\n        <part crc=\"c6041ba7\" name=\"kozmkvid.1b\" />\n        <part crc=\"b57fb0ff\" name=\"kozmkvid.1a\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "e241fbfce52240d8b6fc93a6637d76eadebc8b98a80ee088cb84e4a530c5800f"
+  },
+  {
+   "title": "Satan's Hollow (Set 2)",
+   "output": "shollow2.rom",
+   "archives": [
+    "shollow2.zip",
+    "shollow.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"shollow2.zip|shollow.zip|midssio.zip\"><part>08 90 00 00 ff ff ff fd ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 03 04 06 05 0b 0c 0e 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fd ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"95e2b800\" name=\"sh-pro.00\" />\n        <part crc=\"b99f6ff8\" name=\"sh-pro.01\" />\n        <part crc=\"1202c7b2\" name=\"sh-pro.02\" />\n        <part crc=\"0a64afb9\" name=\"sh-pro.03\" />\n        <part crc=\"22fa9175\" name=\"sh-pro.04\" />\n        <part crc=\"1716e2bb\" name=\"sh-pro.05\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"9d815bb3\" name=\"snd-0.a7\" />\n        <part crc=\"9f253412\" name=\"snd-1.a8\" />\n        <part crc=\"7783d6c6\" name=\"snd-2.a9\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"3e2b333c\" name=\"sh-bg.00\" />\n        <part crc=\"d1d70cc4\" name=\"sh-bg.01\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"33f4554e\" name=\"sh-fg.00\" />\n        <part crc=\"ba1a38b4\" name=\"sh-fg.01\" />\n        <part crc=\"6b57f6da\" name=\"sh-fg.02\" />\n        <part crc=\"37ea9d07\" name=\"sh-fg.03\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "8e8e942d511e6727b17b75e07e47e09039be09b7af1d8343356790224b9fe14b"
+  },
+  {
+   "title": "Satan's Hollow",
+   "output": "shollow.rom",
+   "archives": [
+    "shollow.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"shollow.zip|midssio.zip\"><part>07 90 00 00 ff ff ff fd ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 03 04 06 05 0b 0c 0e 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fd ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"95e2b800\" name=\"sh-pro.00\" />\n        <part crc=\"b99f6ff8\" name=\"sh-pro.01\" />\n        <part crc=\"1202c7b2\" name=\"sh-pro.02\" />\n        <part crc=\"0a64afb9\" name=\"sh-pro.03\" />\n        <part crc=\"22fa9175\" name=\"sh-pro.04\" />\n        <part crc=\"1716e2bb\" name=\"sh-pro.05\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"55a297cc\" name=\"sh-snd.01\" />\n        <part crc=\"46fc31f6\" name=\"sh-snd.02\" />\n        <part crc=\"b1f4a6a8\" name=\"sh-snd.03\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"3e2b333c\" name=\"sh-bg.00\" />\n        <part crc=\"d1d70cc4\" name=\"sh-bg.01\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"33f4554e\" name=\"sh-fg.00\" />\n        <part crc=\"ba1a38b4\" name=\"sh-fg.01\" />\n        <part crc=\"6b57f6da\" name=\"sh-fg.02\" />\n        <part crc=\"37ea9d07\" name=\"sh-fg.03\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "263dfdf573e52495fa10e60d26f3b8cbcc7684c3bb932355a1688491fb021204"
+  },
+  {
+   "title": "Solar Fox",
+   "output": "solarfox.rom",
+   "archives": [
+    "solarfox.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"solarfox.zip|midssio.zip\"><part>01 95 00 00 ff ff ff ef ff ff ff ff 80 80 80 00 80 80 80 80 11 12 06 0e 05 15 2f 16 04 03 02 01 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 00 01 01 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ef ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8c40f6eb\" name=\"sfcpu.3b\" />\n        <part crc=\"4d47bd7e\" name=\"sfcpu.4b\" />\n        <part crc=\"b52c3bd5\" name=\"sfcpu.5b\" />\n        <part crc=\"bd5d25ba\" name=\"sfcpu.4d\" />\n        <part crc=\"dd57d817\" name=\"sfcpu.5d\" />\n        <part crc=\"bd993cd9\" name=\"sfcpu.6d\" />\n        <part crc=\"8ad8731d\" name=\"sfcpu.7d\" />\n        <part repeat=\"0x9000\">00</part>\n        <part crc=\"cdecf83a\" name=\"sfsnd.7a\" />\n        <part crc=\"cb7788cb\" name=\"sfsnd.8a\" />\n        <part crc=\"304896ce\" name=\"sfsnd.9a\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"ba019a60\" name=\"sfcpu.4g\" />\n        <part crc=\"7ff0364e\" name=\"sfcpu.5g\" />\n        <part repeat=\"0x6000\">00</part>\n        <part crc=\"9d9b5d7e\" name=\"sfvid.1a\" />\n        <part crc=\"78801e83\" name=\"sfvid.1b\" />\n        <part crc=\"4d8445cf\" name=\"sfvid.1d\" />\n        <part crc=\"3da25495\" name=\"sfvid.1e\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "08c68e74adecd1ebab89cb53622e54c3d89570eb1637b6518c0eacb2a3309f22"
+  },
+  {
+   "title": "Tapper (Budweiser, 1-12-84)",
+   "output": "tappera.rom",
+   "archives": [
+    "tappera.zip",
+    "tapper.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tappera.zip|tapper.zip|midssio.zip\"><part>18 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 00 00 00 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"127171d1\" name=\"tapper_c.p.u._pg_0_1c_1-12-84.1c\" />\n        <part crc=\"9d6a47f7\" name=\"tapper_c.p.u._pg_1_2c_1-12-84.1c\" />\n        <part crc=\"3a1f8778\" name=\"tapper_c.p.u._pg_2_3c_1-12-84.3c\" />\n        <part crc=\"e8dcdaa4\" name=\"tapper_c.p.u._pg_3_4c_1-12-84.4c\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"0e8bb9d5\" name=\"tapper_sound_snd_0_a7_12-7-83.a7\" />\n        <part crc=\"0cf0e29b\" name=\"tapper_sound_snd_1_a8_12-7-83.a8\" />\n        <part crc=\"31eb6dc6\" name=\"tapper_sound_snd_2_a9_12-7-83.a9\" />\n        <part crc=\"01a9be6a\" name=\"tapper_sound_snd_3_a10_12-7-83.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"2a30238c\" name=\"tapper_c.p.u._bg_1_6f_12-7-83.6f\" />\n        <part crc=\"394ab576\" name=\"tapper_c.p.u._bg_0_5f_12-7-83.5f\" />\n        <part crc=\"32509011\" name=\"tapper_video_fg_1_a7_12-7-83.a7\" />\n        <part crc=\"8412c808\" name=\"tapper_video_fg_0_a8_12-7-83.a8\" />\n        <part crc=\"818fffd4\" name=\"tapper_video_fg_3_a5_12-7-83.a5\" />\n        <part crc=\"67e37690\" name=\"tapper_video_fg_2_a6_12-7-83.a6\" />\n        <part crc=\"800f7c8a\" name=\"tapper_video_fg_5_a3_12-7-83.a3\" />\n        <part crc=\"32674ee6\" name=\"tapper_video_fg_4_a4_12-7-83.a4\" />\n        <part crc=\"070b4c81\" name=\"tapper_video_fg_7_a1_12-7-83.a1\" />\n        <part crc=\"a37aef36\" name=\"tapper_video_fg_6_a2_12-7-83.a2\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "c11cf56402a0e8afe81c0ddbbff0d6295bfda379c89ff0b510e6fe2a8a9b98f4"
+  },
+  {
+   "title": "Tapper (Budweiser, 1-27-84 - Alternate Graphics)",
+   "output": "tapperg.rom",
+   "archives": [
+    "tapperg.zip",
+    "tapper.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tapperg.zip|tapper.zip|midssio.zip\"><part>17 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 00 00 00 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"bb060bb0\" name=\"tapper_c.p.u._pg_0_1c_1-27-84.1c\" />\n        <part crc=\"fd9acc22\" name=\"tapper_c.p.u._pg_1_2c_1-27-84.2c\" />\n        <part crc=\"b3755d41\" name=\"tapper_c.p.u._pg_2_3c_1-27-84.3c\" />\n        <part crc=\"77273096\" name=\"tapper_c.p.u._pg_3_4c_1-27-84.4c\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"0e8bb9d5\" name=\"tapper_sound_snd_0_a7_12-7-83.a7\" />\n        <part crc=\"0cf0e29b\" name=\"tapper_sound_snd_1_a8_12-7-83.a8\" />\n        <part crc=\"31eb6dc6\" name=\"tapper_sound_snd_2_a9_12-7-83.a9\" />\n        <part crc=\"01a9be6a\" name=\"tapper_sound_snd_3_a10_12-7-83.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"2a30238c\" name=\"tapper_c.p.u._bg_1_6f_12-7-83.6f\" />\n        <part crc=\"394ab576\" name=\"tapper_c.p.u._bg_0_5f_12-7-83.5f\" />\n        <part crc=\"bac70b69\" name=\"fg1_a7.128\" />\n        <part crc=\"c300925d\" name=\"fg0_a8.128\" />\n        <part crc=\"ecff6c23\" name=\"fg3_a5.128\" />\n        <part crc=\"a4f2d1be\" name=\"fg2_a6.128\" />\n        <part crc=\"16ce38cb\" name=\"fg5_a3.128\" />\n        <part crc=\"082a4059\" name=\"fg4_a4.128\" />\n        <part crc=\"3b476abe\" name=\"fg7_a1.128\" />\n        <part crc=\"6717264c\" name=\"fg6_a2.128\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "fd126e79f4133d9c53b4ae5fade7842a5c9c22b56d6282fb1736d600246ac5e6"
+  },
+  {
+   "title": "Tapper (Budweiser, 12-9-83)",
+   "output": "tapperb.rom",
+   "archives": [
+    "tapperb.zip",
+    "tapper.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tapperb.zip|tapper.zip|midssio.zip\"><part>19 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 00 00 00 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"496a8e04\" name=\"tapper_c.p.u._pg_0_1c_12-9-83.1c\" />\n        <part crc=\"e79c4b0c\" name=\"tapper_c.p.u._pg_1_2c_12-9-83.2c\" />\n        <part crc=\"3034ccf0\" name=\"tapper_c.p.u._pg_2_3c_12-9-83.3c\" />\n        <part crc=\"2dc99e05\" name=\"tapper_c.p.u._pg_3_4c_12-9-83.4c\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"0e8bb9d5\" name=\"tapper_sound_snd_0_a7_12-7-83.a7\" />\n        <part crc=\"0cf0e29b\" name=\"tapper_sound_snd_1_a8_12-7-83.a8\" />\n        <part crc=\"31eb6dc6\" name=\"tapper_sound_snd_2_a9_12-7-83.a9\" />\n        <part crc=\"01a9be6a\" name=\"tapper_sound_snd_3_a10_12-7-83.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"2a30238c\" name=\"tapper_c.p.u._bg_1_6f_12-7-83.6f\" />\n        <part crc=\"394ab576\" name=\"tapper_c.p.u._bg_0_5f_12-7-83.5f\" />\n        <part crc=\"32509011\" name=\"tapper_video_fg_1_a7_12-7-83.a7\" />\n        <part crc=\"8412c808\" name=\"tapper_video_fg_0_a8_12-7-83.a8\" />\n        <part crc=\"818fffd4\" name=\"tapper_video_fg_3_a5_12-7-83.a5\" />\n        <part crc=\"67e37690\" name=\"tapper_video_fg_2_a6_12-7-83.a6\" />\n        <part crc=\"800f7c8a\" name=\"tapper_video_fg_5_a3_12-7-83.a3\" />\n        <part crc=\"32674ee6\" name=\"tapper_video_fg_4_a4_12-7-83.a4\" />\n        <part crc=\"070b4c81\" name=\"tapper_video_fg_7_a1_12-7-83.a1\" />\n        <part crc=\"a37aef36\" name=\"tapper_video_fg_6_a2_12-7-83.a2\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "1b73f66bbaf8c37c951f447a98c8430454e2707359beab08fa9e2c3cb8eeadb7"
+  },
+  {
+   "title": "Tapper (Root Beer)",
+   "output": "rbtapper.rom",
+   "archives": [
+    "rbtapper.zip",
+    "tapper.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rbtapper.zip|tapper.zip|midssio.zip\"><part>1b 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 00 00 00 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"20b9adf4\" name=\"rbtpg0.bin\" />\n        <part crc=\"87e616c2\" name=\"rbtpg1.bin\" />\n        <part crc=\"0b332c97\" name=\"rbtpg2.bin\" />\n        <part crc=\"698c06f2\" name=\"rbtpg3.bin\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"5c1d0982\" name=\"5788\" />\n        <part crc=\"09e74ed8\" name=\"5787\" />\n        <part crc=\"c3e98284\" name=\"5786\" />\n        <part crc=\"ced2fd47\" name=\"5785\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"44dfa483\" name=\"rbtbg1.bin\" />\n        <part crc=\"510b13de\" name=\"rbtbg0.bin\" />\n        <part crc=\"1c0b8791\" name=\"rbtfg1.bin\" />\n        <part crc=\"e99f6018\" name=\"rbtfg0.bin\" />\n        <part crc=\"3e725e77\" name=\"rbtfg3.bin\" />\n        <part crc=\"4ee8b624\" name=\"rbtfg2.bin\" />\n        <part crc=\"9eeca46e\" name=\"rbtfg5.bin\" />\n        <part crc=\"8c79e7d7\" name=\"rbtfg4.bin\" />\n        <part crc=\"8dbf0c36\" name=\"rbtfg7.bin\" />\n        <part crc=\"441201a0\" name=\"rbtfg6.bin\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "ec07eec25ff850930d7b1454dee133efd99b4a17114ae2b9339f86ec4a395651"
+  },
+  {
+   "title": "Tapper (Suntory)",
+   "output": "sutapper.rom",
+   "archives": [
+    "sutapper.zip",
+    "tapper.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"sutapper.zip|tapper.zip|midssio.zip\"><part>1a 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 00 00 00 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"87119cc4\" name=\"epr-5791\" />\n        <part crc=\"4c23ad89\" name=\"epr-5792\" />\n        <part crc=\"fecbf683\" name=\"epr-5793\" />\n        <part crc=\"5bdc1916\" name=\"epr-5794\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"5c1d0982\" name=\"epr-5788.h11.ic8\" />\n        <part crc=\"09e74ed8\" name=\"epr-5787.h10.ic6\" />\n        <part crc=\"c3e98284\" name=\"epr-5786.h9.ic5\" />\n        <part crc=\"ced2fd47\" name=\"epr-5785.h7.ic4\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"ac1558c1\" name=\"epr-5790\" />\n        <part crc=\"fa66cab5\" name=\"epr-5789\" />\n        <part crc=\"5d987c92\" name=\"epr-5795\" />\n        <part crc=\"de5700b4\" name=\"epr-5796\" />\n        <part crc=\"f10a1d05\" name=\"epr-5797\" />\n        <part crc=\"614990cd\" name=\"epr-5798\" />\n        <part crc=\"02c69432\" name=\"epr-5799\" />\n        <part crc=\"ebf1f948\" name=\"epr-5800\" />\n        <part crc=\"d70defa7\" name=\"epr-5801\" />\n        <part crc=\"d4f114b9\" name=\"epr-5802\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "918b6bf01b19917b4b1fff25889d3a90cdea2cef1b3e1c12a180429ff95d15b2"
+  },
+  {
+   "title": "Tapper",
+   "output": "tapper.rom",
+   "archives": [
+    "tapper.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tapper.zip|midssio.zip\"><part>16 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 00 00 00 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"bb060bb0\" name=\"tapper_c.p.u._pg_0_1c_1-27-84.1c\" />\n        <part crc=\"fd9acc22\" name=\"tapper_c.p.u._pg_1_2c_1-27-84.2c\" />\n        <part crc=\"b3755d41\" name=\"tapper_c.p.u._pg_2_3c_1-27-84.3c\" />\n        <part crc=\"77273096\" name=\"tapper_c.p.u._pg_3_4c_1-27-84.4c\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"0e8bb9d5\" name=\"tapper_sound_snd_0_a7_12-7-83.a7\" />\n        <part crc=\"0cf0e29b\" name=\"tapper_sound_snd_1_a8_12-7-83.a8\" />\n        <part crc=\"31eb6dc6\" name=\"tapper_sound_snd_2_a9_12-7-83.a9\" />\n        <part crc=\"01a9be6a\" name=\"tapper_sound_snd_3_a10_12-7-83.a10\" />\n        <part repeat=\"0x40\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"2a30238c\" name=\"tapper_c.p.u._bg_1_6f_12-7-83.6f\" />\n        <part crc=\"394ab576\" name=\"tapper_c.p.u._bg_0_5f_12-7-83.5f\" />\n        <part crc=\"32509011\" name=\"tapper_video_fg_1_a7_12-7-83.a7\" />\n        <part crc=\"8412c808\" name=\"tapper_video_fg_0_a8_12-7-83.a8\" />\n        <part crc=\"818fffd4\" name=\"tapper_video_fg_3_a5_12-7-83.a5\" />\n        <part crc=\"67e37690\" name=\"tapper_video_fg_2_a6_12-7-83.a6\" />\n        <part crc=\"800f7c8a\" name=\"tapper_video_fg_5_a3_12-7-83.a3\" />\n        <part crc=\"32674ee6\" name=\"tapper_video_fg_4_a4_12-7-83.a4\" />\n        <part crc=\"070b4c81\" name=\"tapper_video_fg_7_a1_12-7-83.a1\" />\n        <part crc=\"a37aef36\" name=\"tapper_video_fg_6_a2_12-7-83.a2\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "2d2c80b39816990f57f30f425b9c32fe706b24d2e1d1b99d790f8d7d18152da5"
+  },
+  {
+   "title": "Timber",
+   "output": "timber.rom",
+   "archives": [
+    "timber.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"timber.zip|midssio.zip\"><part>1c 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 06 00 00 0c 0b 0a 09 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"377032ab\" name=\"timpg0.bin\" />\n        <part crc=\"fd772836\" name=\"timpg1.bin\" />\n        <part crc=\"632989f9\" name=\"timpg2.bin\" />\n        <part crc=\"dae8a0dc\" name=\"timpg3.bin\" />\n        <part repeat=\"0x2000\">00</part>\n        <part crc=\"c615dc3e\" name=\"tima7.bin\" />\n        <part crc=\"83841c87\" name=\"tima8.bin\" />\n        <part crc=\"22bcdcd3\" name=\"tima9.bin\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"b1cb2651\" name=\"timbg1.bin\" />\n        <part crc=\"2ae352c4\" name=\"timbg0.bin\" />\n        <part crc=\"81de4a73\" name=\"timfg1.bin\" />\n        <part crc=\"7f3a4f59\" name=\"timfg0.bin\" />\n        <part crc=\"37c03272\" name=\"timfg3.bin\" />\n        <part crc=\"e2c2885c\" name=\"timfg2.bin\" />\n        <part crc=\"eb636216\" name=\"timfg5.bin\" />\n        <part crc=\"b7105eb7\" name=\"timfg4.bin\" />\n        <part crc=\"d9c27475\" name=\"timfg7.bin\" />\n        <part crc=\"244778e8\" name=\"timfg6.bin\" />\n    </rom>",
+   "size": 262400,
+   "sha256": "edb178aa5e960dee31a3a37b88ad2f3c2f58973b1502de57e8603bd4edbf19b3"
+  },
+  {
+   "title": "Tron (5-12)",
+   "output": "tron5.rom",
+   "archives": [
+    "tron5.zip",
+    "tron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tron5.zip|tron.zip|midssio.zip\"><part>0d 90 00 00 ff 00 0f 00 ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 91 00 00 00 00 40 00 00 0a 00 00 00 00 00 00 00 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ccc4119f\" name=\"tron_pro-0_5-12.c2\" />\n        <part crc=\"153f148c\" name=\"tron_pro-1_5-12.c3\" />\n        <part crc=\"e62bb8a1\" name=\"tron_pro-2_5-12.c4\" />\n        <part crc=\"dbc06c91\" name=\"tron_pro-3_5-12.c5\" />\n        <part crc=\"30adb624\" name=\"tron_pro-4_5-12.c6\" />\n        <part crc=\"191c72bb\" name=\"tron_pro-5_5-12.c7\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"2cbb332b\" name=\"tron_snd-0_may_10_82.a7\" />\n        <part crc=\"1355b7e6\" name=\"tron_snd-1_may_10_82.a8\" />\n        <part crc=\"6dd4b7c9\" name=\"tron_snd-2_may_10_82.a9\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"1a9ed2f5\" name=\"scpu-bgg_lctn-g3_tron.g3\" />\n        <part crc=\"3220f974\" name=\"scpu-bgh_lctn-g4_tron.g4\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"bc036d1d\" name=\"vga_lctn-e1_tron.e1\" />\n        <part crc=\"58ee14d3\" name=\"vgb_lctn-dc1_tron.dc1\" />\n        <part crc=\"3329f9d4\" name=\"vgc_lctn-cb1_tron.cb1\" />\n        <part crc=\"9743f873\" name=\"vgd_lctn-a1_tron.a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "a8cfde7fe7748a3dc7934a6785bb02eb4497c288f2bd0ffa3bcd5fc90dbafbab"
+  },
+  {
+   "title": "Tron (6-15)",
+   "output": "tron4.rom",
+   "archives": [
+    "tron4.zip",
+    "tron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tron4.zip|tron.zip|midssio.zip\"><part>0c 90 00 00 ff 00 0f 00 ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 91 00 00 00 00 40 00 00 0a 00 00 00 00 00 00 00 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"09d7a95a\" name=\"scpu-pga_lctn-c2_tron_jun_15.c2\" />\n        <part crc=\"b454337d\" name=\"scpu-pgb_lctn-c3_tron_jun_15.c3\" />\n        <part crc=\"ac1836ff\" name=\"scpu-pgc_lctn-c4_tron_jun_15.c4\" />\n        <part crc=\"1a7bec6d\" name=\"scpu-pgd_lctn-c5_tron_jun_15.c5\" />\n        <part crc=\"ea198fa8\" name=\"scpu-pge_lctn-c6_tron_jun_15.c6\" />\n        <part crc=\"790ee743\" name=\"scpu-pgf_lctn-c7_tron_jun_15.c7\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"2cbb332b\" name=\"tron_snd-0_may_10_82.a7\" />\n        <part crc=\"1355b7e6\" name=\"tron_snd-1_may_10_82.a8\" />\n        <part crc=\"6dd4b7c9\" name=\"tron_snd-2_may_10_82.a9\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"1a9ed2f5\" name=\"scpu-bgg_lctn-g3_tron.g3\" />\n        <part crc=\"3220f974\" name=\"scpu-bgh_lctn-g4_tron.g4\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"bc036d1d\" name=\"vga_lctn-e1_tron.e1\" />\n        <part crc=\"58ee14d3\" name=\"vgb_lctn-dc1_tron.dc1\" />\n        <part crc=\"3329f9d4\" name=\"vgc_lctn-cb1_tron.cb1\" />\n        <part crc=\"9743f873\" name=\"vgd_lctn-a1_tron.a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "f56e11a6f3fb1dd12d851f7635c6d2dd3c22de85c9107139d48435d382fe6de0"
+  },
+  {
+   "title": "Tron (6-17)",
+   "output": "tron3.rom",
+   "archives": [
+    "tron3.zip",
+    "tron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tron3.zip|tron.zip|midssio.zip\"><part>0b 90 00 00 ff 00 0f 00 ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 91 00 00 00 00 40 00 00 0a 00 00 00 00 00 00 00 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"fc33afd7\" name=\"scpu-pga_lctn-c2_tron_jun_17.c2\" />\n        <part crc=\"7d9e22ac\" name=\"scpu-pgb_lctn-c3_tron_jun_17.c3\" />\n        <part crc=\"902011c6\" name=\"scpu-pgc_lctn-c4_tron_jun_17.c4\" />\n        <part crc=\"86477e89\" name=\"scpu-pgd_lctn-c5_tron_jun_17.c5\" />\n        <part crc=\"ea198fa8\" name=\"scpu-pge_lctn-c6_tron_jun_17.c6\" />\n        <part crc=\"4325fb08\" name=\"scpu-pgf_lctn-c7_tron_jun_17.c7\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"765e6eba\" name=\"ssi-0a_lctn-a7_tron.a7\" />\n        <part crc=\"1b90ccdd\" name=\"ssi-0b_lctn-a8_tron.a8\" />\n        <part crc=\"3a4bc629\" name=\"ssi-0c_lctn-a9_tron.a9\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"1a9ed2f5\" name=\"scpu-bgg_lctn-g3_tron.g3\" />\n        <part crc=\"3220f974\" name=\"scpu-bgh_lctn-g4_tron.g4\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"bc036d1d\" name=\"vga_lctn-e1_tron.e1\" />\n        <part crc=\"58ee14d3\" name=\"vgb_lctn-dc1_tron.dc1\" />\n        <part crc=\"3329f9d4\" name=\"vgc_lctn-cb1_tron.cb1\" />\n        <part crc=\"9743f873\" name=\"vgd_lctn-a1_tron.a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "2f82e17166dbe10d0d426d154e05c3d6d5d4abf37902e7cc72e24d1731203855"
+  },
+  {
+   "title": "Tron (6-25)",
+   "output": "tron2.rom",
+   "archives": [
+    "tron2.zip",
+    "tron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tron2.zip|tron.zip|midssio.zip\"><part>0a 90 00 00 ff 00 ff 80 00 ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 0b 0c 09 0a 00 00 00 00 00 00 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 91 00 99 00 00 40 00 40 0a 00 0a 00 00 00 00 80 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"5151770b\" name=\"scpu-pga_lctn-c2_tron_jun_25.c2\" />\n        <part crc=\"8ddf8717\" name=\"scpu-pgb_lctn-c3_tron_jun_25.c3\" />\n        <part crc=\"4241e3a0\" name=\"scpu-pgc_lctn-c4_tron_jun_25.c4\" />\n        <part crc=\"035d2fe7\" name=\"scpu-pgd_lctn-c5_tron_jun_25.c5\" />\n        <part crc=\"24c185d8\" name=\"scpu-pge_lctn-c6_tron_jun_25.c6\" />\n        <part crc=\"38c4bbaf\" name=\"scpu-pgf_lctn-c7_tron_jun_25.c7\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"765e6eba\" name=\"ssi-0a_lctn-a7_tron.a7\" />\n        <part crc=\"1b90ccdd\" name=\"ssi-0b_lctn-a8_tron.a8\" />\n        <part crc=\"3a4bc629\" name=\"ssi-0c_lctn-a9_tron.a9\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"1a9ed2f5\" name=\"scpu-bgg_lctn-g3_tron.g3\" />\n        <part crc=\"3220f974\" name=\"scpu-bgh_lctn-g4_tron.g4\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"bc036d1d\" name=\"vga_lctn-e1_tron.e1\" />\n        <part crc=\"58ee14d3\" name=\"vgb_lctn-dc1_tron.dc1\" />\n        <part crc=\"3329f9d4\" name=\"vgc_lctn-cb1_tron.cb1\" />\n        <part crc=\"9743f873\" name=\"vgd_lctn-a1_tron.a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "5bdb3e299094b2ef94b2066b3ce6443205073fc57a47ed4e8b3b388fac1cb776"
+  },
+  {
+   "title": "Tron (Germany)",
+   "output": "tronger.rom",
+   "archives": [
+    "tronger.zip",
+    "tron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tronger.zip|tron.zip|midssio.zip\"><part>0e 90 00 00 ff 00 0f 00 ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 91 00 00 00 00 40 00 00 0a 00 00 00 00 00 00 00 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ba14603d\" name=\"scpu_pga.c2\" />\n        <part crc=\"063a748f\" name=\"scpu_pgb.c3\" />\n        <part crc=\"6ca50365\" name=\"scpu_pgc.c4\" />\n        <part crc=\"b5b241c9\" name=\"scpu_pgd.c5\" />\n        <part crc=\"04597abe\" name=\"scpu_pge.c6\" />\n        <part crc=\"3908e404\" name=\"scpu_pgf.c7\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"765e6eba\" name=\"ssi-0a_lctn-a7_tron.a7\" />\n        <part crc=\"1b90ccdd\" name=\"ssi-0b_lctn-a8_tron.a8\" />\n        <part crc=\"3a4bc629\" name=\"ssi-0c_lctn-a9_tron.a9\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"1a9ed2f5\" name=\"scpu-bgg_lctn-g3_tron.g3\" />\n        <part crc=\"3220f974\" name=\"scpu-bgh_lctn-g4_tron.g4\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"bc036d1d\" name=\"vga_lctn-e1_tron.e1\" />\n        <part crc=\"58ee14d3\" name=\"vgb_lctn-dc1_tron.dc1\" />\n        <part crc=\"3329f9d4\" name=\"vgc_lctn-cb1_tron.cb1\" />\n        <part crc=\"9743f873\" name=\"vgd_lctn-a1_tron.a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "136580d21861f38c88f9a11652f47274f5f36c4c904024c2c33f3ad60a6a84b4"
+  },
+  {
+   "title": "Tron",
+   "output": "tron.rom",
+   "archives": [
+    "tron.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tron.zip|midssio.zip\"><part>09 90 00 00 ff 00 ff 80 00 ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 00 03 04 01 02 0b 0c 09 0a 00 00 00 00 00 00 00 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 91 00 99 00 00 40 00 40 0a 00 0a 00 00 00 00 80 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0de0471a\" name=\"scpu-pga_lctn-c2_tron_aug_9.c2\" />\n        <part crc=\"8ddf8717\" name=\"scpu-pgb_lctn-c3_tron_aug_9.c3\" />\n        <part crc=\"4241e3a0\" name=\"scpu-pgc_lctn-c4_tron_aug_9.c4\" />\n        <part crc=\"035d2fe7\" name=\"scpu-pgd_lctn-c5_tron_aug_9.c5\" />\n        <part crc=\"24c185d8\" name=\"scpu-pge_lctn-c6_tron_aug_9.c6\" />\n        <part crc=\"38c4bbaf\" name=\"scpu-pgf_lctn-c7_tron_aug_9.c7\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"765e6eba\" name=\"ssi-0a_lctn-a7_tron.a7\" />\n        <part crc=\"1b90ccdd\" name=\"ssi-0b_lctn-a8_tron.a8\" />\n        <part crc=\"3a4bc629\" name=\"ssi-0c_lctn-a9_tron.a9\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"1a9ed2f5\" name=\"scpu-bgg_lctn-g3_tron.g3\" />\n        <part crc=\"3220f974\" name=\"scpu-bgh_lctn-g4_tron.g4\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"bc036d1d\" name=\"vga_lctn-e1_tron.e1\" />\n        <part crc=\"58ee14d3\" name=\"vgb_lctn-dc1_tron.dc1\" />\n        <part crc=\"3329f9d4\" name=\"vgc_lctn-cb1_tron.cb1\" />\n        <part crc=\"9743f873\" name=\"vgd_lctn-a1_tron.a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "3c430fb9a611028d031470de3060c0a92807345016178c72e93bdf9c037b182f"
+  },
+  {
+   "title": "Two Tigers (Tron Conversion)",
+   "output": "twotigerc.rom",
+   "archives": [
+    "twotigerc.zip",
+    "twotiger.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twotigerc.zip|twotiger.zip|midssio.zip\"><part>13 00 00 00 ff 00 ff ff 00 ff ff ff 80 80 80 80 80 80 80 80 11 12 13 14 20 15 2f 16 00 00 00 00 00 00 00 00 05 06 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 00 04 11 00 19 00 00 0d 00 0d 0a 00 0a 00 00 00 00 ff ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"e77a924b\" name=\"2tgrpg0.bin\" />\n        <part crc=\"2699ebdc\" name=\"2tgrpg1.bin\" />\n        <part crc=\"b5ca3f17\" name=\"2tgrpg2.bin\" />\n        <part crc=\"8aa82049\" name=\"2tgrpg3.bin\" />\n        <part repeat=\"0x8000\">00</part>\n        <part crc=\"4620d970\" name=\"2tgra7.bin\" />\n        <part crc=\"e95d8cfe\" name=\"2tgra8.bin\" />\n        <part crc=\"81e6ce0e\" name=\"2tgra9.bin\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"52f69068\" name=\"2tgrbg0.bin\" />\n        <part crc=\"758d4f7d\" name=\"2tgrbg1.bin\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"4abf3ca0\" name=\"2tgrfg0.bin\" />\n        <part crc=\"fbcaffa5\" name=\"2tgrfg1.bin\" />\n        <part crc=\"08e3e1a6\" name=\"2tgrfg2.bin\" />\n        <part crc=\"9b22697b\" name=\"2tgrfg3.bin\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "127833ffe4aa09b8381bb327062d500ec75d1d2a785a5cb9d0cf4b7e143cf0ec"
+  },
+  {
+   "title": "Two Tigers",
+   "output": "twotiger.rom",
+   "archives": [
+    "twotiger.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"twotiger.zip|midssio.zip\"><part>12 00 00 00 ff 67 67 fc ff ff ff ff 80 80 80 00 80 80 80 80 11 12 14 20 13 15 2f 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 07 06 05 0f 0e 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 19 05 04 0c 04 00 00 ce 80 80 00 0a 0a 00 00 00 00 00 fc ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"a682ed24\" name=\"cpu_d2\" />\n        <part crc=\"5b48fde9\" name=\"cpu_d3\" />\n        <part crc=\"f1ab8c4d\" name=\"cpu_d4\" />\n        <part crc=\"d7129900\" name=\"cpu_d5\" />\n        <part repeat=\"0x8000\">00</part>\n        <part crc=\"64ddc16c\" name=\"ssio_a7\" />\n        <part crc=\"c3467612\" name=\"ssio_a8\" />\n        <part crc=\"c50f7b2d\" name=\"ssio_a9\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"52f69068\" name=\"2tgrbg0.bin\" />\n        <part crc=\"758d4f7d\" name=\"2tgrbg1.bin\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"da5f49da\" name=\"vid_d1\" />\n        <part crc=\"62ed737b\" name=\"vid_c1\" />\n        <part crc=\"0939921e\" name=\"vid_b1\" />\n        <part crc=\"ef515824\" name=\"vid_a1\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "548699b7b3d9bae27236093ecf0ea65487e210f9c0539bfc098a020435983901"
+  },
+  {
+   "title": "Wacko",
+   "output": "wacko.rom",
+   "archives": [
+    "wacko.zip",
+    "midssio.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"wacko.zip|midssio.zip\"><part>11 01 00 00 ff 00 00 3f ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 1b 1a 19 18 1f 1e 1d 1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 11 04 04 02 13 00 00 00 40 40 00 0a 0a 00 00 00 00 00 3f ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"c98e29b6\" name=\"wackocpu.2d\" />\n        <part crc=\"90b89774\" name=\"wackocpu.3d\" />\n        <part crc=\"515edff7\" name=\"wackocpu.4d\" />\n        <part crc=\"9b01bf32\" name=\"wackocpu.5d\" />\n        <part repeat=\"0x8000\">00</part>\n        <part crc=\"1a58763f\" name=\"wackosnd.7a\" />\n        <part crc=\"a4e3c771\" name=\"wackosnd.8a\" />\n        <part crc=\"155ba3dd\" name=\"wackosnd.9a\" />\n        <part repeat=\"0x1040\">00</part>\n        <part crc=\"e1281ee9\" name=\"82s123.12d\" />\n        <part repeat=\"0x3FA0\">00</part>\n        <part crc=\"33160eb1\" name=\"wackocpu.3g\" />\n        <part crc=\"daf37d7c\" name=\"wackocpu.4g\" />\n        <part repeat=\"0x4000\">00</part>\n        <part crc=\"dca59be7\" name=\"wackovid.1e\" />\n        <part crc=\"a02f1672\" name=\"wackovid.1d\" />\n        <part crc=\"7d899790\" name=\"wackovid.1b\" />\n        <part crc=\"080be3ad\" name=\"wackovid.1a\" />\n    </rom>",
+   "size": 164096,
+   "sha256": "951c4679454e07faa681993d0447809d978c301f34738bcd09b0210243b066ef"
+  }
+ ]
+}

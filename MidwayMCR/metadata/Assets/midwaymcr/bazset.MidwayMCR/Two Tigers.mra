@@ -1,0 +1,24 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Two Tigers</name>
+  <setname>twotiger</setname>
+  <rom index="0" zip="twotiger.zip|midssio.zip"><part>12 00 00 00 ff 67 67 fc ff ff ff ff 80 80 80 00 80 80 80 80 11 12 14 20 13 15 2f 16 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 07 06 05 0f 0e 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 19 05 04 0c 04 00 00 ce 80 80 00 0a 0a 00 00 00 00 00 fc ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="a682ed24" name="cpu_d2" />
+        <part crc="5b48fde9" name="cpu_d3" />
+        <part crc="f1ab8c4d" name="cpu_d4" />
+        <part crc="d7129900" name="cpu_d5" />
+        <part repeat="0x8000">00</part>
+        <part crc="64ddc16c" name="ssio_a7" />
+        <part crc="c3467612" name="ssio_a8" />
+        <part crc="c50f7b2d" name="ssio_a9" />
+        <part repeat="0x1040">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="52f69068" name="2tgrbg0.bin" />
+        <part crc="758d4f7d" name="2tgrbg1.bin" />
+        <part repeat="0x4000">00</part>
+        <part crc="da5f49da" name="vid_d1" />
+        <part crc="62ed737b" name="vid_c1" />
+        <part crc="0939921e" name="vid_b1" />
+        <part crc="ef515824" name="vid_a1" />
+    </rom>
+</misterromdescription>

@@ -1,0 +1,28 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Tapper (Root Beer)</name>
+  <setname>rbtapper</setname>
+  <rom index="0" zip="rbtapper.zip|tapper.zip|midssio.zip"><part>1b 01 00 00 ff ff ff fb ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 15 2f 16 04 03 02 01 05 00 00 00 0c 0b 0a 09 0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 11 00 28 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 fb ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="20b9adf4" name="rbtpg0.bin" />
+        <part crc="87e616c2" name="rbtpg1.bin" />
+        <part crc="0b332c97" name="rbtpg2.bin" />
+        <part crc="698c06f2" name="rbtpg3.bin" />
+        <part repeat="0x2000">00</part>
+        <part crc="5c1d0982" name="5788" />
+        <part crc="09e74ed8" name="5787" />
+        <part crc="c3e98284" name="5786" />
+        <part crc="ced2fd47" name="5785" />
+        <part repeat="0x40">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="44dfa483" name="rbtbg1.bin" />
+        <part crc="510b13de" name="rbtbg0.bin" />
+        <part crc="1c0b8791" name="rbtfg1.bin" />
+        <part crc="e99f6018" name="rbtfg0.bin" />
+        <part crc="3e725e77" name="rbtfg3.bin" />
+        <part crc="4ee8b624" name="rbtfg2.bin" />
+        <part crc="9eeca46e" name="rbtfg5.bin" />
+        <part crc="8c79e7d7" name="rbtfg4.bin" />
+        <part crc="8dbf0c36" name="rbtfg7.bin" />
+        <part crc="441201a0" name="rbtfg6.bin" />
+    </rom>
+</misterromdescription>

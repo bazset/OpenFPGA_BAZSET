@@ -1051,5 +1051,24 @@
   "packaging_source": "PacificNovelty/artwork/pacificnovelty.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "midwaymcr",
+  "name": "Bally Midway MCR",
+  "kind": "Owner-supplied multicore marquee (Bally Midway Multicore artwork), grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "3e15d9c1c3c1ddec4519b69ec972d2356819243fe6e1693bffa4835f29265499",
+  "core_directory": "MidwayMCR",
+  "published_package": "MidwayMCR/MidwayMCR_Pocket.zip",
+  "platform_image": "Platforms/_images/midwaymcr.bin",
+  "artwork_bin_sha256": "2c1356e01c4f6ccf2a9b1aadedb3b5b41ffd5510d235bdf72b8b1324ee78b09d",
+  "new_zip_sha256": "66cb124064b1e55be872b5d29810059279c92842e674ec5e6cb41856ba2317f1",
+  "new_zip_bytes": 893159,
+  "bitstream_sha256": {
+   "Cores/bazset.MidwayMCR/mcr.rbf_r": "adcd4d7690c2c3dad474986735bba3a9805ae95989f16a72be7cc99a7211dcff"
+  },
+  "packaging_source": "MidwayMCR/artwork/midwaymcr.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

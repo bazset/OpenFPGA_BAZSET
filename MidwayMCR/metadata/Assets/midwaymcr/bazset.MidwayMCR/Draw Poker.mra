@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Draw Poker</name>
+  <setname>dpoker</setname>
+  <rom index="0" zip="dpoker.zip|midssio.zip"><part>06 00 00 00 ff ff ff 67 ff ff ff ff 80 80 80 00 80 80 80 80 11 00 00 00 35 36 12 00 05 06 07 08 20 13 33 21 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 37 00 38 39 3a 3b 00 00 16 2f 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 00 01 03 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 67 ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="2a76ded2" name="vppp.b3" />
+        <part crc="d6948faa" name="vppp.b4" />
+        <part crc="a49916e5" name="vppp.b5" />
+        <part crc="c496934f" name="vppp.d4" />
+        <part crc="84f4bd38" name="vppp.d5" />
+        <part crc="b0023bf1" name="vppp.d6" />
+        <part crc="a4012f5a" name="vppp.d7" />
+        <part repeat="0x9000">00</part>
+        <part crc="f78b2283" name="vssp.a7" />
+        <part crc="3f531bd0" name="vssp.a8" />
+        <part repeat="0x2000">FF</part>
+        <part repeat="0x40">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="9fe9aad8" name="vpbg.g4" />
+        <part crc="d43aeaae" name="vpbg.g5" />
+        <part repeat="0x6000">00</part>
+        <part crc="acb3b469" name="vpfg.e1" />
+        <part crc="c661cace" name="vpfg.d1" />
+        <part crc="cdba9a7d" name="vpfg.b1" />
+        <part crc="d76ec7dd" name="vpfg.a1" />
+    </rom>
+</misterromdescription>

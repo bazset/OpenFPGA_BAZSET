@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Kozmik Kroozr</name>
+  <setname>kroozr</setname>
+  <rom index="0" zip="kroozr.zip|midssio.zip"><part>14 00 00 00 ff 80 64 bf 64 ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 05 15 2f 16 00 00 00 00 00 00 00 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 01 00 21 06 04 91 04 05 30 98 33 80 80 0a 34 34 00 00 00 00 bf ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="61e02045" name="kozmkcpu.2d" />
+        <part crc="caabed57" name="kozmkcpu.3d" />
+        <part crc="2bc83fc7" name="kozmkcpu.4d" />
+        <part crc="a0ec38c1" name="kozmkcpu.5d" />
+        <part crc="7044f2b6" name="kozmkcpu.6d" />
+        <part repeat="0x6000">00</part>
+        <part crc="6736e433" name="kozmksnd.7a" />
+        <part crc="ea9cd919" name="kozmksnd.8a" />
+        <part crc="9dfa7994" name="kozmksnd.9a" />
+        <part repeat="0x1040">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="eda6ed2d" name="kozmkcpu.3g" />
+        <part crc="ddde894b" name="kozmkcpu.4g" />
+        <part repeat="0x4000">00</part>
+        <part crc="ca60e2cc" name="kozmkvid.1e" />
+        <part crc="4e23b35b" name="kozmkvid.1d" />
+        <part crc="c6041ba7" name="kozmkvid.1b" />
+        <part crc="b57fb0ff" name="kozmkvid.1a" />
+    </rom>
+</misterromdescription>

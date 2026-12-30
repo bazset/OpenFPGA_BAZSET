@@ -1,0 +1,26 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET MidwayMCR 1.0.0 -->
+  <name>Demolition Derby (Cocktail)</name>
+  <setname>demoderbc</setname>
+  <rom index="0" zip="demoderbc.zip|demoderb.zip|midssio.zip"><part>22 00 00 00 ff 03 03 ff ff ff ff ff 80 80 80 00 80 80 80 80 11 12 13 14 00 16 15 00 05 06 00 00 00 00 00 00 0d 0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 17 2c 2b 2d 2a 30 31 32 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 03 01 14 09 24 41 49 00 00 00 40 40 00 0a 0a 00 00 00 00 00 ff ff ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="8781b367" name="dd_pro0" />
+        <part crc="4c713bfe" name="dd_pro1" />
+        <part crc="c2cbd2a4" name="dd_pro2" />
+        <part repeat="0x4000">00</part>
+        <part crc="eca33b2c" name="tcs_u5.bin" />
+        <part crc="3490289a" name="tcs_u4.bin" />
+        <part repeat="0x40">00</part>
+        <part crc="e1281ee9" name="82s123.12d" />
+        <part repeat="0x3FA0">00</part>
+        <part crc="cf80be19" name="demo_derby_bg_06f.6f" />
+        <part crc="4e173e52" name="demo_derby_bg_15f.5f" />
+        <part repeat="0x4000">00</part>
+        <part crc="e57a4de6" name="demo_derby_fg0_a4.a4" />
+        <part crc="55aa667f" name="demo_derby_fg4_a3.a3" />
+        <part crc="70259651" name="demo_derby_fg1_a6.a6" />
+        <part crc="5fe99007" name="demo_derby_fg5_a5.a5" />
+        <part crc="6cab7b95" name="demo_derby_fg2_a8.a8" />
+        <part crc="abfb9a8b" name="demo_derby_fg6_a7.a7" />
+        <part crc="801d9b86" name="demo_derby_fg3_a10.a10" />
+        <part crc="0ec3f60a" name="demo_derby_fg7_a9.a9" />
+    </rom>
+</misterromdescription>
