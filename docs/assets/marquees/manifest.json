@@ -1269,5 +1269,23 @@
   },
   "packaging_source": "Atari68K/artwork/atari68k.bin",
   "owner_approved": true
+ },
+ {
+   "id": "xexex",
+   "name": "Xexex",
+   "kind": "Platform artwork supplied by the owner, converted to grayscale on black",
+   "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/xexex/marquee-color.jpg",
+   "sha256": "484c9f010cee9b7f46068686d507baece3478e7a7689eb4b296b84fef90f1347",
+   "core_directory": "Xexex",
+   "published_package": "Xexex/Xexex_Pocket.zip",
+   "platform_image": "Platforms/_images/xexex.bin",
+   "artwork_bin_sha256": "d74df605afbdd537e53a03c7e8750fe7b616a9ca4f098c759833aa95220e100c",
+   "new_zip_sha256": "f829dc1b3a52caa398e564ff7a5c50431f8bc0e2d584136b1fd572c0644239a0",
+   "new_zip_bytes": 813190,
+   "bitstream_sha256": {
+     "Cores/bazset.Xexex/xexex.rbf_r": "b8db233c14168ad7d339f136dd1c03ec3c110a925608fde224f242a9ce3f719d"
+   },
+   "packaging_source": "Xexex/artwork/xexex.bin",
+   "owner_approved": true
  }
 ]

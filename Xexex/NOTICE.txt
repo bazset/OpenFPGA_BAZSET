@@ -1,0 +1,5 @@
+Xexex for Analogue Pocket, BAZSET port.
+Arcade core: jlrh, https://github.com/jlrh/konami-fpga (commit 52d300a2), GPL-3.0.
+Built on JTFRAME by Jose Tejada, https://github.com/jotego/jtcores, GPL-3.0.
+Redistributed under the GPL-3.0; complete source is at https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Xexex/source
+

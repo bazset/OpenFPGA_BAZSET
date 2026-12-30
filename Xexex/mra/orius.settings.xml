@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Xexex 1.0.0 -->
+  <name>Orius (FF ver UAA)</name>
+  <setname>orius_eeprom</setname>
+  <rom index="0" zip="orius.zip|xexex.zip"><part crc="547ee4e4" name="er5911.19b" /></rom>
+</misterromdescription>

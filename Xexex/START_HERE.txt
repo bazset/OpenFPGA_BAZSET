@@ -1,0 +1,4 @@
+Xexex 1.0.0 for Analogue Pocket
+1. Copy Assets, Cores and Platforms from Xexex_Pocket.zip to the SD card.
+2. Run BAZSET_Xexex_ROM_Builder.exe with your own xexex.zip.
+3. Put the .rom and .nv files in Assets/xexex/common.

@@ -169,3 +169,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Dynamite Duke Multicore: Dynamite Duke Multicore marquee supplied by the owner.
 - Tehkan Z80 Multicore: marquee supplied by the owner.
 - Atari 68K Multicore: platform artwork supplied by the BAZSET owner.
+- Xexex: marquee supplied by the BAZSET owner.

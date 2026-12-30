@@ -1,0 +1,64 @@
+{
+ "game": "Xexex",
+ "publisher": "Konami",
+ "core_version": "1.0.0",
+ "mame_version": "0.2xx",
+ "asset_directory": "Assets/xexex/common",
+ "variants": [
+  {
+   "title": "Xexex (FF ver EAA)",
+   "output": "xexex.rom",
+   "archives": [
+    "xexex.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"xexex.zip\"><interleave output=\"16\">\n            <part name=\"067eaa02.16f\" crc=\"36ea7a48\" map=\"01\" />\n            <part name=\"067eaa01.16d\" crc=\"3ebcb066\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x80000\"> FF</part>\n        <interleave output=\"16\">\n            <part name=\"067b04.13f\" crc=\"26ec5dc8\" map=\"01\" />\n            <part name=\"067b03.13d\" crc=\"97833086\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        <part name=\"067eaa05.4e\" crc=\"0e33d6ec\" />\n        <part name=\"067b06.3e\" crc=\"3b12fce4\" />\n        <part name=\"067b07.1e\" crc=\"ec87fe1b\" />\n        <part name=\"067b08.22f\" crc=\"ca816b7b\" />\n        <interleave output=\"32\">\n            <part name=\"067b14.1n\" crc=\"02a44bfa\" map=\"0021\" />\n            <part name=\"067b13.2n\" crc=\"633c8eb5\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"64\">\n            <part name=\"067b12.17n\" crc=\"08d611b0\" map=\"00000021\" />\n            <part name=\"067b11.19n\" crc=\"a26f7507\" map=\"00002100\" />\n            <part name=\"067b10.20n\" crc=\"ee31db8d\" map=\"00210000\" />\n            <part name=\"067b09.22n\" crc=\"88f072ef\" map=\"21000000\" />\n        </interleave>\n    </rom>",
+   "size": 11927552,
+   "sha256": "6e3e5517b3620404e5a4409ab69e9026252f6a98171e81f3daf2de48e75eec87",
+   "eeprom_output": "xexex.nv",
+   "eeprom_recipe": "<rom index=\"0\" zip=\"xexex.zip\"><part crc=\"155624cc\" name=\"er5911.19b\" /></rom>",
+   "eeprom_sha256": "221a246a2835de51a9a436f4ddaf00833ebe18a70ad1c73486d061130bac911d"
+  },
+  {
+   "title": "Orius (FF ver UAA)",
+   "output": "orius.rom",
+   "archives": [
+    "orius.zip",
+    "xexex.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"orius.zip|xexex.zip\"><interleave output=\"16\">\n            <part name=\"067uaa02.16f\" crc=\"77709f64\" map=\"01\" />\n            <part name=\"067uaa01.16d\" crc=\"f1263d3e\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x80000\"> FF</part>\n        <interleave output=\"16\">\n            <part name=\"067b04.13f\" crc=\"26ec5dc8\" map=\"01\" />\n            <part name=\"067b03.13d\" crc=\"97833086\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        <part name=\"067uaa05.4e\" crc=\"0e33d6ec\" />\n        <part name=\"067b06.3e\" crc=\"3b12fce4\" />\n        <part name=\"067b07.1e\" crc=\"ec87fe1b\" />\n        <part name=\"067b08.22f\" crc=\"ca816b7b\" />\n        <interleave output=\"32\">\n            <part name=\"067b14.1n\" crc=\"02a44bfa\" map=\"0021\" />\n            <part name=\"067b13.2n\" crc=\"633c8eb5\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"64\">\n            <part name=\"067b12.17n\" crc=\"08d611b0\" map=\"00000021\" />\n            <part name=\"067b11.19n\" crc=\"a26f7507\" map=\"00002100\" />\n            <part name=\"067b10.20n\" crc=\"ee31db8d\" map=\"00210000\" />\n            <part name=\"067b09.22n\" crc=\"88f072ef\" map=\"21000000\" />\n        </interleave>\n    </rom>",
+   "size": 11927552,
+   "sha256": "11b7238879ccdbb7ad39368b571c302c3ff70c55a9175f3d2d97c7f2a16ac408",
+   "eeprom_output": "orius.nv",
+   "eeprom_recipe": "<rom index=\"0\" zip=\"orius.zip|xexex.zip\"><part crc=\"547ee4e4\" name=\"er5911.19b\" /></rom>",
+   "eeprom_sha256": "1940db030f6c3db946d0f3567ec9c200d1f17e346a225fae4ec07bacf97c2a51"
+  },
+  {
+   "title": "Xexex (FF ver AAA)",
+   "output": "xexexa.rom",
+   "archives": [
+    "xexexa.zip",
+    "xexex.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"xexexa.zip|xexex.zip\"><interleave output=\"16\">\n            <part name=\"067aaa02.16f\" crc=\"b7b98d52\" map=\"01\" />\n            <part name=\"067aaa01.16d\" crc=\"cf557144\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x80000\"> FF</part>\n        <interleave output=\"16\">\n            <part name=\"067b04.13f\" crc=\"26ec5dc8\" map=\"01\" />\n            <part name=\"067b03.13d\" crc=\"97833086\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        <part name=\"067eaa05.4e\" crc=\"0e33d6ec\" />\n        <part name=\"067b06.3e\" crc=\"3b12fce4\" />\n        <part name=\"067b07.1e\" crc=\"ec87fe1b\" />\n        <part name=\"067b08.22f\" crc=\"ca816b7b\" />\n        <interleave output=\"32\">\n            <part name=\"067b14.1n\" crc=\"02a44bfa\" map=\"0021\" />\n            <part name=\"067b13.2n\" crc=\"633c8eb5\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"64\">\n            <part name=\"067b12.17n\" crc=\"08d611b0\" map=\"00000021\" />\n            <part name=\"067b11.19n\" crc=\"a26f7507\" map=\"00002100\" />\n            <part name=\"067b10.20n\" crc=\"ee31db8d\" map=\"00210000\" />\n            <part name=\"067b09.22n\" crc=\"88f072ef\" map=\"21000000\" />\n        </interleave>\n    </rom>",
+   "size": 11927552,
+   "sha256": "670bb9d8b5c0c18cb3a07922d487c448fcceb90ad0a99fe3cc61ffdd71cc627c",
+   "eeprom_output": "xexexa.nv",
+   "eeprom_recipe": "<rom index=\"0\" zip=\"xexexa.zip|xexex.zip\"><part crc=\"051c14c6\" name=\"er5911.19b\" /></rom>",
+   "eeprom_sha256": "4e806a1471ee5166c8a687d6b038c06dd14d21056d9f371405f7ebf7b7e9a35c"
+  },
+  {
+   "title": "Xexex (FF ver JAA)",
+   "output": "xexexj.rom",
+   "archives": [
+    "xexexj.zip",
+    "xexex.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"xexexj.zip|xexex.zip\"><interleave output=\"16\">\n            <part name=\"067jaa02.16f\" crc=\"30ae5bc4\" map=\"01\" />\n            <part name=\"067jaa01.16d\" crc=\"06e99784\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x80000\"> FF</part>\n        <interleave output=\"16\">\n            <part name=\"067b04.13f\" crc=\"26ec5dc8\" map=\"01\" />\n            <part name=\"067b03.13d\" crc=\"97833086\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        <part name=\"067jaa05.4e\" crc=\"2f4dd0a8\" />\n        <part name=\"067b06.3e\" crc=\"3b12fce4\" />\n        <part name=\"067b07.1e\" crc=\"ec87fe1b\" />\n        <part name=\"067b08.22f\" crc=\"ca816b7b\" />\n        <interleave output=\"32\">\n            <part name=\"067b14.1n\" crc=\"02a44bfa\" map=\"0021\" />\n            <part name=\"067b13.2n\" crc=\"633c8eb5\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"64\">\n            <part name=\"067b12.17n\" crc=\"08d611b0\" map=\"00000021\" />\n            <part name=\"067b11.19n\" crc=\"a26f7507\" map=\"00002100\" />\n            <part name=\"067b10.20n\" crc=\"ee31db8d\" map=\"00210000\" />\n            <part name=\"067b09.22n\" crc=\"88f072ef\" map=\"21000000\" />\n        </interleave>\n    </rom>",
+   "size": 11927552,
+   "sha256": "a9e2f5b43bc0d646cb22b628a7c82e0a3d1d3888c5af927233f52857dec4d63c",
+   "eeprom_output": "xexexj.nv",
+   "eeprom_recipe": "<rom index=\"0\" zip=\"xexexj.zip|xexex.zip\"><part crc=\"79a79c7b\" name=\"er5911.19b\" /></rom>",
+   "eeprom_sha256": "eac340dac1b7159eb228184690cfa2cf8989527295d4d1b972d8577be0bb2f48"
+  }
+ ]
+}

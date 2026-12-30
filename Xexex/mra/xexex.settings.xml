@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Xexex 1.0.0 -->
+  <name>Xexex (FF ver EAA)</name>
+  <setname>xexex_eeprom</setname>
+  <rom index="0" zip="xexex.zip"><part crc="155624cc" name="er5911.19b" /></rom>
+</misterromdescription>

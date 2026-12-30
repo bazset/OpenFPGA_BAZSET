@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Xexex 1.0.0
+
+- Released Xexex 1.0.0: four versions, including Orius.
+- Includes a Windows ROM Builder and MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Xexex/Xexex_Pocket.zip) · [Game guide](../Xexex/README.md)
+
 ## December 30, 2026 - Atari 68K Multicore 1.0.0
 
 - Released Atari 68K Multicore 1.0.0 (Arcade Multi): 17 games, 93 sets.

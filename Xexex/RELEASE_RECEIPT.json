@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "build": "T09",
+  "owner_hardware_result": "Owner: it works perfect, release it (2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Xexex/xexex.rbf_r": "b8db233c14168ad7d339f136dd1c03ec3c110a925608fde224f242a9ce3f719d"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, description, About text, licence file, MRA recipes; ROMs removed",
+  "zip_sha256": "f829dc1b3a52caa398e564ff7a5c50431f8bc0e2d584136b1fd572c0644239a0",
+  "zip_bytes": 813190,
+  "builder_sha256": "10576a79b8a14558edd5e92d001d59a0e25ca73ee667aa5580ae5b78b7535e51",
+  "rom_outputs_verified": 4,
+  "settings_outputs_verified": 4,
+  "mra_parity": "byte-identical to builder output (mra-tools)",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.203,
+  "worst_slack_any_check_ns": 0.101,
+  "permissions": "GPL-3.0 (jlrh/konami-fpga, JTFRAME); source included",
+  "platform_category": "Arcade (owner asked for a single game, not a multicore)",
+  "known_limits": [
+    "Choosing another version from inside the running core hung on the loading squares in one test build; quit the core and open it again to change version",
+    "Dock and player 2 not verified",
+    "High scores and settings are not saved",
+    "Settings are fixed at the factory defaults",
+    "Not every version checked in every stage"
+  ],
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+}

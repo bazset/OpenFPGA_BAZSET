@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**72 released · 1 development / experimental · 73 total**
+**73 released · 1 development / experimental · 74 total**
 
 </div>
 
@@ -100,6 +100,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | Released | 1.0.0 (P010) | Horizontal and vertical | Owner-tested; 16-set ROM loading and simulation passed; timing passed; Dock not separately verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/UPL_Arcade_Collection/UPL_Arcade_Collection_Pocket.zip) |
 | [Williams Multicore](../Williams/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.120 ns worst slack); not every game individually verified; Speed Ball, Turkey Shoot and Conquest use the D-pad in place of trackball, gun and dial; high scores and game settings are not saved; no DIP switch menu; the alternate and bootleg versions from the MiSTer core are not included; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Williams/Williams_Pocket.zip) |
 | [Wizard of Wor](../Wizard_of_Wor/) | Released | 1.0.0 (P017) | Horizontal | Owner-tested; timing passed; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Wizard_of_Wor/WizardOfWor_Pocket.zip) |
+| [Xexex](../Xexex/) | Released | 1.0.0 | Horizontal | Owner-tested. Choosing another version from inside the running core hung on the loading squares in one test build; quit the core and open it again to change version; Dock and player 2 not verified; High scores and settings are not saved; Settings are fixed at the factory defaults; Not every version checked in every stage | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Xexex/Xexex_Pocket.zip) |
 | [Zero Team USA](../Zero_Team_USA/) | Released | 0.1.0 (P011ZA) | Horizontal | Owner-tested on Pocket; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Zero_Team_USA/ZeroTeamUSA_Pocket.zip) |
 
 ## Development and experimental
@@ -193,6 +194,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [UPL Arcade Collection](../UPL_Arcade_Collection/) | 16 MAME 0.289 sets; see [game guide](../UPL_Arcade_Collection/README.md) | [Guide](../UPL_Arcade_Collection/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Williams Multicore](../Williams/) | 20 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Williams/BAZSET_Williams_ROM_Builder.exe) - [MRAs](../Williams/mra/README.md) | Assets/williamsmulti/common/ |
 | [Wizard of Wor](../Wizard_of_Wor/) | `wow.zip` and `votrsc01.zip` | [Guide](../Wizard_of_Wor/README.md) | Included native Windows builder; [setup](ROM_BUILDER_GUIDE.md) |
+| [Xexex](../Xexex/) | `xexex.zip` | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Xexex/BAZSET_Xexex_ROM_Builder.exe) · [MRAs](../Xexex/mra/README.md) | Assets/xexex/common/ |
 | [Zero Team USA](../Zero_Team_USA/) | `zeroteam.zip` | [Guide](../Zero_Team_USA/README.md) | Included native Windows builder and MRA; [setup](ROM_BUILDER_GUIDE.md) |
 
 ### Development and experimental — ROM requirements
