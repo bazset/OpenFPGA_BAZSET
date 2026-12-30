@@ -1325,5 +1325,24 @@
   "packaging_source": "SeibuSPI/artwork/seibuspi.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "kanekopandora",
+  "name": "Kaneko Pandora Multicore",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/kanekopandora/marquee-color.jpg",
+  "sha256": "4595f452dd567d6a70b400a99944d7611441ca874d3291c5c979ca416b469332",
+  "core_directory": "KanekoPandora",
+  "published_package": "KanekoPandora/KanekoPandora_Pocket.zip",
+  "platform_image": "Platforms/_images/kpandora.bin",
+  "artwork_bin_sha256": "51aa267c53ef39a40798adaa3a7ef34b86dcdafc64d875c8bcc53ad5ca435c56",
+  "new_zip_sha256": "cc1dc0acfcd9993f275c4132a34918bb4b1a92579cf15a3c374607c47a3c78c5",
+  "new_zip_bytes": 736492,
+  "bitstream_sha256": {
+   "Cores/bazset.KanekoPandora/kpandora.rbf_r": "2071f6372bf720d23a3c6169cfa87555111898bfdc3ed91c63dc1298d05475f4"
+  },
+  "packaging_source": "KanekoPandora/artwork/kpandora.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

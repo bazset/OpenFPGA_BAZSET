@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstream",
+  "owner_hardware_result": "Owner tested the T01 pack on Analogue Pocket and reported that it works perfectly (2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.KanekoPandora/kpandora.rbf_r": "2071f6372bf720d23a3c6169cfa87555111898bfdc3ed91c63dc1298d05475f4"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, owner artwork, licence file, MRA recipes; ROMs removed",
+  "zip_sha256": "cc1dc0acfcd9993f275c4132a34918bb4b1a92579cf15a3c374607c47a3c78c5",
+  "zip_bytes": 736492,
+  "builder_sha256": "8e6c426d09b26a95eca7c3cdc929c00d315b3ecfb760b16982b2af96f45b326b",
+  "rom_outputs_verified": 13,
+  "mra_sets": 13,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator 0.7.0 exit 0",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 1.967,
+  "licence": "Open source, GPL-3.0-or-later; upstream https://github.com/rmonic79/rm-KanekoPandora_MiSTer",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "Dock and two-player hardware check",
+    "per-set hardware check"
+  ]
+}

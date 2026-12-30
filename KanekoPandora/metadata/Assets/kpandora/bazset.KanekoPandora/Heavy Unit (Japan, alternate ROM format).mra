@@ -1,0 +1,33 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET KanekoPandora 1.0.0 -->
+  <name>Heavy Unit (Japan, alternate ROM format)</name>
+  <setname>hvyunitja</setname>
+  <rom index="0" zip="hvyunitja.zip|hvyunit.zip"><part>01 00 fe f7 00 00 00 00 00 00 00 00 00 00 00 00</part><part name="hvyunitja/b73_24.5c" crc="60122f5a" />
+        <part repeat="0x20000">FF</part>
+        
+        <part name="hvyunitj/b73_14.5p" crc="0dfb51d4" />
+        <part repeat="0x30000">FF</part>
+        
+        <part name="b73_12.7e" crc="d1d24fab" />
+        <part repeat="0x10000">FF</part>
+        
+        <part name="mermaid.bin" crc="88c5dd27" />
+        <part repeat="0x200">00</part>
+        <part repeat="0xF000">FF</part>
+        
+        <part repeat="0x50000">FF</part>
+        
+        <part repeat="0x100000">00</part>
+        <part name="hvyunitj/b73_28.2c" crc="a02e08d6" />
+        <part name="hvyunitj/b73_27.2b" crc="8708f97c" />
+        <part name="hvyunitj/b73_25.0b" crc="2f13f81e" />
+        <part name="b73_05.1h" crc="b8e829d2" />
+        <part repeat="0x10000">00</part>
+        <part name="hvyunitja/b73_17.0d" crc="a8ec5309" />
+        <part name="hvyunitja/b73_18.0f" crc="dc955a69" />
+        <part name="hvyunitja/b73_19.0h" crc="2fb1b3e3" />
+        <part name="hvyunitja/b73_20.0k" crc="0662d0dd" />
+        
+        <part name="b73_09.2p" crc="537c647f" />
+    </rom>
+</misterromdescription>

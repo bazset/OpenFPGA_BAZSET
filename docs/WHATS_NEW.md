@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Kaneko Pandora Multicore 1.0.0
+
+- Released Kaneko Pandora Multicore 1.0.0 (Arcade Multi): DJ Boy, Heavy Unit and Air Buster, 13 sets, open source (GPL v3), owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 13 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/KanekoPandora/KanekoPandora_Pocket.zip) &middot; [Game guide](../KanekoPandora/README.md)
+
 ## December 30, 2026 - Seibu SPI Multicore 1.0.0
 
 - Released Seibu SPI Multicore 1.0.0 (Arcade Multi), 5 games, owner-tested on Analogue Pocket.

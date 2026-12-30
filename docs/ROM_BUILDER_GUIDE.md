@@ -50,6 +50,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
 | [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Kaneko Pandora Multicore](../KanekoPandora/) | `Platforms/_images/kpandora.bin` | [View](assets/marquees/kanekopandora.png) |
 | [Seibu SPI Multicore](../SeibuSPI/) | `Platforms/_images/seibuspi.bin` | [View](assets/marquees/seibuspi.png) |
 | [Sega VIC Dual](../Sega_VIC_Dual/) | `Platforms/_images/vicdual.bin` | [View](assets/marquees/sega_vic_dual.png) |
 | [Xexex](../Xexex/) | `Platforms/_images/xexex.bin` | [View](assets/marquees/xexex.png) |
@@ -188,6 +189,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mach Breakers](../Mach_Breakers/) — 1.0.1 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
 | [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [Kaneko Pandora Multicore](../KanekoPandora/) - 1.0.0 | Your MAME ZIP (plus parent for split sets) | Assets/kpandora/common/<set>.rom |
 | [Seibu SPI Multicore](../SeibuSPI/) — 1.0.0 | Your game's MAME ZIP | `Assets/seibuspi/common/<set>.rom` |
 | [Sega VIC Dual](../Sega_VIC_Dual/) 1.0.0 | Your game's MAME ZIP (plus parent for split sets) | `Assets/vicdual/common/<set>.rom` |
 | [Xexex](../Xexex/) 1.0.0 | `xexex.zip` | `Assets/xexex/common/<set>.rom` and `<set>.nv` |

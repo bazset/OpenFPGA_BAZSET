@@ -1,0 +1,8 @@
+BAZSET Kaneko Pandora Multicore 1.0.0 - START HERE
+
+1. Unzip KanekoPandora_Pocket.zip to the root of your Pocket SD card.
+2. Download BAZSET_KanekoPandora_ROM_Builder.exe from the same GitHub folder, run it, choose your game version and your MAME ROM ZIP or folder.
+3. Choose the SD card root as the output and press VERIFY & BUILD ROM.
+4. On the Pocket: openFPGA > Arcade Multi > Kaneko Pandora Multicore.
+
+No game ROMs are included.

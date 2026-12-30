@@ -1,0 +1,149 @@
+{
+ "game": "Kaneko Pandora",
+ "publisher": "Kaneko",
+ "core_version": "1.0.0",
+ "mame_version": "0.2xx",
+ "asset_directory": "Assets/kpandora/common",
+ "variants": [
+  {
+   "title": "Air Buster - Trouble Specialty Raid Unit (Japan)",
+   "output": "airbustrj.rom",
+   "archives": [
+    "airbustrj.zip",
+    "airbustr.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"airbustrj.zip|airbustr.zip\"><part>02 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"airbustrj/pr-14j.bin\" crc=\"6b9805bd\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"airbustrb/1.bin\" crc=\"85464124\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"pr-21.bin\" crc=\"6e0a5df0\" />\n        \n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"pr-200.bin\" crc=\"a4dd3390\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"pr-001.bin\" crc=\"7e6cb377\" />\n        <part name=\"pr-02.bin\" crc=\"6bbd5e46\" />\n        <part repeat=\"0x70000\">00</part>\n        <part repeat=\"0x100000\">FF</part>\n        \n        <part name=\"pr-000.bin\" crc=\"8ca68f0d\" />\n    </rom>",
+   "size": 3670032,
+   "sha256": "1d54289df9fbf9a05b7c9886639370b1d08c05577d55337570a557d9df5b9be1"
+  },
+  {
+   "title": "Air Buster - Trouble Specialty Raid Unit (World)",
+   "output": "airbustr.rom",
+   "archives": [
+    "airbustr.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"airbustr.zip\"><part>02 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"pr12.h19\" crc=\"91362eb2\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"pr13.l15\" crc=\"13b2257b\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"pr-21.bin\" crc=\"6e0a5df0\" />\n        \n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"pr-200.bin\" crc=\"a4dd3390\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"pr-001.bin\" crc=\"7e6cb377\" />\n        <part name=\"pr-02.bin\" crc=\"6bbd5e46\" />\n        <part repeat=\"0x70000\">00</part>\n        <part repeat=\"0x100000\">FF</part>\n        \n        <part name=\"pr-000.bin\" crc=\"8ca68f0d\" />\n    </rom>",
+   "size": 3670032,
+   "sha256": "f0571726bc6ec173b964140fcc993e11852911cd935c9e65ccac4cb6ab0e9f2d"
+  },
+  {
+   "title": "Air Buster - Trouble Specialty Raid Unit (bootleg)",
+   "output": "airbustrb.rom",
+   "archives": [
+    "airbustrb.zip",
+    "airbustr.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"airbustrb.zip|airbustr.zip\"><part>02 01 ff ff 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"airbustrb/5.bin\" crc=\"9e4216a2\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"airbustrb/1.bin\" crc=\"85464124\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"pr-21.bin\" crc=\"6e0a5df0\" />\n        \n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"airbustrb/4.bin\" crc=\"21d9bfe3\" />\n        <part name=\"airbustrb/3.bin\" crc=\"58cd19e2\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"airbustrb/13.bin\" crc=\"75dee86d\" />\n        <part name=\"airbustrb/12.bin\" crc=\"c98a8333\" />\n        <part name=\"airbustrb/11.bin\" crc=\"4e9baebd\" />\n        <part name=\"airbustrb/10.bin\" crc=\"63dc8cd8\" />\n        <part name=\"pr-02.bin\" crc=\"6bbd5e46\" />\n        <part repeat=\"0x70000\">00</part>\n        <part repeat=\"0x100000\">FF</part>\n        \n        <interleave output=\"16\">\n            <part name=\"airbustrb/7.bin\" crc=\"2e3bf0a2\" map=\"01\" />\n            <part name=\"airbustrb/9.bin\" crc=\"2c23c646\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"airbustrb/6.bin\" crc=\"0d6cd470\" map=\"01\" />\n            <part name=\"airbustrb/8.bin\" crc=\"b3372e51\" map=\"10\" />\n        </interleave>\n    </rom>",
+   "size": 3670032,
+   "sha256": "add5a74946c37ae8cf8f98ce6ddadfce79cdd6c33892dd0d13b66dbe72da9aca"
+  },
+  {
+   "title": "DJ Boy (Japan, set 1)",
+   "output": "djboyj.rom",
+   "archives": [
+    "djboyj.zip",
+    "djboy.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"djboyj.zip|djboy.zip\"><part>00 1f 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"djboyj/bs12.4b\" crc=\"0971523e\" />\n        <part name=\"bs100.4d\" crc=\"081e8af8\" />\n        \n        <part name=\"djboyj/bs13.5y\" crc=\"5c3f2f96\" />\n        <part name=\"bs101.6w\" crc=\"a7c85577\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs200.8c\" crc=\"f6c19e51\" />\n        \n        <part name=\"beast.9s\" crc=\"ebe0f5f3\" />\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part name=\"djboyj/bs-204.5j\" crc=\"510244f0\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs000.1h\" crc=\"be4bf805\" />\n        <part name=\"bs001.1f\" crc=\"fdf36e6b\" />\n        <part name=\"bs002.1d\" crc=\"c52fee7f\" />\n        <part name=\"bs003.1k\" crc=\"ed89acb4\" length=\"0x70000\" />\n        <part name=\"bs06.1b\" crc=\"22c8aa08\" />\n        \n        <part name=\"bs004.1s\" crc=\"2f1392c3\" />\n        <part name=\"bs005.1u\" crc=\"46b400c4\" />\n    </rom>",
+   "size": 4194320,
+   "sha256": "0e90814c2698b6b5a7a978fcc08d1cef2f92d3b108263b6f0772c78ea332779f"
+  },
+  {
+   "title": "DJ Boy (Japan, set 2)",
+   "output": "djboyja.rom",
+   "archives": [
+    "djboyja.zip",
+    "djboy.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"djboyja.zip|djboy.zip\"><part>00 1f 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"djboyja/djboyja.4b\" crc=\"f7ac20ca\" />\n        <part name=\"bs100.4d\" crc=\"081e8af8\" />\n        \n        <part name=\"djboyj/bs13.5y\" crc=\"5c3f2f96\" />\n        <part name=\"bs101.6w\" crc=\"a7c85577\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs200.8c\" crc=\"f6c19e51\" />\n        \n        <part name=\"beast.9s\" crc=\"ebe0f5f3\" />\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part name=\"djboyja/bs24_l.5j\" crc=\"b0e0a452\" />\n        <part name=\"djboyja/bs24_h.5l\" crc=\"d24988ad\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs000.1h\" crc=\"be4bf805\" />\n        <part name=\"bs001.1f\" crc=\"fdf36e6b\" />\n        <part name=\"bs002.1d\" crc=\"c52fee7f\" />\n        <part name=\"bs003.1k\" crc=\"ed89acb4\" length=\"0x70000\" />\n        <part name=\"bs06.1b\" crc=\"22c8aa08\" />\n        \n        <part name=\"bs004.1s\" crc=\"2f1392c3\" />\n        <part name=\"bs005.1u\" crc=\"46b400c4\" />\n    </rom>",
+   "size": 4194320,
+   "sha256": "569105c35119c10d48b4224a0675a80154973e0479bcb90cd614f3842fa81b96"
+  },
+  {
+   "title": "DJ Boy (US, set 1)",
+   "output": "djboyu.rom",
+   "archives": [
+    "djboyu.zip",
+    "djboy.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"djboyu.zip|djboy.zip\"><part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"djboyu/bs64.4b\" crc=\"b77aacc7\" />\n        <part name=\"bs100.4d\" crc=\"081e8af8\" />\n        \n        <part name=\"djboyu/bs65.5y\" crc=\"0f1456eb\" />\n        <part name=\"bs101.6w\" crc=\"a7c85577\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs200.8c\" crc=\"f6c19e51\" />\n        \n        <part name=\"beast.9s\" crc=\"ebe0f5f3\" />\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part name=\"bs203.5j\" crc=\"805341fb\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs000.1h\" crc=\"be4bf805\" />\n        <part name=\"bs001.1f\" crc=\"fdf36e6b\" />\n        <part name=\"bs002.1d\" crc=\"c52fee7f\" />\n        <part name=\"bs003.1k\" crc=\"ed89acb4\" length=\"0x70000\" />\n        <part name=\"djboyu/bs07s.1b\" crc=\"d9b7a220\" />\n        \n        <part name=\"bs004.1s\" crc=\"2f1392c3\" />\n        <part name=\"bs005.1u\" crc=\"46b400c4\" />\n    </rom>",
+   "size": 4194320,
+   "sha256": "845bb032ad81343c44adf64a32ad5b6220ee300af95eeb8b35f7fe068280e0b8"
+  },
+  {
+   "title": "DJ Boy (US, set 2)",
+   "output": "djboyua.rom",
+   "archives": [
+    "djboyua.zip",
+    "djboy.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"djboyua.zip|djboy.zip\"><part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"djboyua/bs19s.4b\" crc=\"17ce9f6c\" />\n        <part name=\"bs100.4d\" crc=\"081e8af8\" />\n        \n        <part name=\"djboyua/bs15s.5y\" crc=\"e6f966b2\" />\n        <part name=\"bs101.6w\" crc=\"a7c85577\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs200.8c\" crc=\"f6c19e51\" />\n        \n        <part name=\"beast.9s\" crc=\"ebe0f5f3\" />\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part name=\"bs203.5j\" crc=\"805341fb\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs000.1h\" crc=\"be4bf805\" />\n        <part name=\"bs001.1f\" crc=\"fdf36e6b\" />\n        <part name=\"bs002.1d\" crc=\"c52fee7f\" />\n        <part name=\"bs003.1k\" crc=\"ed89acb4\" length=\"0x70000\" />\n        <part name=\"djboyu/bs07s.1b\" crc=\"d9b7a220\" />\n        \n        <part name=\"bs004.1s\" crc=\"2f1392c3\" />\n        <part name=\"bs005.1u\" crc=\"46b400c4\" />\n    </rom>",
+   "size": 4194320,
+   "sha256": "26527095280d7a0e6f09338924fc0fa26f05e61e65188754905ba70c040680ac"
+  },
+  {
+   "title": "DJ Boy (World)",
+   "output": "djboy.rom",
+   "archives": [
+    "djboy.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"djboy.zip\"><part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"djboy.4b\" crc=\"354531ec\" />\n        <part name=\"bs100.4d\" crc=\"081e8af8\" />\n        \n        <part name=\"djboy.5y\" crc=\"91eb189a\" />\n        <part name=\"bs101.6w\" crc=\"a7c85577\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs200.8c\" crc=\"f6c19e51\" />\n        \n        <part name=\"beast.9s\" crc=\"ebe0f5f3\" />\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part name=\"bs203.5j\" crc=\"805341fb\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"bs000.1h\" crc=\"be4bf805\" />\n        <part name=\"bs001.1f\" crc=\"fdf36e6b\" />\n        <part name=\"bs002.1d\" crc=\"c52fee7f\" />\n        <part name=\"bs003.1k\" crc=\"ed89acb4\" length=\"0x70000\" />\n        <part name=\"bs06.1b\" crc=\"22c8aa08\" />\n        \n        <part name=\"bs004.1s\" crc=\"2f1392c3\" />\n        <part name=\"bs005.1u\" crc=\"46b400c4\" />\n    </rom>",
+   "size": 4194320,
+   "sha256": "d33ba505c9a4dbd8bfe4196cd7a029823de33e1d9b1f029dedea4807338bcd46"
+  },
+  {
+   "title": "Heavy Unit (Japan, alternate ROM format)",
+   "output": "hvyunitja.rom",
+   "archives": [
+    "hvyunitja.zip",
+    "hvyunit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"hvyunitja.zip|hvyunit.zip\"><part>01 00 fe f7 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"hvyunitja/b73_24.5c\" crc=\"60122f5a\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"hvyunitj/b73_14.5p\" crc=\"0dfb51d4\" />\n        <part repeat=\"0x30000\">FF</part>\n        \n        <part name=\"b73_12.7e\" crc=\"d1d24fab\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"mermaid.bin\" crc=\"88c5dd27\" />\n        <part repeat=\"0x200\">00</part>\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part repeat=\"0x50000\">FF</part>\n        \n        <part repeat=\"0x100000\">00</part>\n        <part name=\"hvyunitj/b73_28.2c\" crc=\"a02e08d6\" />\n        <part name=\"hvyunitj/b73_27.2b\" crc=\"8708f97c\" />\n        <part name=\"hvyunitj/b73_25.0b\" crc=\"2f13f81e\" />\n        <part name=\"b73_05.1h\" crc=\"b8e829d2\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"hvyunitja/b73_17.0d\" crc=\"a8ec5309\" />\n        <part name=\"hvyunitja/b73_18.0f\" crc=\"dc955a69\" />\n        <part name=\"hvyunitja/b73_19.0h\" crc=\"2fb1b3e3\" />\n        <part name=\"hvyunitja/b73_20.0k\" crc=\"0662d0dd\" />\n        \n        <part name=\"b73_09.2p\" crc=\"537c647f\" />\n    </rom>",
+   "size": 3670032,
+   "sha256": "b64c82fbbf7472b1d23e92fe4b800fa2817b88e253d4e87bab8f40923b206fce"
+  },
+  {
+   "title": "Heavy Unit (Japan, newer)",
+   "output": "hvyunitj.rom",
+   "archives": [
+    "hvyunitj.zip",
+    "hvyunit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"hvyunitj.zip|hvyunit.zip\"><part>01 00 fe f7 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"hvyunitj/b73_30.5c\" crc=\"600af545\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"hvyunitj/b73_14.5p\" crc=\"0dfb51d4\" />\n        <part repeat=\"0x30000\">FF</part>\n        \n        <part name=\"b73_12.7e\" crc=\"d1d24fab\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"mermaid.bin\" crc=\"88c5dd27\" />\n        <part repeat=\"0x200\">00</part>\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part repeat=\"0x50000\">FF</part>\n        \n        <part name=\"b73_08.2f\" crc=\"f83dd808\" />\n        <part repeat=\"0x80000\">00</part>\n        <part name=\"hvyunitj/b73_28.2c\" crc=\"a02e08d6\" />\n        <part name=\"hvyunitj/b73_27.2b\" crc=\"8708f97c\" />\n        <part name=\"hvyunitj/b73_25.0b\" crc=\"2f13f81e\" />\n        <part name=\"b73_05.1h\" crc=\"b8e829d2\" />\n        <part repeat=\"0x90000\">00</part>\n        \n        <part name=\"b73_09.2p\" crc=\"537c647f\" />\n    </rom>",
+   "size": 3670032,
+   "sha256": "afd303719c1a3e22345d4891b7e9d25611d236c63ed492663ee2dfb4bf3404a5"
+  },
+  {
+   "title": "Heavy Unit (Japan, older)",
+   "output": "hvyunitjo.rom",
+   "archives": [
+    "hvyunitjo.zip",
+    "hvyunit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"hvyunitjo.zip|hvyunit.zip\"><part>01 00 fe f7 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"hvyunitjo/b73_13.5c\" crc=\"e2874601\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"hvyunitj/b73_14.5p\" crc=\"0dfb51d4\" />\n        <part repeat=\"0x30000\">FF</part>\n        \n        <part name=\"b73_12.7e\" crc=\"d1d24fab\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"mermaid.bin\" crc=\"88c5dd27\" />\n        <part repeat=\"0x200\">00</part>\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part repeat=\"0x50000\">FF</part>\n        \n        <part name=\"b73_08.2f\" crc=\"f83dd808\" />\n        <part repeat=\"0x80000\">00</part>\n        <part name=\"b73_07.2c\" crc=\"5cffa42c\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_06.2b\" crc=\"a98e4aea\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_01.1b\" crc=\"3a8a4489\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_02.1c\" crc=\"025c536c\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_03.1d\" crc=\"ec6020cf\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_04.1f\" crc=\"f7badbb2\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_05.1h\" crc=\"b8e829d2\" />\n        <part repeat=\"0x30000\">00</part>\n        \n        <part name=\"b73_09.2p\" crc=\"537c647f\" />\n    </rom>",
+   "size": 3670032,
+   "sha256": "7a10ef73203658245b73816293cec1e741fec27f2f3b2933a69de62aa8923732"
+  },
+  {
+   "title": "Heavy Unit (World)",
+   "output": "hvyunit.rom",
+   "archives": [
+    "hvyunit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"hvyunit.zip\"><part>01 00 fe f7 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"b73_10.5c\" crc=\"ca52210f\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"b73_11.5p\" crc=\"cb451695\" />\n        <part repeat=\"0x30000\">FF</part>\n        \n        <part name=\"b73_12.7e\" crc=\"d1d24fab\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"mermaid.bin\" crc=\"88c5dd27\" />\n        <part repeat=\"0x200\">00</part>\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part repeat=\"0x50000\">FF</part>\n        \n        <part name=\"b73_08.2f\" crc=\"f83dd808\" />\n        <part repeat=\"0x80000\">00</part>\n        <part name=\"b73_07.2c\" crc=\"5cffa42c\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_06.2b\" crc=\"a98e4aea\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_01.1b\" crc=\"3a8a4489\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_02.1c\" crc=\"025c536c\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_03.1d\" crc=\"ec6020cf\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_04.1f\" crc=\"f7badbb2\" />\n        <part repeat=\"0x10000\">00</part>\n        <part name=\"b73_05.1h\" crc=\"b8e829d2\" />\n        <part repeat=\"0x30000\">00</part>\n        \n        <part name=\"b73_09.2p\" crc=\"537c647f\" />\n    </rom>",
+   "size": 3670032,
+   "sha256": "23d801c78d05ac2f2450bcff5308f6954d2c14a644fd873bbf8538075f14503c"
+  },
+  {
+   "title": "Heavy Unit -U.S.A. Version- (US)",
+   "output": "hvyunitu.rom",
+   "archives": [
+    "hvyunitu.zip",
+    "hvyunit.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"hvyunitu.zip|hvyunit.zip\"><part>01 00 fe f7 00 00 00 00 00 00 00 00 00 00 00 00</part><part name=\"hvyunitu/b73_34.5c\" crc=\"05c30a90\" />\n        <part repeat=\"0x20000\">FF</part>\n        \n        <part name=\"hvyunitu/b73_35.6p\" crc=\"aed1669d\" />\n        <part repeat=\"0x30000\">FF</part>\n        \n        <part name=\"b73_12.7e\" crc=\"d1d24fab\" />\n        <part repeat=\"0x10000\">FF</part>\n        \n        <part name=\"mermaid.bin\" crc=\"88c5dd27\" />\n        <part repeat=\"0x200\">00</part>\n        <part repeat=\"0xF000\">FF</part>\n        \n        <part repeat=\"0x50000\">FF</part>\n        \n        <part name=\"b73_08.2f\" crc=\"f83dd808\" />\n        <part repeat=\"0x80000\">00</part>\n        <part name=\"hvyunitj/b73_28.2c\" crc=\"a02e08d6\" />\n        <part name=\"hvyunitj/b73_27.2b\" crc=\"8708f97c\" />\n        <part name=\"hvyunitj/b73_25.0b\" crc=\"2f13f81e\" />\n        <part name=\"b73_05.1h\" crc=\"b8e829d2\" />\n        <part repeat=\"0x90000\">00</part>\n        \n        <part name=\"b73_09.2p\" crc=\"537c647f\" />\n    </rom>",
+   "size": 3670032,
+   "sha256": "baa7b2cfbd513d084263211228c12bc23f6c766c8b764bcbd9f158b0b81848bb"
+  }
+ ]
+}

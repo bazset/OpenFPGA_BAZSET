@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET KanekoPandora 1.0.0 -->
+  <name>Air Buster - Trouble Specialty Raid Unit (Japan)</name>
+  <setname>airbustrj</setname>
+  <rom index="0" zip="airbustrj.zip|airbustr.zip"><part>02 00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00</part><part name="airbustrj/pr-14j.bin" crc="6b9805bd" />
+        <part repeat="0x20000">FF</part>
+        
+        <part name="airbustrb/1.bin" crc="85464124" />
+        <part repeat="0x20000">FF</part>
+        
+        <part name="pr-21.bin" crc="6e0a5df0" />
+        
+        <part repeat="0x10000">FF</part>
+        
+        <part name="pr-200.bin" crc="a4dd3390" />
+        <part repeat="0x10000">FF</part>
+        
+        <part name="pr-001.bin" crc="7e6cb377" />
+        <part name="pr-02.bin" crc="6bbd5e46" />
+        <part repeat="0x70000">00</part>
+        <part repeat="0x100000">FF</part>
+        
+        <part name="pr-000.bin" crc="8ca68f0d" />
+    </rom>
+</misterromdescription>

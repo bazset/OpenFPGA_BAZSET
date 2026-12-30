@@ -1,0 +1,29 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET KanekoPandora 1.0.0 -->
+  <name>DJ Boy (Japan, set 1)</name>
+  <setname>djboyj</setname>
+  <rom index="0" zip="djboyj.zip|djboy.zip"><part>00 1f 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part name="djboyj/bs12.4b" crc="0971523e" />
+        <part name="bs100.4d" crc="081e8af8" />
+        
+        <part name="djboyj/bs13.5y" crc="5c3f2f96" />
+        <part name="bs101.6w" crc="a7c85577" />
+        <part repeat="0x10000">FF</part>
+        
+        <part name="bs200.8c" crc="f6c19e51" />
+        
+        <part name="beast.9s" crc="ebe0f5f3" />
+        <part repeat="0xF000">FF</part>
+        
+        <part name="djboyj/bs-204.5j" crc="510244f0" />
+        <part repeat="0x10000">FF</part>
+        
+        <part name="bs000.1h" crc="be4bf805" />
+        <part name="bs001.1f" crc="fdf36e6b" />
+        <part name="bs002.1d" crc="c52fee7f" />
+        <part name="bs003.1k" crc="ed89acb4" length="0x70000" />
+        <part name="bs06.1b" crc="22c8aa08" />
+        
+        <part name="bs004.1s" crc="2f1392c3" />
+        <part name="bs005.1u" crc="46b400c4" />
+    </rom>
+</misterromdescription>

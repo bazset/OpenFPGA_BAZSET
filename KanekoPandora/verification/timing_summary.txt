@@ -1,0 +1,1 @@
+kpandora.rbf_r: worst setup slack +1.967 ns, no negative slack in any reported check
