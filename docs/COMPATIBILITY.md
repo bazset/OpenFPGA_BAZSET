@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**64 released · 1 development / experimental · 65 total**
+**65 released · 1 development / experimental · 66 total**
 
 </div>
 
@@ -75,6 +75,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Sega System E Arcade Multi](../Sega_System_E/) | Released | 1.0.1 (P003) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip) |
 | [Seicross Arcade Multi](../Seicross/) | Released | 1.0.2 (P001) | Horizontal and vertical | Five selectable sets including Sector Zone and Radical Radial (Japan); owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip) |
 | [Seta 68K Arcade Collection](../Seta_68K/) | Released | 1.0.1 (P069R) | Mixed horizontal/vertical | Timing closed; owner-tested Pocket; Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip) |
+| [SNK 68K](../SNK68/) | Released | 1.0.0 | Horizontal and vertical | All games owner-tested; timing passes; high scores are not saved; DIP switches are fixed at the arcade factory defaults; rotary control is on L and R; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/SNK68/SNK68_Pocket.zip) |
 | [Solomon's Key](../Solomons_Key/) | Released | 1.0.0 (P002) | Horizontal | Owner-tested; timing unqualified; multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Solomons_Key/SolomonsKey_Pocket.zip) |
 | [Space Gun](../Space_Gun/) | Released | 1.0.0 (P077) | Horizontal | Owner-tested P077; timing passes at four corners, +0.424 ns worst setup slack, with assumed board delays; 27 ports unconstrained; Dock, player 2 and saved calibration not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Space_Gun/SpaceGun_Pocket.zip) |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | Released | 1.0.1 (P004) | Horizontal 240 x 224 | Owner-tested; seven titles; Pettan Pyuu HLE provisional; Dock/multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sunsoft_Arcade_Collection/SunsoftArcadeCollection_Pocket.zip) |
@@ -160,6 +161,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Sega System E Arcade Multi](../Sega_System_E/) |fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip, astrofl.zip | [Guide](../Sega_System_E/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Seicross Arcade Multi](../Seicross/) |seicross.zip, friskyt.zip, radrad.zip, sectrzon.zip, radradj.zip | [Guide](../Seicross/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Seta 68K Arcade Collection](../Seta_68K/) | 27 primary MAME sets; [game list](../Seta_68K/#planned-game-targets) | [Controls](../Seta_68K/#play-controls) | [ROM Builder and MRA](../Seta_68K/mra/) |
+| [SNK 68K](../SNK68/) | 15 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/SNK68/BAZSET_SNK68_ROM_Builder.exe) - [MRAs](../SNK68/mra/README.md) | Assets/snk68/common/ |
 | [Solomon's Key](../Solomons_Key/) | solomon.zip (arcade) | [Guide](../Solomons_Key/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Space Gun](../Space_Gun/) | spacegun.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Space_Gun/BAZSET_SpaceGun_ROM_Builder.exe) · [MRAs](../Space_Gun/mra/README.md) | Assets/spacegun/common/ |
 | [Sunsoft Arcade Collection](../Sunsoft_Arcade_Collection/) | ikki.zip, markham.zip, strnskil.zip, banbam.zip, farmer.zip, guiness.zip, pettanp.zip | [Guide](../Sunsoft_Arcade_Collection/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |

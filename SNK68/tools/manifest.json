@@ -1,0 +1,170 @@
+{
+ "game": "SNK 68K",
+ "publisher": "SNK",
+ "core_version": "1.0.0",
+ "mame_version": "0.245",
+ "asset_directory": "Assets/snk68/common",
+ "variants": [
+  {
+   "title": "Datsugoku - Prisoners of War (Japan)",
+   "output": "powj.rom",
+   "archives": [
+    "powj.zip",
+    "pow.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"powj.zip|pow.zip\"><part>01 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"1-2\" crc=\"2f17bfb0\" map=\"01\" />\n            <part name=\"2-2\" crc=\"baa32354\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        \n        <part name=\"dg8.e25\" crc=\"d1d61da3\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"dg7.d20\" crc=\"aba9a9d3\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <interleave output=\"16\">\n            <part name=\"dg9.l25\" crc=\"df864a08\" map=\"01\" />\n            <part name=\"dg10.m25\" crc=\"9e470d53\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"snk88011a.1a\" crc=\"e70fd906\" map=\"0001\" />\n            <part name=\"snk88015a.2a\" crc=\"7a90e957\" map=\"0010\" />\n            <part name=\"snk88019a.3a\" crc=\"1775b8dd\" map=\"0100\" />\n            <part name=\"snk88023a.4a\" crc=\"adb6ad68\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"snk88012a.1b\" crc=\"628b1aed\" map=\"0001\" />\n            <part name=\"snk88016a.2b\" crc=\"e40a6c13\" map=\"0010\" />\n            <part name=\"snk88020a.3b\" crc=\"f8e752ec\" map=\"0100\" />\n            <part name=\"snk88024a.4b\" crc=\"dd41865a\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"snk88013a.1c\" crc=\"19dc8868\" map=\"0001\" />\n            <part name=\"snk88017a.2c\" crc=\"c7931cc2\" map=\"0010\" />\n            <part name=\"snk88021a.3c\" crc=\"27e9fffe\" map=\"0100\" />\n            <part name=\"snk88025a.4c\" crc=\"055759ad\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"snk88014a.1d\" crc=\"47cd498b\" map=\"0001\" />\n            <part name=\"snk88018a.2d\" crc=\"eed72232\" map=\"0010\" />\n            <part name=\"snk88022a.3d\" crc=\"aa9c00d8\" map=\"0100\" />\n            <part name=\"snk88026a.4d\" crc=\"9bc261c5\" map=\"1000\" />\n        </interleave>\n        <part repeat=\"0x80000\"> FF</part>\n        \n        <part name=\"pal20l10.a6\" crc=\"c3d9e729\" />\n        \n    </rom>",
+   "size": 3670236,
+   "sha256": "bea474868e0e48198917ea7f45ab30abba9bbbff611f69d371e1c231eed9a97e"
+  },
+  {
+   "title": "Ikari III - The Rescue (US, Rotary Joystick)",
+   "output": "ikari3u.rom",
+   "archives": [
+    "ikari3u.zip",
+    "ikari3.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"ikari3u.zip|ikari3.zip\"><part>00 ff 7f 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"ik3-2.c10\" crc=\"a7b34dcd\" map=\"01\" />\n            <part name=\"ik3-3.c9\" crc=\"50f2b83d\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"ik3-1.c8\" crc=\"47e4d256\" map=\"01\" />\n            <part name=\"ik3-4.c12\" crc=\"a43af6b5\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x20000\"> FF</part>\n        \n        <part name=\"ik3-5.15d\" crc=\"ce6706fc\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"ik3-6.18e\" crc=\"59d256a4\" />\n        \n        <interleave output=\"16\">\n            <part name=\"ik3-7.16l\" crc=\"0b4804df\" map=\"01\" />\n            <part name=\"ik3-8.16m\" crc=\"10ab4e50\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"ik3-23.bin\" crc=\"d0fd5c77\" map=\"0001\" />\n            <part name=\"ik3-13.bin\" crc=\"9a56bd32\" map=\"0010\" />\n            <part name=\"ik3-14.bin\" crc=\"453bea77\" map=\"0100\" />\n            <part name=\"ik3-24.bin\" crc=\"e9b26d68\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-22.bin\" crc=\"4878d883\" map=\"0001\" />\n            <part name=\"ik3-12.bin\" crc=\"0ce6a10a\" map=\"0010\" />\n            <part name=\"ik3-15.bin\" crc=\"781a81fc\" map=\"0100\" />\n            <part name=\"ik3-25.bin\" crc=\"073b03f1\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-21.bin\" crc=\"50d0fbf0\" map=\"0001\" />\n            <part name=\"ik3-11.bin\" crc=\"e4e2be43\" map=\"0010\" />\n            <part name=\"ik3-16.bin\" crc=\"80ba400b\" map=\"0100\" />\n            <part name=\"ik3-26.bin\" crc=\"9c613561\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-20.bin\" crc=\"9a851efc\" map=\"0001\" />\n            <part name=\"ik3-10.bin\" crc=\"ac222372\" map=\"0010\" />\n            <part name=\"ik3-17.bin\" crc=\"0cc3ce4a\" map=\"0100\" />\n            <part name=\"ik3-27.bin\" crc=\"16dd227e\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-19.bin\" crc=\"4ebdba89\" map=\"0001\" />\n            <part name=\"ik3-9.bin\" crc=\"c33971c2\" map=\"0010\" />\n            <part name=\"ik3-18.bin\" crc=\"ba106245\" map=\"0100\" />\n            <part name=\"ik3-28.bin\" crc=\"711715ae\" map=\"1000\" />\n        </interleave>\n        \n    </rom>",
+   "size": 3670032,
+   "sha256": "6001268eaeea2d4af49b40ce5efce1dce79fcfd32e5e0643d284efce00fec7bd"
+  },
+  {
+   "title": "Ikari III - The Rescue (World Version 1, 8-Way Joystick)",
+   "output": "ikari3.rom",
+   "archives": [
+    "ikari3.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"ikari3.zip\"><part>00 ff 7f 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"ik3-2-ver1.c10\" crc=\"1bae8023\" map=\"01\" />\n            <part name=\"ik3-3-ver1.c9\" crc=\"10e38b66\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"ik3-1.c8\" crc=\"47e4d256\" map=\"01\" />\n            <part name=\"ik3-4.c12\" crc=\"a43af6b5\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x20000\"> FF</part>\n        \n        <part name=\"ik3-5.16d\" crc=\"ce6706fc\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"ik3-6.18e\" crc=\"59d256a4\" />\n        \n        <interleave output=\"16\">\n            <part name=\"ik3-7.16l\" crc=\"0b4804df\" map=\"01\" />\n            <part name=\"ik3-8.16m\" crc=\"10ab4e50\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"ik3-23.bin\" crc=\"d0fd5c77\" map=\"0001\" />\n            <part name=\"ik3-13.bin\" crc=\"9a56bd32\" map=\"0010\" />\n            <part name=\"ik3-14.bin\" crc=\"453bea77\" map=\"0100\" />\n            <part name=\"ik3-24.bin\" crc=\"e9b26d68\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-22.bin\" crc=\"4878d883\" map=\"0001\" />\n            <part name=\"ik3-12.bin\" crc=\"0ce6a10a\" map=\"0010\" />\n            <part name=\"ik3-15.bin\" crc=\"781a81fc\" map=\"0100\" />\n            <part name=\"ik3-25.bin\" crc=\"073b03f1\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-21.bin\" crc=\"50d0fbf0\" map=\"0001\" />\n            <part name=\"ik3-11.bin\" crc=\"e4e2be43\" map=\"0010\" />\n            <part name=\"ik3-16.bin\" crc=\"80ba400b\" map=\"0100\" />\n            <part name=\"ik3-26.bin\" crc=\"9c613561\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-20.bin\" crc=\"9a851efc\" map=\"0001\" />\n            <part name=\"ik3-10.bin\" crc=\"ac222372\" map=\"0010\" />\n            <part name=\"ik3-17.bin\" crc=\"0cc3ce4a\" map=\"0100\" />\n            <part name=\"ik3-27.bin\" crc=\"16dd227e\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-19.bin\" crc=\"4ebdba89\" map=\"0001\" />\n            <part name=\"ik3-9.bin\" crc=\"c33971c2\" map=\"0010\" />\n            <part name=\"ik3-18.bin\" crc=\"ba106245\" map=\"0100\" />\n            <part name=\"ik3-28.bin\" crc=\"711715ae\" map=\"1000\" />\n        </interleave>\n        \n    </rom>",
+   "size": 3670032,
+   "sha256": "b3f9f3e0a3e7adbcca1e99601bd94cb6366b0eb3118522615333510416cd2f81"
+  },
+  {
+   "title": "Ikari III - The Rescue (World, Rotary Joystick)",
+   "output": "ikari3w.rom",
+   "archives": [
+    "ikari3w.zip",
+    "ikari3.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"ikari3w.zip|ikari3.zip\"><part>00 ff 7f 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"ik_2.c10\" crc=\"d0b690d3\" map=\"01\" />\n            <part name=\"ik_3.c9\" crc=\"11a9e664\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"ik3-1.c8\" crc=\"47e4d256\" map=\"01\" />\n            <part name=\"ik3-4.c12\" crc=\"a43af6b5\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x20000\"> FF</part>\n        \n        <part name=\"ik3-5.16d\" crc=\"ce6706fc\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"ik3-6.18e\" crc=\"59d256a4\" />\n        \n        <interleave output=\"16\">\n            <part name=\"ik3-7.16l\" crc=\"0b4804df\" map=\"01\" />\n            <part name=\"ik3-8.16m\" crc=\"10ab4e50\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"ikari-880d_t53.d2\" crc=\"5855d95e\" map=\"0001\" />\n            <part name=\"ikari-880c_t54.c2\" crc=\"6d728362\" map=\"0010\" />\n            <part name=\"ikari-880b_t51.b2\" crc=\"e25380e6\" map=\"0100\" />\n            <part name=\"ikari-880a_t52.a2\" crc=\"87607772\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik_12.d1\" crc=\"4ebdba89\" map=\"0001\" />\n            <part name=\"ik_11.c1\" crc=\"c33971c2\" map=\"0010\" />\n            <part name=\"ik_10.b1\" crc=\"ba106245\" map=\"0100\" />\n            <part name=\"ik_9.a1\" crc=\"711715ae\" map=\"1000\" />\n        </interleave>\n        \n        <part name=\"a_pal20l10a.ic1\" crc=\"1cadf26d\" />\n        <part name=\"b_pal20l10a.ic3\" crc=\"c3d9e729\" />\n        <part name=\"c_pal16l8a.ic2\" crc=\"e258b8d6\" />\n        \n    </rom>",
+   "size": 3670700,
+   "sha256": "bb1f82913a96391cf6bd20e51f53e7450a8f446d9d3de995e6fcd4c3fe6b2c79"
+  },
+  {
+   "title": "Ikari Three (Japan, Rotary Joystick)",
+   "output": "ikari3j.rom",
+   "archives": [
+    "ikari3j.zip",
+    "ikari3.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"ikari3j.zip|ikari3.zip\"><part>00 ff 7f 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"ik3-2-j.c10\" crc=\"7b1b4be4\" map=\"01\" />\n            <part name=\"ik3-3-j.c9\" crc=\"8e6e2aa9\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"ik3-1.c8\" crc=\"47e4d256\" map=\"01\" />\n            <part name=\"ik3-4.c12\" crc=\"a43af6b5\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x20000\"> FF</part>\n        \n        <part name=\"ik3-5.16d\" crc=\"ce6706fc\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"ik3-6.18e\" crc=\"59d256a4\" />\n        \n        <interleave output=\"16\">\n            <part name=\"ik3-7.16l\" crc=\"0b4804df\" map=\"01\" />\n            <part name=\"ik3-8.16m\" crc=\"10ab4e50\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"ik3-23.bin\" crc=\"d0fd5c77\" map=\"0001\" />\n            <part name=\"ik3-13.bin\" crc=\"9a56bd32\" map=\"0010\" />\n            <part name=\"ik3-14.bin\" crc=\"453bea77\" map=\"0100\" />\n            <part name=\"ik3-24.bin\" crc=\"e9b26d68\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-22.bin\" crc=\"4878d883\" map=\"0001\" />\n            <part name=\"ik3-12.bin\" crc=\"0ce6a10a\" map=\"0010\" />\n            <part name=\"ik3-15.bin\" crc=\"781a81fc\" map=\"0100\" />\n            <part name=\"ik3-25.bin\" crc=\"073b03f1\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-21.bin\" crc=\"50d0fbf0\" map=\"0001\" />\n            <part name=\"ik3-11.bin\" crc=\"e4e2be43\" map=\"0010\" />\n            <part name=\"ik3-16.bin\" crc=\"80ba400b\" map=\"0100\" />\n            <part name=\"ik3-26.bin\" crc=\"9c613561\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-20.bin\" crc=\"9a851efc\" map=\"0001\" />\n            <part name=\"ik3-10.bin\" crc=\"ac222372\" map=\"0010\" />\n            <part name=\"ik3-17.bin\" crc=\"0cc3ce4a\" map=\"0100\" />\n            <part name=\"ik3-27.bin\" crc=\"16dd227e\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik3-19.bin\" crc=\"4ebdba89\" map=\"0001\" />\n            <part name=\"ik3-9.bin\" crc=\"c33971c2\" map=\"0010\" />\n            <part name=\"ik3-18.bin\" crc=\"ba106245\" map=\"0100\" />\n            <part name=\"ik3-28.bin\" crc=\"711715ae\" map=\"1000\" />\n        </interleave>\n        \n    </rom>",
+   "size": 3670032,
+   "sha256": "4f2baa9d0457547e3b1c4b6a11eb9740b269f9ef5e9560319a6465cb38074118"
+  },
+  {
+   "title": "Ikari Three (Korea, 8-Way Joystick)",
+   "output": "ikari3k.rom",
+   "archives": [
+    "ikari3k.zip",
+    "ikari3.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"ikari3k.zip|ikari3.zip\"><part>00 ff 7f 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"ik3-2k.c10\" crc=\"a15d2222\" map=\"01\" />\n            <part name=\"ik3-3k.c9\" crc=\"e3fc006e\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"ik3-1.c8\" crc=\"47e4d256\" map=\"01\" />\n            <part name=\"ik3-4.c12\" crc=\"a43af6b5\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x20000\"> FF</part>\n        \n        <part name=\"ik3-5.16d\" crc=\"ce6706fc\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"ik3-6.18e\" crc=\"59d256a4\" />\n        \n        <interleave output=\"16\">\n            <part name=\"ik3-7k.16l\" crc=\"8bfb399b\" map=\"01\" />\n            <part name=\"ik3-8k.16m\" crc=\"3f0fe576\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"ikari-880d_t53.d2\" crc=\"5855d95e\" map=\"0001\" />\n            <part name=\"ikari-880c_t54.c2\" crc=\"6d728362\" map=\"0010\" />\n            <part name=\"ikari-880d_t52.b2\" crc=\"e25380e6\" map=\"0100\" />\n            <part name=\"ikari-880c_t51.a2\" crc=\"87607772\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"ik12.d1\" crc=\"4ebdba89\" map=\"0001\" />\n            <part name=\"ik11.c1\" crc=\"c33971c2\" map=\"0010\" />\n            <part name=\"ik10.b1\" crc=\"ba106245\" map=\"0100\" />\n            <part name=\"ik9.a1\" crc=\"711715ae\" map=\"1000\" />\n        </interleave>\n        \n    </rom>",
+   "size": 3670032,
+   "sha256": "3c9f79af6a97146f4eafccf3ebd2d2185d42d61d61067bc0a0608379e36e09b4"
+  },
+  {
+   "title": "P.O.W. - Prisoners of War (US Version 1)",
+   "output": "pow.rom",
+   "archives": [
+    "pow.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"pow.zip\"><part>01 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"dg1ver1.j14\" crc=\"8e71a8af\" map=\"01\" />\n            <part name=\"dg2ver1.l14\" crc=\"4287affc\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        \n        <part name=\"dg8.e25\" crc=\"d1d61da3\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"dg7.d20\" crc=\"aba9a9d3\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <interleave output=\"16\">\n            <part name=\"dg9.l25\" crc=\"df864a08\" map=\"01\" />\n            <part name=\"dg10.m25\" crc=\"9e470d53\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"snk88011a.1a\" crc=\"e70fd906\" map=\"0001\" />\n            <part name=\"snk88015a.2a\" crc=\"7a90e957\" map=\"0010\" />\n            <part name=\"snk88019a.3a\" crc=\"1775b8dd\" map=\"0100\" />\n            <part name=\"snk88023a.4a\" crc=\"adb6ad68\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"snk88012a.1b\" crc=\"628b1aed\" map=\"0001\" />\n            <part name=\"snk88016a.2b\" crc=\"e40a6c13\" map=\"0010\" />\n            <part name=\"snk88020a.3b\" crc=\"f8e752ec\" map=\"0100\" />\n            <part name=\"snk88024a.4b\" crc=\"dd41865a\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"snk88013a.1c\" crc=\"19dc8868\" map=\"0001\" />\n            <part name=\"snk88017a.2c\" crc=\"c7931cc2\" map=\"0010\" />\n            <part name=\"snk88021a.3c\" crc=\"27e9fffe\" map=\"0100\" />\n            <part name=\"snk88025a.4c\" crc=\"055759ad\" map=\"1000\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"snk88014a.1d\" crc=\"47cd498b\" map=\"0001\" />\n            <part name=\"snk88018a.2d\" crc=\"eed72232\" map=\"0010\" />\n            <part name=\"snk88022a.3d\" crc=\"aa9c00d8\" map=\"0100\" />\n            <part name=\"snk88026a.4d\" crc=\"9bc261c5\" map=\"1000\" />\n        </interleave>\n        <part repeat=\"0x80000\"> FF</part>\n        \n        <part name=\"pal20l10.a6\" crc=\"c3d9e729\" />\n        \n    </rom>",
+   "size": 3670236,
+   "sha256": "220024e90782f4313c7355eac47efc44d076ee074d077dcffb2d18e2e9ac11a9"
+  },
+  {
+   "title": "P.O.W. - Prisoners of War (US Version 1, Mask ROM Sprites)",
+   "output": "powa.rom",
+   "archives": [
+    "powa.zip",
+    "pow.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"powa.zip|pow.zip\"><part>01 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"dg1ver1.j14\" crc=\"8e71a8af\" map=\"01\" />\n            <part name=\"dg2ver1.l14\" crc=\"4287affc\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        \n        <part name=\"dg8.e25\" crc=\"d1d61da3\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"dg7.d20\" crc=\"aba9a9d3\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <interleave output=\"16\">\n            <part name=\"dg9.l25\" crc=\"df864a08\" map=\"01\" />\n            <part name=\"dg10.m25\" crc=\"9e470d53\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"pow8804_w50.4\" crc=\"18fd04a3\" map=\"0001\" />\n            <part name=\"pow8806_w52.6\" crc=\"09b654e9\" map=\"0010\" />\n            <part name=\"pow8803_w49.3\" crc=\"f68712a3\" map=\"0100\" />\n            <part name=\"pow8805_w51.5\" crc=\"8595cf76\" map=\"1000\" />\n        </interleave>\n        <part repeat=\"0x80000\"> FF</part>\n        \n        <part name=\"pal20l10.a6\" crc=\"c3d9e729\" />\n        \n    </rom>",
+   "size": 3670236,
+   "sha256": "220024e90782f4313c7355eac47efc44d076ee074d077dcffb2d18e2e9ac11a9"
+  },
+  {
+   "title": "SAR - Search And Rescue (Japan version 3)",
+   "output": "searcharj.rom",
+   "archives": [
+    "searcharj.zip",
+    "searchar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"searcharj.zip|searchar.zip\"><part>00 ff ff 01 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"bh2ver3j.9c\" crc=\"7ef7b172\" map=\"01\" />\n            <part name=\"bh3ver3j.10c\" crc=\"3fdea793\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"bhw.1\" crc=\"62b60066\" map=\"01\" />\n            <part name=\"bhw.4\" crc=\"16d8525c\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"bh.5\" crc=\"53e2fa76\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"bh.v1\" crc=\"07a6114b\" />\n        \n        <interleave output=\"16\">\n            <part name=\"bh.7\" crc=\"b0f1b049\" map=\"01\" />\n            <part name=\"bh.8\" crc=\"174ddba7\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"bh.c1\" crc=\"1fb8f0ae\" map=\"0021\" />\n            <part name=\"bh.c2\" crc=\"7c803767\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"bh.c3\" crc=\"fd8bc407\" map=\"0021\" />\n            <part name=\"bh.c4\" crc=\"eede7c43\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"bh.c5\" crc=\"1d30acc3\" map=\"0021\" />\n            <part name=\"bh.c6\" crc=\"9f785cd9\" map=\"2100\" />\n        </interleave>\n        \n    </rom>",
+   "size": 4194320,
+   "sha256": "ad7029bde735f5f3bc9f69d14561b51aab9a838c3a7d868bb2f6c8ccb83b0cb4"
+  },
+  {
+   "title": "SAR - Search And Rescue (US)",
+   "output": "searcharu.rom",
+   "archives": [
+    "searcharu.zip",
+    "searchar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"searcharu.zip|searchar.zip\"><part>00 ff ff 01 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"bh.2\" crc=\"c852e2e2\" map=\"01\" />\n            <part name=\"bh.3\" crc=\"bc04a4a1\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"bh.1\" crc=\"ba9ca70b\" map=\"01\" />\n            <part name=\"bh.4\" crc=\"eabc5ddf\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"bh.5\" crc=\"53e2fa76\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"bh.v1\" crc=\"07a6114b\" />\n        \n        <interleave output=\"16\">\n            <part name=\"bh.7\" crc=\"b0f1b049\" map=\"01\" />\n            <part name=\"bh.8\" crc=\"174ddba7\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"bh.c1\" crc=\"1fb8f0ae\" map=\"0021\" />\n            <part name=\"bh.c2\" crc=\"7c803767\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"bh.c3\" crc=\"fd8bc407\" map=\"0021\" />\n            <part name=\"bh.c4\" crc=\"eede7c43\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"bh.c5\" crc=\"1d30acc3\" map=\"0021\" />\n            <part name=\"bh.c6\" crc=\"9f785cd9\" map=\"2100\" />\n        </interleave>\n        \n    </rom>",
+   "size": 4194320,
+   "sha256": "18c22627d87a85bc110c792178d382dc24ee5f79413dbf19eb390ed960b3e7ae"
+  },
+  {
+   "title": "SAR - Search And Rescue (World)",
+   "output": "searchar.rom",
+   "archives": [
+    "searchar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"searchar.zip\"><part>00 ff ff 01 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"bhw.2\" crc=\"e1430138\" map=\"01\" />\n            <part name=\"bhw.3\" crc=\"ee1f9374\" map=\"10\" />\n        </interleave>\n        <interleave output=\"16\">\n            <part name=\"bhw.1\" crc=\"62b60066\" map=\"01\" />\n            <part name=\"bhw.4\" crc=\"16d8525c\" map=\"10\" />\n        </interleave>\n        \n        <part name=\"bh.5\" crc=\"53e2fa76\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"bh.v1\" crc=\"07a6114b\" />\n        \n        <interleave output=\"16\">\n            <part name=\"bh.7\" crc=\"b0f1b049\" map=\"01\" />\n            <part name=\"bh.8\" crc=\"174ddba7\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"bh.c1\" crc=\"1fb8f0ae\" map=\"0021\" />\n            <part name=\"bh.c2\" crc=\"7c803767\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"bh.c3\" crc=\"fd8bc407\" map=\"0021\" />\n            <part name=\"bh.c4\" crc=\"eede7c43\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"bh.c5\" crc=\"1d30acc3\" map=\"0021\" />\n            <part name=\"bh.c6\" crc=\"9f785cd9\" map=\"2100\" />\n        </interleave>\n        \n    </rom>",
+   "size": 4194320,
+   "sha256": "a600fbd33ed14452ca4b0733cde5a2f9292e6964fbce774b92f5cb57f559772a"
+  },
+  {
+   "title": "Street Smart (Japan version 1)",
+   "output": "streetsmj.rom",
+   "archives": [
+    "streetsmj.zip",
+    "streetsm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"streetsmj.zip|streetsm.zip\"><part>00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"s2v1j_01.bin\" crc=\"f031413c\" map=\"01\" />\n            <part name=\"s2v1j_02.bin\" crc=\"e403a40b\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        \n        <part name=\"s2-5.16c\" crc=\"ca4b171e\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"s2-6.18d\" crc=\"47db1605\" />\n        \n        <interleave output=\"16\">\n            <part name=\"s2-7.15l\" crc=\"22bedfe5\" map=\"01\" />\n            <part name=\"s2-8.15m\" crc=\"6a1c70ab\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"stsmart.900\" crc=\"a8279a7e\" map=\"0021\" />\n            <part name=\"stsmart.901\" crc=\"c305af12\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"stsmart.902\" crc=\"2f021aa1\" map=\"0021\" />\n            <part name=\"stsmart.903\" crc=\"73c16d35\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"stsmart.904\" crc=\"167346f7\" map=\"0021\" />\n            <part name=\"stsmart.905\" crc=\"a5beb4e2\" map=\"2100\" />\n        </interleave>\n        \n    </rom>",
+   "size": 4194320,
+   "sha256": "e08e968eb78c4af8ba17ce969963505728e4d0a49fbbb89f3e949b9bcd0d7c52"
+  },
+  {
+   "title": "Street Smart (US Version 2)",
+   "output": "streetsm.rom",
+   "archives": [
+    "streetsm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"streetsm.zip\"><part>02 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"s2-1ver2.14h\" crc=\"655f4773\" map=\"01\" />\n            <part name=\"s2-2ver2.14k\" crc=\"efae4823\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        \n        <part name=\"s2-5.16c\" crc=\"ca4b171e\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"s2-6.18d\" crc=\"47db1605\" />\n        \n        <interleave output=\"16\">\n            <part name=\"s2-9.25l\" crc=\"09b6ac67\" map=\"01\" />\n            <part name=\"s2-10.25m\" crc=\"89e4ee6f\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"stsmart.900\" crc=\"a8279a7e\" map=\"0021\" />\n            <part name=\"stsmart.901\" crc=\"c305af12\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"stsmart.902\" crc=\"2f021aa1\" map=\"0021\" />\n            <part name=\"stsmart.903\" crc=\"73c16d35\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"stsmart.904\" crc=\"167346f7\" map=\"0021\" />\n            <part name=\"stsmart.905\" crc=\"a5beb4e2\" map=\"2100\" />\n        </interleave>\n        \n        </rom>",
+   "size": 4194320,
+   "sha256": "9b9688f74391e23774cca59298ff3b958a4a8e43723a3b6bbd34c1281829ccb4"
+  },
+  {
+   "title": "Street Smart (US version 1)",
+   "output": "streetsm1.rom",
+   "archives": [
+    "streetsm1.zip",
+    "streetsm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"streetsm1.zip|streetsm.zip\"><part>00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"s2-1ver1.9c\" crc=\"b59354c5\" map=\"01\" />\n            <part name=\"s2-2ver1.10c\" crc=\"e448b68b\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        \n        <part name=\"s2-5.16c\" crc=\"ca4b171e\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"s2-6.18d\" crc=\"47db1605\" />\n        \n        <interleave output=\"16\">\n            <part name=\"s2-7.15l\" crc=\"22bedfe5\" map=\"01\" />\n            <part name=\"s2-8.15m\" crc=\"6a1c70ab\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"stsmart.900\" crc=\"a8279a7e\" map=\"0021\" />\n            <part name=\"stsmart.901\" crc=\"c305af12\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"stsmart.902\" crc=\"2f021aa1\" map=\"0021\" />\n            <part name=\"stsmart.903\" crc=\"73c16d35\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"stsmart.904\" crc=\"167346f7\" map=\"0021\" />\n            <part name=\"stsmart.905\" crc=\"a5beb4e2\" map=\"2100\" />\n        </interleave>\n        \n    </rom>",
+   "size": 4194320,
+   "sha256": "b28725b7cc428a02f85105b8755c01ef93674531f42e3ea6ac2bef44403c788e"
+  },
+  {
+   "title": "Street Smart (World version 1)",
+   "output": "streetsmw.rom",
+   "archives": [
+    "streetsmw.zip",
+    "streetsm.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"streetsmw.zip|streetsm.zip\"><part>00 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output=\"16\">\n            <part name=\"s-smart1.bin\" crc=\"a1f5ceab\" map=\"01\" />\n            <part name=\"s-smart2.bin\" crc=\"263f615d\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x40000\"> FF</part>\n        \n        <part name=\"s2-5.16c\" crc=\"ca4b171e\" />\n        <part repeat=\"0x10000\"> FF</part>\n        \n        <part name=\"s2-6.18d\" crc=\"47db1605\" />\n        \n        <interleave output=\"16\">\n            <part name=\"s2-7.15l\" crc=\"22bedfe5\" map=\"01\" />\n            <part name=\"s2-8.15m\" crc=\"6a1c70ab\" map=\"10\" />\n        </interleave>\n        <part repeat=\"0x30000\"> FF</part>\n        \n        <interleave output=\"32\">\n            <part name=\"stsmart.900\" crc=\"a8279a7e\" map=\"0021\" />\n            <part name=\"stsmart.901\" crc=\"c305af12\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"stsmart.902\" crc=\"2f021aa1\" map=\"0021\" />\n            <part name=\"stsmart.903\" crc=\"73c16d35\" map=\"2100\" />\n        </interleave>\n        <interleave output=\"32\">\n            <part name=\"stsmart.904\" crc=\"167346f7\" map=\"0021\" />\n            <part name=\"stsmart.905\" crc=\"a5beb4e2\" map=\"2100\" />\n        </interleave>\n        \n    </rom>",
+   "size": 4194320,
+   "sha256": "c092e8d3e2f07b4b5286fb8713454b0be5c4e9ce8ad70b952cc4ccb3417efc26"
+  }
+ ]
+}

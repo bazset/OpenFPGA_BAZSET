@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstream",
+  "owner_hardware_result": "Owner: \"all games on the snk core work\" (T02, Analogue Pocket, 2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.SNK68/snk68.rbf_r": "45ba7fe940b45f386402c11468d2b9a345e1c11d0062b1021ca923ef3edd6c7e"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence folder, MRA recipes; ROMs removed",
+  "zip_sha256": "f1c790435a03ddf039c32d9116b8432754cf8423cbf278ec58ba5aa5568f759e",
+  "zip_bytes": 794134,
+  "builder_sha256": "dbd81024ae9fca601f0993ad484c8c08903cb60db9f6898df032b1a27b9bbc17",
+  "rom_outputs_verified": 15,
+  "mra_sets": 15,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.012,
+  "permissions": "Open-source licence: va7deo/SNK68 GPL-2.0-or-later with GPL-3.0, MIT and BSD components; see NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "full-core simulation",
+    "gameplay screenshots"
+  ]
+}

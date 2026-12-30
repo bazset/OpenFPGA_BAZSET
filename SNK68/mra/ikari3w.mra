@@ -1,0 +1,44 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SNK68 1.0.0 -->
+  <name>Ikari III - The Rescue (World, Rotary Joystick)</name>
+  <setname>ikari3w</setname>
+  <rom index="0" zip="ikari3w.zip|ikari3.zip"><part>00 ff 7f 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output="16">
+            <part name="ik_2.c10" crc="d0b690d3" map="01" />
+            <part name="ik_3.c9" crc="11a9e664" map="10" />
+        </interleave>
+        <interleave output="16">
+            <part name="ik3-1.c8" crc="47e4d256" map="01" />
+            <part name="ik3-4.c12" crc="a43af6b5" map="10" />
+        </interleave>
+        <part repeat="0x20000"> FF</part>
+        
+        <part name="ik3-5.16d" crc="ce6706fc" />
+        <part repeat="0x10000"> FF</part>
+        
+        <part name="ik3-6.18e" crc="59d256a4" />
+        
+        <interleave output="16">
+            <part name="ik3-7.16l" crc="0b4804df" map="01" />
+            <part name="ik3-8.16m" crc="10ab4e50" map="10" />
+        </interleave>
+        <part repeat="0x30000"> FF</part>
+        
+        <interleave output="32">
+            <part name="ikari-880d_t53.d2" crc="5855d95e" map="0001" />
+            <part name="ikari-880c_t54.c2" crc="6d728362" map="0010" />
+            <part name="ikari-880b_t51.b2" crc="e25380e6" map="0100" />
+            <part name="ikari-880a_t52.a2" crc="87607772" map="1000" />
+        </interleave>
+        <interleave output="32">
+            <part name="ik_12.d1" crc="4ebdba89" map="0001" />
+            <part name="ik_11.c1" crc="c33971c2" map="0010" />
+            <part name="ik_10.b1" crc="ba106245" map="0100" />
+            <part name="ik_9.a1" crc="711715ae" map="1000" />
+        </interleave>
+        
+        <part name="a_pal20l10a.ic1" crc="1cadf26d" />
+        <part name="b_pal20l10a.ic3" crc="c3d9e729" />
+        <part name="c_pal16l8a.ic2" crc="e258b8d6" />
+        
+    </rom>
+</misterromdescription>

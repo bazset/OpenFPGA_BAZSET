@@ -1,0 +1,1 @@
+snk68.rbf_r: worst slack +0.012 ns (hold), worst setup slack +0.529 ns, no negative slack in any reported check

@@ -1110,5 +1110,24 @@
   "packaging_source": "CapcomZ80/artwork/capcomz80.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "snk68",
+  "name": "SNK 68K",
+  "kind": "Owner-supplied SNK 68K Multicore marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "4c0e615f09d2899ee67db8c6e47bf792de0acdd05d39725f230d83f14c7c792b",
+  "core_directory": "SNK68",
+  "published_package": "SNK68/SNK68_Pocket.zip",
+  "platform_image": "Platforms/_images/snk68.bin",
+  "artwork_bin_sha256": "fe5e44b7bcedbd0b0c81ea6724bf50ea7f8b115d65eaa0f0afc42c6449ba0598",
+  "new_zip_sha256": "f1c790435a03ddf039c32d9116b8432754cf8423cbf278ec58ba5aa5568f759e",
+  "new_zip_bytes": 794134,
+  "bitstream_sha256": {
+   "Cores/bazset.SNK68/snk68.rbf_r": "45ba7fe940b45f386402c11468d2b9a345e1c11d0062b1021ca923ef3edd6c7e"
+  },
+  "packaging_source": "SNK68/artwork/snk68.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

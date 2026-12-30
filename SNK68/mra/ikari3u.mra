@@ -1,0 +1,58 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET SNK68 1.0.0 -->
+  <name>Ikari III - The Rescue (US, Rotary Joystick)</name>
+  <setname>ikari3u</setname>
+  <rom index="0" zip="ikari3u.zip|ikari3.zip"><part>00 ff 7f 00 00 00 00 00 00 00 00 00 00 00 00 00</part><interleave output="16">
+            <part name="ik3-2.c10" crc="a7b34dcd" map="01" />
+            <part name="ik3-3.c9" crc="50f2b83d" map="10" />
+        </interleave>
+        <interleave output="16">
+            <part name="ik3-1.c8" crc="47e4d256" map="01" />
+            <part name="ik3-4.c12" crc="a43af6b5" map="10" />
+        </interleave>
+        <part repeat="0x20000"> FF</part>
+        
+        <part name="ik3-5.15d" crc="ce6706fc" />
+        <part repeat="0x10000"> FF</part>
+        
+        <part name="ik3-6.18e" crc="59d256a4" />
+        
+        <interleave output="16">
+            <part name="ik3-7.16l" crc="0b4804df" map="01" />
+            <part name="ik3-8.16m" crc="10ab4e50" map="10" />
+        </interleave>
+        <part repeat="0x30000"> FF</part>
+        
+        <interleave output="32">
+            <part name="ik3-23.bin" crc="d0fd5c77" map="0001" />
+            <part name="ik3-13.bin" crc="9a56bd32" map="0010" />
+            <part name="ik3-14.bin" crc="453bea77" map="0100" />
+            <part name="ik3-24.bin" crc="e9b26d68" map="1000" />
+        </interleave>
+        <interleave output="32">
+            <part name="ik3-22.bin" crc="4878d883" map="0001" />
+            <part name="ik3-12.bin" crc="0ce6a10a" map="0010" />
+            <part name="ik3-15.bin" crc="781a81fc" map="0100" />
+            <part name="ik3-25.bin" crc="073b03f1" map="1000" />
+        </interleave>
+        <interleave output="32">
+            <part name="ik3-21.bin" crc="50d0fbf0" map="0001" />
+            <part name="ik3-11.bin" crc="e4e2be43" map="0010" />
+            <part name="ik3-16.bin" crc="80ba400b" map="0100" />
+            <part name="ik3-26.bin" crc="9c613561" map="1000" />
+        </interleave>
+        <interleave output="32">
+            <part name="ik3-20.bin" crc="9a851efc" map="0001" />
+            <part name="ik3-10.bin" crc="ac222372" map="0010" />
+            <part name="ik3-17.bin" crc="0cc3ce4a" map="0100" />
+            <part name="ik3-27.bin" crc="16dd227e" map="1000" />
+        </interleave>
+        <interleave output="32">
+            <part name="ik3-19.bin" crc="4ebdba89" map="0001" />
+            <part name="ik3-9.bin" crc="c33971c2" map="0010" />
+            <part name="ik3-18.bin" crc="ba106245" map="0100" />
+            <part name="ik3-28.bin" crc="711715ae" map="1000" />
+        </interleave>
+        
+    </rom>
+</misterromdescription>
