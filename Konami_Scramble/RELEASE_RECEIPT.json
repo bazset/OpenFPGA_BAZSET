@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstream",
+  "owner_hardware_result": "Owner: T01 test pack, \"this core works perfect\" on Analogue Pocket (2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.KonamiScramble/scramble.rbf_r": "a7f7d7802ca57352a8b300497aa94e1e725b21f8d20bf613f160bbb612bbc399"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "renamed to Konami Scramble (core folder, platform id), version, date, link, About text, icon, licence folder, title artwork, MRA recipes; ROMs removed",
+  "zip_sha256": "9d921aa80110aff4f75dbe2185ba30bad297685d6f072bc88aa675d4b568d014",
+  "zip_bytes": 444761,
+  "builder_sha256": "fdff5c99c1f0084856e492b4618d8c207155cff8c43cdb513002fdc3b31ebd9e",
+  "rom_outputs_verified": 22,
+  "mra_sets": 22,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.107,
+  "permissions": "Public open-source upstream: MiSTer-devel/Arcade-Scramble_MiSTer, GPL wrapper, MikeJ BSD-style terms allowing synthesized redistribution with notices. Source published.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ]
+}

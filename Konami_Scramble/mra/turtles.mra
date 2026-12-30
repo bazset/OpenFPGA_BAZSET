@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Turtles</name>
+  <setname>turtles</setname>
+  <rom index="0" zip="turtles.zip"><part>0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="ec5e61fb" name="turt_vid.2c" /><part crc="fd10821e" name="turt_vid.2e" /><part crc="ddcfc5fa" name="turt_vid.2f" /><part crc="9e71696c" name="turt_vid.2h" /><part crc="fcd49fef" name="turt_vid.2j" /><part crc="fcd49fef" name="turt_vid.2j" /><part crc="fcd49fef" name="turt_vid.2j" /><part crc="fcd49fef" name="turt_vid.2j" /><part crc="f0c30f9a" name="turt_snd.5c" /><part crc="af5fc43c" name="turt_snd.5d" /><part crc="c3ffd655" name="turt_vid.5f" repeat="4" /><part crc="e5999d52" name="turt_vid.5h" repeat="4" /><part crc="f3ef02dd" name="turtles.clr" /></rom>
+</misterromdescription>

@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Agent Super Bond (Super Cobra conversion, not encrypted)</name>
+  <setname>superbona</setname>
+  <rom index="0" zip="superbon.zip|superbona.zip"><part>14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5a8f69b5" name="2c" /><part crc="5a126243" name="2e" /><part crc="bb66c2d5" name="2f" /><part crc="74f4f04d" name="2h" /><part crc="78effb08" name="2j" /><part crc="e9dcecbd" name="2l" /><part crc="3ed0337e" name="2m" /><part crc="3ed0337e" name="2m" /><part crc="b899be2a" name="5c" /><part crc="f2ebd14c" name="5d" /><part crc="b899be2a" name="5c" /><part crc="f2ebd14c" name="5d" /><part crc="08e093ee" name="5h" repeat="4" /><part crc="d26f3fdc" name="5f" repeat="4" /><part crc="9b87f90d" name="82s123.6e" /></rom>
+</misterromdescription>

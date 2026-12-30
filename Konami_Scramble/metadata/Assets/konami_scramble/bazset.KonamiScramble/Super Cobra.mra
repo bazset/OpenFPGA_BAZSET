@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Super Cobra</name>
+  <setname>scobra</setname>
+  <rom index="0" zip="scobra.zip"><part>03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="a0744b3f" name="epr1265.2c" /><part crc="8e7245cd" name="2e" /><part crc="47a4e6fb" name="epr1267.2f" /><part crc="7244f21c" name="2h" /><part crc="e1f8a801" name="epr1269.2j" /><part crc="d52affde" name="2l" /><part crc="a0744b3f" name="epr1265.2c" /><part crc="8e7245cd" name="2e" /><part crc="d4346959" name="5c" /><part crc="cc025d95" name="5d" /><part crc="1628c53f" name="5e" /><part crc="1628c53f" name="5e" /><part crc="a96316d3" name="epr1273.5f" repeat="4" /><part crc="64d113b4" name="epr1274.5h" repeat="4" /><part crc="9b87f90d" name="82s123.6e" /></rom>
+</misterromdescription>

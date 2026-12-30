@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Rescue</name>
+  <setname>rescue</setname>
+  <rom index="0" zip="rescue.zip"><part>11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="d7e654ba" name="rb15acpu.bin" /><part crc="a93ea158" name="rb15bcpu.bin" /><part crc="058cd3d0" name="rb15ccpu.bin" /><part crc="d6505742" name="rb15dcpu.bin" /><part crc="604df3a4" name="rb15ecpu.bin" /><part crc="604df3a4" name="rb15ecpu.bin" /><part crc="604df3a4" name="rb15ecpu.bin" /><part crc="604df3a4" name="rb15ecpu.bin" /><part crc="8b24bf17" name="rb15csnd.bin" /><part crc="d96e4fb3" name="rb15dsnd.bin" /><part crc="8b24bf17" name="rb15csnd.bin" /><part crc="d96e4fb3" name="rb15dsnd.bin" /><part crc="5512c547" name="rb15hcpu.bin" repeat="4" /><part crc="4489d20c" name="rb15fcpu.bin" repeat="4" /><part crc="40c6bcbd" name="rescue.clr" /></rom>
+</misterromdescription>

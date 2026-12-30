@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Cavelon</name>
+  <setname>cavelon</setname>
+  <rom index="0" zip="cavelon.zip"><part>13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="a3b353ac" name="2.bin" /><part crc="3f62efd6" name="1.bin" /><part crc="39d74e4e" name="3.bin" /><part crc="3f62efd6" name="1.bin" /><part crc="f58dcf55" name="1c_snd.bin" /><part crc="f58dcf55" name="1c_snd.bin" /><part crc="f58dcf55" name="1c_snd.bin" /><part crc="f58dcf55" name="1c_snd.bin" /><part crc="59bc7f9e" name="k.bin" repeat="2" /><part crc="d44fcd6f" name="h.bin" repeat="2" /><part crc="d133356b" name="cavelon.clr" /></rom>
+</misterromdescription>

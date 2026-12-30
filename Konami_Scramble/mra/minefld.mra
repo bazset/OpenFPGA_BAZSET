@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Minefield</name>
+  <setname>minefld</setname>
+  <rom index="0" zip="minefld.zip"><part>10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="1367a035" name="ma22c" /><part crc="68946d21" name="ma22e" /><part crc="7663aee5" name="ma22f" /><part crc="9787475d" name="ma22h" /><part crc="2ceceb54" name="ma22j" /><part crc="85138fc9" name="ma22l" /><part crc="85138fc9" name="ma22l" /><part crc="85138fc9" name="ma22l" /><part crc="8bef736b" name="ma15c" /><part crc="f67b3f97" name="ma15d" /><part crc="8bef736b" name="ma15c" /><part crc="f67b3f97" name="ma15d" /><part crc="ed0dccb1" name="ma15h" repeat="4" /><part crc="9f703006" name="ma15f" repeat="4" /><part crc="1877368e" name="minefld.clr" /></rom>
+</misterromdescription>

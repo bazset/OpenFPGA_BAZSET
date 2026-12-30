@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**66 released · 1 development / experimental · 67 total**
+**67 released · 1 development / experimental · 68 total**
 
 </div>
 
@@ -54,6 +54,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Irem M72](../IremM72/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+1.493 ns worst setup slack); not every set individually verified; high scores are not saved; no DIP switch menu; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM72/IremM72_Pocket.zip) |
 | [Irem M75 Multicore](../IremM75/) | Released | 1.0.0 | Horizontal | Owner-tested; timing passes (+1.249 ns worst setup slack); not every set individually verified; high scores are not saved; games use their default DIP settings; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM75/IremM75_Pocket.zip) |
 | [Konami 82](../Konami82/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.067 ns worst slack); not every set individually verified; Yie Ar Kung-Fu main set (Version J) and Tutankham II are not included yet; high scores are not saved; no DIP switch menu; Dock and players 2 to 4 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Konami82/Konami82_Pocket.zip) |
+| [Konami Scramble](../Konami_Scramble/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.107 ns worst slack); not every set individually verified on hardware; dial games use the D-pad; high scores are not saved; no DIP switch menu; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Konami_Scramble/KonamiScramble_Pocket.zip) |
 | [Krull](../Krull/) | Released | 1.0.0 (P020) | Vertical | Owner-tested; Dock and multiplayer not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Krull/Krull_Pocket.zip) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | Released | 1.0.1 (P001) | Mixed | Owner-tested P001; 76/76 timing checks passed, minimum slack +0.118 ns; Dock and multiplayer not independently verified. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/Kyugo_Arcade_Collection_Pocket.zip) |
 | [Leland Multicore](../Leland/) | Released | 1.0.0 | Horizontal | All six games owner-tested; timing passes; video is retimed from the arcade 65.95 Hz to 60 Hz; no save file, so settings and high scores are not kept; the operator service menu is not mapped; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Leland/Leland_Pocket.zip) |
@@ -141,6 +142,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Irem M72](../IremM72/) | 49 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM72/BAZSET_IremM72_ROM_Builder.exe) · [MRAs](../IremM72/mra/README.md) | Assets/irem_m72/common/ |
 | [Irem M75 Multicore](../IremM75/) | 21 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/IremM75/BAZSET_IremM75_ROM_Builder.exe) · [MRAs](../IremM75/mra/README.md) | Assets/iremm75/common/ |
 | [Konami 82](../Konami82/) | 86 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Konami82/BAZSET_Konami82_ROM_Builder.exe) - [MRAs](../Konami82/mra/README.md) | Assets/konami82/common/ |
+| [Konami Scramble](../Konami_Scramble/) | 22 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Konami_Scramble/BAZSET_KonamiScramble_ROM_Builder.exe) - [MRAs](../Konami_Scramble/mra/README.md) | Assets/konami_scramble/common/ |
 | [Krull](../Krull/) | krull.zip | [Guide](../Krull/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Kyugo Arcade Collection](../Kyugo_Arcade_Collection/) | airwolf.zip, flashgal.zip, gyrodine.zip, legend.zip, repulse.zip, srdmissn.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Kyugo_Arcade_Collection/BAZSET_Kyugo_ROM_Builder.exe) · [MRAs](../Kyugo_Arcade_Collection/mra/README.md) | Assets/kyugo/common/ |
 | [Leland Multicore](../Leland/) | 6 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Leland/BAZSET_Leland_ROM_Builder.exe) - [MRAs](../Leland/mra/README.md) | Assets/leland/common/ |

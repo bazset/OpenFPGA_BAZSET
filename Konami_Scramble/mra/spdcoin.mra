@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Speed Coin</name>
+  <setname>spdcoin</setname>
+  <rom index="0" zip="spdcoin.zip"><part>07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="65cf1e49" name="spdcoin.2c" /><part crc="1ee59232" name="spdcoin.2e" /><part crc="65cf1e49" name="spdcoin.2c" /><part crc="1ee59232" name="spdcoin.2e" /><part crc="65cf1e49" name="spdcoin.2c" /><part crc="1ee59232" name="spdcoin.2e" /><part crc="65cf1e49" name="spdcoin.2c" /><part crc="1ee59232" name="spdcoin.2e" /><part crc="b4cf64b7" name="spdcoin.5c" /><part crc="92304df0" name="spdcoin.5d" /><part crc="b4cf64b7" name="spdcoin.5c" /><part crc="92304df0" name="spdcoin.5d" /><part crc="ab1fe81b" name="spdcoin.5h" repeat="4" /><part crc="dd5f1dbc" name="spdcoin.5f" repeat="4" /><part crc="1a2ccc56" name="spdcoin.clr" /></rom>
+</misterromdescription>

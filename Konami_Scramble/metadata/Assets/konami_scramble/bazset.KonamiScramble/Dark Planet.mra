@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Dark Planet</name>
+  <setname>darkplnt</setname>
+  <rom index="0" zip="darkplnt.zip"><part>09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5a0ca559" name="drkplt2c.dat" /><part crc="52e2117d" name="drkplt2e.dat" /><part crc="4093219c" name="drkplt2g.dat" /><part crc="b974c78d" name="drkplt2j.dat" /><part crc="71a37385" name="drkplt2k.dat" /><part crc="5ad25154" name="drkplt2l.dat" /><part crc="8d2f0122" name="drkplt2m.dat" /><part crc="2d66253b" name="drkplt2p.dat" /><part crc="672b9454" name="5c.snd" /><part crc="672b9454" name="5c.snd" /><part crc="66ef3225" name="drkplt5h.dat" repeat="4" /><part crc="2af0ee66" name="drkplt5f.dat" repeat="4" /><part crc="86b6e124" name="6e.cpu" /></rom>
+</misterromdescription>

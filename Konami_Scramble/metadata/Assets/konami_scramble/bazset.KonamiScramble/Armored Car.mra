@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Armored Car</name>
+  <setname>armorcar</setname>
+  <rom index="0" zip="armorcar.zip"><part>05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0d7bfdfb" name="cpu.2c" /><part crc="76463213" name="cpu.2e" /><part crc="2cc6d5f0" name="cpu.2f" /><part crc="61278dbb" name="cpu.2h" /><part crc="fb158d8c" name="cpu.2j" /><part crc="0d7bfdfb" name="cpu.2c" /><part crc="76463213" name="cpu.2e" /><part crc="2cc6d5f0" name="cpu.2f" /><part crc="54ee7753" name="sound.5c" /><part crc="5218fec0" name="sound.5d" /><part crc="54ee7753" name="sound.5c" /><part crc="5218fec0" name="sound.5d" /><part crc="85bdb113" name="cpu.5h" repeat="4" /><part crc="8a3da4d1" name="cpu.5f" repeat="4" /><part crc="9b87f90d" name="82s123.6e" /></rom>
+</misterromdescription>

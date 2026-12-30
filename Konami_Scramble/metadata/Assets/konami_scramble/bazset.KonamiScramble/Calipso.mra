@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Calipso</name>
+  <setname>calipso</setname>
+  <rom index="0" zip="calipso.zip"><part>08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0fcb703c" name="calipso.2c" /><part crc="c6622f14" name="calipso.2e" /><part crc="7bacbaba" name="calipso.2f" /><part crc="a3a8111b" name="calipso.2h" /><part crc="fcbd7b9e" name="calipso.2j" /><part crc="f7630cab" name="calipso.2l" /><part crc="0fcb703c" name="calipso.2c" /><part crc="c6622f14" name="calipso.2e" /><part crc="9cbc65ab" name="calipso.5c" /><part crc="a225ee3b" name="calipso.5d" /><part crc="9cbc65ab" name="calipso.5c" /><part crc="a225ee3b" name="calipso.5d" /><part crc="1663a73a" name="calipso.5h" /><part crc="fd4252e9" name="calipso.5f" /><part crc="01165832" name="calipso.clr" /></rom>
+</misterromdescription>

@@ -1,0 +1,234 @@
+{
+ "game": "Konami Scramble",
+ "publisher": "Konami and others",
+ "core_version": "1.0.0",
+ "mame_version": "0.289",
+ "asset_directory": "Assets/konami_scramble/common",
+ "variants": [
+  {
+   "title": "Agent Super Bond (Super Cobra conversion, not encrypted)",
+   "output": "superbona.rom",
+   "archives": [
+    "superbon.zip",
+    "superbona.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"superbon.zip|superbona.zip\"><part>14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"5a8f69b5\" name=\"2c\" /><part crc=\"5a126243\" name=\"2e\" /><part crc=\"bb66c2d5\" name=\"2f\" /><part crc=\"74f4f04d\" name=\"2h\" /><part crc=\"78effb08\" name=\"2j\" /><part crc=\"e9dcecbd\" name=\"2l\" /><part crc=\"3ed0337e\" name=\"2m\" /><part crc=\"3ed0337e\" name=\"2m\" /><part crc=\"b899be2a\" name=\"5c\" /><part crc=\"f2ebd14c\" name=\"5d\" /><part crc=\"b899be2a\" name=\"5c\" /><part crc=\"f2ebd14c\" name=\"5d\" /><part crc=\"08e093ee\" name=\"5h\" repeat=\"4\" /><part crc=\"d26f3fdc\" name=\"5f\" repeat=\"4\" /><part crc=\"9b87f90d\" name=\"82s123.6e\" /></rom>",
+   "size": 57504,
+   "sha256": "470b02fa0af45b470cefafcae1e58c9b5f3db6ebd591e98dc3b2228bce82f417"
+  },
+  {
+   "title": "Amidar (Scramble)",
+   "output": "amidars.rom",
+   "archives": [
+    "amidar.zip",
+    "amidars.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"amidar.zip|amidars.zip\"><part>01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff f1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"24b79547\" name=\"am2d\" /><part crc=\"4c64161e\" name=\"am2e\" /><part crc=\"b3987a72\" name=\"am2f\" /><part crc=\"29873461\" name=\"am2h\" /><part crc=\"0fdd54d8\" name=\"am2j\" /><part crc=\"5382f7ed\" name=\"am2l\" /><part crc=\"1d7109e9\" name=\"am2m\" /><part crc=\"c9163ac6\" name=\"am2p\" /><part crc=\"24b79547\" name=\"am2d\" /><part crc=\"4c64161e\" name=\"am2e\" /><part crc=\"b3987a72\" name=\"am2f\" /><part crc=\"29873461\" name=\"am2h\" /><part crc=\"0fdd54d8\" name=\"am2j\" /><part crc=\"5382f7ed\" name=\"am2l\" /><part crc=\"1d7109e9\" name=\"am2m\" /><part crc=\"c9163ac6\" name=\"am2p\" /><part crc=\"8ca7b750\" name=\"amidarus.5c\" /><part crc=\"9b5bdc0a\" name=\"amidarus.5d\" /><part crc=\"3029f94f\" name=\"2716.a5\" repeat=\"4\" /><part crc=\"2082ad0a\" name=\"2716.a6\" repeat=\"4\" /><part crc=\"f940dcc3\" name=\"amidar.clr\" /></rom>",
+   "size": 57504,
+   "sha256": "a723f53d25b5e01a0abaf74b3b5842ad9f6d43a7aec13f276bd9e1bf6d9c1dcf"
+  },
+  {
+   "title": "Anteater",
+   "output": "anteater.rom",
+   "archives": [
+    "anteater.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"anteater.zip\"><part>0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"58bc9393\" name=\"ra1-2c\" /><part crc=\"574fc6f6\" name=\"ra1-2e\" /><part crc=\"2f7c1fe5\" name=\"ra1-2f\" /><part crc=\"ae8a5da3\" name=\"ra1-2h\" /><part crc=\"58bc9393\" name=\"ra1-2c\" /><part crc=\"574fc6f6\" name=\"ra1-2e\" /><part crc=\"2f7c1fe5\" name=\"ra1-2f\" /><part crc=\"ae8a5da3\" name=\"ra1-2h\" /><part crc=\"87300b4f\" name=\"ra4-5c\" /><part crc=\"af4e5ffe\" name=\"ra4-5d\" /><part crc=\"87300b4f\" name=\"ra4-5c\" /><part crc=\"af4e5ffe\" name=\"ra4-5d\" /><part crc=\"b30c7c9f\" name=\"ra6-5h\" repeat=\"4\" /><part crc=\"4c3f8a08\" name=\"ra6-5f\" repeat=\"4\" /><part crc=\"fce333c7\" name=\"colr6f.cpu\" /></rom>",
+   "size": 57504,
+   "sha256": "29e4faf259a65f078ee4dc12359e49754621e81f5ffa99e797c5d1d6e0108eef"
+  },
+  {
+   "title": "Armored Car",
+   "output": "armorcar.rom",
+   "archives": [
+    "armorcar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"armorcar.zip\"><part>05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0d7bfdfb\" name=\"cpu.2c\" /><part crc=\"76463213\" name=\"cpu.2e\" /><part crc=\"2cc6d5f0\" name=\"cpu.2f\" /><part crc=\"61278dbb\" name=\"cpu.2h\" /><part crc=\"fb158d8c\" name=\"cpu.2j\" /><part crc=\"0d7bfdfb\" name=\"cpu.2c\" /><part crc=\"76463213\" name=\"cpu.2e\" /><part crc=\"2cc6d5f0\" name=\"cpu.2f\" /><part crc=\"54ee7753\" name=\"sound.5c\" /><part crc=\"5218fec0\" name=\"sound.5d\" /><part crc=\"54ee7753\" name=\"sound.5c\" /><part crc=\"5218fec0\" name=\"sound.5d\" /><part crc=\"85bdb113\" name=\"cpu.5h\" repeat=\"4\" /><part crc=\"8a3da4d1\" name=\"cpu.5f\" repeat=\"4\" /><part crc=\"9b87f90d\" name=\"82s123.6e\" /></rom>",
+   "size": 57504,
+   "sha256": "928b005427d63f648bbf9bdb6596595333225b0047fd0ea675215d55b67b7382"
+  },
+  {
+   "title": "Battle of Atlantis",
+   "output": "atlantis2.rom",
+   "archives": [
+    "atlantis.zip",
+    "atlantis2.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"atlantis.zip|atlantis2.zip\"><part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fe f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ad348089\" name=\"atlantis2/boa_1.2c\" /><part crc=\"caa705d1\" name=\"atlantis2/boa_2.2e\" /><part crc=\"ac5e9ec1\" name=\"atlantis2/boa_3.2f\" /><part crc=\"04792d90\" name=\"atlantis2/boa_4.2h\" /><part crc=\"45f7cf34\" name=\"2j\" /><part crc=\"b297bd4b\" name=\"atlantis2/boa_6.2l\" /><part crc=\"a50bf8d5\" name=\"atlantis2/boa_7.2m\" /><part crc=\"d2c5c984\" name=\"atlantis2/boa_8.2p\" /><part crc=\"ad348089\" name=\"atlantis2/boa_1.2c\" /><part crc=\"caa705d1\" name=\"atlantis2/boa_2.2e\" /><part crc=\"ac5e9ec1\" name=\"atlantis2/boa_3.2f\" /><part crc=\"04792d90\" name=\"atlantis2/boa_4.2h\" /><part crc=\"45f7cf34\" name=\"2j\" /><part crc=\"b297bd4b\" name=\"atlantis2/boa_6.2l\" /><part crc=\"a50bf8d5\" name=\"atlantis2/boa_7.2m\" /><part crc=\"d2c5c984\" name=\"atlantis2/boa_8.2p\" /><part crc=\"be037cf6\" name=\"atlantis2/boa_11.5c\" /><part crc=\"de7912da\" name=\"ot2.5d\" /><part crc=\"ba2fa933\" name=\"ot3.5e\" /><part crc=\"ba2fa933\" name=\"ot3.5e\" /><part crc=\"72e773b8\" name=\"atlantis2/boa_10.5h\" repeat=\"4\" /><part crc=\"55cd5acd\" name=\"atlantis2/boa_9.5f\" repeat=\"4\" /><part crc=\"4e3caeab\" name=\"c01s.6e\" /></rom>",
+   "size": 57504,
+   "sha256": "5872685c334513d7eb61aa0d0a7c85cc2eb895682cb5570be25fe2220b3cca49"
+  },
+  {
+   "title": "Calipso",
+   "output": "calipso.rom",
+   "archives": [
+    "calipso.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"calipso.zip\"><part>08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0fcb703c\" name=\"calipso.2c\" /><part crc=\"c6622f14\" name=\"calipso.2e\" /><part crc=\"7bacbaba\" name=\"calipso.2f\" /><part crc=\"a3a8111b\" name=\"calipso.2h\" /><part crc=\"fcbd7b9e\" name=\"calipso.2j\" /><part crc=\"f7630cab\" name=\"calipso.2l\" /><part crc=\"0fcb703c\" name=\"calipso.2c\" /><part crc=\"c6622f14\" name=\"calipso.2e\" /><part crc=\"9cbc65ab\" name=\"calipso.5c\" /><part crc=\"a225ee3b\" name=\"calipso.5d\" /><part crc=\"9cbc65ab\" name=\"calipso.5c\" /><part crc=\"a225ee3b\" name=\"calipso.5d\" /><part crc=\"1663a73a\" name=\"calipso.5h\" /><part crc=\"fd4252e9\" name=\"calipso.5f\" /><part crc=\"01165832\" name=\"calipso.clr\" /></rom>",
+   "size": 57504,
+   "sha256": "6d77dc7eca9b7d8a7bb014c5aad9afe0e300e036f2cc093e718dc3912c1fc979"
+  },
+  {
+   "title": "Cavelon",
+   "output": "cavelon.rom",
+   "archives": [
+    "cavelon.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"cavelon.zip\"><part>13 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"a3b353ac\" name=\"2.bin\" /><part crc=\"3f62efd6\" name=\"1.bin\" /><part crc=\"39d74e4e\" name=\"3.bin\" /><part crc=\"3f62efd6\" name=\"1.bin\" /><part crc=\"f58dcf55\" name=\"1c_snd.bin\" /><part crc=\"f58dcf55\" name=\"1c_snd.bin\" /><part crc=\"f58dcf55\" name=\"1c_snd.bin\" /><part crc=\"f58dcf55\" name=\"1c_snd.bin\" /><part crc=\"59bc7f9e\" name=\"k.bin\" repeat=\"2\" /><part crc=\"d44fcd6f\" name=\"h.bin\" repeat=\"2\" /><part crc=\"d133356b\" name=\"cavelon.clr\" /></rom>",
+   "size": 57504,
+   "sha256": "9303e5135d4f2c2fa69678062325637bbe49c6b733e9b09e8d1603a863b46b24"
+  },
+  {
+   "title": "Dark Planet",
+   "output": "darkplnt.rom",
+   "archives": [
+    "darkplnt.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"darkplnt.zip\"><part>09 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"5a0ca559\" name=\"drkplt2c.dat\" /><part crc=\"52e2117d\" name=\"drkplt2e.dat\" /><part crc=\"4093219c\" name=\"drkplt2g.dat\" /><part crc=\"b974c78d\" name=\"drkplt2j.dat\" /><part crc=\"71a37385\" name=\"drkplt2k.dat\" /><part crc=\"5ad25154\" name=\"drkplt2l.dat\" /><part crc=\"8d2f0122\" name=\"drkplt2m.dat\" /><part crc=\"2d66253b\" name=\"drkplt2p.dat\" /><part crc=\"672b9454\" name=\"5c.snd\" /><part crc=\"672b9454\" name=\"5c.snd\" /><part crc=\"66ef3225\" name=\"drkplt5h.dat\" repeat=\"4\" /><part crc=\"2af0ee66\" name=\"drkplt5f.dat\" repeat=\"4\" /><part crc=\"86b6e124\" name=\"6e.cpu\" /></rom>",
+   "size": 57504,
+   "sha256": "15e82b445ed7a6ecd170069cf0a853afab7be484df69a34e14583380aa72d4d9"
+  },
+  {
+   "title": "Frogger (Konami Bugfixed)",
+   "output": "frogger.rom",
+   "archives": [
+    "frogger.zip",
+    "froggers2.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"frogger.zip|froggers2.zip\"><part>02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"597696d6\" name=\"frogger.26\" /><part crc=\"b6e6fcc3\" name=\"frogger.27\" /><part crc=\"aca22ae0\" name=\"frsm3.7\" /><part crc=\"bf293a02\" name=\"epr-1015.ic8\" /><part crc=\"597696d6\" name=\"frogger.26\" /><part crc=\"b6e6fcc3\" name=\"frogger.27\" /><part crc=\"aca22ae0\" name=\"frsm3.7\" /><part crc=\"bf293a02\" name=\"epr-1015.ic8\" /><part crc=\"e8ab0256\" name=\"epr-608.ic32\" /><part crc=\"7380a48f\" name=\"epr-609.ic33\" /><part crc=\"31d7eb27\" name=\"epr-610.ic34\" /><part crc=\"31d7eb27\" name=\"epr-610.ic34\" /><part crc=\"f524ee30\" name=\"epr-606.ic102\" /><part crc=\"f524ee30\" name=\"epr-606.ic102\" /><part crc=\"f524ee30\" name=\"epr-606.ic102\" /><part crc=\"f524ee30\" name=\"epr-606.ic102\" /><part crc=\"05f7d883\" name=\"epr-607.ic101\" /><part crc=\"05f7d883\" name=\"epr-607.ic101\" /><part crc=\"05f7d883\" name=\"epr-607.ic101\" /><part crc=\"05f7d883\" name=\"epr-607.ic101\" /><part crc=\"413703bf\" name=\"pr-91.6l\" /></rom>",
+   "size": 57504,
+   "sha256": "ffed969982acb97cf14e946b968147b043c49f047f71822cdb8d48677eb29755"
+  },
+  {
+   "title": "Lost Tomb",
+   "output": "losttomb.rom",
+   "archives": [
+    "losttomb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"losttomb.zip\"><part>0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"d6176d2c\" name=\"2c\" /><part crc=\"a5f55f4a\" name=\"2e\" /><part crc=\"0169fa3c\" name=\"2f\" /><part crc=\"054481b6\" name=\"2h-easy\" /><part crc=\"249ee040\" name=\"2j\" /><part crc=\"c7d2e608\" name=\"2l\" /><part crc=\"bc4bc5b1\" name=\"2m\" /><part crc=\"bc4bc5b1\" name=\"2m\" /><part crc=\"b899be2a\" name=\"5c\" /><part crc=\"6907af31\" name=\"5d\" /><part crc=\"b899be2a\" name=\"5c\" /><part crc=\"6907af31\" name=\"5d\" /><part crc=\"5581de5f\" name=\"5h\" repeat=\"4\" /><part crc=\"61f137e7\" name=\"5f\" repeat=\"4\" /><part crc=\"1108b816\" name=\"ltprom\" /></rom>",
+   "size": 57504,
+   "sha256": "01cef7f98bbfdbcf56a000cffbb30e4288bfde8315b686c618d20b977e61e57a"
+  },
+  {
+   "title": "Mars",
+   "output": "mars.rom",
+   "archives": [
+    "mars.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"mars.zip\"><part>0d 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f9 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"2f88892c\" name=\"u26.3\" /><part crc=\"9e6bcbf7\" name=\"u56.4\" /><part crc=\"df496e6e\" name=\"u69.5\" /><part crc=\"75f274bb\" name=\"u98.6\" /><part crc=\"497fd8d0\" name=\"u114.7\" /><part crc=\"3d4cd59f\" name=\"u133.8\" /><part crc=\"497fd8d0\" name=\"u114.7\" /><part crc=\"3d4cd59f\" name=\"u133.8\" /><part crc=\"2f88892c\" name=\"u26.3\" /><part crc=\"9e6bcbf7\" name=\"u56.4\" /><part crc=\"df496e6e\" name=\"u69.5\" /><part crc=\"75f274bb\" name=\"u98.6\" /><part crc=\"497fd8d0\" name=\"u114.7\" /><part crc=\"3d4cd59f\" name=\"u133.8\" /><part crc=\"497fd8d0\" name=\"u114.7\" /><part crc=\"3d4cd59f\" name=\"u133.8\" /><part crc=\"bb5968b9\" name=\"u39.9\" /><part crc=\"75fd7720\" name=\"u51.10\" /><part crc=\"72a492da\" name=\"u78.11\" /><part crc=\"72a492da\" name=\"u78.11\" /><part crc=\"c5dc627f\" name=\"u101.2\" repeat=\"4\" /><part crc=\"279789d0\" name=\"u72.1\" repeat=\"4\" /><part crc=\"4e3caeab\" name=\"c01s.6e\" /></rom>",
+   "size": 57504,
+   "sha256": "858fba79052df0230fd8f235d29820b7433f91003b4d62f7a8516e71e68b5ba5"
+  },
+  {
+   "title": "Mighty Monkey (Scramble Hardware) [bl]",
+   "output": "mimonscr.rom",
+   "archives": [
+    "mimonkey.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"mimonkey.zip\"><part>12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc d1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0399a0c4\" name=\"mm1\" /><part crc=\"2c5e971e\" name=\"mm2\" /><part crc=\"24ce1ce3\" name=\"mm3\" /><part crc=\"c83fb639\" name=\"mm4\" /><part crc=\"a9f12dfc\" name=\"mm5\" /><part crc=\"e492a40c\" name=\"mm6\" /><part crc=\"5339928d\" name=\"mm7\" /><part crc=\"eee7a12e\" name=\"mm8\" /><part crc=\"2d14c527\" name=\"mm13.11d\" /><part crc=\"35ed0f96\" name=\"mm14.10d\" /><part crc=\"9e0e9289\" name=\"mm11.5f\" /><part crc=\"92085b0c\" name=\"mm9.5f\" /><part crc=\"f73a8412\" name=\"mm12.5h\" /><part crc=\"3828c9db\" name=\"mm10.5h\" /><part crc=\"4e3caeab\" name=\"82s123.6e\" /></rom>",
+   "size": 57504,
+   "sha256": "ce6e5d21bf2b76368034cd01b3ef656c61a49bf6a012d3031457d26c1066099c"
+  },
+  {
+   "title": "Minefield",
+   "output": "minefld.rom",
+   "archives": [
+    "minefld.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"minefld.zip\"><part>10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"1367a035\" name=\"ma22c\" /><part crc=\"68946d21\" name=\"ma22e\" /><part crc=\"7663aee5\" name=\"ma22f\" /><part crc=\"9787475d\" name=\"ma22h\" /><part crc=\"2ceceb54\" name=\"ma22j\" /><part crc=\"85138fc9\" name=\"ma22l\" /><part crc=\"85138fc9\" name=\"ma22l\" /><part crc=\"85138fc9\" name=\"ma22l\" /><part crc=\"8bef736b\" name=\"ma15c\" /><part crc=\"f67b3f97\" name=\"ma15d\" /><part crc=\"8bef736b\" name=\"ma15c\" /><part crc=\"f67b3f97\" name=\"ma15d\" /><part crc=\"ed0dccb1\" name=\"ma15h\" repeat=\"4\" /><part crc=\"9f703006\" name=\"ma15f\" repeat=\"4\" /><part crc=\"1877368e\" name=\"minefld.clr\" /></rom>",
+   "size": 57504,
+   "sha256": "34e0a9a9ceacde55b04203721d235922550e9fb0f17a69fccd9c53f46cd00bd9"
+  },
+  {
+   "title": "Moon War",
+   "output": "moonwar.rom",
+   "archives": [
+    "moonwar.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"moonwar.zip\"><part>06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"7c11b4d9\" name=\"mw2.2c\" /><part crc=\"1b6362be\" name=\"mw2.2e\" /><part crc=\"4fd8ba4b\" name=\"mw2.2f\" /><part crc=\"56879f0d\" name=\"mw2.2h\" /><part crc=\"7c11b4d9\" name=\"mw2.2c\" /><part crc=\"1b6362be\" name=\"mw2.2e\" /><part crc=\"4fd8ba4b\" name=\"mw2.2f\" /><part crc=\"56879f0d\" name=\"mw2.2h\" /><part crc=\"c26231eb\" name=\"moon_war_ii_ra20_5c.5c\" /><part crc=\"bb48a646\" name=\"moon_war_ii_ra20_5d.5d\" /><part crc=\"c26231eb\" name=\"moon_war_ii_ra20_5c.5c\" /><part crc=\"bb48a646\" name=\"moon_war_ii_ra20_5d.5d\" /><part crc=\"a6ccc652\" name=\"moon_war_ii_ra20_5h.5h\" repeat=\"4\" /><part crc=\"c5fa1aa0\" name=\"moon_war_ii_ra20_5f.5f\" repeat=\"4\" /><part crc=\"99614c6c\" name=\"moonwar_ii_color_6ea1.6e\" /></rom>",
+   "size": 57504,
+   "sha256": "27e043f8ca407e2243f05f6e6ec67627a7fed5641e259a4b065094b3fe92d7dd"
+  },
+  {
+   "title": "Rescue",
+   "output": "rescue.rom",
+   "archives": [
+    "rescue.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rescue.zip\"><part>11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"d7e654ba\" name=\"rb15acpu.bin\" /><part crc=\"a93ea158\" name=\"rb15bcpu.bin\" /><part crc=\"058cd3d0\" name=\"rb15ccpu.bin\" /><part crc=\"d6505742\" name=\"rb15dcpu.bin\" /><part crc=\"604df3a4\" name=\"rb15ecpu.bin\" /><part crc=\"604df3a4\" name=\"rb15ecpu.bin\" /><part crc=\"604df3a4\" name=\"rb15ecpu.bin\" /><part crc=\"604df3a4\" name=\"rb15ecpu.bin\" /><part crc=\"8b24bf17\" name=\"rb15csnd.bin\" /><part crc=\"d96e4fb3\" name=\"rb15dsnd.bin\" /><part crc=\"8b24bf17\" name=\"rb15csnd.bin\" /><part crc=\"d96e4fb3\" name=\"rb15dsnd.bin\" /><part crc=\"5512c547\" name=\"rb15hcpu.bin\" repeat=\"4\" /><part crc=\"4489d20c\" name=\"rb15fcpu.bin\" repeat=\"4\" /><part crc=\"40c6bcbd\" name=\"rescue.clr\" /></rom>",
+   "size": 57504,
+   "sha256": "76afe5596ba014710b9835c28c43e9f8b9a915e1218613a593fe66d79ce74dbb"
+  },
+  {
+   "title": "Scramble (Stern, Set 1)",
+   "output": "scramble.rom",
+   "archives": [
+    "scramble.zip",
+    "scrambles.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"scramble.zip|scrambles.zip\"><part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"b89207a1\" name=\"2d\" /><part crc=\"e9b4b9eb\" name=\"2e\" /><part crc=\"a1f14f4c\" name=\"2f\" /><part crc=\"591bc0d9\" name=\"2h\" /><part crc=\"22f11b6b\" name=\"2j\" /><part crc=\"705ffe49\" name=\"2l\" /><part crc=\"ea26c35c\" name=\"2m\" /><part crc=\"94d8f5e3\" name=\"2p\" /><part crc=\"b89207a1\" name=\"2d\" /><part crc=\"e9b4b9eb\" name=\"2e\" /><part crc=\"a1f14f4c\" name=\"2f\" /><part crc=\"591bc0d9\" name=\"2h\" /><part crc=\"22f11b6b\" name=\"2j\" /><part crc=\"705ffe49\" name=\"2l\" /><part crc=\"ea26c35c\" name=\"2m\" /><part crc=\"94d8f5e3\" name=\"2p\" /><part crc=\"bcd297f0\" name=\"ot1.5c\" /><part crc=\"de7912da\" name=\"ot2.5d\" /><part crc=\"ba2fa933\" name=\"ot3.5e\" /><part crc=\"ba2fa933\" name=\"ot3.5e\" /><part crc=\"516e029e\" name=\"5h\" repeat=\"4\" /><part crc=\"5f30311a\" name=\"5f\" repeat=\"4\" /><part crc=\"4e3caeab\" name=\"c01s.6e\" /></rom>",
+   "size": 57504,
+   "sha256": "47c1032c60558af3ccb69f719a57acb0ecae9384d669df671487355bf6631c3e"
+  },
+  {
+   "title": "Speed Coin",
+   "output": "spdcoin.rom",
+   "archives": [
+    "spdcoin.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"spdcoin.zip\"><part>07 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"65cf1e49\" name=\"spdcoin.2c\" /><part crc=\"1ee59232\" name=\"spdcoin.2e\" /><part crc=\"65cf1e49\" name=\"spdcoin.2c\" /><part crc=\"1ee59232\" name=\"spdcoin.2e\" /><part crc=\"65cf1e49\" name=\"spdcoin.2c\" /><part crc=\"1ee59232\" name=\"spdcoin.2e\" /><part crc=\"65cf1e49\" name=\"spdcoin.2c\" /><part crc=\"1ee59232\" name=\"spdcoin.2e\" /><part crc=\"b4cf64b7\" name=\"spdcoin.5c\" /><part crc=\"92304df0\" name=\"spdcoin.5d\" /><part crc=\"b4cf64b7\" name=\"spdcoin.5c\" /><part crc=\"92304df0\" name=\"spdcoin.5d\" /><part crc=\"ab1fe81b\" name=\"spdcoin.5h\" repeat=\"4\" /><part crc=\"dd5f1dbc\" name=\"spdcoin.5f\" repeat=\"4\" /><part crc=\"1a2ccc56\" name=\"spdcoin.clr\" /></rom>",
+   "size": 57504,
+   "sha256": "02d8adbde6bb91ac75a57180455209a2fa7fd76d952fd54ea32069bfa8e674f2"
+  },
+  {
+   "title": "Strategy X",
+   "output": "stratgyx.rom",
+   "archives": [
+    "stratgyx.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"stratgyx.zip\"><part>0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f1 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"eec01237\" name=\"2c_1.bin\" /><part crc=\"926cb2d5\" name=\"2e_2.bin\" /><part crc=\"849e2504\" name=\"2f_3.bin\" /><part crc=\"8a64069b\" name=\"2h_4.bin\" /><part crc=\"78b9b898\" name=\"2j_5.bin\" /><part crc=\"20bae414\" name=\"2l_6.bin\" /><part crc=\"20bae414\" name=\"2l_6.bin\" /><part crc=\"20bae414\" name=\"2l_6.bin\" /><part crc=\"713a5db8\" name=\"s1.bin\" /><part crc=\"46079411\" name=\"s2.bin\" /><part crc=\"d105ad91\" name=\"5h_c1.bin\" repeat=\"4\" /><part crc=\"7121b679\" name=\"5f_c2.bin\" repeat=\"4\" /><part crc=\"51a629e1\" name=\"strategy.6e\" /><part crc=\"d95c0318\" name=\"strategy.10k\" /></rom>",
+   "size": 57536,
+   "sha256": "6c990ae8c6b51f8b01c65e905469f31489b86ddc4ad5693fabf45f71c17905ca"
+  },
+  {
+   "title": "Super Cobra",
+   "output": "scobra.rom",
+   "archives": [
+    "scobra.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"scobra.zip\"><part>03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"a0744b3f\" name=\"epr1265.2c\" /><part crc=\"8e7245cd\" name=\"2e\" /><part crc=\"47a4e6fb\" name=\"epr1267.2f\" /><part crc=\"7244f21c\" name=\"2h\" /><part crc=\"e1f8a801\" name=\"epr1269.2j\" /><part crc=\"d52affde\" name=\"2l\" /><part crc=\"a0744b3f\" name=\"epr1265.2c\" /><part crc=\"8e7245cd\" name=\"2e\" /><part crc=\"d4346959\" name=\"5c\" /><part crc=\"cc025d95\" name=\"5d\" /><part crc=\"1628c53f\" name=\"5e\" /><part crc=\"1628c53f\" name=\"5e\" /><part crc=\"a96316d3\" name=\"epr1273.5f\" repeat=\"4\" /><part crc=\"64d113b4\" name=\"epr1274.5h\" repeat=\"4\" /><part crc=\"9b87f90d\" name=\"82s123.6e\" /></rom>",
+   "size": 57504,
+   "sha256": "3e5e3eaf8dfbaf787e8a6c483229035adc2179f6f7dfe181ed6ed81fb72ca977"
+  },
+  {
+   "title": "Tazz-Mania (Set 1)",
+   "output": "tazmania.rom",
+   "archives": [
+    "tazmania.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"tazmania.zip\"><part>04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"932c5a06\" name=\"2c.cpu\" /><part crc=\"ef17ce65\" name=\"2e.cpu\" /><part crc=\"43c7c39d\" name=\"2f.cpu\" /><part crc=\"be829694\" name=\"2h.cpu\" /><part crc=\"6e197271\" name=\"2j.cpu\" /><part crc=\"a1eb453b\" name=\"2k.cpu\" /><part crc=\"932c5a06\" name=\"2c.cpu\" /><part crc=\"ef17ce65\" name=\"2e.cpu\" /><part crc=\"b8d741f1\" name=\"rom0.snd\" repeat=\"4\" /><part crc=\"3f5ff3ac\" name=\"5h.cpu\" repeat=\"4\" /><part crc=\"2c5b612b\" name=\"5f.cpu\" repeat=\"4\" /><part crc=\"fce333c7\" name=\"colr6f.cpu\" /></rom>",
+   "size": 57504,
+   "sha256": "3fbfc8c3edf423783a7dafacec6c3c0508745da6e2416b5b8708755d776ac292"
+  },
+  {
+   "title": "The End",
+   "output": "theend.rom",
+   "archives": [
+    "theend.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"theend.zip\"><part>0c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"93e555ba\" name=\"ic13_1t.bin\" /><part crc=\"2de7ad27\" name=\"ic14_2t.bin\" /><part crc=\"035f750b\" name=\"ic15_3t.bin\" /><part crc=\"61286b5c\" name=\"ic16_4t.bin\" /><part crc=\"434a8f68\" name=\"ic17_5t.bin\" /><part crc=\"dc4cc786\" name=\"ic18_6t.bin\" /><part crc=\"dc4cc786\" name=\"ic18_6t.bin\" /><part crc=\"dc4cc786\" name=\"ic18_6t.bin\" /><part crc=\"93e555ba\" name=\"ic13_1t.bin\" /><part crc=\"2de7ad27\" name=\"ic14_2t.bin\" /><part crc=\"035f750b\" name=\"ic15_3t.bin\" /><part crc=\"61286b5c\" name=\"ic16_4t.bin\" /><part crc=\"434a8f68\" name=\"ic17_5t.bin\" /><part crc=\"dc4cc786\" name=\"ic18_6t.bin\" /><part crc=\"dc4cc786\" name=\"ic18_6t.bin\" /><part crc=\"dc4cc786\" name=\"ic18_6t.bin\" /><part crc=\"7a141f29\" name=\"ic56_1.bin\" /><part crc=\"218497c1\" name=\"ic55_2.bin\" /><part crc=\"7a141f29\" name=\"ic56_1.bin\" /><part crc=\"218497c1\" name=\"ic55_2.bin\" /><part crc=\"4a48c999\" name=\"ic31_1c.bin\" repeat=\"4\" /><part crc=\"68ccf7bf\" name=\"ic30_2c.bin\" repeat=\"4\" /><part crc=\"24652bc4\" name=\"6331-1j.86\" /></rom>",
+   "size": 57504,
+   "sha256": "6333bd5440bcb28425d13e41e850ba77981faae7a9684ef21b2793ad70819ecb"
+  },
+  {
+   "title": "Turtles",
+   "output": "turtles.rom",
+   "archives": [
+    "turtles.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"turtles.zip\"><part>0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"ec5e61fb\" name=\"turt_vid.2c\" /><part crc=\"fd10821e\" name=\"turt_vid.2e\" /><part crc=\"ddcfc5fa\" name=\"turt_vid.2f\" /><part crc=\"9e71696c\" name=\"turt_vid.2h\" /><part crc=\"fcd49fef\" name=\"turt_vid.2j\" /><part crc=\"fcd49fef\" name=\"turt_vid.2j\" /><part crc=\"fcd49fef\" name=\"turt_vid.2j\" /><part crc=\"fcd49fef\" name=\"turt_vid.2j\" /><part crc=\"f0c30f9a\" name=\"turt_snd.5c\" /><part crc=\"af5fc43c\" name=\"turt_snd.5d\" /><part crc=\"c3ffd655\" name=\"turt_vid.5f\" repeat=\"4\" /><part crc=\"e5999d52\" name=\"turt_vid.5h\" repeat=\"4\" /><part crc=\"f3ef02dd\" name=\"turtles.clr\" /></rom>",
+   "size": 57504,
+   "sha256": "73eb437170ef98b2fa183824b42a41d762bc77567bf8734545a69e18fd0038da"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+scramble.rbf_r: worst slack +0.107 ns, no negative slack in any reported check

@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Tazz-Mania (Set 1)</name>
+  <setname>tazmania</setname>
+  <rom index="0" zip="tazmania.zip"><part>04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="932c5a06" name="2c.cpu" /><part crc="ef17ce65" name="2e.cpu" /><part crc="43c7c39d" name="2f.cpu" /><part crc="be829694" name="2h.cpu" /><part crc="6e197271" name="2j.cpu" /><part crc="a1eb453b" name="2k.cpu" /><part crc="932c5a06" name="2c.cpu" /><part crc="ef17ce65" name="2e.cpu" /><part crc="b8d741f1" name="rom0.snd" repeat="4" /><part crc="3f5ff3ac" name="5h.cpu" repeat="4" /><part crc="2c5b612b" name="5f.cpu" repeat="4" /><part crc="fce333c7" name="colr6f.cpu" /></rom>
+</misterromdescription>

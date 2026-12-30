@@ -163,3 +163,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Capcom Z80: Capcom Z80 Multicore marquee supplied by the owner.
 - SNK 68K: SNK 68K Multicore marquee supplied by the owner.
 - Leland Multicore: Leland Multicore marquee supplied by the owner, vehicle brand logos removed.
+- Konami Scramble: multicore marquee supplied by the owner.

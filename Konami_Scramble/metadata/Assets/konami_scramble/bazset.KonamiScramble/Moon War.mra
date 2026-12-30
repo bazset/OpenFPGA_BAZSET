@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Moon War</name>
+  <setname>moonwar</setname>
+  <rom index="0" zip="moonwar.zip"><part>06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="7c11b4d9" name="mw2.2c" /><part crc="1b6362be" name="mw2.2e" /><part crc="4fd8ba4b" name="mw2.2f" /><part crc="56879f0d" name="mw2.2h" /><part crc="7c11b4d9" name="mw2.2c" /><part crc="1b6362be" name="mw2.2e" /><part crc="4fd8ba4b" name="mw2.2f" /><part crc="56879f0d" name="mw2.2h" /><part crc="c26231eb" name="moon_war_ii_ra20_5c.5c" /><part crc="bb48a646" name="moon_war_ii_ra20_5d.5d" /><part crc="c26231eb" name="moon_war_ii_ra20_5c.5c" /><part crc="bb48a646" name="moon_war_ii_ra20_5d.5d" /><part crc="a6ccc652" name="moon_war_ii_ra20_5h.5h" repeat="4" /><part crc="c5fa1aa0" name="moon_war_ii_ra20_5f.5f" repeat="4" /><part crc="99614c6c" name="moonwar_ii_color_6ea1.6e" /></rom>
+</misterromdescription>

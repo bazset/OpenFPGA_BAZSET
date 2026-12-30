@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Mighty Monkey (Scramble Hardware) [bl]</name>
+  <setname>mimonscr</setname>
+  <rom index="0" zip="mimonkey.zip"><part>12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc d1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0399a0c4" name="mm1" /><part crc="2c5e971e" name="mm2" /><part crc="24ce1ce3" name="mm3" /><part crc="c83fb639" name="mm4" /><part crc="a9f12dfc" name="mm5" /><part crc="e492a40c" name="mm6" /><part crc="5339928d" name="mm7" /><part crc="eee7a12e" name="mm8" /><part crc="2d14c527" name="mm13.11d" /><part crc="35ed0f96" name="mm14.10d" /><part crc="9e0e9289" name="mm11.5f" /><part crc="92085b0c" name="mm9.5f" /><part crc="f73a8412" name="mm12.5h" /><part crc="3828c9db" name="mm10.5h" /><part crc="4e3caeab" name="82s123.6e" /></rom>
+</misterromdescription>

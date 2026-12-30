@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Anteater</name>
+  <setname>anteater</setname>
+  <rom index="0" zip="anteater.zip"><part>0a 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fd fb 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="58bc9393" name="ra1-2c" /><part crc="574fc6f6" name="ra1-2e" /><part crc="2f7c1fe5" name="ra1-2f" /><part crc="ae8a5da3" name="ra1-2h" /><part crc="58bc9393" name="ra1-2c" /><part crc="574fc6f6" name="ra1-2e" /><part crc="2f7c1fe5" name="ra1-2f" /><part crc="ae8a5da3" name="ra1-2h" /><part crc="87300b4f" name="ra4-5c" /><part crc="af4e5ffe" name="ra4-5d" /><part crc="87300b4f" name="ra4-5c" /><part crc="af4e5ffe" name="ra4-5d" /><part crc="b30c7c9f" name="ra6-5h" repeat="4" /><part crc="4c3f8a08" name="ra6-5f" repeat="4" /><part crc="fce333c7" name="colr6f.cpu" /></rom>
+</misterromdescription>

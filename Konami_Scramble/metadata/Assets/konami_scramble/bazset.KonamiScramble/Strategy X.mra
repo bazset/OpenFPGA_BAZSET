@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Konami Scramble 1.0.0 -->
+  <name>Strategy X</name>
+  <setname>stratgyx</setname>
+  <rom index="0" zip="stratgyx.zip"><part>0e 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff fc f1 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="eec01237" name="2c_1.bin" /><part crc="926cb2d5" name="2e_2.bin" /><part crc="849e2504" name="2f_3.bin" /><part crc="8a64069b" name="2h_4.bin" /><part crc="78b9b898" name="2j_5.bin" /><part crc="20bae414" name="2l_6.bin" /><part crc="20bae414" name="2l_6.bin" /><part crc="20bae414" name="2l_6.bin" /><part crc="713a5db8" name="s1.bin" /><part crc="46079411" name="s2.bin" /><part crc="d105ad91" name="5h_c1.bin" repeat="4" /><part crc="7121b679" name="5f_c2.bin" repeat="4" /><part crc="51a629e1" name="strategy.6e" /><part crc="d95c0318" name="strategy.10k" /></rom>
+</misterromdescription>

@@ -1149,5 +1149,24 @@
   "packaging_source": "Leland/artwork/leland.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "konami_scramble",
+  "name": "Konami Scramble",
+  "kind": "Owner-supplied multicore marquee (Konami Scramble Multicore artwork), grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "3a55c6a90c2cc7a426379a252857346eb2da0f6df52f59f40179752c2a5bc149",
+  "core_directory": "Konami_Scramble",
+  "published_package": "Konami_Scramble/KonamiScramble_Pocket.zip",
+  "platform_image": "Platforms/_images/konami_scramble.bin",
+  "artwork_bin_sha256": "ac35414351b0a2c3e86c0fc9d9b32d8dc6e822176d95269b750b25bd9efcb8bc",
+  "new_zip_sha256": "9d921aa80110aff4f75dbe2185ba30bad297685d6f072bc88aa675d4b568d014",
+  "new_zip_bytes": 444761,
+  "bitstream_sha256": {
+   "Cores/bazset.KonamiScramble/scramble.rbf_r": "a7f7d7802ca57352a8b300497aa94e1e725b21f8d20bf613f160bbb612bbc399"
+  },
+  "packaging_source": "Konami_Scramble/artwork/konami_scramble.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]
