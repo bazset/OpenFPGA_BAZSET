@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "39164f5f9ddd38b8cb733de2b9afe999794a334c",
+ "revision": "8a0e1652b186403d469a90f68d1b7af85c081124",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -34651,6 +34651,1455 @@
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/technos6809-7de99b77012ba414.jpg"
   },
   {
+   "id": "tehkanz80",
+   "title": "Tehkan Z80 Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/8a0e1652b186403d469a90f68d1b7af85c081124/TehkanZ80/TehkanZ80_Pocket.zip",
+   "package_sha256": "fa05ae66fd15a2fdedbab07b9c6dd1744135ef71b2fa97b03e744dd7807af3a6",
+   "package_size": 3558318,
+   "core_ids": [
+    "bazset.TehkanZ80"
+   ],
+   "platform_ids": [
+    "tehkanz80"
+   ],
+   "files": [
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/All American Football (Tecmo, Japan).json",
+     "sha256": "ea5b80ea28f159ad7897250147a3fbdd2ce66604b28ba9ee3a12d0e8f3a581dd",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/All American Football (Tecmo, Japan).mra",
+     "sha256": "d2f373ddf47651c9ce5b464a183d5d2355351951ef425efb3bab59d77aa833b0",
+     "size": 1201
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Argus No Senshi (Japan Set 1).json",
+     "sha256": "99246a8dfa4cefed70e025467c934f012fb17da1e63a292f690aaab518790149",
+     "size": 251
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Argus No Senshi (Japan Set 1).mra",
+     "sha256": "e9ed049d391062f739aae13271cb9b5b0a7da7c8c5f307d350bc3a2228d23b2e",
+     "size": 1520
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Argus No Senshi (Japan Set 2).json",
+     "sha256": "7968589b02d01956773704ab483d486186e9730d53d8f5e6da1f28ddd425e193",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Argus No Senshi (Japan Set 2).mra",
+     "sha256": "7e683ea00788453c37d048c97fb5bf3a209a0e72444326a8edcd7116ba6ba292",
+     "size": 1508
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Back Fire (Tecmo, Bootleg).json",
+     "sha256": "1fbd2b80952893a6b8ec6f85c4a816a2b7d311f1a844925abf854daf069a1d03",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Back Fire (Tecmo, Bootleg).mra",
+     "sha256": "0e2867e01964369afad106c797ff8b0a31efac90a3ed74937045199501140c13",
+     "size": 1535
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Back Fire.json",
+     "sha256": "c4f151d14dfb2e6292088f6b485eb84de3a3cbf3020b4591f429972517ae3471",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Back Fire.mra",
+     "sha256": "5654a3ae2a1b188da4d20c5fc78a1011c6be0bded5db68b32a978e4ee3ec19ca",
+     "size": 1451
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Baluba-Louk No Densetsu.json",
+     "sha256": "c8d7cf780ab5a21981805c61b4a9f955053fc8531721cf9d178eb03018ce1368",
+     "size": 251
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Baluba-Louk No Densetsu.mra",
+     "sha256": "b50a0f58690423496ee8545585683f6324f3387ab7f18a46208a8f88a66ca81e",
+     "size": 1384
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Bomb Jack (Bootleg).json",
+     "sha256": "42358b176b27b42bdb480ac60c96748e71ccc1fb017d869006826a6db3b8f040",
+     "size": 255
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Bomb Jack (Bootleg).mra",
+     "sha256": "85d70b24a4f81872c8f57ae48a3392c0ca871b2f234e9a7c8748dcf1f9682484",
+     "size": 1497
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Bomb Jack (Earlier).json",
+     "sha256": "40fa0ef11239bae8f2390706f575aaac168ec77933c75cbbfe25ac782fdd762c",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Bomb Jack (Earlier).mra",
+     "sha256": "f9995b7d46459691f684f29c04c610f4da4b51e1a678e7327b4b55aad7eef347",
+     "size": 1580
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Bomb Jack (Tecfri, Spain).json",
+     "sha256": "081f4430b6e1b60c384ad3a0ea5319062ad7284226e37c780160622decef5396",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Bomb Jack (Tecfri, Spain).mra",
+     "sha256": "7687a228ff219cb7bbe33a343bb04436fb6d4d0f96b1917c0898a246ef1a98fe",
+     "size": 1309
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Bomb Jack.json",
+     "sha256": "9f9c3d218f377d4bbb85f105548a5747f2fa9eb5999c43abda240ac77e5540be",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Bomb Jack.mra",
+     "sha256": "fdd67e0f2d40cb66886a97a8ced9bfbdeda978cecff2be0ee0499d94a3465a80",
+     "size": 1548
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Calorie Kun Vs Moguranian (Bootleg).json",
+     "sha256": "28125276f2e628af88fccca5c3b926ee7b5da479de1c93b8a943f477eeb9e104",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Calorie Kun Vs Moguranian (Bootleg).mra",
+     "sha256": "26abb860db7c9ae4e8ad306b2ab0fb334d19334089da7ba5ca97d3806a4522e5",
+     "size": 1595
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Calorie Kun Vs Moguranian.json",
+     "sha256": "64ab80f42f634779a984b5930803f83cf3050571f0b20b1b06a95cb4d10abbbd",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Calorie Kun Vs Moguranian.mra",
+     "sha256": "1e3bbd33417fd12e2e91ae5ced0cb0c1abf4a3f67950ae38da3821adc2661d2e",
+     "size": 1354
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Euro League (Gaelco Bootleg, Modular System).json",
+     "sha256": "4b888bacd0000023ecb44d05c0b4d5274352b44a6c581fc6d480b11d9a89563b",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Euro League (Gaelco Bootleg, Modular System).mra",
+     "sha256": "87fc45492b604670b539c003f30e82733fb96a249469e9d23de350bd90d4758d",
+     "size": 3243
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Euro League (Italian Hack Of Tecmo World Cup '90, Set 1).json",
+     "sha256": "3c245d1f1f0101b1611617d78a1146dc91a5cf9c4ffbcd9265846d7acdbd79ef",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Euro League (Italian Hack Of Tecmo World Cup '90, Set 1).mra",
+     "sha256": "1c41241a36824cd67cc8abf9e050eb61f2d62a0be067ab96fe65ec1d9853ac85",
+     "size": 2803
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Euro League (Italian Hack Of Tecmo World Cup '90, Set 2).json",
+     "sha256": "d0db634ea1a6495f5930b2777a0601316ab23842da592cd15721e49343f1710e",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Euro League (Italian Hack Of Tecmo World Cup '90, Set 2).mra",
+     "sha256": "1d821956abbb5cdf9a797e091fc86f29e0b0f52cf0dcbb151d907a5fa8c6e52e",
+     "size": 2817
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Euro League (Italian Hack Of Tecmo World Cup '90, Set 3).json",
+     "sha256": "714090d9a2cbab6e63d6192db25ed737118becca48218519bfc0b571b8ab62dd",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Euro League (Italian Hack Of Tecmo World Cup '90, Set 3).mra",
+     "sha256": "6df084f5ff5ad2aaee751a36bc6a82ac91a809ebf07e263f370d790755f341d9",
+     "size": 2748
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Gemini Wing (Bootleg).json",
+     "sha256": "f780a54993b267fc8f6a51f87386d2a76982f07f39d6678a536247477146c564",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Gemini Wing (Bootleg).mra",
+     "sha256": "b194b77f86ac6b3571ea54d7acd9f13ff01a9e99bf38c1c556897ba485e67a53",
+     "size": 1542
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Gemini Wing (Japan).json",
+     "sha256": "5f050789bb84576431451cc50e746bc21f838dfd774f275ccea8ba780d736454",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Gemini Wing (Japan).mra",
+     "sha256": "4d36676cbbdc0a5ce96f472d97d9ebf99f31d6e6e23b3e0531b9db7b7aa79559",
+     "size": 1592
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Gemini Wing.json",
+     "sha256": "a79d0a2c9cc0f614cf2f6bbfde4522fe59483b086b83798b4b27be3c4e8bcc3f",
+     "size": 251
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Gemini Wing.mra",
+     "sha256": "8efba4680f15a7f1a79abdb9a478b31efc282a8baa7468d08688d4aee3964107",
+     "size": 1550
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Gridiron Fight.json",
+     "sha256": "1cf55b634706366f6c749067f0a8f403bc5c49f1533b0a43b00e6f7583a8ac54",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Gridiron Fight.mra",
+     "sha256": "ef5e84f2074b4ab4b665b253681c89e8fcd109449337a5c59af309b989048d5c",
+     "size": 1295
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Lovely Cards (Encrypted).json",
+     "sha256": "2fc54f2df98b74c1722fb215945e7384b924a5b96e83c531db5251b404493726",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Lovely Cards (Encrypted).mra",
+     "sha256": "8dce77b83dd956eaf10ce8d8477c8537009ac22ccdc8f6125fbee75416537df3",
+     "size": 1547
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Lovely Cards.json",
+     "sha256": "20ddcee5b6d879530cf9b94b494c3a71c313199b833164f6f5d0b5d249bd1d12",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Lovely Cards.mra",
+     "sha256": "bf8e46a31a285dfc2cda4aa9c08aa603e283c022da8f60a912bb2f4afbc6cbf0",
+     "size": 1545
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Lovely Poker.json",
+     "sha256": "102b5cf5e96594b8d3c6c17595db9ab18c004550d1c06a883333785b26932403",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Lovely Poker.mra",
+     "sha256": "9c323a3e928f1b360dc309d164a2896eff26d95d6d7b7cb60bb96b700003448a",
+     "size": 1557
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Mega Force (US).json",
+     "sha256": "1cc172c0725ca29111a3c65ecf8f84b51ac14d4f269ba4f4a23e8ca0d3d5baf8",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Mega Force (US).mra",
+     "sha256": "776665d190194206de38beb3f3d6a4d10d1dee53e2e237542a5fced11c0b71f0",
+     "size": 1472
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Mega Force (World).json",
+     "sha256": "ad455b9f382e985f8e0bafc8313078fef28abd76e39cd2d39e4a43542dda66e1",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Mega Force (World).mra",
+     "sha256": "a144d02852eebf75812941341e16980b03f8cea9f27f14b6110f1dd5ba201e33",
+     "size": 1469
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pac-Man (Bootleg On World Cup '90 Hardware).json",
+     "sha256": "c8c48f358dba524363edc37e41efd63dd17bcd4356d2afc3dca70f290db68c95",
+     "size": 250
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pac-Man (Bootleg On World Cup '90 Hardware).mra",
+     "sha256": "22e06da94e5638458493158385bdd00b3fb70ac0c9ea8a85527d4899796edc60",
+     "size": 1567
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Set 2, Encrypted).json",
+     "sha256": "01411e6364ffbb3f189bf88e780c6daede3c97f46353bfdae80dd7bcea76fd2b",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Set 2, Encrypted).mra",
+     "sha256": "db49508930d1b4dda8503f08788617fdae6b19c5cfe84e4421e881f4611fbfd5",
+     "size": 1331
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Set 3, Encrypted).json",
+     "sha256": "4aa0d844a499d4e00a1428c0ab280e6b4de7ad7148a0dd223b802cbe6e142666",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Set 3, Encrypted).mra",
+     "sha256": "da8c29d5675636356de66639df9f4ed8fa5e63551e7b0b35ffbf2d8b19f19239",
+     "size": 1521
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Set 4, Encrypted).json",
+     "sha256": "52fd00da7dc5e4fd90236c7950df19ca1075f5f883754333dedae0137929d496",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Set 4, Encrypted).mra",
+     "sha256": "3f08ba75dd96e4c4fe89ab6ab355bc446a2194eb2561b142483a3402f9460a27",
+     "size": 1315
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Tecfri, With External Display).json",
+     "sha256": "589379fbdeba32260614c98b630f428fae4e2fc26da0b2ce602f06452dc461cb",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Tecfri, With External Display).mra",
+     "sha256": "5f21a07668484626292bdc0199c6677148da940c0cacdacebba30ea2a3b7ea5e",
+     "size": 1393
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Tecfri, Without External Display).json",
+     "sha256": "dfd21236587549b57390a0c0c2cebb8ebea0f859ab11dde84e00e7e42e1e6278",
+     "size": 255
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action (Tecfri, Without External Display).mra",
+     "sha256": "b37c3b8f1d5ebbd587512822976c5f8e49aa5db91f51ce732d4ab7a428517ec8",
+     "size": 1305
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action.json",
+     "sha256": "0fa4934939f2ad5a9b726724c5dcb090d84e188798a4d307645f02ba31356ef8",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pinball Action.mra",
+     "sha256": "1ead32d49c411ac255d953a437e4795167cfb1b7781d7e8feddae0b3e102e2c4",
+     "size": 1303
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pontoon.json",
+     "sha256": "7d5e94e877619fbbc4608f3c7f9761923ace8f9986bb2817f842e8ba431efdab",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Pontoon.mra",
+     "sha256": "ecd3dc26c51f33f86dc3290d8920635c04903ce761fe7d66810740f8d25aa05d",
+     "size": 1168
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Rygar (US Set 2).json",
+     "sha256": "8dd4947ef1934d4c83698308bc4b368674327721e8f0c0915567acee1a3f281d",
+     "size": 251
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Rygar (US Set 2).mra",
+     "sha256": "bdb847863dc4a2642dbcee66929cba6dddc753884a10d0499fa1cf1481605834",
+     "size": 1499
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Rygar (US Set 3 Old Version).json",
+     "sha256": "6d2dfed8f78a6dbb8703e257fa5d0e73a66f8f8658b488386a2e337dea170542",
+     "size": 251
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Rygar (US Set 3 Old Version).mra",
+     "sha256": "487836a0eea2c9b92a4a482001ae8d3afd390d0162391891a795293e00fd3193",
+     "size": 1515
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Rygar.json",
+     "sha256": "10c0b0759dbf700e261ad8a71dd9c8f2e9a8e62ae7cfbd2610047864b0a3fb81",
+     "size": 250
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Rygar.mra",
+     "sha256": "499b07e49d0b78b6541dc9422c88ee04d510c570bb1fbf12462d789ee7d1c8e4",
+     "size": 1474
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Senjyo.json",
+     "sha256": "b2b1ab82fc223e51b64d0c08185303b49710a1a9779083529cab8ee9357cb8bb",
+     "size": 251
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Senjyo.mra",
+     "sha256": "f28895297deaea0fbbdf25a5653210a40f4675333b5977ee66b2956463c51e83",
+     "size": 1953
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm (Bootleg, Set 1).json",
+     "sha256": "c5d2e41bc14f1c67f0b3e2b4893932e127136e5431c2c28cade92791dc243d54",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm (Bootleg, Set 1).mra",
+     "sha256": "ebd3931765faa5a346a8446db8a9612e9f149e7cedf9252bf5c8008dc0ef5041",
+     "size": 1601
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm (Bootleg, Set 2).json",
+     "sha256": "d7999f25c0fbc7cb08611fc45f51d001a25a68f9754fe76186fde2a439be640e",
+     "size": 255
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm (Bootleg, Set 2).mra",
+     "sha256": "4ce386b98282f3c6be5da124f4ba3fe39e6e75faaa8ef684d39037a3cb34ac2c",
+     "size": 1705
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm (Japan).json",
+     "sha256": "538ced4b9b53a44ce8a4534a082c14a401074b798d7282a7ddaae70e0202d7c7",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm (Japan).mra",
+     "sha256": "300a0befebde5128f2876ec3e0c6a1bb31682fcfcca60b05c5707ca8a62dc9f9",
+     "size": 1585
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm (Prototype).json",
+     "sha256": "b1ac9fae45137742f281a055b920a5f592712934b038ff145920f3ddf9efccb9",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm (Prototype).mra",
+     "sha256": "b62819bb2f81dabd6baf2220096cb01d8bca46138ae293280954b42f585146af",
+     "size": 1557
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm.json",
+     "sha256": "c267ce1c2ebabdbc7902cd354a9785efd965cdce7d11e4365aaa965ac10b50d8",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Silk Worm.mra",
+     "sha256": "adb3585e888889ee1dcf21e1813030118a8182bdd96099c105fe763f0100e0d9",
+     "size": 1453
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Solomon No Kagi (Japan).json",
+     "sha256": "a92678cca2c405b311ef7e8f1c83873e4ef91607846d295e0626d81d609b4c85",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Solomon No Kagi (Japan).mra",
+     "sha256": "12466e30e97dc45374f02f1a439d6011c2bba7b54932198e4363a482cb354e38",
+     "size": 1416
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Solomon's Key.json",
+     "sha256": "a3de69a44607330eca034ca70eba5bd1e0925884aff6c58286ea8dfe4bffb97c",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Solomon's Key.mra",
+     "sha256": "50dddf74f6c2c6c5efccc12ab09c882fc25d2e6705f371e416c0bc0a04131a10",
+     "size": 1339
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Star Force (Encrypted, Bootleg).json",
+     "sha256": "d24b5a79323e483ee3b793290c471c7c14943754f41ef9156ae1a721db2ff7a5",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Star Force (Encrypted, Bootleg).mra",
+     "sha256": "744af6b51859260b1efebdf70852f42106fda26ecc26c90f34adf06a33aa241d",
+     "size": 1787
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Star Force (Encrypted, Set 1).json",
+     "sha256": "49abdc7061e2324dbb59ca2dfb248656089e0afd2c98ecac65395afa0a5a0a0a",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Star Force (Encrypted, Set 1).mra",
+     "sha256": "c5c96f0456f1adae6f54066c0ec6f007ddf60488821fd798818bbda7242ab0b2",
+     "size": 1586
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Star Force (Encrypted, Set 2).json",
+     "sha256": "5c2854c4c68838ba141890c36c87040b86a4e47fa96c8e0881da547ae1b74b98",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Star Force (Encrypted, Set 2).mra",
+     "sha256": "b3967c7101b62c0e5417f263f4d6692b5e577c1610930267ee911b48f43e4bc7",
+     "size": 1671
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Star Force.json",
+     "sha256": "925731ab64755760c2cd36e70d27e980036aa1b8c32b4bf62481989d15742167",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Star Force.mra",
+     "sha256": "844c9e18ba7c0c7b4d68c0e7cd6089812d4dcf81e40aec5802f23876ab938a8e",
+     "size": 1451
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90 (Europe Set 1).json",
+     "sha256": "6bce274b6a16833b8b0b379f1a82827ebf90fe3d4feffcbed228f7c181ea15c4",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90 (Europe Set 1).mra",
+     "sha256": "23af9a2a60a68c3b69e1a8821d5a09d6a009d6b5481c55608c89a17bfce6e95e",
+     "size": 1945
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90 (Europe Set 2).json",
+     "sha256": "9ef1148d99c8f97a9643ca7e34f5d040d52457adfb20fdc561b4bdcddf9d4ea1",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90 (Europe Set 2).mra",
+     "sha256": "d23ec57375199bea12f5b488e0becc8474b2a58902ec487825ea99731d287169",
+     "size": 1946
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90 (Europe Set 3).json",
+     "sha256": "f37fecf39537e8f415e81c0d0db322614cdca133b75ca48c091c88cb696a0dcf",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90 (Europe Set 3).mra",
+     "sha256": "bacfae6463ec36cef74a0c8532151c71ed43380a3c67d9d1ffe5b5d1dece60fc",
+     "size": 1946
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90 (Trackball Set 1).json",
+     "sha256": "9a9e92c4fb70aee6ec823441c4aed58444549225d0272dd96bd15018c3d37155",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90 (Trackball Set 1).mra",
+     "sha256": "3507d04c4086ff95bbf1bdef6a9dfc17d5de5d8990043ee2648bf7567e68afd6",
+     "size": 1949
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90.json",
+     "sha256": "ced62353a1c9e722e07798939dcfd4cc4addcc8a1547c8ee0fd694fb0b898b00",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tecmo World Cup '90.mra",
+     "sha256": "1e9054ceb2b04c624bbcd37a65e23649cfbdc855dd2f3da7740afbd6b743b292",
+     "size": 1917
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tee'd Off (Japan).json",
+     "sha256": "38c8e3b09649f308d2cbaecf299e77e99b0549560b1cf9f9df4e8b23337deee5",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tee'd Off (Japan).mra",
+     "sha256": "0dc3c361493da738961c38764a298eb3e5a72d0d32f16b72bcb14e32ab418446",
+     "size": 1253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tee'd Off.json",
+     "sha256": "897c100e395c25a77a1680042a19b1ffb829fc8130b50c70e65aa43e6ea87057",
+     "size": 252
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tee'd Off.mra",
+     "sha256": "1e8a5d49fa3742f867f639b84b7b36c9befd389432950f7671fcaed2fac4c74b",
+     "size": 1309
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tehkan World Cup (1986 Year Hack).json",
+     "sha256": "6e35b74a6225867d88929f264b58cc466fb9224be9c0020677ec0d0e376ce909",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tehkan World Cup (1986 Year Hack).mra",
+     "sha256": "20ad94581724df9898f5fc7c148f288b915b02648f2b7d45d9ac64ee519b8531",
+     "size": 1319
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tehkan World Cup (Set 2, Bootleg).json",
+     "sha256": "3df599e36ca314bdb1d1cf500bdba2795abb4dfbfb0c7e81ea6f3be06d65e155",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tehkan World Cup (Set 2, Bootleg).mra",
+     "sha256": "10e753f96fdbc555b5ee9a0c5ccf3f8b4035aac4b978b61bf8311233b716fde9",
+     "size": 1302
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tehkan World Cup (Set 4, Earlier).json",
+     "sha256": "92b064070d0a9c894f39b441755977b44e1ce65a8516b694328b09a9278b8530",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tehkan World Cup (Set 4, Earlier).mra",
+     "sha256": "4425719d822e1d26a183c9e17b6c87f545bcabf69b2f7ecc87223700c07f7cc7",
+     "size": 1248
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tehkan World Cup.json",
+     "sha256": "73f8a2bb3a7af04a28bde3980c09214b6dc844af6f8d4b0606ccc9b380bfff81",
+     "size": 253
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Tehkan World Cup.mra",
+     "sha256": "1e702b5842fc422d28b2656fefc8a7d2d02795a7aab9d7225b387d334cbac9b7",
+     "size": 1232
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/World Cup '90 (European Hack, Different Title).json",
+     "sha256": "e4007b09e5e72070f2097a170d765482ba6bc3417797d18042a8e897bfe35bb2",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/World Cup '90 (European Hack, Different Title).mra",
+     "sha256": "91901daa2f4a9385ab8258aac9fcecb4d92d62762c0e678f8114379cd2f9c1e5",
+     "size": 2845
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Worldcup '90 (Hack).json",
+     "sha256": "22b7125061bcb425161591379b379fee60993c3246ccfc5ee4ccee1775bf459a",
+     "size": 254
+    },
+    {
+     "path": "Assets/tehkanz80/bazset.TehkanZ80/Worldcup '90 (Hack).mra",
+     "sha256": "4330d94f3ea13d7c7cce33a513dc4fa0b63008bbef10c5fb6b79a91a2adc2e99",
+     "size": 2643
+    },
+    {
+     "path": "Assets/tehkanz80/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/core.json",
+     "sha256": "d18c757be23d450b9a8aef8f96767988acdf3823c6122b0c1cb1b534fde588b2",
+     "size": 1135
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/data.json",
+     "sha256": "e9b5069925069641cfb8c317e39c0dc72a98fbbb4570523354b1d2337b142d4d",
+     "size": 533
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/info.txt",
+     "sha256": "106d29baf65bbc0640721f9cc77a0c4abce17e0b03fbaa5a1d4320f0fd8f76e3",
+     "size": 140
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/input.json",
+     "sha256": "f45e9e4d72f918e385e5896b04eaab0c7f97084b578fa32dd78d7ae23bca6761",
+     "size": 1041
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/licenses/LICENSE.txt",
+     "sha256": "1d285cebff17c951418702af52806dd2759d62b8989ae55821546a78cd1e00d4",
+     "size": 36476
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/tz1.rbf_r",
+     "sha256": "56d934b25451a1e379edb7caa4f506327b84180cb0a245c9ea1bfd12a1a75337",
+     "size": 1844692
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/tz2.rbf_r",
+     "sha256": "8a0efafcbae645ba7fcf3368f80a8ec41bb7b3da21b6e73c88dd9107afbb2b83",
+     "size": 1691780
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/tz3.rbf_r",
+     "sha256": "8470bfa61c0815278c7d8eac4136d0dcb035a8c13561b1f3d7ff0ecbc5e2bab2",
+     "size": 1670468
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/tz4.rbf_r",
+     "sha256": "a8dfc8add57ecd9628deb8625d5d47e8777c0e7d5c10e4338266120f80cee273",
+     "size": 1827772
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/tz5.rbf_r",
+     "sha256": "b29669e50f95738f0ab4b94b94f8268b0b996fc5a06d95bf10eb621ded19e0e3",
+     "size": 1808016
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.TehkanZ80/video.json",
+     "sha256": "024ade2095a4506a0493533e73ee5908b56a8cd4c81e04255e709ac49d1c5fee",
+     "size": 786
+    },
+    {
+     "path": "Platforms/_images/tehkanz80.bin",
+     "sha256": "d2c8ff35849020cb9c300905910bdc4e937142d00d798c0ede9b48af7251b786",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/tehkanz80.json",
+     "sha256": "3f01f797cb966e3bce920f620e1d3e1713f06fef0ff4fbedad491d8d42920fd6",
+     "size": 138
+    }
+   ],
+   "adapter": "adapters/by-sha256/c77945c8fb53a84320b29abf39a7d60b9c25554e622b902e14ef163fdb4cb2bc/tehkanz80.exe",
+   "adapter_sha256": "c77945c8fb53a84320b29abf39a7d60b9c25554e622b902e14ef163fdb4cb2bc",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Back Fire",
+     "output": "Assets/tehkanz80/common/backfirt.rom",
+     "canonical_output": "Assets/tehkanz80/common/backfirt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "backfirt.zip"
+     ],
+     "sha256": "7d78404bd3a6f4772a610dc7af6e1162d2385c3000793bd52557a0b2e21e4490",
+     "size": 1458336
+    },
+    {
+     "title": "Baluba-Louk No Densetsu",
+     "output": "Assets/tehkanz80/common/baluba.rom",
+     "canonical_output": "Assets/tehkanz80/common/baluba.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "baluba.zip"
+     ],
+     "sha256": "d9e050c63f6f19e3bb9aa447f8ed98d4891d0bae793c3656ffeaf83aa7d12b99",
+     "size": 647328
+    },
+    {
+     "title": "Bomb Jack",
+     "output": "Assets/tehkanz80/common/bombjack.rom",
+     "canonical_output": "Assets/tehkanz80/common/bombjack.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bombjack.zip"
+     ],
+     "sha256": "ab59dcf268c9c9972f808d6209abc134900b3bbf8967afa4e7b17748d06fc9b4",
+     "size": 594080
+    },
+    {
+     "title": "Calorie Kun Vs Moguranian",
+     "output": "Assets/tehkanz80/common/calorie.rom",
+     "canonical_output": "Assets/tehkanz80/common/calorie.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "calorie.zip"
+     ],
+     "sha256": "027bf30a2914c9695b13d1d76843aea36d2e26c3116e6e56812a14f8495de5a3",
+     "size": 655520
+    },
+    {
+     "title": "Gemini Wing",
+     "output": "Assets/tehkanz80/common/gemini.rom",
+     "canonical_output": "Assets/tehkanz80/common/gemini.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gemini.zip"
+     ],
+     "sha256": "1e7fcdcf929c09886d20c905a0c9b102b7fe87f8100e7f2d674fec1d63d11083",
+     "size": 1458336
+    },
+    {
+     "title": "Gridiron Fight",
+     "output": "Assets/tehkanz80/common/gridiron.rom",
+     "canonical_output": "Assets/tehkanz80/common/gridiron.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "gridiron.zip"
+     ],
+     "sha256": "51fdb5fdfddda76c42afb5dfeaf7ccb8c0857f9642e3674d5b3012a0b71e6431",
+     "size": 655520
+    },
+    {
+     "title": "Lovely Cards",
+     "output": "Assets/tehkanz80/common/lvcards.rom",
+     "canonical_output": "Assets/tehkanz80/common/lvcards.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lvcards.zip"
+     ],
+     "sha256": "7b3b5cd1a7f53a4f21eac8cd34ec6498f7868449237f6f86a170ff333c461ee7",
+     "size": 263072
+    },
+    {
+     "title": "Pinball Action",
+     "output": "Assets/tehkanz80/common/pbaction.rom",
+     "canonical_output": "Assets/tehkanz80/common/pbaction.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pbaction.zip"
+     ],
+     "sha256": "7fd050939ebb837015b929a8e508556473d8e4e8b3fdb0a217ef397c19aec0d5",
+     "size": 639136
+    },
+    {
+     "title": "Pontoon",
+     "output": "Assets/tehkanz80/common/ponttehk.rom",
+     "canonical_output": "Assets/tehkanz80/common/ponttehk.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ponttehk.zip"
+     ],
+     "sha256": "c99066553e36db7ff4390ff5c63c492a4295c9216a4b9531f66e287782c88843",
+     "size": 263072
+    },
+    {
+     "title": "Rygar",
+     "output": "Assets/tehkanz80/common/rygar.rom",
+     "canonical_output": "Assets/tehkanz80/common/rygar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rygar.zip"
+     ],
+     "sha256": "867fdf231e227cb3d4a1db39d9ee1880271bc6810fc1ba59eefa62ddac7508dc",
+     "size": 1015968
+    },
+    {
+     "title": "Senjyo",
+     "output": "Assets/tehkanz80/common/senjyo.rom",
+     "canonical_output": "Assets/tehkanz80/common/senjyo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "senjyo.zip"
+     ],
+     "sha256": "9c6233a6c2b70cc9739e16a57eb4c937efdcd15bcdcbb1701e799796c96af27e",
+     "size": 639136
+    },
+    {
+     "title": "Silk Worm",
+     "output": "Assets/tehkanz80/common/silkworm.rom",
+     "canonical_output": "Assets/tehkanz80/common/silkworm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "silkworm.zip"
+     ],
+     "sha256": "8d249d36820e87ac6aadcb014ef9dac6f78a062ec01a3291482faaba25a3b885",
+     "size": 1458336
+    },
+    {
+     "title": "Solomon's Key",
+     "output": "Assets/tehkanz80/common/solomon.rom",
+     "canonical_output": "Assets/tehkanz80/common/solomon.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "solomon.zip"
+     ],
+     "sha256": "2ad4e61ffb47f8a0c0474a1bed54f07ad3044ff0c79df08dae6e757f103b1920",
+     "size": 721056
+    },
+    {
+     "title": "Star Force",
+     "output": "Assets/tehkanz80/common/starforc.rom",
+     "canonical_output": "Assets/tehkanz80/common/starforc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "starforc.zip"
+     ],
+     "sha256": "7ced351a3210538ad8024bfc4ea05e87bce55da05f07c6383526b17135137c4c",
+     "size": 647328
+    },
+    {
+     "title": "Tecmo World Cup '90",
+     "output": "Assets/tehkanz80/common/twcup90.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90.zip",
+      "ym2608.zip"
+     ],
+     "sha256": "b0b48ece5e97577ea69d6d4bf2bd63b084fdf9e90613b7d708e30d873747b03f",
+     "size": 1974432
+    },
+    {
+     "title": "Tee'd Off",
+     "output": "Assets/tehkanz80/common/teedoff.rom",
+     "canonical_output": "Assets/tehkanz80/common/teedoff.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "teedoff.zip"
+     ],
+     "sha256": "302550767c72d7506529870b824b40abb6cb67d69ab97dd47aa0a44589177f90",
+     "size": 704672
+    },
+    {
+     "title": "Tehkan World Cup",
+     "output": "Assets/tehkanz80/common/tehkanwc.rom",
+     "canonical_output": "Assets/tehkanz80/common/tehkanwc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tehkanwc.zip"
+     ],
+     "sha256": "cf9a270f39aa51979111bf1bf1d0cf80ffd00c4ed47edc2194602080093e0b65",
+     "size": 704672
+    },
+    {
+     "title": "Back Fire (Tecmo, Bootleg)",
+     "output": "Assets/tehkanz80/common/backfirtb.rom",
+     "canonical_output": "Assets/tehkanz80/common/backfirtb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "backfirtb.zip",
+      "backfirt.zip"
+     ],
+     "sha256": "7148174fb294e352e77a75d6262c6f28c1564b9fcfc4d4180888b81ea34936bf",
+     "size": 1392800
+    },
+    {
+     "title": "Bomb Jack (Bootleg)",
+     "output": "Assets/tehkanz80/common/bombjackbl.rom",
+     "canonical_output": "Assets/tehkanz80/common/bombjackbl.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bombjackbl.zip",
+      "bombjack.zip"
+     ],
+     "sha256": "32783decc172677a0ed251342d44c0d85b867718fd1f5d3fb265cdd88990a98e",
+     "size": 594080
+    },
+    {
+     "title": "Bomb Jack (Earlier)",
+     "output": "Assets/tehkanz80/common/bombjack2.rom",
+     "canonical_output": "Assets/tehkanz80/common/bombjack2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bombjack2.zip",
+      "bombjack.zip"
+     ],
+     "sha256": "8a933e05cf8f0844223cd7661d9ad5f62d10b7fd1147ae0bda22a11a814b99b8",
+     "size": 594080
+    },
+    {
+     "title": "Bomb Jack (Tecfri, Spain)",
+     "output": "Assets/tehkanz80/common/bombjackt.rom",
+     "canonical_output": "Assets/tehkanz80/common/bombjackt.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bombjackt.zip",
+      "bombjack.zip"
+     ],
+     "sha256": "890d5568a119674f380e21feb76592cfd39ef7caf6166ee112cd3a4aba8ccebd",
+     "size": 606368
+    },
+    {
+     "title": "Calorie Kun Vs Moguranian (Bootleg)",
+     "output": "Assets/tehkanz80/common/calorieb.rom",
+     "canonical_output": "Assets/tehkanz80/common/calorieb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "calorieb.zip",
+      "calorie.zip"
+     ],
+     "sha256": "25a784e578fa7a3107a55a831168549f6a511ab5cc59790c247b2012cbb3a2dc",
+     "size": 655520
+    },
+    {
+     "title": "Gemini Wing (Bootleg)",
+     "output": "Assets/tehkanz80/common/geminib.rom",
+     "canonical_output": "Assets/tehkanz80/common/geminib.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "geminib.zip",
+      "gemini.zip"
+     ],
+     "sha256": "e13b5b7fff9e3a6924e5d24282cd875a71eec85f3b5ba580860c3e3d7e2284fd",
+     "size": 1425568
+    },
+    {
+     "title": "Gemini Wing (Japan)",
+     "output": "Assets/tehkanz80/common/geminij.rom",
+     "canonical_output": "Assets/tehkanz80/common/geminij.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "geminij.zip",
+      "gemini.zip"
+     ],
+     "sha256": "01d225126cbc56e126b08b4025a43c185e299f2409603fa2f40b84bb7d09e0c2",
+     "size": 1458336
+    },
+    {
+     "title": "All American Football (Tecmo, Japan)",
+     "output": "Assets/tehkanz80/common/aafootb.rom",
+     "canonical_output": "Assets/tehkanz80/common/aafootb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "aafootb.zip",
+      "gridiron.zip"
+     ],
+     "sha256": "911495e3d56a49aee168bb246a4dc9ad5fd394dcf25053ab0159ee382f2347e3",
+     "size": 655520
+    },
+    {
+     "title": "Lovely Cards (Encrypted)",
+     "output": "Assets/tehkanz80/common/lvcardsa.rom",
+     "canonical_output": "Assets/tehkanz80/common/lvcardsa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lvcardsa.zip",
+      "lvcards.zip"
+     ],
+     "sha256": "c85f99e0a916ff194755954b3d2b19fa3f80bb99d2aad31fc11c41613f53c9b1",
+     "size": 263072
+    },
+    {
+     "title": "Lovely Poker",
+     "output": "Assets/tehkanz80/common/lvpoker.rom",
+     "canonical_output": "Assets/tehkanz80/common/lvpoker.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "lvpoker.zip",
+      "lvcards.zip"
+     ],
+     "sha256": "f2036152386d52aac2e2573f3899a0ac570ed94343d1fcbff46d97628efebbe4",
+     "size": 263072
+    },
+    {
+     "title": "Pinball Action (Set 2, Encrypted)",
+     "output": "Assets/tehkanz80/common/pbaction2.rom",
+     "canonical_output": "Assets/tehkanz80/common/pbaction2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pbaction2.zip",
+      "pbaction.zip"
+     ],
+     "sha256": "c3de341ead2fad3a6265f143f22a43bafda76781f5da7eb347b5db886ea03322",
+     "size": 639136
+    },
+    {
+     "title": "Pinball Action (Set 3, Encrypted)",
+     "output": "Assets/tehkanz80/common/pbaction3.rom",
+     "canonical_output": "Assets/tehkanz80/common/pbaction3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pbaction3.zip",
+      "pbaction.zip"
+     ],
+     "sha256": "d5e218b40ab95e0bc467093339211e7232c8bf286b2e3ad17e48eca4a0365e6a",
+     "size": 639136
+    },
+    {
+     "title": "Pinball Action (Set 4, Encrypted)",
+     "output": "Assets/tehkanz80/common/pbaction4.rom",
+     "canonical_output": "Assets/tehkanz80/common/pbaction4.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pbaction4.zip",
+      "pbaction.zip"
+     ],
+     "sha256": "abab630ca037500b4ff0cd84f2b79ef67a12d388bae836691dbb9ace19468a3c",
+     "size": 639136
+    },
+    {
+     "title": "Pinball Action (Tecfri, With External Display)",
+     "output": "Assets/tehkanz80/common/pbactiont.rom",
+     "canonical_output": "Assets/tehkanz80/common/pbactiont.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pbactiont.zip",
+      "pbaction.zip"
+     ],
+     "sha256": "ac32fd6a2d4c10bb760ba7d2e1863289924427f261a7c8341f881617ed00d007",
+     "size": 639136
+    },
+    {
+     "title": "Pinball Action (Tecfri, Without External Display)",
+     "output": "Assets/tehkanz80/common/pbactiont2.rom",
+     "canonical_output": "Assets/tehkanz80/common/pbactiont2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pbactiont2.zip",
+      "pbaction.zip"
+     ],
+     "sha256": "7269d1f83b2cab203597bfb693374d61eaf3755a59fe15533f08ed12a5d54c30",
+     "size": 639136
+    },
+    {
+     "title": "Pac-Man (Bootleg On World Cup '90 Hardware)",
+     "output": "Assets/tehkanz80/common/pac90.rom",
+     "canonical_output": "Assets/tehkanz80/common/pac90.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pac90.zip",
+      "puckman.zip",
+      "ym2608.zip"
+     ],
+     "sha256": "0dd723505b316b35d67748ee4d35edf75ee76b29fea154f0a97426034a2be8c0",
+     "size": 958624
+    },
+    {
+     "title": "Argus No Senshi (Japan Set 1)",
+     "output": "Assets/tehkanz80/common/rygarj.rom",
+     "canonical_output": "Assets/tehkanz80/common/rygarj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rygarj.zip",
+      "rygar.zip"
+     ],
+     "sha256": "ae3768e1f72550559335bdb81992a52ac44fb76ed2befeecb19eed3db71e7c14",
+     "size": 1015968
+    },
+    {
+     "title": "Argus No Senshi (Japan Set 2)",
+     "output": "Assets/tehkanz80/common/rygarj2.rom",
+     "canonical_output": "Assets/tehkanz80/common/rygarj2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rygarj2.zip",
+      "rygar.zip"
+     ],
+     "sha256": "be028724875e38bdc8c70c768263923944c4c71b1abfb7e94fdd53c050ef9454",
+     "size": 1015968
+    },
+    {
+     "title": "Rygar (US Set 2)",
+     "output": "Assets/tehkanz80/common/rygar2.rom",
+     "canonical_output": "Assets/tehkanz80/common/rygar2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rygar2.zip",
+      "rygar.zip"
+     ],
+     "sha256": "c166aa28e97e684000fe6dc5e5c61cfceb6e37d402b1877d884b10e0ef06f1b2",
+     "size": 1015968
+    },
+    {
+     "title": "Rygar (US Set 3 Old Version)",
+     "output": "Assets/tehkanz80/common/rygar3.rom",
+     "canonical_output": "Assets/tehkanz80/common/rygar3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rygar3.zip",
+      "rygar.zip"
+     ],
+     "sha256": "62642616f457ea8e0a346e6e012c92c18c8da2d4a59b8d19d6e8087929a2e9eb",
+     "size": 1015968
+    },
+    {
+     "title": "Silk Worm (Bootleg, Set 1)",
+     "output": "Assets/tehkanz80/common/silkwormb.rom",
+     "canonical_output": "Assets/tehkanz80/common/silkwormb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "silkwormb.zip",
+      "silkworm.zip"
+     ],
+     "sha256": "7ce00ec9302dadc1e24fd4d398312bbbdb897a384b140f81f992cb0b5cb37397",
+     "size": 1392800
+    },
+    {
+     "title": "Silk Worm (Bootleg, Set 2)",
+     "output": "Assets/tehkanz80/common/silkwormb2.rom",
+     "canonical_output": "Assets/tehkanz80/common/silkwormb2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "silkwormb2.zip",
+      "silkworm.zip"
+     ],
+     "sha256": "2f4caab22a3a8f9d4085d95870c9e935b3af6413e5164050266deeb2a2c66e27",
+     "size": 1392800
+    },
+    {
+     "title": "Silk Worm (Japan)",
+     "output": "Assets/tehkanz80/common/silkwormj.rom",
+     "canonical_output": "Assets/tehkanz80/common/silkwormj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "silkwormj.zip",
+      "silkworm.zip"
+     ],
+     "sha256": "a17bafa294874b845f8b4368189dc93f7845841a73003559e6743cca2625c957",
+     "size": 1458336
+    },
+    {
+     "title": "Silk Worm (Prototype)",
+     "output": "Assets/tehkanz80/common/silkwormp.rom",
+     "canonical_output": "Assets/tehkanz80/common/silkwormp.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "silkwormp.zip",
+      "silkworm.zip"
+     ],
+     "sha256": "7b031313694c011f534f3f2822a8dd43a8c17140a508d1bb47ad767aee982c4e",
+     "size": 1425568
+    },
+    {
+     "title": "Solomon No Kagi (Japan)",
+     "output": "Assets/tehkanz80/common/solomonj.rom",
+     "canonical_output": "Assets/tehkanz80/common/solomonj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "solomonj.zip",
+      "solomon.zip"
+     ],
+     "sha256": "9428e6e1bc7a41d1be1c144fbf71df19e536d11c60ec6ea8f6530abe0e8675d1",
+     "size": 721056
+    },
+    {
+     "title": "Mega Force (US)",
+     "output": "Assets/tehkanz80/common/megaforcu.rom",
+     "canonical_output": "Assets/tehkanz80/common/megaforcu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "megaforcu.zip",
+      "starforc.zip"
+     ],
+     "sha256": "ef2981c244d580e7b3d9dbb1229cdcda65aa56d27f573236a635424e8c5995e2",
+     "size": 647328
+    },
+    {
+     "title": "Mega Force (World)",
+     "output": "Assets/tehkanz80/common/megaforc.rom",
+     "canonical_output": "Assets/tehkanz80/common/megaforc.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "megaforc.zip",
+      "starforc.zip"
+     ],
+     "sha256": "c567a3cedb01d111711509a0a91935f668fd9cf7803d7a4db07153604554b79d",
+     "size": 647328
+    },
+    {
+     "title": "Star Force (Encrypted, Bootleg)",
+     "output": "Assets/tehkanz80/common/starforcb.rom",
+     "canonical_output": "Assets/tehkanz80/common/starforcb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "starforcb.zip",
+      "starforc.zip"
+     ],
+     "sha256": "eeed48e8dcea06c5dde649da9df2b2fecdb267f4c28d36db96edfa052e83e30e",
+     "size": 647328
+    },
+    {
+     "title": "Star Force (Encrypted, Set 1)",
+     "output": "Assets/tehkanz80/common/starforce.rom",
+     "canonical_output": "Assets/tehkanz80/common/starforce.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "starforce.zip",
+      "starforc.zip"
+     ],
+     "sha256": "47da48f74a7a199fb9c7759275d8acc4a6199989026f4efd6d59a685a0c7cce9",
+     "size": 647328
+    },
+    {
+     "title": "Star Force (Encrypted, Set 2)",
+     "output": "Assets/tehkanz80/common/starforca.rom",
+     "canonical_output": "Assets/tehkanz80/common/starforca.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "starforca.zip",
+      "starforc.zip"
+     ],
+     "sha256": "24ac52756f7f92ea2113b12c3af4e01d020a8209fd72e19b9d3feb09ce118c98",
+     "size": 659616
+    },
+    {
+     "title": "Euro League (Gaelco Bootleg, Modular System)",
+     "output": "Assets/tehkanz80/common/eurogael.rom",
+     "canonical_output": "Assets/tehkanz80/common/eurogael.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "eurogael.zip",
+      "twcup90.zip"
+     ],
+     "sha256": "c45cb2bdb6e4e99de32fdf0de1e5163c872fe3136899894d71994048b2ee34be",
+     "size": 1900704
+    },
+    {
+     "title": "Euro League (Italian Hack Of Tecmo World Cup '90, Set 1)",
+     "output": "Assets/tehkanz80/common/twcup90b1.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90b1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90b1.zip",
+      "twcup90.zip"
+     ],
+     "sha256": "449aa141ba8d2f338e3a67937513f4e1cd8a5731627646c4f8bf021a47e84246",
+     "size": 1835168
+    },
+    {
+     "title": "Euro League (Italian Hack Of Tecmo World Cup '90, Set 2)",
+     "output": "Assets/tehkanz80/common/twcup90ba.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90ba.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90ba.zip",
+      "twcup90.zip"
+     ],
+     "sha256": "9408dececfad918c388a8c00a199d5f806bd98c6fc1718ac56ecea8ef2d705da",
+     "size": 1835168
+    },
+    {
+     "title": "Euro League (Italian Hack Of Tecmo World Cup '90, Set 3)",
+     "output": "Assets/tehkanz80/common/twcup90b3.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90b3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90b3.zip",
+      "twcup90.zip"
+     ],
+     "sha256": "13f981bd906d38202b65d48ba0c2f97310a5725c6ee7c6af2675bd563f9ecd4a",
+     "size": 1835168
+    },
+    {
+     "title": "Tecmo World Cup '90 (Europe Set 1)",
+     "output": "Assets/tehkanz80/common/twcup90a.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90a.zip",
+      "twcup90.zip",
+      "ym2608.zip"
+     ],
+     "sha256": "4e82766acae5ebc95bb1e7026bd045dada5553ee24d6de331d884367c09d6f30",
+     "size": 1974432
+    },
+    {
+     "title": "Tecmo World Cup '90 (Europe Set 2)",
+     "output": "Assets/tehkanz80/common/twcup90b.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90b.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90b.zip",
+      "twcup90.zip",
+      "ym2608.zip"
+     ],
+     "sha256": "8126cc9d29364bfd22ba399db016ac3ed88fa41b0fed7f95d5e4afe480617868",
+     "size": 1974432
+    },
+    {
+     "title": "Tecmo World Cup '90 (Europe Set 3)",
+     "output": "Assets/tehkanz80/common/twcup90c.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90c.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90c.zip",
+      "twcup90.zip",
+      "ym2608.zip"
+     ],
+     "sha256": "860daf301802215ddf77c4ecf69a0f0716b0f397fea75b051c241ffa32567ef7",
+     "size": 1974432
+    },
+    {
+     "title": "Tecmo World Cup '90 (Trackball Set 1)",
+     "output": "Assets/tehkanz80/common/twcup90t.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90t.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90t.zip",
+      "twcup90.zip",
+      "ym2608.zip"
+     ],
+     "sha256": "7481d705dab25f238028b1223c7fb1c0e889c5555f62b2daa936f27e7981b060",
+     "size": 1974432
+    },
+    {
+     "title": "World Cup '90 (European Hack, Different Title)",
+     "output": "Assets/tehkanz80/common/twcup90bb.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90bb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90bb.zip",
+      "twcup90.zip"
+     ],
+     "sha256": "7b0669593dfec2000a397faa503b4fa6d72211b64a40953cb26232f5bd30c36a",
+     "size": 1835168
+    },
+    {
+     "title": "Worldcup '90 (Hack)",
+     "output": "Assets/tehkanz80/common/twcup90b2.rom",
+     "canonical_output": "Assets/tehkanz80/common/twcup90b2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "twcup90b2.zip",
+      "twcup90.zip"
+     ],
+     "sha256": "525a7376baa75af7b5b70233c1201e2ecb72ea2094b0bba1da00c228249fda6c",
+     "size": 1802400
+    },
+    {
+     "title": "Tee'd Off (Japan)",
+     "output": "Assets/tehkanz80/common/teedoffj.rom",
+     "canonical_output": "Assets/tehkanz80/common/teedoffj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "teedoffj.zip",
+      "teedoff.zip"
+     ],
+     "sha256": "4e49f1cef04d123971fbb736281b1bc6d1db0b08e20b4b72a68f687de5c193da",
+     "size": 704672
+    },
+    {
+     "title": "Tehkan World Cup (1986 Year Hack)",
+     "output": "Assets/tehkanz80/common/tehkanwch.rom",
+     "canonical_output": "Assets/tehkanz80/common/tehkanwch.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tehkanwch.zip",
+      "tehkanwc.zip"
+     ],
+     "sha256": "e8d36668eee8447a3963cae15f48223e2e5c9c865ccd1799c748348b52829584",
+     "size": 704672
+    },
+    {
+     "title": "Tehkan World Cup (Set 2, Bootleg)",
+     "output": "Assets/tehkanz80/common/tehkanwcb.rom",
+     "canonical_output": "Assets/tehkanz80/common/tehkanwcb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tehkanwcb.zip",
+      "tehkanwc.zip"
+     ],
+     "sha256": "de82ec09962f92bb04dc3b27221176d9448885b16facac69b6f9b0be6d838d4a",
+     "size": 704672
+    },
+    {
+     "title": "Tehkan World Cup (Set 4, Earlier)",
+     "output": "Assets/tehkanz80/common/tehkanwcd.rom",
+     "canonical_output": "Assets/tehkanz80/common/tehkanwcd.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "tehkanwcd.zip",
+      "tehkanwc.zip"
+     ],
+     "sha256": "344e6e857ef2495693edb765c91d2cf782d95232dfa3c181b8c5e1e309681b7a",
+     "size": 704672
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Tehkan / Tecmo",
+   "description": "Bomb Jack, Star Force, Rygar, Silk Worm and more Tehkan / Tecmo boards in one Pocket multicore. 61 selectable sets.",
+   "artwork_sha256": "6ccd2a10d08a879db720e52cafbf60f4352a61e17f4311e7df082e6e6334f35d",
+   "artwork_size": 295902,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/tehkanz80-6ccd2a10d08a879d.jpg"
+  },
+  {
    "id": "the_berlin_wall",
    "title": "The Berlin Wall",
    "version": "1.0.0",
@@ -38614,7 +40063,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T14:53:59.191336+00:00",
+ "generated_at": "2026-12-30T17:00:52.192656+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

@@ -28,5 +28,9 @@
   "permissions": "Upstream by RodimusFVC, permissive licence in source header; permission to BAZSET confirmed by the owner.",
   "not_done": [
     "Golden Rule 63 evidence gate"
-  ]
+  ],
+  "public_core_commit": "8a0e1652b186403d469a90f68d1b7af85c081124",
+  "manager_adapter_sha256": "c77945c8fb53a84320b29abf39a7d60b9c25554e622b902e14ef163fdb4cb2bc",
+  "manager_install_test": "61 of 61 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }
