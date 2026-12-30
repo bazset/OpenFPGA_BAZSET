@@ -1,0 +1,12 @@
+Seibu SPI Multicore for Analogue Pocket - licences and credits
+
+- Arcade-SeibuSPI_MiSTer by zakk4223: GPL v3 (see the repository STATUS.md and file headers).
+  https://github.com/zakk4223/Arcade-SeibuSPI_MiSTer
+- z386 CPU by nand2mario: Apache License 2.0 for its SystemVerilog, Python and Markdown files.
+  https://github.com/nand2mario/z386
+  The recovered Intel 386 microcode image used by z386 is NOT covered by that licence or by the GPL.
+- SDRAM controller by Sorgelig (GPL v3). tv80 by Guy Hutchison (MIT style, see file headers).
+- Hardware behaviour derived from MAME's Seibu SPI drivers.
+- Analogue Pocket port and ROM Builder: BAZSET.
+
+Modified source: https://github.com/bazset/OpenFPGA_BAZSET/tree/main/SeibuSPI/source

@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**74 released · 1 development / experimental · 75 total**
+**75 released · 1 development / experimental · 76 total**
 
 </div>
 
@@ -80,6 +80,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [Sega System 16](../Sega_System_16/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.366 ns worst setup slack); not every set individually verified; high scores are not saved; no DIP switch menu; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_16/SegaSystem16_Pocket.zip) |
 | [Sega System E Arcade Multi](../Sega_System_E/) | Released | 1.0.1 (P003) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip) |
 | [Sega VIC Dual](../Sega_VIC_Dual/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.110 ns worst slack); not every set individually verified on hardware; high scores are not saved; no DIP switch menu; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_VIC_Dual/SegaVICDual_Pocket.zip) |
+| [Seibu SPI Multicore](../SeibuSPI/) | Released | 1.0.0 | Vertical and horizontal | All five games owner-tested; timing passes (+0.414 ns worst setup slack); settings and high scores are not saved; no pause; Dock and player 2 not verified; E-Jan High School not included (no mahjong input) | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/SeibuSPI/SeibuSPI_Pocket.zip) |
 | [Seicross Arcade Multi](../Seicross/) | Released | 1.0.2 (P001) | Horizontal and vertical | Five selectable sets including Sector Zone and Radical Radial (Japan); owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seicross/Seicross_Pocket.zip) |
 | [Seta 68K Arcade Collection](../Seta_68K/) | Released | 1.0.1 (P069R) | Mixed horizontal/vertical | Timing closed; owner-tested Pocket; Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Seta_68K/Seta_68K_Arcade_Collection_Pocket.zip) |
 | [SNK 68K](../SNK68/) | Released | 1.0.0 | Horizontal and vertical | All games owner-tested; timing passes; high scores are not saved; DIP switches are fixed at the arcade factory defaults; rotary control is on L and R; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/SNK68/SNK68_Pocket.zip) |
@@ -175,6 +176,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [Sega System 16](../Sega_System_16/) | 174 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_16/BAZSET_SegaSystem16_ROM_Builder.exe) · [MRAs](../Sega_System_16/mra/README.md) | Assets/segas16/common/ |
 | [Sega System E Arcade Multi](../Sega_System_E/) |fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip, astrofl.zip | [Guide](../Sega_System_E/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Sega VIC Dual](../Sega_VIC_Dual/) | 58 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_VIC_Dual/BAZSET_SegaVICDual_ROM_Builder.exe) - [MRAs](../Sega_VIC_Dual/mra/README.md) | Assets/vicdual/common/ |
+| [Seibu SPI Multicore](../SeibuSPI/) | 5 games, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/SeibuSPI/BAZSET_SeibuSPI_ROM_Builder.exe) | Assets/seibuspi/common/ |
 | [Seicross Arcade Multi](../Seicross/) |seicross.zip, friskyt.zip, radrad.zip, sectrzon.zip, radradj.zip | [Guide](../Seicross/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |
 | [Seta 68K Arcade Collection](../Seta_68K/) | 27 primary MAME sets; [game list](../Seta_68K/#planned-game-targets) | [Controls](../Seta_68K/#play-controls) | [ROM Builder and MRA](../Seta_68K/mra/) |
 | [SNK 68K](../SNK68/) | 15 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/SNK68/BAZSET_SNK68_ROM_Builder.exe) - [MRAs](../SNK68/mra/README.md) | Assets/snk68/common/ |

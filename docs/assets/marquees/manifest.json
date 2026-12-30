@@ -1306,5 +1306,24 @@
   "packaging_source": "Sega_VIC_Dual/artwork/sega_vic_dual.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "seibuspi",
+  "name": "Seibu SPI Multicore",
+  "kind": "Multicore banner supplied by the owner, converted to grayscale on black",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/seibuspi/marquee-color.jpg",
+  "sha256": "d3d111f0a46851ba019370c562cf4823d6b73c5c78b0bdfdbbaf041b87637148",
+  "core_directory": "SeibuSPI",
+  "published_package": "SeibuSPI/SeibuSPI_Pocket.zip",
+  "platform_image": "Platforms/_images/seibuspi.bin",
+  "artwork_bin_sha256": "eeebb5fc67699f248b14fa392a69b2cd34b698c7cde7f516412489a0c0fb2f5b",
+  "new_zip_sha256": "72a1f696b6c0c06a888786d484056c45c19af2e0866274a1e93b5ba040406d62",
+  "new_zip_bytes": 1061527,
+  "bitstream_sha256": {
+   "Cores/bazset.SeibuSPI/seibuspi.rbf_r": "32d86871db3dadead181308026678d91c7c715ade429b134e7439647e0c6530c"
+  },
+  "packaging_source": "SeibuSPI/artwork/seibuspi.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

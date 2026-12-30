@@ -49,6 +49,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Mach Breakers](../Mach_Breakers/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.1 ZIP |
 | [Diver Boy](../Diver_Boy/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Seibu SPI Multicore](../SeibuSPI/mra/README.md) | 0 | Not representable as MRA (decrypted layout); use the ROM Builder |
 | [Sega VIC Dual](../Sega_VIC_Dual/mra/README.md) | 58 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
 | [Xexex](../Xexex/mra/README.md) | 4 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Atari 68K Multicore](../Atari68K/mra/README.md) | 93 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |

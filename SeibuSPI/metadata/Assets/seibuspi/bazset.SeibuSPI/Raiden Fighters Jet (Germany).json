@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "rfjet.rom"
+      }
+    ],
+    "memory_writes": [
+      {
+        "address": "0x50000000",
+        "data": "0x00000015"
+      }
+    ]
+  }
+}

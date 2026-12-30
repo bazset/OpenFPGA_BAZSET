@@ -1,0 +1,64 @@
+{
+ "game": "Seibu SPI",
+ "publisher": "Seibu Kaihatsu",
+ "core_version": "1.0.0",
+ "mame_version": "0.2xx",
+ "asset_directory": "Assets/seibuspi/common",
+ "variants": [
+  {
+   "title": "Raiden Fighters (Germany)",
+   "output": "rdft.rom",
+   "archives": [
+    "rdft.zip"
+   ],
+   "config": "11FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF4D172000FCFF3F0001",
+   "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"rdft.zip\" md5=\"none\">\n        \n        <part name=\"raiden-fi_prg0_121196.u0211\" crc=\"adcb5dbc\" />\n        <part name=\"raiden-fi_prg1_121196.u0212\" crc=\"60c5b92e\" />\n        <part name=\"raiden-fi_prg2_121196.u0210\" crc=\"44b86db5\" />\n        <part name=\"raiden-fi_prg3_121196.u029\" crc=\"e70727ce\" />\n\n        \n        <part name=\"seibu_5.u0423\" crc=\"8f8d4e14\" />\n        <part name=\"seibu_6.u0424\" crc=\"6ac64968\" />\n        <part name=\"seibu_7.u048\" crc=\"4d87e1ea\" />\n\n        \n        <part name=\"gun_dogs_bg1-d.u0415\" crc=\"6a68054c\" />\n        <part name=\"gun_dogs_bg1-p.u0410\" crc=\"3400794a\" />\n        <part name=\"gun_dogs_bg2-d.u0424\" crc=\"61cd2991\" />\n        <part name=\"gun_dogs_bg2-p.u049\" crc=\"502d5799\" />\n\n        \n        <part name=\"gun_dogs_obj-1.u0322\" crc=\"59d86c99\" />\n        <part name=\"gun_dogs_obj-2.u0324\" crc=\"1ceb0b6f\" />\n        <part name=\"gun_dogs_obj-3.u0323\" crc=\"36e93234\" />\n\n        \n        <part name=\"gun_dogs_pcm.u0217\" crc=\"31253ad7\" />\n        <part name=\"seibu_8.u0216\" crc=\"f88cb6e4\" />\n\n        \n        <part name=\"flash0_blank_region80.u1053\" crc=\"e2adaff5\" />\n        <part repeat=\"0x100000\">FF</part>\n    </rom>",
+   "size": 33554432,
+   "sha256": "debceebfc32290368ed227f86ddefb68faf98a926daa0eb9c0e0f346d19bf7a5"
+  },
+  {
+   "title": "Raiden Fighters 2 - Operation Hell Dive (Germany)",
+   "output": "rdft2.rom",
+   "archives": [
+    "rdft2.zip"
+   ],
+   "config": "13FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF551B2000FCFF3F0002",
+   "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"rdft2.zip\" md5=\"none\">\n        \n        <part name=\"prg0.tun\" crc=\"3cb3fdca\" />\n        <part name=\"prg1.bin\" crc=\"cab55d88\" />\n        <part name=\"prg2.bin\" crc=\"83758b0e\" />\n        <part name=\"prg3.bin\" crc=\"084fb5e4\" />\n\n        \n        <part name=\"fix0.u0524\" crc=\"6fdf4cf6\" />\n        <part name=\"fix1.u0518\" crc=\"69b7899b\" />\n        <part name=\"fixp.u0514\" crc=\"99a5fece\" />\n\n        \n        <part name=\"bg-1d.u0535\" crc=\"6143f576\" />\n        <part name=\"bg-1p.u0537\" crc=\"55e64ef7\" />\n        <part name=\"bg-2d.u0536\" crc=\"c607a444\" />\n        <part name=\"bg-2p.u0538\" crc=\"f0830248\" />\n\n        \n        <part name=\"obj3.u0434\" crc=\"e08f42dc\" />\n        <part name=\"obj3b.u0433\" crc=\"1b6a523c\" />\n        <part name=\"obj2.u0431\" crc=\"7aeadd8e\" />\n        <part name=\"obj2b.u0432\" crc=\"5d790a5d\" />\n        <part name=\"obj1.u0429\" crc=\"c2c50f02\" />\n        <part name=\"obj1b.u0430\" crc=\"5259321f\" />\n\n        \n        <part name=\"pcm.u0217\" crc=\"2edc30b5\" />\n        <part name=\"sound1.u0222\" crc=\"b7bd3703\" />\n\n        \n        <part name=\"flash0_blank_region80.u1053\" crc=\"e2adaff5\" />\n        <part repeat=\"0x100000\">FF</part>\n    </rom>",
+   "size": 39845888,
+   "sha256": "92d5856440baf35398524344ab24fb7ab75fef709d54a9dcdf6eb7185c11ef2e"
+  },
+  {
+   "title": "Raiden Fighters Jet (Germany)",
+   "output": "rfjet.rom",
+   "archives": [
+    "rfjet.zip"
+   ],
+   "config": "15FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF97352000FCFF3F0002",
+   "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"rfjet.zip\" md5=\"none\">\n        \n        <part name=\"prg0.u0211\" crc=\"e5a3b304\" />\n        <part name=\"prg1.u0212\" crc=\"395e6da7\" />\n        <part name=\"prg2.u0221\" crc=\"82f7a57e\" />\n        <part name=\"prg3.u0220\" crc=\"cbdf100d\" />\n\n        \n        <part name=\"fix0.u0524\" crc=\"8bc080be\" />\n        <part name=\"fix1.u0518\" crc=\"bded85e7\" />\n        <part name=\"fixp.u0514\" crc=\"015d0748\" />\n\n        \n        <part name=\"bg-1d.u0543\" crc=\"edfd96da\" />\n        <part name=\"bg-1p.u0544\" crc=\"a4cc4631\" />\n        <part name=\"bg-2d.u0545\" crc=\"731fbb59\" />\n        <part name=\"bg-2p.u0546\" crc=\"03652c25\" />\n\n        \n        <part name=\"obj-1.u0442\" crc=\"58a59896\" />\n        <part name=\"obj-2.u0443\" crc=\"a121d1e3\" />\n        <part name=\"obj-3.u0444\" crc=\"bc2c0c63\" />\n\n        \n        <part name=\"pcm-d.u0227\" crc=\"8ee3ff45\" />\n        <part name=\"sound1.u0222\" crc=\"d4fc3da1\" />\n\n        \n        <part name=\"flash0_blank_region80.u1053\" crc=\"e2adaff5\" />\n        <part repeat=\"0x100000\">FF</part>\n    </rom>",
+   "size": 46137344,
+   "sha256": "822e2445f26ea85c78ac556d8b556ed4cc062de4e82c08ceaf9395464c22af88"
+  },
+  {
+   "title": "Viper Phase 1 (New Version, World)",
+   "output": "viprp1.rom",
+   "archives": [
+    "viprp1.zip"
+   ],
+   "config": "17FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF60072000FCFF3F0000",
+   "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"viprp1.zip\" md5=\"none\">\n        \n        <part name=\"seibu1.211\" crc=\"e5caf4ff\" />\n        <part name=\"seibu2.212\" crc=\"688a998e\" />\n        <part name=\"seibu3.210\" crc=\"990fa76a\" />\n        <part name=\"seibu4.29\" crc=\"13e3e343\" />\n\n        \n        <part name=\"seibu5.u0413\" crc=\"5ece677c\" />\n        <part name=\"seibu6.u048\" crc=\"44844ef8\" />\n\n        \n        <part name=\"v_bg-11.415\" crc=\"6fc96736\" />\n        <part name=\"v_bg-12.415\" crc=\"d3c7281c\" />\n        <part name=\"v_bg-21.410\" crc=\"d65b4318\" />\n        <part name=\"v_bg-22.416\" crc=\"24a0a23a\" />\n\n        \n        <part name=\"v_obj-1.322\" crc=\"3be5b631\" />\n        <part name=\"v_obj-2.324\" crc=\"924153b4\" />\n        <part name=\"v_obj-3.323\" crc=\"e9fb9062\" />\n\n        \n        <part name=\"v_pcm.215\" crc=\"e3111b60\" />\n\n        \n        <part name=\"flash0_blank_regionbe.u1053\" crc=\"a4c181d0\" />\n        <part repeat=\"0x100000\">FF</part>\n    </rom>",
+   "size": 33554432,
+   "sha256": "21cd9439c1691ba2b9bab7cc2a5b05ab17d120982f88cb5167cbed282a796993"
+  },
+  {
+   "title": "Senkyu (Japan, newer)",
+   "output": "senkyu.rom",
+   "archives": [
+    "senkyu.zip"
+   ],
+   "config": "19FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF24233000FCFF3F0000",
+   "recipe": "<rom index=\"0\" address=\"0x30000000\" zip=\"senkyu.zip\" md5=\"none\">\n        \n        <part repeat=\"0x100000\">00</part>\n\n        \n        <part name=\"fb_1.211\" crc=\"20a3e5db\" />\n        <part name=\"fb_2.212\" crc=\"38e90619\" />\n        <part name=\"fb_3.210\" crc=\"226f0429\" />\n        <part name=\"fb_4.29\" crc=\"b46d66b7\" />\n\n        \n        <part name=\"fb_6.413\" crc=\"b57115c9\" />\n        <part name=\"fb_5.48\" crc=\"440a9ae3\" />\n\n        \n        <part name=\"fb_bg-1d.415\" crc=\"eae7a1fc\" />\n        <part name=\"fb_bg-1p.410\" crc=\"b46e774e\" />\n\n        \n        <part name=\"fb_obj-1.322\" crc=\"29f86f68\" />\n        <part name=\"fb_obj-2.324\" crc=\"c9e3130b\" />\n        <part name=\"fb_obj-3.323\" crc=\"f6c3bc49\" />\n\n        \n        <part name=\"fb_pcm-1.215\" crc=\"1d83891c\" />\n        <part name=\"fb_7.216\" crc=\"874d7b59\" />\n\n        \n        <part name=\"flash0_blank_region01.u1053\" crc=\"7ae7ab76\" />\n        <part repeat=\"0x100000\">FF</part>\n    </rom>",
+   "size": 33554432,
+   "sha256": "e587d02dab288669d7488dfb55f83b6fc5cebab481d92823f478aabb8e323528"
+  }
+ ]
+}

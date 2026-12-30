@@ -16,7 +16,7 @@ MARKER_START = "<!-- BAZSET_MAME_SCREENSHOTS_START -->"
 MARKER_END = "<!-- BAZSET_MAME_SCREENSHOTS_END -->"
 
 def core_slug(value):
-    aliases = {"Seta_68K": "seta_68k", "Toaplan68K": "toaplan68k"}
+    aliases = {"Seta_68K": "seta_68k", "Toaplan68K": "toaplan68k", "SeibuSPI": "seibuspi"}
     if value in aliases:
         return aliases[value]
     value = re.sub(r"([a-z0-9])([A-Z])", r"\1_\2", value)
@@ -48,6 +48,11 @@ def collect():
         ("Meikyu_Jima", "Meikyu Jima (Japan)", "kikcubic"),
         ("Toki", "Toki (World, set 1)", "toki"),
         ("Wizard_of_Wor", "Wizard of Wor", "wow"),
+        ("SeibuSPI", "Raiden Fighters (Germany)", "rdft"),
+        ("SeibuSPI", "Raiden Fighters 2 - Operation Hell Dive (Germany)", "rdft2"),
+        ("SeibuSPI", "Raiden Fighters Jet (Germany)", "rfjet"),
+        ("SeibuSPI", "Viper Phase 1 (New Version, World)", "viprp1"),
+        ("SeibuSPI", "Senkyu (Japan, newer)", "senkyu"),
         ("CPS3", "Street Fighter III: New Generation (Asia 970204, NO CD, BIOS set 1)", "sfiiin"),
         ("CPS3", "Red Earth (Asia 961121, NO CD)", "redearthn"),
         ("CPS3", "JoJo's Venture (Asia 990128, NO CD)", "jojon"),

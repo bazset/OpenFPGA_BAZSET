@@ -1,0 +1,18 @@
+{
+  "instance": {
+    "magic": "APF_VER_1",
+    "data_path": "",
+    "data_slots": [
+      {
+        "id": 1,
+        "filename": "rdft2.rom"
+      }
+    ],
+    "memory_writes": [
+      {
+        "address": "0x50000000",
+        "data": "0x00000013"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "build": "0.2.0-test3 bitstream",
+  "owner_hardware_result": "Owner: test3 works perfect, all five games (2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.SeibuSPI/seibuspi.rbf_r": "32d86871db3dadead181308026678d91c7c715ade429b134e7439647e0c6530c"
+  },
+  "bitstream_unchanged": true,
+  "zip_sha256": "72a1f696b6c0c06a888786d484056c45c19af2e0866274a1e93b5ba040406d62",
+  "zip_bytes": 1061527,
+  "builder_sha256": "cb8e9683e13c1b6de021de8fe5ead463cf57eddaf431802316676cb1a5dae6fa",
+  "rom_outputs_verified": 5,
+  "mra_sets": 0,
+  "mra_reason": "decrypted layout not representable",
+  "roms_in_zip": false,
+  "worst_setup_slack_ns": 0.414,
+  "permissions": "Core by zakk4223, GPL v3; z386 Apache 2.0 (code only, Intel microcode not covered). Owner directed release on 2026-12-30: public GitHub code may be used with credit to the developer.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "mappable Pause",
+    "Dock",
+    "player 2"
+  ]
+}
