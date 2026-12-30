@@ -25,5 +25,8 @@
     "Settings are fixed at the factory defaults",
     "Not every version checked in every stage"
   ],
-  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "public_core_commit": "2763de4bd365c0ddf4c180f66958942c95194eeb",
+  "manager_adapter_sha256": "86fac62221f485881b00a87485119b167ff4ea0cf6ae755e666df9603afb56bf",
+  "manager_install_test": "4 of 4 sets, isolated card folder, real local ROMs"
 }

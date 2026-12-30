@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "579ec91ac7e2db3c0b5a17e14b18381c17922632",
+ "revision": "2763de4bd365c0ddf4c180f66958942c95194eeb",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -42096,6 +42096,191 @@
    "first_release_at": "2026-12-14T01:21:34+00:00"
   },
   {
+   "id": "xexex",
+   "title": "Xexex",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/2763de4bd365c0ddf4c180f66958942c95194eeb/Xexex/Xexex_Pocket.zip",
+   "package_sha256": "f829dc1b3a52caa398e564ff7a5c50431f8bc0e2d584136b1fd572c0644239a0",
+   "package_size": 813190,
+   "core_ids": [
+    "bazset.Xexex"
+   ],
+   "platform_ids": [
+    "xexex"
+   ],
+   "files": [
+    {
+     "path": "Assets/xexex/bazset.Xexex/Orius (FF ver UAA).json",
+     "sha256": "7b1616d06ad6ec666ffdfff98a94e32c6cc75880c7c02011bea7b547595e2e5c",
+     "size": 251
+    },
+    {
+     "path": "Assets/xexex/bazset.Xexex/Orius (FF ver UAA).mra",
+     "sha256": "9fe7a8327b410305c91118d444f6bb720e6b23c994fb5f082d43e07fefedde5e",
+     "size": 1385
+    },
+    {
+     "path": "Assets/xexex/bazset.Xexex/Xexex (FF ver AAA).json",
+     "sha256": "f8dd9375f5a42ce33ec6806c0a4afd9f26d02a86b865bb7f73e2320ea5ec1c7a",
+     "size": 253
+    },
+    {
+     "path": "Assets/xexex/bazset.Xexex/Xexex (FF ver AAA).mra",
+     "sha256": "270d73833ab855449f1dc8e8f09691599ad0eaf1b8654249d8e072b322e4ffde",
+     "size": 1387
+    },
+    {
+     "path": "Assets/xexex/bazset.Xexex/Xexex (FF ver EAA).json",
+     "sha256": "249d364b4ceff1f5e3b375b4c294771ae2b90ef838dc823e27b535cdbf214393",
+     "size": 251
+    },
+    {
+     "path": "Assets/xexex/bazset.Xexex/Xexex (FF ver EAA).mra",
+     "sha256": "aeeb80efb5c0757fe14e23718818be0b2015267e7c4cc33340295f620117ad88",
+     "size": 1375
+    },
+    {
+     "path": "Assets/xexex/bazset.Xexex/Xexex (FF ver JAA).json",
+     "sha256": "c366731b7ab220958c629155b84e4b4db01a4ee6bdfe38ed261acf30d7368d48",
+     "size": 253
+    },
+    {
+     "path": "Assets/xexex/bazset.Xexex/Xexex (FF ver JAA).mra",
+     "sha256": "e9a88f4f8305af443507cc70e59e02ffbff5de9adb6cce4a4e07477999434540",
+     "size": 1387
+    },
+    {
+     "path": "Assets/xexex/common/README.txt",
+     "sha256": "52b268c8ba1db1372f34aa69f7489120fb0136953489b3775adc6ed61e46b774",
+     "size": 81
+    },
+    {
+     "path": "Cores/bazset.Xexex/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Xexex/core.json",
+     "sha256": "312a9bf1796d48d119f95d5dba7bad615612142b1142f580b4bd3a51ce8a21ce",
+     "size": 756
+    },
+    {
+     "path": "Cores/bazset.Xexex/data.json",
+     "sha256": "d481e5fcd45a2f3c496d6b569d36d0b34e23d7e31dbcd461d4d73e0108f9620c",
+     "size": 826
+    },
+    {
+     "path": "Cores/bazset.Xexex/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Xexex/info.txt",
+     "sha256": "6ee8ff1d9080c908d3a76152b75445388d9c7ebbfdf620056e12270b66627f25",
+     "size": 112
+    },
+    {
+     "path": "Cores/bazset.Xexex/input.json",
+     "sha256": "9f319044838995f9592a5a9da872a8fa9175406ee5f843af1b0c5fd1b0eb7409",
+     "size": 578
+    },
+    {
+     "path": "Cores/bazset.Xexex/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Xexex/licenses/LICENSE.txt",
+     "sha256": "a54257090c279e2c9deca3099ee6a1ae5f96484bc4ddedb9d513b1ef6cc9613d",
+     "size": 35462
+    },
+    {
+     "path": "Cores/bazset.Xexex/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Xexex/video.json",
+     "sha256": "3e57db517a7e2b44c7b6d9f679a71ae38ca87217b8f8a945daaadab026353969",
+     "size": 481
+    },
+    {
+     "path": "Cores/bazset.Xexex/xexex.rbf_r",
+     "sha256": "b8db233c14168ad7d339f136dd1c03ec3c110a925608fde224f242a9ce3f719d",
+     "size": 1972540
+    },
+    {
+     "path": "Platforms/_images/xexex.bin",
+     "sha256": "d74df605afbdd537e53a03c7e8750fe7b616a9ca4f098c759833aa95220e100c",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/xexex.json",
+     "sha256": "555a6db79347f8bd8372c48a4ad6eb3b0f1627a35ec13bc1114b3385551bb913",
+     "size": 117
+    }
+   ],
+   "adapter": "adapters/by-sha256/86fac62221f485881b00a87485119b167ff4ea0cf6ae755e666df9603afb56bf/xexex.exe",
+   "adapter_sha256": "86fac62221f485881b00a87485119b167ff4ea0cf6ae755e666df9603afb56bf",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Xexex (FF ver EAA)",
+     "output": "Assets/xexex/common/xexex.rom",
+     "canonical_output": "Assets/xexex/common/xexex.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xexex.zip"
+     ],
+     "sha256": "6e3e5517b3620404e5a4409ab69e9026252f6a98171e81f3daf2de48e75eec87",
+     "size": 11927552
+    },
+    {
+     "title": "Orius (FF ver UAA)",
+     "output": "Assets/xexex/common/orius.rom",
+     "canonical_output": "Assets/xexex/common/orius.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "orius.zip",
+      "xexex.zip"
+     ],
+     "sha256": "11b7238879ccdbb7ad39368b571c302c3ff70c55a9175f3d2d97c7f2a16ac408",
+     "size": 11927552
+    },
+    {
+     "title": "Xexex (FF ver AAA)",
+     "output": "Assets/xexex/common/xexexa.rom",
+     "canonical_output": "Assets/xexex/common/xexexa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xexexa.zip",
+      "xexex.zip"
+     ],
+     "sha256": "670bb9d8b5c0c18cb3a07922d487c448fcceb90ad0a99fe3cc61ffdd71cc627c",
+     "size": 11927552
+    },
+    {
+     "title": "Xexex (FF ver JAA)",
+     "output": "Assets/xexex/common/xexexj.rom",
+     "canonical_output": "Assets/xexex/common/xexexj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "xexexj.zip",
+      "xexex.zip"
+     ],
+     "sha256": "a9e2f5b43bc0d646cb22b628a7c82e0a3d1d3888c5af927233f52857dec4d63c",
+     "size": 11927552
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Konami",
+   "description": "Konami's 1991 side-scrolling shooter, with Orius. 4 versions. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "4df042b5dc6a918ebe9e17cf0e868c55504a387f8cdda26cab971f6cfac4b0e5",
+   "artwork_size": 132577,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/xexex-4df042b5dc6a918e.jpg"
+  },
+  {
    "id": "zero_team_usa",
    "title": "Zero Team USA",
    "version": "0.1.0",
@@ -42231,7 +42416,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T17:02:25.055877+00:00",
+ "generated_at": "2026-12-30T18:19:12.814898+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
