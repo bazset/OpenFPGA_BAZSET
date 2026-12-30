@@ -173,3 +173,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Sega VIC Dual: multicore marquee supplied by the owner.
 - Seibu SPI Multicore: platform artwork supplied by the BAZSET owner.
 - Kaneko Pandora Multicore: marquee artwork supplied by the BAZSET owner.
+- Bally/Sente SAC-1 Multicore: marquee supplied by the owner.

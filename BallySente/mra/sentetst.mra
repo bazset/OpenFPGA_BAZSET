@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Sente Diagnostic Cartridge</name>
+  <setname>sentetst</setname>
+  <rom index="0" zip="sentetst.zip|sente6vb.zip"><part>01 00 00 08 ff 7f 74 ff ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 00 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 74 ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="5e0ff62a" name="sdiaggr0.bin" /><part repeat="0x1C000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x3E000">00</part><part crc="2a39fc53" name="sdiagef.bin" /></rom>
+</misterromdescription>

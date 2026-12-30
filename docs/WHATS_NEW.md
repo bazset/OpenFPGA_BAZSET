@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Bally/Sente SAC-1 Multicore 1.0.0
+
+- Released Bally/Sente SAC-1 Multicore 1.0.0 (Arcade Multi), 40 sets.
+- Windows ROM Builder and 40 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/BallySente/BallySente_Pocket.zip) - [Game guide](../BallySente/README.md)
+
 ## December 30, 2026 - Kaneko Pandora Multicore 1.0.0
 
 - Released Kaneko Pandora Multicore 1.0.0 (Arcade Multi): DJ Boy, Heavy Unit and Air Buster, 13 sets, open source (GPL v3), owner-tested on Analogue Pocket.

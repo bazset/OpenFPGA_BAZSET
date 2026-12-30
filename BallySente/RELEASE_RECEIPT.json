@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstreams",
+  "owner_hardware_result": "Owner on Analogue Pocket, T02 (2026-12-30): picture good, plays normally; accepted sound after MAME comparison; \"the core is done. release it\"",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.BallySente/sa.rbf_r": "5bcdd8e0e2d795d1cfdad34f3e2c597c7f7544b29aafed00bfcbcbb7b8614af9",
+    "Cores/bazset.BallySente/sh.rbf_r": "b5ac621bdcbe8da08227608003e066b1241465f50611118f9a92304fa19be71d"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, menu art and icon, licence folder, MRA recipes; ROMs removed",
+  "zip_sha256": "1ea5f0ccb398373a16debddce2ff6db65efa7bbbfaf43ccac059e65e440903f3",
+  "zip_bytes": 1785212,
+  "builder_sha256": "9737ce359c58feac32994eacb093de48734586ec4725193876b3b76a5ccf0f83",
+  "rom_outputs_verified": 40,
+  "mra_sets": 40,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_slack_ns": {
+    "sa": 0.119,
+    "sh": 0.035
+  },
+  "permissions": "Upstream by RodimusFVC, permissive licence in source header; permission to BAZSET confirmed by the owner.",
+  "not_done": [
+    "Golden Rule 63 evidence gate"
+  ]
+}

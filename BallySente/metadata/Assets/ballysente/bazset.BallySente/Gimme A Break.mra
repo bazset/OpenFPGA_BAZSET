@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Gimme A Break</name>
+  <setname>gimeabrk</setname>
+  <rom index="0" zip="gimeabrk.zip|sente6vb.zip"><part>01 00 00 09 ff 7f 69 01 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 0d 00 00 11 00 13 14 00 05 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 91 19 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 69 01 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e3cdc476" name="gimmeabreak_gr01_7-7-85.u6b" /><part crc="0555d9c0" name="gimmeabreak_gr23_7-7-85.u5b" /><part repeat="0x16000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="18cc53db" name="gimmeabreak_ab01_7-7-85.u8a" /><part crc="6bd4190a" name="gimmeabreak_ab23_7-7-85.u7a" /><part crc="5dca4f33" name="gimmeabreak_ab45_7-7-85.u6a" /><part repeat="0x10000">00</part><part crc="5e2b3510" name="gimmeabreak_cd_6_ef_7-7-85.u1a" /></rom>
+</misterromdescription>

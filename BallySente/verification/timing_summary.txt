@@ -1,0 +1,2 @@
+sa.rbf_r: worst slack +0.119 ns, no negative slack in any reported check
+sh.rbf_r: worst slack +0.035 ns, no negative slack in any reported check

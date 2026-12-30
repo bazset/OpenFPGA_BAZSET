@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Snake Pit (9 - 14 - 84)</name>
+  <setname>snakepita</setname>
+  <rom index="0" zip="snakepita.zip|snakepit.zip|sente6vb.zip"><part>01 00 00 09 ff 7f 74 ff ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 00 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 74 ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="f77fd85d" name="gr0.bin" /><part crc="3ad10334" name="gr1.bin" /><part crc="24887703" name="gr2.bin" /><part crc="c6703ec2" name="gr3.bin" /><part repeat="0x16000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="5aa86081" name="ab0.bin" /><part crc="588228b8" name="ab1.bin" /><part crc="d573e33e" name="ab2.bin" /><part crc="0e3b6cfe" name="ab3.bin" /><part crc="5de588a7" name="ab4.bin" /><part crc="2a1d9d8f" name="ab5.bin" /><part repeat="0x10000">00</part><part crc="f357172e" name="cd.bin" /><part crc="5e9d1de2" name="ef.bin" /></rom>
+</misterromdescription>

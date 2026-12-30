@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Mini Golf</name>
+  <setname>minigolf</setname>
+  <rom index="0" zip="minigolf.zip|sente6vb.zip"><part>01 00 3f 0a ff 7f 7f 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 14 55 56 05 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="8e24d594" name="gr01.u6b" /><part crc="3bf355ef" name="gr23.u5b" /><part crc="8eb14921" name="gr45.u4b" /><part repeat="0x12000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="348f827f" name="ab01.u8a" /><part crc="19a6ff47" name="ab23.u7a" /><part crc="925d76eb" name="ab45.u6a" /><part crc="6a311c9a" name="ab67.u5a" /><part crc="60b6cd58" name="1a-ver2" /></rom>
+</misterromdescription>

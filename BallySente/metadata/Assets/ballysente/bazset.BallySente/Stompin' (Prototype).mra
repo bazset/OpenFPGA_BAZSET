@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Stompin' (Prototype)</name>
+  <setname>stompina</setname>
+  <rom index="0" zip="stompina.zip|stompin.zip|sente6vb.zip"><part>01 00 00 2c ff 7f 6f 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 05 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 18 19 1a 00 00 00 00 00 1b 00 1c 00 00 00 00 00 1d 1e 1f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 6f 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="03f85f1b" name="st-gr 01.u6b" /><part crc="583f6d8c" name="st-gr 23.u5b" /><part crc="bbc5714e" name="st-gr 45.u4b" /><part crc="b7347814" name="st-gr 67.u3b" /><part repeat="0xE000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="b2d6d1cb" name="st-ab 01.u8a" /><part crc="cbf7e8cf" name="st-ab 23.u7a" /><part crc="5b61e80d" name="st-ab 45.u6a" /><part crc="84514d4e" name="st-ab 67.u5a" /><part repeat="0xC000">00</part><part crc="ca4a7f0e" name="st-cd 6 ef.u1a" /></rom>
+</misterromdescription>

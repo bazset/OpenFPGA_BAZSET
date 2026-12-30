@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Stocker</name>
+  <setname>stocker</setname>
+  <rom index="0" zip="stocker.zip|sente6vb.zip"><part>01 00 00 08 ff 7f 7f 01 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 05 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 80 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 01 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="2e66ac35" name="stocker_gr_01_3-19-85.u6b" /><part crc="6fa43631" name="stocker_gr_23_3-19-85.u5b" /><part repeat="0x16000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="6a914d99" name="stocker_ab_01_3-19-85.u8a" /><part crc="48e432c2" name="stocker_ab_23_3-19-85.u7a" /><part repeat="0x14000">00</part><part crc="83e6e5c9" name="stocker_ef_3-19-85.u1a" /></rom>
+</misterromdescription>

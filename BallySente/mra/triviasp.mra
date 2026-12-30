@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Trivial Pursuit (All Star Sports Edition)</name>
+  <setname>triviasp</setname>
+  <rom index="0" zip="triviasp.zip|sente6vb.zip"><part>01 00 3f 08 ff 7f 77 9f ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="6829de8e" name="allsport.u6b" /><part crc="89398700" name="allsport.u5b" /><part crc="7415a7fc" name="allsport.u4b" /><part repeat="0x12000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="54b7ff31" name="allsport.u8a" /><part crc="59fae9d2" name="allsport.u7a" /><part crc="237b6b95" name="allsport.u6a" /><part crc="b64d7f61" name="allsport.u5a" /><part repeat="0x8000">00</part><part crc="e45d09d6" name="allsport.u2a" /><part crc="8bb3e831" name="allsport.u1a" /></rom>
+</misterromdescription>

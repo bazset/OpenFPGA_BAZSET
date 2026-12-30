@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Rescue Raider (Stand-Alone)</name>
+  <setname>rescraida</setname>
+  <rom index="0" zip="rescraida.zip|rescraid.zip|sente6vb.zip"><part>07 00 3f 08 ff 7f 77 00 ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 29 28 26 27 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 00 ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="e0dfc133" name="gr0.a5" /><part crc="952ade30" name="gr4.a7" /><part repeat="0xE000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="aa0a9f48" name="ab1-sa.a10" /><part crc="16d4da86" name="ab12-sa.a12" /><part crc="9dfb50c2" name="cd8-sa.a16" /><part crc="18c62613" name="cd12-sa.a18" /></rom>
+</misterromdescription>

@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Toggle</name>
+  <setname>toggle</setname>
+  <rom index="0" zip="toggle.zip|sente6vb.zip"><part>01 00 00 08 ff 7f 7f ff ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 0d 11 00 13 14 09 0a 0c 0b 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0e0e5d0e" name="tgle-gr0.bin" /><part crc="3b141ad2" name="tgle-gr1.bin" /><part repeat="0x1A000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="8c7b7fad" name="tgle-ab0.bin" /><part crc="771e5434" name="tgle-ab1.bin" /><part crc="9b4baa3f" name="tgle-ab2.bin" /><part crc="35308a41" name="tgle-ab3.bin" /><part crc="baf5617b" name="tgle-ab4.bin" /><part crc="88077dad" name="tgle-ab5.bin" /><part repeat="0x10000">00</part><part crc="0a2bb949" name="tgle-cd.bin" /><part crc="3ec10804" name="tgle-ef.bin" /></rom>
+</misterromdescription>

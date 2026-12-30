@@ -1344,5 +1344,25 @@
   "packaging_source": "KanekoPandora/artwork/kpandora.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "ballysente",
+  "name": "Bally/Sente SAC-1 Multicore",
+  "kind": "Owner-supplied Bally/Sente SAC-1 marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "74afb89ad56e28b5f4079c97ddc1dfb862ad843cb96bde2f41ce24cd0d8f1d0f",
+  "core_directory": "BallySente",
+  "published_package": "BallySente/BallySente_Pocket.zip",
+  "platform_image": "Platforms/_images/ballysente.bin",
+  "artwork_bin_sha256": "338f1babd0b6fe69d1fde97da5b78b23d51e838af59380acd99f4cc2d27a9257",
+  "new_zip_sha256": "1ea5f0ccb398373a16debddce2ff6db65efa7bbbfaf43ccac059e65e440903f3",
+  "new_zip_bytes": 1785212,
+  "bitstream_sha256": {
+   "Cores/bazset.BallySente/sa.rbf_r": "5bcdd8e0e2d795d1cfdad34f3e2c597c7f7544b29aafed00bfcbcbb7b8614af9",
+   "Cores/bazset.BallySente/sh.rbf_r": "b5ac621bdcbe8da08227608003e066b1241465f50611118f9a92304fa19be71d"
+  },
+  "packaging_source": "BallySente/artwork/ballysente.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

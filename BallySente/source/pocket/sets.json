@@ -1,0 +1,1506 @@
+[
+ {
+  "set": "cshift",
+  "title": "Chicken Shift",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Lives",
+    "3"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "High Scores",
+    "Keep Top 5"
+   ]
+  ]
+ },
+ {
+  "set": "gimeabrk",
+  "title": "Gimme A Break",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Bonus Shot",
+    "Every 8 Balls"
+   ],
+   [
+    "Initial Shots",
+    "12"
+   ],
+   [
+    "Players Per Credit",
+    "1"
+   ],
+   [
+    "Cabinet",
+    "Upright"
+   ],
+   [
+    "High Scores",
+    "Keep Top 5"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "gghost",
+  "title": "Goalie Ghost",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Game Duration",
+    "Timed; 2:00"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "High Scores",
+    "Keep Top 5"
+   ],
+   [
+    "Players Per Credit",
+    "1 Or 2"
+   ]
+  ]
+ },
+ {
+  "set": "grudge",
+  "title": "Grudge Match",
+  "var": 3,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Players",
+    "3"
+   ],
+   [
+    "Unknown",
+    "3"
+   ],
+   [
+    "Free Play",
+    "Off"
+   ]
+  ]
+ },
+ {
+  "set": "hattrick",
+  "title": "Hat Trick",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Game Time",
+    "1:45"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Players Per Credit",
+    "1 Or 2"
+   ]
+  ]
+ },
+ {
+  "set": "minigolf",
+  "title": "Mini Golf",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Add-A-Coin",
+    "Off"
+   ],
+   [
+    "Display Kids",
+    "No"
+   ],
+   [
+    "Kid On Left Located",
+    "No"
+   ],
+   [
+    "Kid On Right Located",
+    "No"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "nametune",
+  "title": "Name That Tune",
+  "var": 4,
+  "flags": 0,
+  "main": true,
+  "bytes": 524448,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "nstocker",
+  "title": "Night Stocker",
+  "var": 4,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Difficulty",
+    "Hard"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "otwalls",
+  "title": "Off The Wall",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Players Per Credit",
+    "1 Or 2"
+   ]
+  ]
+ },
+ {
+  "set": "rescraid",
+  "title": "Rescue Raider",
+  "var": 7,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Lives",
+    "5"
+   ],
+   [
+    "Minimum Game Time",
+    "60"
+   ],
+   [
+    "Keep High Scores",
+    "No"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "sentetst",
+  "title": "Sente Diagnostic Cartridge",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Bonus Life",
+    "Every 10;000"
+   ],
+   [
+    "Lives",
+    "3"
+   ],
+   [
+    "Difficulty",
+    "Easy"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "High Scores",
+    "Keep Top 5"
+   ]
+  ]
+ },
+ {
+  "set": "shrike",
+  "title": "Shrike Avenger",
+  "var": 6,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Minimum Game Time",
+    "2:30"
+   ],
+   [
+    "Coinage",
+    "2C/1C"
+   ],
+   [
+    "Reset High Scores",
+    "No"
+   ]
+  ]
+ },
+ {
+  "set": "snakjack",
+  "title": "Snacks'n Jaxson",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Lives",
+    "3"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Bonus Life",
+    "Every 20;000"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "High Scores",
+    "Keep Top 5"
+   ]
+  ]
+ },
+ {
+  "set": "snakepit",
+  "title": "Snake Pit",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Bonus Life",
+    "Every 10;000"
+   ],
+   [
+    "Lives",
+    "3"
+   ],
+   [
+    "Difficulty",
+    "Easy"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "High Scores",
+    "Keep Top 5"
+   ]
+  ]
+ },
+ {
+  "set": "spiker",
+  "title": "Spiker",
+  "var": 5,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Game Duration",
+    "11 Points"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "stocker",
+  "title": "Stocker",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "End Of Game",
+    "Normal"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ]
+  ]
+ },
+ {
+  "set": "stompin",
+  "title": "Stompin'",
+  "var": 4,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Display Kids",
+    "No"
+   ],
+   [
+    "Kid On Right Located",
+    "No"
+   ],
+   [
+    "Kid On Left Located",
+    "No"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Bee In Game",
+    "Yes"
+   ],
+   [
+    "Bug Generation",
+    "Regular"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "sfootbal",
+  "title": "Street Football",
+  "var": 4,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Game Time",
+    "2:00"
+   ],
+   [
+    "Players Per Credit",
+    "1"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "teamht",
+  "title": "Team Hat Trick",
+  "var": 2,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Game Time",
+    "1:45"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Bonus Coin",
+    "None"
+   ],
+   [
+    "Left Multiplier",
+    "1"
+   ],
+   [
+    "Right Multiplier",
+    "1"
+   ]
+  ]
+ },
+ {
+  "set": "toggle",
+  "title": "Toggle",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Lives",
+    "3"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "High Scores",
+    "Keep Top 5"
+   ]
+  ]
+ },
+ {
+  "set": "triviasp",
+  "title": "Trivial Pursuit (All Star Sports Edition)",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Guesses",
+    "4"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Sound",
+    "On"
+   ],
+   [
+    "Sound Test",
+    "On"
+   ],
+   [
+    "High Scores",
+    "Keep Top 10"
+   ]
+  ]
+ },
+ {
+  "set": "triviabb",
+  "title": "Trivial Pursuit (Baby Boomer Edition)",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Guesses",
+    "4"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Sound",
+    "On"
+   ],
+   [
+    "Sound Test",
+    "On"
+   ],
+   [
+    "High Scores",
+    "Keep Top 10"
+   ]
+  ]
+ },
+ {
+  "set": "triviag2",
+  "title": "Trivial Pursuit (Genus II Edition)",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Guesses",
+    "4"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Sound",
+    "On"
+   ],
+   [
+    "Sound Test",
+    "On"
+   ],
+   [
+    "High Scores",
+    "Keep Top 10"
+   ]
+  ]
+ },
+ {
+  "set": "triviag1",
+  "title": "Trivial Pursuit (Think Tank - Genus Edition)",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Guesses",
+    "4"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Sound",
+    "On"
+   ],
+   [
+    "Sound Test",
+    "On"
+   ],
+   [
+    "High Scores",
+    "Keep Top 10"
+   ]
+  ]
+ },
+ {
+  "set": "triviaes",
+  "title": "Trivial Pursuit (Volumen III, Spanish, Maibesa License)",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Guesses",
+    "3"
+   ],
+   [
+    "Sound",
+    "On"
+   ],
+   [
+    "Sound Test",
+    "On"
+   ],
+   [
+    "High Scores",
+    "Keep Top 10"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "triviayp",
+  "title": "Trivial Pursuit (Young Players Edition)",
+  "var": 1,
+  "flags": 0,
+  "main": true,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Guesses",
+    "4"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Sound",
+    "On"
+   ],
+   [
+    "Sound Test",
+    "On"
+   ],
+   [
+    "High Scores",
+    "Keep Top 10"
+   ]
+  ]
+ },
+ {
+  "set": "grudgep",
+  "title": "Grudge Match (V00.80, Prototype)",
+  "var": 3,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Players",
+    "3"
+   ],
+   [
+    "Unknown",
+    "3"
+   ],
+   [
+    "Free Play",
+    "On"
+   ]
+  ]
+ },
+ {
+  "set": "grudgei",
+  "title": "Grudge Match (V00.90, Italy, Location Test)",
+  "var": 3,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Players",
+    "3"
+   ],
+   [
+    "Unknown",
+    "3"
+   ],
+   [
+    "Free Play",
+    "Off"
+   ]
+  ]
+ },
+ {
+  "set": "minigolfb",
+  "title": "Mini Golf (10 - 8 - 85)",
+  "var": 1,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Add-A-Coin",
+    "Off"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "minigolfa",
+  "title": "Mini Golf (11 - 25 - 85)",
+  "var": 1,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Add-A-Coin",
+    "Off"
+   ],
+   [
+    "Display Kids",
+    "No"
+   ],
+   [
+    "Kid On Left Located",
+    "No"
+   ],
+   [
+    "Kid On Right Located",
+    "No"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "minigolfct",
+  "title": "Mini Golf (Cocktail, 10 - 18 - 85)",
+  "var": 1,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Add-A-Coin",
+    "Off"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "nametunea",
+  "title": "Name That Tune (Bally, 3 - 23 - 86)",
+  "var": 4,
+  "flags": 0,
+  "main": false,
+  "bytes": 524448,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "nstockera",
+  "title": "Night Stocker (8 - 27 - 86)",
+  "var": 4,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Difficulty",
+    "Hard"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "rescraida",
+  "title": "Rescue Raider (Stand-Alone)",
+  "var": 7,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Lives",
+    "5"
+   ],
+   [
+    "Minimum Game Time",
+    "60"
+   ],
+   [
+    "Keep High Scores",
+    "No"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "snakepita",
+  "title": "Snake Pit (9 - 14 - 84)",
+  "var": 1,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Bonus Life",
+    "Every 10;000"
+   ],
+   [
+    "Lives",
+    "3"
+   ],
+   [
+    "Difficulty",
+    "Easy"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "High Scores",
+    "Keep Top 5"
+   ]
+  ]
+ },
+ {
+  "set": "spikera",
+  "title": "Spiker (5 - 5 - 86)",
+  "var": 5,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Game Duration",
+    "11 Points"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "spikerb",
+  "title": "Spiker (Earliest)",
+  "var": 5,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Game Duration",
+    "11 Points"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "stompina",
+  "title": "Stompin' (Prototype)",
+  "var": 1,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Invulnerability (Cheat)",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Bug Generation",
+    "Regular"
+   ],
+   [
+    "Bonus Coins",
+    "None"
+   ],
+   [
+    "Left Coin Mech",
+    "x1"
+   ],
+   [
+    "Right Coin Mech",
+    "x1"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ },
+ {
+  "set": "triviag1a",
+  "title": "Trivial Pursuit (Think Tank - Genus Edition) (12 - 14 - 84)",
+  "var": 1,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Guesses",
+    "4"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ],
+   [
+    "Sound",
+    "On"
+   ],
+   [
+    "Sound Test",
+    "On"
+   ],
+   [
+    "High Scores",
+    "Keep Top 10"
+   ]
+  ]
+ },
+ {
+  "set": "triviaes2",
+  "title": "Trivial Pursuit (Volumen II, Spanish, Maibesa License)",
+  "var": 1,
+  "flags": 0,
+  "main": false,
+  "bytes": 393376,
+  "dips": [
+   [
+    "Service Mode",
+    "Off"
+   ],
+   [
+    "Demo Sounds",
+    "On"
+   ],
+   [
+    "Guesses",
+    "3"
+   ],
+   [
+    "Sound",
+    "On"
+   ],
+   [
+    "Sound Test",
+    "On"
+   ],
+   [
+    "High Scores",
+    "Keep Top 10"
+   ],
+   [
+    "Coinage",
+    "1C/1C"
+   ]
+  ]
+ }
+]

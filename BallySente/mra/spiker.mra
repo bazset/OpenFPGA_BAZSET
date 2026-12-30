@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Spiker</name>
+  <setname>spiker</setname>
+  <rom index="0" zip="spiker.zip|sente6vb.zip"><part>05 00 80 09 ff 7f 7e 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 0d 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 91 19 81 09 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7e 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="0caa6e3e" name="spiker_u_r_gr01_5-05-86.u4c" /><part crc="970c81f6" name="spiker_u_r_gr23_5-05-86.u3c" /><part crc="90ddd737" name="spiker_u_r_gr45_5-05-86.u2c" /><part repeat="0x12000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="2d53d023" name="spiker_u_r_ab01_5-05-86.u8a" /><part crc="3be87edf" name="spiker_u_r_ab23_5-05-86.u7a" /><part repeat="0x14000">00</part><part crc="5b5a6d86" name="spiker_u_r_cd_6_ef_6-09-86.u1a" /></rom>
+</misterromdescription>

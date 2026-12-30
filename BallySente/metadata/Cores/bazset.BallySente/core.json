@@ -1,0 +1,41 @@
+{
+  "core": {
+    "magic": "APF_VER_1",
+    "metadata": {
+      "platform_ids": [
+        "ballysente"
+      ],
+      "shortname": "BallySente",
+      "description": "Bally Sente SAC-1 Multicore",
+      "author": "bazset",
+      "url": "https://github.com/bazset/OpenFPGA_BAZSET/tree/main/BallySente",
+      "version": "1.0.0",
+      "date_release": "2026-12-30"
+    },
+    "framework": {
+      "target_product": "Analogue Pocket",
+      "version_required": "1.1",
+      "sleep_supported": false,
+      "dock": {
+        "supported": true,
+        "analog_output": false
+      },
+      "hardware": {
+        "link_port": false,
+        "cartridge_adapter": -1
+      }
+    },
+    "cores": [
+      {
+        "name": "sa",
+        "id": 0,
+        "filename": "sa.rbf_r"
+      },
+      {
+        "name": "sh",
+        "id": 1,
+        "filename": "sh.rbf_r"
+      }
+    ]
+  }
+}

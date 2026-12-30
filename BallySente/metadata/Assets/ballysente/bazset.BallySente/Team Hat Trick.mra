@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Team Hat Trick</name>
+  <setname>teamht</setname>
+  <rom index="0" zip="teamht.zip|sente6vb.zip"><part>02 00 00 08 ff 7f 7a 01 ff ff ff ff 00 80 01 02 80 80 80 80 05 0d 44 4c 00 00 11 00 13 14 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 04 03 00 00 00 00 09 0a 0c 0b 00 00 00 00 41 40 42 43 00 00 00 00 49 48 4a 4b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7a 01 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="6e299728" name="hat_trk_gr-0_11-16-84.u6b" /><part repeat="0x1A000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="cb746de8" name="hat_trk_ab-0_11-12-84.u8a" /><part crc="5f2a0b24" name="hat_trk_ab-1_11-16-84.u7a" /><part repeat="0x14000">00</part><part crc="6c6cf2be" name="hat_trk_cd_11-16-84.u1a" /></rom>
+</misterromdescription>

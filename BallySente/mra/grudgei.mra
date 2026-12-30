@@ -1,0 +1,6 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Bally/Sente SAC-1 Multicore 1.0.0 -->
+  <name>Grudge Match (V00.90, Italy, Location Test)</name>
+  <setname>grudgei</setname>
+  <rom index="0" zip="grudgei.zip|grudge.zip|sente6vb.zip"><part>03 00 3f 08 ff 7f 7f 7f ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 11 12 17 00 13 14 55 05 0d 44 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 11 21 00 40 40 40 00 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 7f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc="b9681f53" name="gm-6b.u6b" /><part repeat="0x16000">00</part><part crc="4dd0a525" name="8002-10 9-25-84.5" /><part repeat="0x20000">00</part><part crc="eabeec2b" name="gm-3a.bin" /><part crc="72664f18" name="gm-4a.bin" /><part crc="ad168726" name="gm-1a.bin" /><part crc="1de8dd2e" name="gm-5a.u5a" offset="0x0" length="0x6000" /><part crc="513d8cdd" name="gm-6a.u6a" /></rom>
+</misterromdescription>

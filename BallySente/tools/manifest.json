@@ -1,0 +1,463 @@
+{
+ "game": "Bally/Sente SAC-1 Multicore",
+ "publisher": "Bally Sente",
+ "core_version": "1.0.0",
+ "mame_version": "0.289",
+ "asset_directory": "Assets/ballysente/common",
+ "variants": [
+  {
+   "title": "Chicken Shift",
+   "output": "cshift.rom",
+   "archives": [
+    "cshift.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"cshift.zip|sente6vb.zip\"><part>01 00 00 08 ff 7f 7f ff ff ff ff ff 00 80 01 02 80 80 80 80 05 06 00 00 00 00 11 00 13 14 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"67f9d3b3\" name=\"chicken_shift_gr-0_11-23-84.u9b\" /><part crc=\"78973d50\" name=\"chicken_shift_gr-1_11-23-84.u8b\" /><part crc=\"1784f939\" name=\"chicken_shift_gr-2_11-23-84.u7b\" /><part crc=\"b43916a2\" name=\"chicken_shift_gr-3_11-23-84.u6b\" /><part crc=\"a94cd35b\" name=\"chicken_shift_gr-4_11-23-84.u5b\" /><part repeat=\"0x14000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"d2069e75\" name=\"chicken_shift_ab_0_11-23-84.u9a\" /><part crc=\"198f25a8\" name=\"chicken_shift_ab_1_11-23-84.u8a\" /><part crc=\"2e2b2b82\" name=\"chicken_shift_ab_2_11-23-84.u7a\" /><part crc=\"b97fc520\" name=\"chicken_shift_ab_3_11-23-84.u6a\" /><part crc=\"b4f0d673\" name=\"chicken_shift_ab_4_11-23-84.u5a\" /><part crc=\"b1f8e589\" name=\"chicken_shift_ab_5_11-23-84.u4a\" /><part repeat=\"0x10000\">00</part><part crc=\"f555a0b2\" name=\"chicken_shift_cd_11-23-84.u3a\" /><part crc=\"368b1ce3\" name=\"chicken_shift_ef_11-23-84.u2a\" /></rom>",
+   "size": 393376,
+   "sha256": "29fe648ef33a6083a418fa48482d9aed8e247483c155de8bc738c3908e606790"
+  },
+  {
+   "title": "Gimme A Break",
+   "output": "gimeabrk.rom",
+   "archives": [
+    "gimeabrk.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gimeabrk.zip|sente6vb.zip\"><part>01 00 00 09 ff 7f 69 01 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 0d 00 00 11 00 13 14 00 05 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 91 19 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 69 01 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"e3cdc476\" name=\"gimmeabreak_gr01_7-7-85.u6b\" /><part crc=\"0555d9c0\" name=\"gimmeabreak_gr23_7-7-85.u5b\" /><part repeat=\"0x16000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"18cc53db\" name=\"gimmeabreak_ab01_7-7-85.u8a\" /><part crc=\"6bd4190a\" name=\"gimmeabreak_ab23_7-7-85.u7a\" /><part crc=\"5dca4f33\" name=\"gimmeabreak_ab45_7-7-85.u6a\" /><part repeat=\"0x10000\">00</part><part crc=\"5e2b3510\" name=\"gimmeabreak_cd_6_ef_7-7-85.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "7f613e3ec2f4e86f1ffd1a33801a39840789b4743b8427d1b1a75a6903cd0f9b"
+  },
+  {
+   "title": "Goalie Ghost",
+   "output": "gghost.rom",
+   "archives": [
+    "gghost.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"gghost.zip|sente6vb.zip\"><part>01 00 00 09 ff 7f 7d ff ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 0d 0e 11 00 13 14 05 06 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 91 19 81 09 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7d ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"03515526\" name=\"ggh-gr0.u8b\" /><part crc=\"b4293435\" name=\"ggh-gr1.u8b\" /><part crc=\"ece0cb97\" name=\"ggh-gr2.u7b\" /><part crc=\"dd7e25d0\" name=\"ggh-gr3.u6b\" /><part crc=\"b4293435\" name=\"ggh-gr4.u5b\" /><part crc=\"d3da0093\" name=\"ggh-gr5.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"ed0fdeac\" name=\"ggh-ab0.u9a\" /><part crc=\"5bfbae58\" name=\"ggh-ab1.u8a\" /><part crc=\"f0baf921\" name=\"ggh-ab2.u7a\" /><part crc=\"ed0fdeac\" name=\"ggh-ab3.u6a\" /><part crc=\"5bfbae58\" name=\"ggh-ab4.u5a\" /><part crc=\"f0baf921\" name=\"ggh-ab5.u4a\" /><part repeat=\"0x10000\">00</part><part crc=\"d3d75f84\" name=\"ggh-cd.u3a\" /><part crc=\"a02b4243\" name=\"ggh-ef.u2a\" /></rom>",
+   "size": 393376,
+   "sha256": "eb5e22f01a63e5c526525d48b11ad54555325fbacd7340d179fd86382d34b190"
+  },
+  {
+   "title": "Grudge Match",
+   "output": "grudge.rom",
+   "archives": [
+    "grudge.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"grudge.zip|sente6vb.zip\"><part>03 00 3f 08 ff 7f 7f 7f ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 11 12 17 00 13 14 55 05 0d 44 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 11 21 00 40 40 40 00 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 7f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"b9681f53\" name=\"g.m._gr0_9-21-87.8a.gr0\" /><part repeat=\"0x16000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"eabeec2b\" name=\"ab0.8a.romab0\" /><part crc=\"2dddb371\" name=\"ab4.9a.romab4\" /><part crc=\"ad168726\" name=\"g.m._cd-0_9-21-87.13a.romcd0\" /><part crc=\"1de8dd2e\" name=\"cd12.18a.romcd12\" /></rom>",
+   "size": 393376,
+   "sha256": "9513d88d2acedc6003c3f9cf7d2b28df756e4ce808f629a0b535f9ebcb3a781e"
+  },
+  {
+   "title": "Hat Trick",
+   "output": "hattrick.rom",
+   "archives": [
+    "hattrick.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"hattrick.zip|sente6vb.zip\"><part>01 00 00 08 ff 7f 7a ff ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 0d 11 00 13 14 09 0a 0c 0b 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7a ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"9f41baba\" name=\"hat_trk_gr0_11-12-84.u9b\" /><part crc=\"951f08c9\" name=\"hat_trk_gr1_11-12-84.u8b\" /><part repeat=\"0x1A000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"f25c1b99\" name=\"hat_trk_ab0_11-12-84.u9a\" /><part crc=\"c1df3d1f\" name=\"hat_trk_ab1_11-12-84.u8a\" /><part crc=\"f6c41257\" name=\"hat_trk_ab2_11-12-84.u7a\" /><part repeat=\"0x16000\">00</part><part crc=\"fc44f36c\" name=\"hat_trk_cd_11-12-84.u3a\" /><part crc=\"d8f910fb\" name=\"hat_trk_ef_11-12-84.u2a\" /></rom>",
+   "size": 393376,
+   "sha256": "4ecc24527a09bc0960f04321bf0cc65e06d6d86e5ed27320da569fa32e7c1eeb"
+  },
+  {
+   "title": "Mini Golf",
+   "output": "minigolf.rom",
+   "archives": [
+    "minigolf.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"minigolf.zip|sente6vb.zip\"><part>01 00 3f 0a ff 7f 7f 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 14 55 56 05 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8e24d594\" name=\"gr01.u6b\" /><part crc=\"3bf355ef\" name=\"gr23.u5b\" /><part crc=\"8eb14921\" name=\"gr45.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"348f827f\" name=\"ab01.u8a\" /><part crc=\"19a6ff47\" name=\"ab23.u7a\" /><part crc=\"925d76eb\" name=\"ab45.u6a\" /><part crc=\"6a311c9a\" name=\"ab67.u5a\" /><part crc=\"60b6cd58\" name=\"1a-ver2\" /></rom>",
+   "size": 393376,
+   "sha256": "634b46676ab4bead96efda3e7e26998c3cfd93b235dadd498d06f3b91e7c065c"
+  },
+  {
+   "title": "Name That Tune",
+   "output": "nametune.rom",
+   "archives": [
+    "nametune.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"nametune.zip|sente6vb.zip\"><part>04 00 ff 08 ff 7f 7f 00 ff ff ff ff 00 80 01 02 80 80 80 80 08 07 06 05 00 00 11 00 13 14 0d 0e 0f 10 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6b75bb4b\" name=\"namethattune_ur_gr_0_3-31-86.u3c\" /><part repeat=\"0x16000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"f99054f1\" name=\"namethattune_ur_ab_01_3-31-86.u8a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"f2b8f7fa\" name=\"namethattune_ur_ab_23_3-31-86.u7a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"89e1c769\" name=\"namethattune_ur_ab_45_3-31-86.u6a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"7e5572a1\" name=\"namethattune_ur_ab_67_3-31-86.u5a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"db9d6154\" name=\"namethattune_ur_cd_01_3-31-86.u4a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"9d2e458f\" name=\"namethattune_ur_cd_23_3-31-86.u3a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"9a4b87aa\" name=\"namethattune_ur_cd_45_3-31-86.u2a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"0459e6f8\" name=\"namethattune_ur_cd_6_ef_3-31-86.u1a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"f99054f1\" name=\"namethattune_ur_ab_01_3-31-86.u8a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"f2b8f7fa\" name=\"namethattune_ur_ab_23_3-31-86.u7a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"89e1c769\" name=\"namethattune_ur_ab_45_3-31-86.u6a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"7e5572a1\" name=\"namethattune_ur_ab_67_3-31-86.u5a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"db9d6154\" name=\"namethattune_ur_cd_01_3-31-86.u4a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"9d2e458f\" name=\"namethattune_ur_cd_23_3-31-86.u3a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"9a4b87aa\" name=\"namethattune_ur_cd_45_3-31-86.u2a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"0459e6f8\" name=\"namethattune_ur_cd_6_ef_3-31-86.u1a\" offset=\"0x4000\" length=\"0x4000\" /></rom>",
+   "size": 524448,
+   "sha256": "0f7dffa48547073b6e030b6aae334d5e024478702c76302132ff3b0da5579eaa"
+  },
+  {
+   "title": "Night Stocker",
+   "output": "nstocker.rom",
+   "archives": [
+    "nstocker.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"nstocker.zip|sente6vb.zip\"><part>04 00 bf 49 f0 7f 7e 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 05 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 00 00 00 80 00 00 00 14 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f0 7e 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"fd0c38be\" name=\"night_stocker_gr_01_10-06-86.u4c\" /><part crc=\"35d4433e\" name=\"night_stocker_gr_23_10-06-86.u3c\" /><part crc=\"734b858a\" name=\"night_stocker_gr_45_10-06-86.u2c\" /><part crc=\"3311f9c0\" name=\"night_stocker_gr_67_10-06-86.u1c\" /><part repeat=\"0xE000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"a635f973\" name=\"night_stocker_ab_01_10-06-86.u8a\" /><part crc=\"223acbb2\" name=\"night_stocker_ab_23_10-06-86.u7a\" /><part crc=\"27a728b5\" name=\"night_stocker_ab_45_10-06-86.u6a\" /><part crc=\"2999cdf2\" name=\"night_stocker_ab_67_10-06-86.u5a\" /><part crc=\"75e9b51a\" name=\"night_stocker_cd_01_10-06-86.u4a\" /><part crc=\"0a32e0a5\" name=\"night_stocker_cd_23_10-06-86.u3a\" /><part crc=\"9bb292fe\" name=\"night_stocker_cd_45_10-06-86.u2a\" /><part crc=\"e77c1aea\" name=\"night_stocker_cd_6_ef_10-06-86.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "ede9f8853be7b9769e0fc122b9c871b643ab8b55ec036df973748936e3aa82a8"
+  },
+  {
+   "title": "Off The Wall",
+   "output": "otwalls.rom",
+   "archives": [
+    "otwalls.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"otwalls.zip|sente6vb.zip\"><part>01 00 00 08 ff 7f 7f ff ff ff ff ff 00 80 01 02 80 80 80 80 0b 0c 03 04 00 00 11 00 13 14 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 09 19 00 00 80 80 00 00 14 14 c0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"210bad3c\" name=\"off_the_wall_gr0_10-16-84.u9b\" /><part crc=\"13e6aaa5\" name=\"off_the_wall_gr1_10-16-84.u8b\" /><part crc=\"5cfefee5\" name=\"off_the_wall_gr2_10-16-84.u7b\" /><part crc=\"6b17e4a9\" name=\"off_the_wall_gr3_10-16-84.u6b\" /><part crc=\"15985c8c\" name=\"off_the_wall_gr4_10-16-84.u5b\" /><part crc=\"448f7e3c\" name=\"off_the_wall_gr5_10-16-84.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"474441c7\" name=\"off_the_wall_ab0_10-16-84.u9a\" /><part crc=\"2e9e9411\" name=\"off_the_wall_ab1_10-16-84.u8a\" /><part crc=\"ba092128\" name=\"off_the_wall_ab2_10-16-84.u7a\" /><part crc=\"74bc479d\" name=\"off_the_wall_ab3_10-16-84.u6a\" /><part crc=\"f5f67619\" name=\"off_the_wall_ab4_10-16-84.u5a\" /><part crc=\"f5f67619\" name=\"off_the_wall_ab5_10-16-84.u4a\" /><part repeat=\"0x10000\">00</part><part crc=\"8e2d15ab\" name=\"off_the_wall_cd_10-16-84.u3a\" /><part crc=\"57eab299\" name=\"off_the_wall_ef_10-16-84.u2a\" /></rom>",
+   "size": 393376,
+   "sha256": "81fcd7b765621d129b3151220011ec64a4604534be2d44a07a7f26e4f932e0d9"
+  },
+  {
+   "title": "Rescue Raider",
+   "output": "rescraid.rom",
+   "archives": [
+    "rescraid.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rescraid.zip|sente6vb.zip\"><part>07 00 3f 08 ff 7f 77 00 ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 29 28 26 27 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 00 ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"e0dfc133\" name=\"gr 0.a5\" /><part crc=\"952ade30\" name=\"gr 4.a7\" /><part repeat=\"0xE000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"33a76b47\" name=\"ab 1.a10\" /><part crc=\"7c7a9f12\" name=\"ab 12.a12\" /><part crc=\"90917a43\" name=\"cd 8.a16\" /><part crc=\"0450e9d7\" name=\"cd 12.a18\" /></rom>",
+   "size": 393376,
+   "sha256": "8b7f1c3f49bd64b7257eef5dfd03ac86c3bdb7e9fdc0c6a66f1eaa5d96b6a83f"
+  },
+  {
+   "title": "Sente Diagnostic Cartridge",
+   "output": "sentetst.rom",
+   "archives": [
+    "sentetst.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"sentetst.zip|sente6vb.zip\"><part>01 00 00 08 ff 7f 74 ff ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 00 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 74 ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"5e0ff62a\" name=\"sdiaggr0.bin\" /><part repeat=\"0x1C000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x3E000\">00</part><part crc=\"2a39fc53\" name=\"sdiagef.bin\" /></rom>",
+   "size": 393376,
+   "sha256": "234f5d783467725cc3212ffcd317570014316358fe31dc7052b93319fc60d044"
+  },
+  {
+   "title": "Shrike Avenger",
+   "output": "shrike.rom",
+   "archives": [
+    "shrike.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"shrike.zip|sente6vb.zip\"><part>06 00 00 14 ff 7f 7f fc ff ff ff ff 00 80 01 02 80 80 80 80 07 06 05 08 00 00 11 00 13 14 00 00 00 20 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 82 02 00 00 80 80 00 00 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f fc ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"499a1d06\" name=\"savgu8.bin\" /><part crc=\"ce0607f9\" name=\"savgu7.bin\" /><part crc=\"01d1b31e\" name=\"savgu6.bin\" /><part crc=\"8bc6d101\" name=\"savgu5.bin\" /><part crc=\"72644753\" name=\"savgu4.bin\" /><part crc=\"606a9cfd\" name=\"savgu3.bin\" /><part crc=\"69f600f6\" name=\"savgu2.bin\" /><part crc=\"303b8e7b\" name=\"savgu1.bin\" /><part crc=\"b8f60607\" name=\"savgu16.bin\" /><part crc=\"6b332a5d\" name=\"savgu15.bin\" /><part crc=\"8d5117aa\" name=\"savgu14.bin\" /><part crc=\"d3ce645e\" name=\"savgu13.bin\" /><part crc=\"ccdfedb1\" name=\"savgu12.bin\" /><part crc=\"db11ff4c\" name=\"savgu11.bin\" /><part crc=\"6f3d9aa1\" name=\"savgu10.bin\" /><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part crc=\"c7787162\" name=\"savgu22.bin\" /><part crc=\"a9105ca8\" name=\"savgu24.bin\" /><part repeat=\"0x1C000\">00</part><part crc=\"dd2230a0\" name=\"savgu35.bin\" /><part crc=\"3d140edc\" name=\"savgu20.bin\" /><part crc=\"779eca9d\" name=\"savgu34.bin\" /><part crc=\"9ec89a80\" name=\"savgu19.bin\" /><part crc=\"20596f48\" name=\"savgu33.bin\" /><part crc=\"7abc3f14\" name=\"savgu18.bin\" /><part crc=\"807f0a3b\" name=\"savgu32.bin\" /><part crc=\"e0dbf6ad\" name=\"savgu17.bin\" /><part repeat=\"0xC000\">00</part><part crc=\"c22b93e1\" name=\"savgu21.bin\" /><part crc=\"28431c4a\" name=\"savgu36.bin\" /></rom>",
+   "size": 393376,
+   "sha256": "516f3b9ac056b00593f524b0d586eece38abe613e78832bbdafcc66acea66e4f"
+  },
+  {
+   "title": "Snacks'n Jaxson",
+   "output": "snakjack.rom",
+   "archives": [
+    "snakjack.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"snakjack.zip|sente6vb.zip\"><part>01 00 00 09 ff 7f 75 ff ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 75 ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"3e64b5d5\" name=\"rom-gr0.u9b\" /><part crc=\"b3b8baee\" name=\"rom-gr1.u8b\" /><part crc=\"e9d89dac\" name=\"rom-gr2.u7b\" /><part crc=\"b6602be8\" name=\"rom-gr3.u6b\" /><part crc=\"3fbfa686\" name=\"rom-gr4.u5b\" /><part crc=\"345f94fb\" name=\"rom-gr5.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"da2dd119\" name=\"rom-ab0.u9a\" /><part crc=\"657ddf26\" name=\"rom-ab1.u8a\" /><part crc=\"15333dcf\" name=\"rom-ab2.u7a\" /><part crc=\"57671f6f\" name=\"rom-ab3.u6a\" /><part crc=\"c16c5dc0\" name=\"rom-ab4.u5a\" /><part crc=\"d7019747\" name=\"rom-ab5.u4a\" /><part repeat=\"0x10000\">00</part><part crc=\"7b44ca4c\" name=\"rom-cd.u3a\" /><part crc=\"f5309b38\" name=\"rom-ef.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "f05965e3193d45735b3aba08c9b54c8dd0332a32e55467e06f39a020c1a1cbcc"
+  },
+  {
+   "title": "Snake Pit",
+   "output": "snakepit.rom",
+   "archives": [
+    "snakepit.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"snakepit.zip|sente6vb.zip\"><part>01 00 00 09 ff 7f 74 ff ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 00 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 74 ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"f77fd85d\" name=\"spit-gr0.u9b\" /><part crc=\"3ad10334\" name=\"spit-gr1.u8b\" /><part crc=\"24887703\" name=\"spit-gr2.u7b\" /><part crc=\"c6703ec2\" name=\"spit-gr3.u6b\" /><part crc=\"b4293435\" name=\"spit-gr4.u5b\" /><part crc=\"dc27c970\" name=\"spit-gr5.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"5aa86081\" name=\"spit-ab0.u9a\" /><part crc=\"588228b8\" name=\"spit-ab1.u8a\" /><part crc=\"60173ab6\" name=\"spit-ab2.u7a\" /><part crc=\"56cb51a8\" name=\"spit-ab3.u6a\" /><part crc=\"40ba61e0\" name=\"spit-ab4.u5a\" /><part crc=\"2a1d9d8f\" name=\"spit-ab5.u4a\" /><part repeat=\"0x10000\">00</part><part crc=\"54095cbb\" name=\"spit-cd.u3a\" /><part crc=\"5f836a66\" name=\"spit-ef.u2a\" /></rom>",
+   "size": 393376,
+   "sha256": "9ba1f74b38831ebe11c3701d3566acc6ba31966cc5b284d9b3ffe988dd0a3793"
+  },
+  {
+   "title": "Spiker",
+   "output": "spiker.rom",
+   "archives": [
+    "spiker.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"spiker.zip|sente6vb.zip\"><part>05 00 80 09 ff 7f 7e 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 0d 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 91 19 81 09 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7e 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0caa6e3e\" name=\"spiker_u_r_gr01_5-05-86.u4c\" /><part crc=\"970c81f6\" name=\"spiker_u_r_gr23_5-05-86.u3c\" /><part crc=\"90ddd737\" name=\"spiker_u_r_gr45_5-05-86.u2c\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"2d53d023\" name=\"spiker_u_r_ab01_5-05-86.u8a\" /><part crc=\"3be87edf\" name=\"spiker_u_r_ab23_5-05-86.u7a\" /><part repeat=\"0x14000\">00</part><part crc=\"5b5a6d86\" name=\"spiker_u_r_cd_6_ef_6-09-86.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "4eabecba0487d64b81a55f8b08716faa194f15fec1a110ff00a56b0a06acf6ad"
+  },
+  {
+   "title": "Stocker",
+   "output": "stocker.rom",
+   "archives": [
+    "stocker.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"stocker.zip|sente6vb.zip\"><part>01 00 00 08 ff 7f 7f 01 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 05 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 80 00 00 00 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 01 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"2e66ac35\" name=\"stocker_gr_01_3-19-85.u6b\" /><part crc=\"6fa43631\" name=\"stocker_gr_23_3-19-85.u5b\" /><part repeat=\"0x16000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"6a914d99\" name=\"stocker_ab_01_3-19-85.u8a\" /><part crc=\"48e432c2\" name=\"stocker_ab_23_3-19-85.u7a\" /><part repeat=\"0x14000\">00</part><part crc=\"83e6e5c9\" name=\"stocker_ef_3-19-85.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "95a9bb43d4a33cee63e673ffbdf26e0787102d0faf6931ad70efe695ef2221e2"
+  },
+  {
+   "title": "Stompin'",
+   "output": "stompin.rom",
+   "archives": [
+    "stompin.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"stompin.zip|sente6vb.zip\"><part>04 00 8c 2c ff 7f 3e 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 05 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 18 19 1a 00 00 00 00 00 1b 00 1c 00 00 00 00 00 1d 1e 1f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 3e 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"14ffdd1e\" name=\"gr 01.u4c\" /><part crc=\"761abb80\" name=\"gr 23.u3c\" /><part crc=\"0d2cf2e6\" name=\"gr 45.u2c\" /><part crc=\"2bab2784\" name=\"gr 67.u2c\" /><part repeat=\"0xE000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"46f428c6\" name=\"ab 01.u8a\" /><part crc=\"0e13132f\" name=\"ab 23.u7a\" /><part crc=\"6ed26069\" name=\"ab 45.u6a\" /><part crc=\"7f63b516\" name=\"ab 67.u5a\" /><part repeat=\"0x4000\">00</part><part crc=\"52b29048\" name=\"cd 23.u3a\" /><part repeat=\"0x4000\">00</part><part crc=\"b880961a\" name=\"cd 6 ef.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "69db2812d9b6e13fc831643231f1b30e68795b54d9a286cc4a4d59fb73269596"
+  },
+  {
+   "title": "Street Football",
+   "output": "sfootbal.rom",
+   "archives": [
+    "sfootbal.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"sfootbal.zip|sente6vb.zip\"><part>04 00 80 08 ff 7f 73 00 ff ff ff ff 00 80 01 02 80 80 80 80 05 0d 00 00 00 00 11 00 13 14 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 d2 5a c2 4a 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 73 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"e3108d35\" name=\"street_football_gr_01_11-12-86.u4c\" /><part crc=\"5c5af726\" name=\"street_football_gr_23_11-12-86.u3c\" /><part crc=\"e767251e\" name=\"street_football_gr_45_11-12-86.u2c\" /><part crc=\"42452a7a\" name=\"street_football_gr_67_11-12-86.u1c\" /><part repeat=\"0xE000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"2a69803f\" name=\"street_football_ab_01_11-12-86.u8a\" /><part crc=\"89f157c2\" name=\"street_football_ab_23_11-12-86.u7a\" /><part crc=\"91ad42c5\" name=\"street_football_ab_45_11-12-86.u6a\" /><part repeat=\"0x10000\">00</part><part crc=\"bf80bb1a\" name=\"street_football_cd_6_ef_11-12-86.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "6ff64fdab7046ee6f2be5d8a8dbef58e4788f5dab6120dba36098e8603e80207"
+  },
+  {
+   "title": "Team Hat Trick",
+   "output": "teamht.rom",
+   "archives": [
+    "teamht.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"teamht.zip|sente6vb.zip\"><part>02 00 00 08 ff 7f 7a 01 ff ff ff ff 00 80 01 02 80 80 80 80 05 0d 44 4c 00 00 11 00 13 14 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 02 04 03 00 00 00 00 09 0a 0c 0b 00 00 00 00 41 40 42 43 00 00 00 00 49 48 4a 4b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7a 01 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6e299728\" name=\"hat_trk_gr-0_11-16-84.u6b\" /><part repeat=\"0x1A000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"cb746de8\" name=\"hat_trk_ab-0_11-12-84.u8a\" /><part crc=\"5f2a0b24\" name=\"hat_trk_ab-1_11-16-84.u7a\" /><part repeat=\"0x14000\">00</part><part crc=\"6c6cf2be\" name=\"hat_trk_cd_11-16-84.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "5e2cfb641b74904e8ff17f12faa8e711cd8f4421ef54345995fa45ba27270972"
+  },
+  {
+   "title": "Toggle",
+   "output": "toggle.rom",
+   "archives": [
+    "toggle.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"toggle.zip|sente6vb.zip\"><part>01 00 00 08 ff 7f 7f ff ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 0d 11 00 13 14 09 0a 0c 0b 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0e0e5d0e\" name=\"tgle-gr0.bin\" /><part crc=\"3b141ad2\" name=\"tgle-gr1.bin\" /><part repeat=\"0x1A000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"8c7b7fad\" name=\"tgle-ab0.bin\" /><part crc=\"771e5434\" name=\"tgle-ab1.bin\" /><part crc=\"9b4baa3f\" name=\"tgle-ab2.bin\" /><part crc=\"35308a41\" name=\"tgle-ab3.bin\" /><part crc=\"baf5617b\" name=\"tgle-ab4.bin\" /><part crc=\"88077dad\" name=\"tgle-ab5.bin\" /><part repeat=\"0x10000\">00</part><part crc=\"0a2bb949\" name=\"tgle-cd.bin\" /><part crc=\"3ec10804\" name=\"tgle-ef.bin\" /></rom>",
+   "size": 393376,
+   "sha256": "eab1e70e37aaa3ccca52691ca1bb0a11d0c9ac2a71facb3af2de89b7df4abbe1"
+  },
+  {
+   "title": "Trivial Pursuit (All Star Sports Edition)",
+   "output": "triviasp.rom",
+   "archives": [
+    "triviasp.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"triviasp.zip|sente6vb.zip\"><part>01 00 3f 08 ff 7f 77 9f ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6829de8e\" name=\"allsport.u6b\" /><part crc=\"89398700\" name=\"allsport.u5b\" /><part crc=\"7415a7fc\" name=\"allsport.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"54b7ff31\" name=\"allsport.u8a\" /><part crc=\"59fae9d2\" name=\"allsport.u7a\" /><part crc=\"237b6b95\" name=\"allsport.u6a\" /><part crc=\"b64d7f61\" name=\"allsport.u5a\" /><part repeat=\"0x8000\">00</part><part crc=\"e45d09d6\" name=\"allsport.u2a\" /><part crc=\"8bb3e831\" name=\"allsport.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "4a88156a70b537964fd6cef52ed5a547d7feaecf4336fb7ad06087b0c2081d0a"
+  },
+  {
+   "title": "Trivial Pursuit (Baby Boomer Edition)",
+   "output": "triviabb.rom",
+   "archives": [
+    "triviabb.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"triviabb.zip|sente6vb.zip\"><part>01 00 3f 08 ff 7f 77 9f ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6829de8e\" name=\"b.boomer_gr01r_3-20-85.u6b\" /><part crc=\"89398700\" name=\"b.boomer_gr23r_3-20-85.u5b\" /><part crc=\"92fb6fb1\" name=\"b.boomer_gr45r_3-20-85.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"1b7c439d\" name=\"b.boomer_rom_ab01r_3-20-85.u8a\" /><part crc=\"e4f1e704\" name=\"b.boomer_rom_ab23r_3-20-85.u7a\" /><part crc=\"daa2d8bc\" name=\"b.boomer_rom_ab45r_3-20-85.u6a\" /><part crc=\"3622c4f1\" name=\"b.boomer_rom_ab67r_3-20-85.u5a\" /><part repeat=\"0x8000\">00</part><part crc=\"07fd88ff\" name=\"b.boomer_rom_cd45r_3-20-85.u2a\" /><part crc=\"2d03f241\" name=\"b.boomer_rom_cd6efr_3-20-85.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "b541093f4daa2b14bd0cfa05ac413c09270f509dc4e1a6ec193a26a3247d9802"
+  },
+  {
+   "title": "Trivial Pursuit (Genus II Edition)",
+   "output": "triviag2.rom",
+   "archives": [
+    "triviag2.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"triviag2.zip|sente6vb.zip\"><part>01 00 3f 08 ff 7f 77 9f ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6829de8e\" name=\"genus_ii_gr0_r_3-22-85.u6b\" /><part crc=\"89398700\" name=\"genus_ii_gr1_r_3-22-85.u5b\" /><part crc=\"1e870293\" name=\"genus_ii_grz_r_3-22-85.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"4fca20c5\" name=\"genus_ii_ab01_r_3-22-85.u8a\" /><part crc=\"6cf2ddeb\" name=\"genus_ii_ab23_r_3-22-85.u7a\" /><part crc=\"a7ff789c\" name=\"genus_ii_ab45_r_3-22-85.u6a\" /><part crc=\"cc5c68ef\" name=\"genus_ii_ab67_r_3-22-85.u5a\" /><part crc=\"fc9c752a\" name=\"genus_ii_rom_cd45r_3-22-85.u2a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"fc9c752a\" name=\"genus_ii_rom_cd45r_3-22-85.u2a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"fc9c752a\" name=\"genus_ii_rom_cd45r_3-22-85.u2a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"23b56fb8\" name=\"genus_ii_rom_d6efr_3-22-85.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "38e2fa47ffb9e747ede45f49f238c6abbbd7ac9e8e2c8e583991981614bfe465"
+  },
+  {
+   "title": "Trivial Pursuit (Think Tank - Genus Edition)",
+   "output": "triviag1.rom",
+   "archives": [
+    "triviag1.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"triviag1.zip|sente6vb.zip\"><part>01 00 00 08 ff 7f 77 9f ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"20c9217a\" name=\"t.prst_u9b_2-12-85.u9b\" /><part crc=\"d7f44504\" name=\"t.prst_u8b_2-12-85.u8b\" /><part crc=\"4e59a15d\" name=\"t.prst_u7b_2-12-85.u7b\" /><part crc=\"323a8640\" name=\"t.prst_u6b_2-12-85.u6b\" /><part crc=\"673acf42\" name=\"t.prst_u5b_2-12-85.u5b\" /><part crc=\"067bfd66\" name=\"t.prst_u4b_2-12-85.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"79fd3ac3\" name=\"t.prst_u9a_2-12-85.u9a\" /><part crc=\"0ff677e9\" name=\"t.prst_u8a_2-12-85.u8a\" /><part crc=\"3b4d03e7\" name=\"t.prst_u7a_2-12-85.u7a\" /><part crc=\"2c6c0651\" name=\"t.prst_u6a_2-12-85.u6a\" /><part crc=\"397529e7\" name=\"t.prst_u5a_2-12-85.u5a\" /><part crc=\"499773a4\" name=\"t.prst_u4a_2-12-85.u4a\" /><part repeat=\"0x10000\">00</part><part crc=\"35c9b9c2\" name=\"t.prst_u3a_2-12-85.u3a\" /><part crc=\"64878342\" name=\"t.prst_u2a_2-12-85.u2a\" /></rom>",
+   "size": 393376,
+   "sha256": "6efdd6ba236ed3e87e11f985f9736c3441fb02b73f89ec0e73e2e976ecd78d84"
+  },
+  {
+   "title": "Trivial Pursuit (Volumen III, Spanish, Maibesa License)",
+   "output": "triviaes.rom",
+   "archives": [
+    "triviaes.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"triviaes.zip|sente6vb.zip\"><part>01 00 bf 08 ff 7f 77 9c ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9c ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6829de8e\" name=\"tp_gr3.bin\" /><part crc=\"89398700\" name=\"tp_gr2.bin\" /><part crc=\"1242033e\" name=\"tp_gr1.bin\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"b4d69463\" name=\"tp_a2.bin\" /><part crc=\"d78bd4b6\" name=\"tp_a7.bin\" /><part crc=\"0de9e14d\" name=\"tp_a4.bin\" /><part crc=\"e749adac\" name=\"tp_a5.bin\" /><part crc=\"168ef5ed\" name=\"tp_a8.bin\" /><part crc=\"1f6ef37f\" name=\"tp_a1.bin\" /><part crc=\"421c1a29\" name=\"tp_a6.bin\" /><part crc=\"c6254f46\" name=\"tp_a3.bin\" /></rom>",
+   "size": 393376,
+   "sha256": "9aa7edb5a2673d33d8551c3c0bb98b3e4cf444429d055ece8dd7ba16667acbbc"
+  },
+  {
+   "title": "Trivial Pursuit (Young Players Edition)",
+   "output": "triviayp.rom",
+   "archives": [
+    "triviayp.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"triviayp.zip|sente6vb.zip\"><part>01 00 3f 08 ff 7f 77 9f ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6829de8e\" name=\"young_gr01_r_3-29-85.u6b\" /><part crc=\"89398700\" name=\"young_gr23_r_3-29-85.u5b\" /><part crc=\"1242033e\" name=\"young_gr45_r_3-29-85.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"97d35a85\" name=\"young_rom_ab01_r_3-29-85.u8a\" /><part crc=\"2ff67c70\" name=\"young_rom_ab23_r_3-29-85.u7a\" /><part crc=\"511a0fab\" name=\"young_rom_ab45_r_3-29-85.u6a\" /><part crc=\"df99d00c\" name=\"young_rom_ab67_r_3-29-85.u5a\" /><part repeat=\"0x8000\">00</part><part crc=\"ac45809e\" name=\"young_rom_cd45_r_3-29-85.u2a\" /><part crc=\"a008059f\" name=\"young_rom_cd6ef_r_3-29-85.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "733d836ffdc2456fb657a6c913b87808dd2e20ab9317ced50b0561f66581cf5c"
+  },
+  {
+   "title": "Grudge Match (V00.80, Prototype)",
+   "output": "grudgep.rom",
+   "archives": [
+    "grudgep.zip",
+    "grudge.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"grudgep.zip|grudge.zip|sente6vb.zip\"><part>03 00 3f 00 ff 7f 7f ff ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 11 12 17 00 13 14 55 05 0d 44 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 11 21 00 40 40 40 00 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"b9681f53\" name=\"grudge.gr0\" /><part repeat=\"0x16000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"260965ca\" name=\"grudge.ab0\" /><part crc=\"c6cd734d\" name=\"grudge.ab4\" /><part crc=\"e51db1f2\" name=\"grudge.cd0\" /><part crc=\"6b60e47e\" name=\"grudge.cd4\" /></rom>",
+   "size": 393376,
+   "sha256": "401551efe8aeeb0f291d29c818993edbcca0ef23a7270a1eb844e89dbd6a55fe"
+  },
+  {
+   "title": "Grudge Match (V00.90, Italy, Location Test)",
+   "output": "grudgei.rom",
+   "archives": [
+    "grudgei.zip",
+    "grudge.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"grudgei.zip|grudge.zip|sente6vb.zip\"><part>03 00 3f 08 ff 7f 7f 7f ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 11 12 17 00 13 14 55 05 0d 44 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 11 21 00 40 40 40 00 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 7f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"b9681f53\" name=\"gm-6b.u6b\" /><part repeat=\"0x16000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"eabeec2b\" name=\"gm-3a.bin\" /><part crc=\"72664f18\" name=\"gm-4a.bin\" /><part crc=\"ad168726\" name=\"gm-1a.bin\" /><part crc=\"1de8dd2e\" name=\"gm-5a.u5a\" offset=\"0x0\" length=\"0x6000\" /><part crc=\"513d8cdd\" name=\"gm-6a.u6a\" /></rom>",
+   "size": 393376,
+   "sha256": "2f40ebbf51f3aaed7dc8638d8fa08a8cfe3cf9d6096ab2737cd52dc2b192e18f"
+  },
+  {
+   "title": "Mini Golf (10 - 8 - 85)",
+   "output": "minigolfb.rom",
+   "archives": [
+    "minigolfb.zip",
+    "minigolf.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"minigolfb.zip|minigolf.zip|sente6vb.zip\"><part>01 00 0c 0a ff 7f 7f 01 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 14 55 56 05 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 01 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8e24d594\" name=\"mini_golf_ur_gr01_10-8-85.u6b\" /><part crc=\"3bf355ef\" name=\"mini_golf_ur_gr23_10-8-85.u5b\" /><part crc=\"8eb14921\" name=\"mini_golf_ur_gr45_10-8-85.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"348f827f\" name=\"mini_golf_ur_ab01_10-8-85.u8a\" /><part crc=\"19a6ff47\" name=\"mini_golf_ur_ab23_10-8-85.u7a\" /><part crc=\"925d76eb\" name=\"mini_golf_ur_ab45_10-8-85.u6a\" /><part crc=\"6a311c9a\" name=\"mini_golf_ur_ab67_10-8-85.u5a\" /><part repeat=\"0x4000\">00</part><part crc=\"52279801\" name=\"mini_golf_ur_cd23_10-8-85.u3a\" /><part repeat=\"0x4000\">00</part><part crc=\"34c64f4c\" name=\"mini_golf_ur_cd6ef_10-8-85.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "3bbb60f24dfee2d42f4c6c3c6eb9eb927438c866760202ed76b7446be42e2fb7"
+  },
+  {
+   "title": "Mini Golf (11 - 25 - 85)",
+   "output": "minigolfa.rom",
+   "archives": [
+    "minigolfa.zip",
+    "minigolf.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"minigolfa.zip|minigolf.zip|sente6vb.zip\"><part>01 00 0c 0a ff 7f 7f 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 14 55 56 05 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8e24d594\" name=\"mini_golf_ur_gr01_11-25-85.u6b\" /><part crc=\"3bf355ef\" name=\"mini_golf_ur_gr23_11-25-85.u5b\" /><part crc=\"8eb14921\" name=\"mini_golf_ur_gr45_11-25-85.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"348f827f\" name=\"mini_golf_ur_ab01_11-25-85.u8a\" /><part crc=\"19a6ff47\" name=\"mini_golf_ur_ab23_11-25-85.u7a\" /><part crc=\"925d76eb\" name=\"mini_golf_ur_ab45_11-25-85.u6a\" /><part crc=\"6a311c9a\" name=\"mini_golf_ur_ab67_11-25-85.u5a\" /><part repeat=\"0x4000\">00</part><part crc=\"8c18b38d\" name=\"mini_golf_ur_cd23_11-25-85.u3a\" /><part repeat=\"0x4000\">00</part><part crc=\"38bf5962\" name=\"mini_golf_ur_cd6ef_11-25-85.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "fdf71492c4825871abab63cc80412f1af8c4ce9a6b4807824113d50acf7f6fb5"
+  },
+  {
+   "title": "Mini Golf (Cocktail, 10 - 18 - 85)",
+   "output": "minigolfct.rom",
+   "archives": [
+    "minigolfct.zip",
+    "minigolf.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"minigolfct.zip|minigolf.zip|sente6vb.zip\"><part>01 00 0c 0a ff 7f 7f 01 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 14 55 56 05 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 91 19 81 09 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 01 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"8e24d594\" name=\"mini_golf_ur_gr01_10-8-85.u6b\" /><part crc=\"3bf355ef\" name=\"mini_golf_ur_gr23_10-8-85.u5b\" /><part crc=\"8eb14921\" name=\"mini_golf_ur_gr45_10-8-85.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"348f827f\" name=\"mini_golf_ct_ab01_10-18-85.u8a\" /><part crc=\"19a6ff47\" name=\"mini_golf_ur_ab23_10-8-85.u7a\" /><part crc=\"925d76eb\" name=\"mini_golf_ur_ab45_10-8-85.u6a\" /><part crc=\"6a311c9a\" name=\"mini_golf_ur_ab67_10-8-85.u5a\" /><part repeat=\"0x4000\">00</part><part crc=\"7a285105\" name=\"mini_golf_ct_cd23_10-18-85.u3a\" /><part repeat=\"0x4000\">00</part><part crc=\"a6352f3d\" name=\"mini_golf_ct_cd6ef_10-18-85.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "7cb4b782ae967703db758deb1b6a00c91b8d2101b091925628fb905f9aafa759"
+  },
+  {
+   "title": "Name That Tune (Bally, 3 - 23 - 86)",
+   "output": "nametunea.rom",
+   "archives": [
+    "nametunea.zip",
+    "nametune.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"nametunea.zip|nametune.zip|sente6vb.zip\"><part>04 00 ff 08 ff 7f 7f 00 ff ff ff ff 00 80 01 02 80 80 80 80 08 07 06 05 00 00 11 00 13 14 0d 0e 0f 10 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7f 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"a0121b80\" name=\"nmetneur_gr_0_3-23-86.u3c\" /><part repeat=\"0x16000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"4044891d\" name=\"nmetneur_ab_01_3-23-86.u8a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"df3454bc\" name=\"nmetneur_ab_23_3-23-86.u7a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"fb4050b0\" name=\"nmetneur_ab_45_3-23-86.u6a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"276a28f4\" name=\"nmetneur_ab_67_3-23-86.u5a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"88bed028\" name=\"nmetneur_cd_01_3-23-86.u4a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"38c63308\" name=\"nmetneur_cd_23_3-23-86.u3a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"d19a3671\" name=\"nmetneur_cd_45_3-23-86.u2a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"e73c7cda\" name=\"nmetneur_cd_6_ef_3-23-86.u1a\" offset=\"0x0\" length=\"0x4000\" /><part crc=\"4044891d\" name=\"nmetneur_ab_01_3-23-86.u8a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"df3454bc\" name=\"nmetneur_ab_23_3-23-86.u7a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"fb4050b0\" name=\"nmetneur_ab_45_3-23-86.u6a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"276a28f4\" name=\"nmetneur_ab_67_3-23-86.u5a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"88bed028\" name=\"nmetneur_cd_01_3-23-86.u4a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"38c63308\" name=\"nmetneur_cd_23_3-23-86.u3a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"d19a3671\" name=\"nmetneur_cd_45_3-23-86.u2a\" offset=\"0x4000\" length=\"0x4000\" /><part crc=\"e73c7cda\" name=\"nmetneur_cd_6_ef_3-23-86.u1a\" offset=\"0x4000\" length=\"0x4000\" /></rom>",
+   "size": 524448,
+   "sha256": "7edeb221e8b8106401ea9e670dd90b6e133ad8e50127535e685e7e98073029a0"
+  },
+  {
+   "title": "Night Stocker (8 - 27 - 86)",
+   "output": "nstockera.rom",
+   "archives": [
+    "nstockera.zip",
+    "nstocker.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"nstockera.zip|nstocker.zip|sente6vb.zip\"><part>04 00 bf 49 f0 7f 7e 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 05 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 11 00 00 00 80 00 00 00 14 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f0 7e 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"fd0c38be\" name=\"night_stocker_gr_01_8-27-86.u4c\" /><part crc=\"35d4433e\" name=\"night_stocker_gr_23_8-27-86.u3c\" /><part crc=\"734b858a\" name=\"night_stocker_gr_45_8-27-86.u2c\" /><part crc=\"3311f9c0\" name=\"night_stocker_gr_67_8-27-86.u1c\" /><part repeat=\"0xE000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"a635f973\" name=\"night_stocker_ab_01_8-27-86.u8a\" /><part crc=\"223acbb2\" name=\"night_stocker_ab_23_8-27-86.u7a\" /><part crc=\"27a728b5\" name=\"night_stocker_ab_45_8-27-86.u6a\" /><part crc=\"2999cdf2\" name=\"night_stocker_ab_67_8-27-86.u5a\" /><part crc=\"75e9b51a\" name=\"night_stocker_cd_01_8-27-86.u4a\" /><part crc=\"0a32e0a5\" name=\"night_stocker_cd_23_8-27-86.u3a\" /><part crc=\"9bb292fe\" name=\"night_stocker_cd_45_8-27-86.u2a\" /><part crc=\"c77d2302\" name=\"night_stocker_cd_6_ef_8-27-86.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "66bf731eb57643b9c6bb095f8d829261fc85059b6a190f3d99949aa1f8d8a93f"
+  },
+  {
+   "title": "Rescue Raider (Stand-Alone)",
+   "output": "rescraida.rom",
+   "archives": [
+    "rescraida.zip",
+    "rescraid.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"rescraida.zip|rescraid.zip|sente6vb.zip\"><part>07 00 3f 08 ff 7f 77 00 ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 29 28 26 27 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 00 ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"e0dfc133\" name=\"gr0.a5\" /><part crc=\"952ade30\" name=\"gr4.a7\" /><part repeat=\"0xE000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"aa0a9f48\" name=\"ab1-sa.a10\" /><part crc=\"16d4da86\" name=\"ab12-sa.a12\" /><part crc=\"9dfb50c2\" name=\"cd8-sa.a16\" /><part crc=\"18c62613\" name=\"cd12-sa.a18\" /></rom>",
+   "size": 393376,
+   "sha256": "002af915c87b76ec59606233449114c0acfe3691ef2f4f694634879e4bb2a6a4"
+  },
+  {
+   "title": "Snake Pit (9 - 14 - 84)",
+   "output": "snakepita.rom",
+   "archives": [
+    "snakepita.zip",
+    "snakepit.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"snakepita.zip|snakepit.zip|sente6vb.zip\"><part>01 00 00 09 ff 7f 74 ff ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 00 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 81 09 00 00 80 80 00 00 14 14 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 74 ff ff 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"f77fd85d\" name=\"gr0.bin\" /><part crc=\"3ad10334\" name=\"gr1.bin\" /><part crc=\"24887703\" name=\"gr2.bin\" /><part crc=\"c6703ec2\" name=\"gr3.bin\" /><part repeat=\"0x16000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"5aa86081\" name=\"ab0.bin\" /><part crc=\"588228b8\" name=\"ab1.bin\" /><part crc=\"d573e33e\" name=\"ab2.bin\" /><part crc=\"0e3b6cfe\" name=\"ab3.bin\" /><part crc=\"5de588a7\" name=\"ab4.bin\" /><part crc=\"2a1d9d8f\" name=\"ab5.bin\" /><part repeat=\"0x10000\">00</part><part crc=\"f357172e\" name=\"cd.bin\" /><part crc=\"5e9d1de2\" name=\"ef.bin\" /></rom>",
+   "size": 393376,
+   "sha256": "8854b200d2171435fba2c8a614140a56a33c1fc7581c0a24757f508fa8d7c083"
+  },
+  {
+   "title": "Spiker (5 - 5 - 86)",
+   "output": "spikera.rom",
+   "archives": [
+    "spikera.zip",
+    "spiker.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"spikera.zip|spiker.zip|sente6vb.zip\"><part>05 00 80 09 ff 7f 7e 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 0d 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 91 19 81 09 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7e 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"0caa6e3e\" name=\"spiker_u_r_gr01_5-05-86.u4c\" /><part crc=\"970c81f6\" name=\"spiker_u_r_gr23_5-05-86.u3c\" /><part crc=\"90ddd737\" name=\"spiker_u_r_gr45_5-05-86.u2c\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"2d53d023\" name=\"spiker_u_r_ab01_5-05-86.u8a\" /><part crc=\"3be87edf\" name=\"spiker_u_r_ab23_5-05-86.u7a\" /><part repeat=\"0x14000\">00</part><part crc=\"f2c73ece\" name=\"spiker_u_r_cd_6_ef_5-05-86.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "a4d2b1dcc39efb422fd8e9f3e6fe19a49fdfbccf0b6c2cb1afe9031b95cef60c"
+  },
+  {
+   "title": "Spiker (Earliest)",
+   "output": "spikerb.rom",
+   "archives": [
+    "spikerb.zip",
+    "spiker.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"spikerb.zip|spiker.zip|sente6vb.zip\"><part>05 00 80 09 ff 7f 7e 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 0d 00 11 00 13 14 05 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 91 19 81 09 80 80 80 80 14 14 14 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 7e 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"1228b7a3\" name=\"gr01.u4c\" /><part crc=\"970c81f6\" name=\"gr23.u3c\" /><part crc=\"bf2b413d\" name=\"gr45.u2c\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"59025e39\" name=\"ab01.u8a\" /><part crc=\"ffb23288\" name=\"ab23.u7a\" /><part repeat=\"0x14000\">00</part><part crc=\"7f04774d\" name=\"cd6ef.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "e49f22cf48773ce7ef264b3537ca2677610eb41cf03807d4e8462428b4e8ea34"
+  },
+  {
+   "title": "Stompin' (Prototype)",
+   "output": "stompina.rom",
+   "archives": [
+    "stompina.zip",
+    "stompin.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"stompina.zip|stompin.zip|sente6vb.zip\"><part>01 00 00 2c ff 7f 6f 00 ff ff ff ff 00 80 01 02 80 80 80 80 00 00 00 00 00 00 11 00 13 05 00 00 00 00 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 18 19 1a 00 00 00 00 00 1b 00 1c 00 00 00 00 00 1d 1e 1f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 6f 00 ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"03f85f1b\" name=\"st-gr 01.u6b\" /><part crc=\"583f6d8c\" name=\"st-gr 23.u5b\" /><part crc=\"bbc5714e\" name=\"st-gr 45.u4b\" /><part crc=\"b7347814\" name=\"st-gr 67.u3b\" /><part repeat=\"0xE000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"b2d6d1cb\" name=\"st-ab 01.u8a\" /><part crc=\"cbf7e8cf\" name=\"st-ab 23.u7a\" /><part crc=\"5b61e80d\" name=\"st-ab 45.u6a\" /><part crc=\"84514d4e\" name=\"st-ab 67.u5a\" /><part repeat=\"0xC000\">00</part><part crc=\"ca4a7f0e\" name=\"st-cd 6 ef.u1a\" /></rom>",
+   "size": 393376,
+   "sha256": "9c9c922ec6de41e2c037b6b00360a498502a75fa4714b32cc3489c7bd6a3ccbb"
+  },
+  {
+   "title": "Trivial Pursuit (Think Tank - Genus Edition) (12 - 14 - 84)",
+   "output": "triviag1a.rom",
+   "archives": [
+    "triviag1a.zip",
+    "triviag1.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"triviag1a.zip|triviag1.zip|sente6vb.zip\"><part>01 00 00 08 ff 7f 77 9f ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9f ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"20c9217a\" name=\"trivial_pursuit_gr0_12-14-84.u9b\" /><part crc=\"d7f44504\" name=\"trivial_pursuit_gr1_12-14-84.u8b\" /><part crc=\"4e59a15d\" name=\"trivial_pursuit_gr2_12-14-84.u7b\" /><part crc=\"323a8640\" name=\"trivial_pursuit_gr3_12-14-84.u6b\" /><part crc=\"673acf42\" name=\"trivial_pursuit_gr4_12-14-84.u5b\" /><part crc=\"d17d5431\" name=\"trivial_pursuit_gr5_12-14-84.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"41ca9a81\" name=\"trivial_pursuit_ab0_12-14-84.u9a\" /><part crc=\"b3b48a3d\" name=\"trivial_pursuit_ab1_12-14-84.u8a\" /><part crc=\"ab652ce9\" name=\"trivial_pursuit_ab2_12-14-84.u7a\" /><part crc=\"4b382c77\" name=\"trivial_pursuit_ab3_12-14-84.u6a\" /><part crc=\"9b4a8c4e\" name=\"trivial_pursuit_ab4_12-14-84.u5a\" /><part crc=\"499773a4\" name=\"trivial_pursuit_ab5_12-14-84.u4a\" /><part repeat=\"0x10000\">00</part><part crc=\"12d870ba\" name=\"trivial_pursuit_cd_12-14-84.u3a\" /><part crc=\"d902ee28\" name=\"trivial_pursuit_ef_12-14-84.u2a\" /></rom>",
+   "size": 393376,
+   "sha256": "a471f37d398201ea500bbe04adc11da548e73b1a067c1091924c53b0cabff807"
+  },
+  {
+   "title": "Trivial Pursuit (Volumen II, Spanish, Maibesa License)",
+   "output": "triviaes2.rom",
+   "archives": [
+    "triviaes2.zip",
+    "triviaes.zip",
+    "sente6vb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"triviaes2.zip|triviaes.zip|sente6vb.zip\"><part>01 00 3f 08 ff 7f 77 9c ff ff ff ff 00 80 01 02 80 80 80 80 01 02 04 03 05 00 11 00 13 14 55 56 06 05 12 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff 77 9c ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part><part crc=\"6829de8e\" name=\"tpegr01.u6b\" /><part crc=\"89398700\" name=\"tpegr23.u5b\" /><part crc=\"1242033e\" name=\"tpegr45.u4b\" /><part repeat=\"0x12000\">00</part><part crc=\"4dd0a525\" name=\"8002-10 9-25-84.5\" /><part repeat=\"0x20000\">00</part><part crc=\"ef26b178\" name=\"tpe-2cd45.u2a\" /><part crc=\"348dc874\" name=\"tpe-2ab23.u7a\" /><part crc=\"9695d8ed\" name=\"tpe-2cd01.u4a\" /><part crc=\"808a3e1e\" name=\"tpe-2ab67.u5a\" /><part crc=\"39ddbafd\" name=\"tpe-2ab01.u8a\" /><part crc=\"22f9e1b4\" name=\"tpe-2cdef.u1a\" /><part crc=\"cf48b8eb\" name=\"tpe-2ab45.u6a\" /><part crc=\"dacd287e\" name=\"tpe-2cd23.u3a\" /></rom>",
+   "size": 393376,
+   "sha256": "ebbc18910e17ba03de8e070568ea97a4defc59e5f3a58774743ab59d265bdd12"
+  }
+ ]
+}
