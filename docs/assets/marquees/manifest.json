@@ -1168,5 +1168,24 @@
   "packaging_source": "Konami_Scramble/artwork/konami_scramble.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "nichibutsum68000",
+  "name": "Nichibutsu M68000 Multicore",
+  "kind": "Owner-supplied Nichibutsu M68000 marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "9e9eb6f40c5dd74962adec61e55b4b8706ec54d4b0a7e5aa73f14ae419d0c02c",
+  "core_directory": "NichibutsuM68000",
+  "published_package": "NichibutsuM68000/NichibutsuM68000_Pocket.zip",
+  "platform_image": "Platforms/_images/nichibutsu68k.bin",
+  "artwork_bin_sha256": "b560e37368c625bf9d3f1a680be1212fda4e5cdd4215da6d2020e7b6a8c8c88f",
+  "new_zip_sha256": "c39016149937d19be73293d2d0416f142ebfbf45429eed0e154f8562c03c1e53",
+  "new_zip_bytes": 607947,
+  "bitstream_sha256": {
+   "Cores/bazset.NichibutsuM68000/nm68k.rbf_r": "d95359cd27915e0f6fbc9f61c3345e84bfea095499e3a33c75c4d2b01a29d5fb"
+  },
+  "packaging_source": "NichibutsuM68000/artwork/nichibutsum68000.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

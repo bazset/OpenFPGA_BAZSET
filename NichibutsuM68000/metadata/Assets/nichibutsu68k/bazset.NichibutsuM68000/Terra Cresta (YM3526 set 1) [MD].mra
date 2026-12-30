@@ -1,0 +1,51 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu M68000 1.0.0; from the upstream Arcade-TerraCresta MRA -->
+  <name>Terra Cresta (YM3526 set 1) [MD]</name>
+  <setname>terracre</setname>
+  <rom index="0" zip="terracre.zip">
+    <part>000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfffffffffffffff000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="1.4b" crc="60932770" map="01" />
+      <part name="3.4d" crc="cb36240e" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="2.6b" crc="539352f2" map="01" />
+      <part name="4.6d" crc="19387586" map="10" />
+    </interleave>
+
+    
+    <part name="5.15f" crc="984a597f" />
+    <part name="6.17f" crc="30e297ff" />
+    <part repeat="0x10000">FF</part>
+
+    
+    <part name="7.6e" crc="bcf7740b" />
+    <part name="8.7e" crc="a70b565c" />
+    <part name="9.6g" crc="4a9ec3e6" />
+    <part name="10.7g" crc="450749fc" />
+    <part repeat="0x10000">FF</part>
+
+    
+    <part name="14.16g" crc="591a3804" />
+    <part repeat="0xe000">FF</part>
+
+    
+    <part name="11.15b" crc="604c3b11" />
+    <part name="12.17b" crc="affc898d" />
+    <part name="13.18b" crc="302dc0ab" />
+
+    
+    <part repeat="0x2000">FF</part>
+
+    
+    <part name="3.10f" crc="ce07c544" />
+    <part name="2.11f" crc="566d323a" />
+    <part name="1.12f" crc="7ea63946" />
+    <part name="4.2g" crc="08609bad" />
+
+    
+    <part name="5.4e" crc="2c43991f" />
+
+    
+  </rom>
+</misterromdescription>

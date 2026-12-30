@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Nichibutsu M68000 Multicore 1.0.0
+
+- Released Nichibutsu M68000 Multicore 1.0.0 (Arcade Multi), 10 sets, owner-tested on Analogue Pocket.
+- Windows ROM Builder and 10 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/NichibutsuM68000/NichibutsuM68000_Pocket.zip) - [Game guide](../NichibutsuM68000/README.md)
+
 ## December 30, 2026 - Konami Scramble 1.0.0
 
 - Released Konami Scramble 1.0.0 (Arcade Multi), 22 sets, owner-tested on Analogue Pocket.

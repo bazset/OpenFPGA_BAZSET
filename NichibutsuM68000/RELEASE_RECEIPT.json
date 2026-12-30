@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "build": "T01 bitstream",
+  "owner_hardware_result": "Owner: \"everything worked\" (T01, Analogue Pocket, 2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.NichibutsuM68000/nm68k.rbf_r": "d95359cd27915e0f6fbc9f61c3345e84bfea095499e3a33c75c4d2b01a29d5fb"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, icon, licence folder, MRA recipes; ROMs removed",
+  "zip_sha256": "c39016149937d19be73293d2d0416f142ebfbf45429eed0e154f8562c03c1e53",
+  "zip_bytes": 607947,
+  "builder_sha256": "8c9acfbdd00dfb5f36d780c28ef0b3c122aaa062e1f27f539e60d623d18b2575",
+  "rom_outputs_verified": 10,
+  "mra_sets": 10,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.009,
+  "permissions": "Open-source licence: Arcade-TerraCresta GPL-2.0 with GPL-3.0 and T80 components; see NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots"
+  ]
+}

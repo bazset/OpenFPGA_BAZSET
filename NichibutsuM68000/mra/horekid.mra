@@ -1,0 +1,51 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu M68000 1.0.0; from the upstream Arcade-TerraCresta MRA -->
+  <name>Kid no Hore Hore Daisakusen [MD]</name>
+  <setname>horekid</setname>
+  <rom index="0" zip="horekid.zip">
+    <part>020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cfffffffffffffff000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="horekid.01" crc="a282faf8" map="01" />
+      <part name="horekid.03" crc="90ec840f" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="horekid.02" crc="ee7d52bb" map="01" />
+      <part name="horekid.04" crc="375c0c50" map="10" />
+    </interleave>
+
+    
+    <part name="horekid.05" crc="da25ae10" />
+    <part name="horekid.06" crc="616e4321" />
+    <part name="horekid.07" crc="8c7d2be2" />
+    <part name="horekid.08" crc="a0066b02" />
+
+    
+    <part name="horekid.12" crc="a3caa07a" />
+    <part name="horekid.13" crc="0e48ff8e" />
+    <part name="horekid.14" crc="e300747a" />
+    <part name="horekid.15" crc="51105741" />
+
+    
+    <part name="horekid.16" crc="104b77cc" />
+    <part repeat="0xe000">FF</part>
+
+    
+    <part name="horekid.09" crc="49cd3b81" />
+    <part name="horekid.10" crc="c1eaa938" />
+    <part name="horekid.11" crc="0a2bc702" />
+
+    
+    <part name="horekid.17" crc="1d8d592b" />
+
+    
+    <part name="kid_prom.10f" crc="ca13ce23" />
+    <part name="kid_prom.11f" crc="fb44285a" />
+    <part name="kid_prom.12f" crc="40d41237" />
+    <part name="kid_prom.2g" crc="4b9be0ed" />
+
+    
+    <part name="kid_prom.4e" crc="e4fb54ee" />
+
+    
+  </rom>
+</misterromdescription>

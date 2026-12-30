@@ -1,0 +1,1 @@
+nm68k.rbf_r: worst slack +0.009 ns, no negative slack in any reported check

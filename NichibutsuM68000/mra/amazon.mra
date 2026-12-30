@@ -1,0 +1,52 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Nichibutsu M68000 1.0.0; from the upstream Arcade-TerraCresta MRA -->
+  <name>Soldier Girl Amazon [MD]</name>
+  <setname>amazon</setname>
+  <rom index="0" zip="amazon.zip">
+    <part>010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfffffffffffffff000000000000000000000000000000000000000000000000</part>
+    <interleave output="16">
+      <part name="9.4b" crc="e1b7a989" map="01" />
+      <part name="11.4d" crc="6c7f85c5" map="10" />
+    </interleave>
+    <interleave output="16">
+      <part name="10.6b" crc="d86bad81" map="01" />
+      <part name="12.6d" crc="4de8a3ee" map="10" />
+    </interleave>
+
+    
+    <part name="13.15f" crc="415ff4d9" />
+    <part name="14.17f" crc="492b5c48" />
+    <part name="15.18f" crc="b1ac0b9d" />
+    <part repeat="0x8000">FF</part>
+
+    
+    <part name="4.6e" crc="f77ced7a" />
+    <part name="5.7e" crc="16ef1465" />
+    <part name="6.6g" crc="936ec941" />
+    <part name="7.7g" crc="66dd718e" />
+    <part repeat="0x10000">FF</part>
+
+    
+    <part name="8.16g" crc="0cec8644" />
+    <part repeat="0xe000">FF</part>
+
+    
+    <part name="1.15b" crc="55a8b5e7" />
+    <part name="2.17b" crc="427a7cca" />
+    <part name="3.18b" crc="b8cceaf7" />
+
+    
+    <part name="16.18g" crc="1d8d592b" />
+
+    
+    <part name="clr.10f" crc="6440b341" />
+    <part name="clr.11f" crc="271e947f" />
+    <part name="clr.12f" crc="7d38621b" />
+    <part name="2g" crc="44ca16b9" />
+
+    
+    <part name="4e" crc="035f2c7b" />
+
+    
+  </rom>
+</misterromdescription>

@@ -1,0 +1,116 @@
+{
+ "game": "Nichibutsu M68000 Multicore",
+ "publisher": "Nichibutsu",
+ "core_version": "1.0.0",
+ "mame_version": "0.288",
+ "asset_directory": "Assets/nichibutsu68k/common",
+ "variants": [
+  {
+   "title": "Terra Cresta (YM3526 set 1)",
+   "output": "terracre.rom",
+   "archives": [
+    "terracre.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"terracre.zip\">\n    <part>000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"1.4b\" crc=\"60932770\" map=\"01\" />\n      <part name=\"3.4d\" crc=\"cb36240e\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"2.6b\" crc=\"539352f2\" map=\"01\" />\n      <part name=\"4.6d\" crc=\"19387586\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"5.15f\" crc=\"984a597f\" />\n    <part name=\"6.17f\" crc=\"30e297ff\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"7.6e\" crc=\"bcf7740b\" />\n    <part name=\"8.7e\" crc=\"a70b565c\" />\n    <part name=\"9.6g\" crc=\"4a9ec3e6\" />\n    <part name=\"10.7g\" crc=\"450749fc\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"14.16g\" crc=\"591a3804\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"11.15b\" crc=\"604c3b11\" />\n    <part name=\"12.17b\" crc=\"affc898d\" />\n    <part name=\"13.18b\" crc=\"302dc0ab\" />\n\n    \n    <part repeat=\"0x2000\">FF</part>\n\n    \n    <part name=\"3.10f\" crc=\"ce07c544\" />\n    <part name=\"2.11f\" crc=\"566d323a\" />\n    <part name=\"1.12f\" crc=\"7ea63946\" />\n    <part name=\"4.2g\" crc=\"08609bad\" />\n\n    \n    <part name=\"5.4e\" crc=\"2c43991f\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "20d3fda9d540971f1d31e944ee821881628a191f75f7f01dce3168b10d2da7be"
+  },
+  {
+   "title": "Terra Cresta (YM3526 set 2)",
+   "output": "terracreo.rom",
+   "archives": [
+    "terracreo.zip",
+    "terracre.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"terracreo.zip|terracre.zip\">\n    <part>000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"1.4b\" crc=\"76f17479\" map=\"01\" />\n      <part name=\"5.4d\" crc=\"8119f06e\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"2.6b\" crc=\"ba4b5822\" map=\"01\" />\n      <part name=\"6.6d\" crc=\"ca4852f6\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"3.7b\" crc=\"d0771bba\" map=\"01\" />\n      <part name=\"7.7d\" crc=\"029d59d9\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"4.9b\" crc=\"69227b56\" map=\"01\" />\n      <part name=\"8.9d\" crc=\"5a672942\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"9.15f\" crc=\"984a597f\" />\n    <part name=\"10.17f\" crc=\"30e297ff\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"14.6e\" crc=\"bcf7740b\" />\n    <part name=\"15.7e\" crc=\"a70b565c\" />\n    <part name=\"16.6g\" crc=\"4a9ec3e6\" />\n    <part name=\"17.7g\" crc=\"450749fc\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"18.16g\" crc=\"591a3804\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"11.15b\" crc=\"604c3b11\" />\n    <part name=\"12.17b\" crc=\"affc898d\" />\n    <part name=\"13.18b\" crc=\"302dc0ab\" />\n\n    \n    <part repeat=\"0x2000\">FF</part>\n\n    \n    <part name=\"3.10f\" crc=\"ce07c544\" />\n    <part name=\"2.11f\" crc=\"566d323a\" />\n    <part name=\"1.12f\" crc=\"7ea63946\" />\n    <part name=\"4.2g\" crc=\"08609bad\" />\n\n    \n    <part name=\"5.4e\" crc=\"2c43991f\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "20d3fda9d540971f1d31e944ee821881628a191f75f7f01dce3168b10d2da7be"
+  },
+  {
+   "title": "Terra Cresta (YM3526 set 3)",
+   "output": "terracrea.rom",
+   "archives": [
+    "terracrea.zip",
+    "terracre.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"terracrea.zip|terracre.zip\">\n    <part>000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"1.4b\" crc=\"76f17479\" map=\"01\" />\n      <part name=\"5.4d\" crc=\"8119f06e\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"2.6b\" crc=\"ba4b5822\" map=\"01\" />\n      <part name=\"6.6d\" crc=\"ca4852f6\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"3.7b\" crc=\"d0771bba\" map=\"01\" />\n      <part name=\"7.7d\" crc=\"029d59d9\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"4.9b\" crc=\"69227b56\" map=\"01\" />\n      <part name=\"8.9d\" crc=\"5a672942\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"9.15f\" crc=\"984a597f\" />\n    <part name=\"10.17f\" crc=\"30e297ff\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"14.6e\" crc=\"bcf7740b\" />\n    <part name=\"15.7e\" crc=\"a70b565c\" />\n    <part name=\"16.6g\" crc=\"4a9ec3e6\" />\n    <part name=\"17.7g\" crc=\"450749fc\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"18.16g\" crc=\"591a3804\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"11.15b\" crc=\"604c3b11\" />\n    <part name=\"12.17b\" crc=\"9e9b3808\" />\n    <part name=\"13.18b\" crc=\"302dc0ab\" />\n\n    \n    <part repeat=\"0x2000\">FF</part>\n\n    \n    <part name=\"3.10f\" crc=\"ce07c544\" />\n    <part name=\"2.11f\" crc=\"566d323a\" />\n    <part name=\"1.12f\" crc=\"7ea63946\" />\n    <part name=\"4.2g\" crc=\"08609bad\" />\n\n    \n    <part name=\"5.4e\" crc=\"2c43991f\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "d73abd221d3a60a07da48ab0dcab5a9df2231175dded8b0e6f43d08c56cac06e"
+  },
+  {
+   "title": "Soldier Girl Amazon",
+   "output": "amazon.rom",
+   "archives": [
+    "amazon.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"amazon.zip\">\n    <part>010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"9.4b\" crc=\"e1b7a989\" map=\"01\" />\n      <part name=\"11.4d\" crc=\"6c7f85c5\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"10.6b\" crc=\"d86bad81\" map=\"01\" />\n      <part name=\"12.6d\" crc=\"4de8a3ee\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"13.15f\" crc=\"415ff4d9\" />\n    <part name=\"14.17f\" crc=\"492b5c48\" />\n    <part name=\"15.18f\" crc=\"b1ac0b9d\" />\n    <part repeat=\"0x8000\">FF</part>\n\n    \n    <part name=\"4.6e\" crc=\"f77ced7a\" />\n    <part name=\"5.7e\" crc=\"16ef1465\" />\n    <part name=\"6.6g\" crc=\"936ec941\" />\n    <part name=\"7.7g\" crc=\"66dd718e\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"8.16g\" crc=\"0cec8644\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"1.15b\" crc=\"55a8b5e7\" />\n    <part name=\"2.17b\" crc=\"427a7cca\" />\n    <part name=\"3.18b\" crc=\"b8cceaf7\" />\n\n    \n    <part name=\"16.18g\" crc=\"1d8d592b\" />\n\n    \n    <part name=\"clr.10f\" crc=\"6440b341\" />\n    <part name=\"clr.11f\" crc=\"271e947f\" />\n    <part name=\"clr.12f\" crc=\"7d38621b\" />\n    <part name=\"2g\" crc=\"44ca16b9\" />\n\n    \n    <part name=\"4e\" crc=\"035f2c7b\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "927eba94c76c58697e87a9f82f1d83d946f544513da62fd5f5c7f88c7dc1aaf6"
+  },
+  {
+   "title": "Soldier Girl Amazon (Tecfri license)",
+   "output": "amazont.rom",
+   "archives": [
+    "amazont.zip",
+    "amazon.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"amazont.zip|amazon.zip\">\n    <part>030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"7.4b\" crc=\"a74cdcea\" map=\"01\" />\n      <part name=\"5.4d\" crc=\"ae39432f\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"6.6b\" crc=\"edbaad3f\" map=\"01\" />\n      <part name=\"4.6d\" crc=\"0c6b0772\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"13.15f\" crc=\"415ff4d9\" />\n    <part name=\"14.17f\" crc=\"492b5c48\" />\n    <part name=\"15.18f\" crc=\"b1ac0b9d\" />\n    <part repeat=\"0x8000\">FF</part>\n\n    \n    <part name=\"4.6e\" crc=\"f77ced7a\" />\n    <part name=\"5.7e\" crc=\"16ef1465\" />\n    <part name=\"6.6g\" crc=\"936ec941\" />\n    <part name=\"7.7g\" crc=\"66dd718e\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"8.16g\" crc=\"0cec8644\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"1.15b\" crc=\"55a8b5e7\" />\n    <part name=\"2.17b\" crc=\"427a7cca\" />\n    <part name=\"3.18b\" crc=\"b8cceaf7\" />\n\n    \n    <part name=\"16.18g\" crc=\"1d8d592b\" />\n\n    \n    <part name=\"clr.10f\" crc=\"6440b341\" />\n    <part name=\"clr.11f\" crc=\"271e947f\" />\n    <part name=\"clr.12f\" crc=\"7d38621b\" />\n    <part name=\"2g\" crc=\"44ca16b9\" />\n\n    \n    <part name=\"4e\" crc=\"035f2c7b\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "b7b10c6d2638f3b3d45f7365f94b09db00a83c0188129f70479c72ac11fe826a"
+  },
+  {
+   "title": "Sei Senshi Amatelass",
+   "output": "amatelas.rom",
+   "archives": [
+    "amatelas.zip",
+    "amazon.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"amatelas.zip|amazon.zip\">\n    <part>010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000dfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"a9.4b\" crc=\"e2a0d21d\" map=\"01\" />\n      <part name=\"a11.4d\" crc=\"3d226d0b\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"a10.6b\" crc=\"dbc1f1b4\" map=\"01\" />\n      <part name=\"a12.6d\" crc=\"e6607c51\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"13.15f\" crc=\"415ff4d9\" />\n    <part name=\"14.17f\" crc=\"492b5c48\" />\n    <part name=\"15.18f\" crc=\"b1ac0b9d\" />\n    <part repeat=\"0x8000\">FF</part>\n\n    \n    <part name=\"4.6e\" crc=\"f77ced7a\" />\n    <part name=\"a5.7e\" crc=\"5fbf9a16\" />\n    <part name=\"6.6g\" crc=\"936ec941\" />\n    <part name=\"7.7g\" crc=\"66dd718e\" />\n    <part repeat=\"0x10000\">FF</part>\n\n    \n    <part name=\"a8.16g\" crc=\"aeba2102\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"1.15b\" crc=\"55a8b5e7\" />\n    <part name=\"2.17b\" crc=\"427a7cca\" />\n    <part name=\"3.18b\" crc=\"b8cceaf7\" />\n\n    \n    <part name=\"16.18g\" crc=\"1d8d592b\" />\n\n    \n    <part name=\"clr.10f\" crc=\"6440b341\" />\n    <part name=\"clr.11f\" crc=\"271e947f\" />\n    <part name=\"clr.12f\" crc=\"7d38621b\" />\n    <part name=\"2g\" crc=\"44ca16b9\" />\n\n    \n    <part name=\"4e\" crc=\"035f2c7b\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "ab14c92c6ada756c3a1b2f74c274f01ea6d6c3ad6446d1d3fcab1ccfd64afe78"
+  },
+  {
+   "title": "Kid no Hore Hore Daisakusen",
+   "output": "horekid.rom",
+   "archives": [
+    "horekid.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"horekid.zip\">\n    <part>020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"horekid.01\" crc=\"a282faf8\" map=\"01\" />\n      <part name=\"horekid.03\" crc=\"90ec840f\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"horekid.02\" crc=\"ee7d52bb\" map=\"01\" />\n      <part name=\"horekid.04\" crc=\"375c0c50\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"horekid.05\" crc=\"da25ae10\" />\n    <part name=\"horekid.06\" crc=\"616e4321\" />\n    <part name=\"horekid.07\" crc=\"8c7d2be2\" />\n    <part name=\"horekid.08\" crc=\"a0066b02\" />\n\n    \n    <part name=\"horekid.12\" crc=\"a3caa07a\" />\n    <part name=\"horekid.13\" crc=\"0e48ff8e\" />\n    <part name=\"horekid.14\" crc=\"e300747a\" />\n    <part name=\"horekid.15\" crc=\"51105741\" />\n\n    \n    <part name=\"horekid.16\" crc=\"104b77cc\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"horekid.09\" crc=\"49cd3b81\" />\n    <part name=\"horekid.10\" crc=\"c1eaa938\" />\n    <part name=\"horekid.11\" crc=\"0a2bc702\" />\n\n    \n    <part name=\"horekid.17\" crc=\"1d8d592b\" />\n\n    \n    <part name=\"kid_prom.10f\" crc=\"ca13ce23\" />\n    <part name=\"kid_prom.11f\" crc=\"fb44285a\" />\n    <part name=\"kid_prom.12f\" crc=\"40d41237\" />\n    <part name=\"kid_prom.2g\" crc=\"4b9be0ed\" />\n\n    \n    <part name=\"kid_prom.4e\" crc=\"e4fb54ee\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "b3dd779a41677f07ed6e6f0ec57234652f6b54011141415cfd87b9b914aeccfa"
+  },
+  {
+   "title": "Kid no Hore Hore Daisakusen (bootleg set 1)",
+   "output": "horekidb.rom",
+   "archives": [
+    "horekidb.zip",
+    "horekid.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"horekidb.zip|horekid.zip\">\n    <part>020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"knhhd7\" crc=\"3bbb475b\" map=\"01\" />\n      <part name=\"knhhd5\" crc=\"786619c7\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"horekid.02\" crc=\"ee7d52bb\" map=\"01\" />\n      <part name=\"horekid.04\" crc=\"375c0c50\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"horekid.05\" crc=\"da25ae10\" />\n    <part name=\"horekid.06\" crc=\"616e4321\" />\n    <part name=\"horekid.07\" crc=\"8c7d2be2\" />\n    <part name=\"horekid.08\" crc=\"a0066b02\" />\n\n    \n    <part name=\"horekid.12\" crc=\"a3caa07a\" />\n    <part name=\"horekid.13\" crc=\"0e48ff8e\" />\n    <part name=\"horekid.14\" crc=\"e300747a\" />\n    <part name=\"horekid.15\" crc=\"51105741\" />\n\n    \n    <part name=\"horekid.16\" crc=\"104b77cc\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"horekid.09\" crc=\"49cd3b81\" />\n    <part name=\"horekid.10\" crc=\"c1eaa938\" />\n    <part name=\"horekid.11\" crc=\"0a2bc702\" />\n\n    \n    <part name=\"horekid.17\" crc=\"1d8d592b\" />\n\n    \n    <part name=\"kid_prom.10f\" crc=\"ca13ce23\" />\n    <part name=\"kid_prom.11f\" crc=\"fb44285a\" />\n    <part name=\"kid_prom.12f\" crc=\"40d41237\" />\n    <part name=\"kid_prom.2g\" crc=\"4b9be0ed\" />\n\n    \n    <part name=\"kid_prom.4e\" crc=\"e4fb54ee\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "9efda91eba262dd99c986c12f5b0363a9260643b4627d5fbb015905d94de5483"
+  },
+  {
+   "title": "Kid no Hore Hore Daisakusen (bootleg set 2)",
+   "output": "horekidb2.rom",
+   "archives": [
+    "horekidb2.zip",
+    "horekid.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"horekidb2.zip|horekid.zip\">\n    <part>040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"1.bin\" crc=\"af9cdd7e\" map=\"01\" />\n      <part name=\"5.bin\" crc=\"2df0e086\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"2.bin\" crc=\"ee7d52bb\" map=\"01\" />\n      <part name=\"6.bin\" crc=\"375c0c50\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"9.bin\" crc=\"da25ae10\" />\n    <part name=\"10.bin\" crc=\"616e4321\" />\n    <part name=\"11.bin\" crc=\"8c7d2be2\" />\n    <part name=\"12.bin\" crc=\"a0066b02\" />\n\n    \n    <part name=\"14b.bin\" crc=\"a3caa07a\" />\n    <part name=\"15b.bin\" crc=\"0e48ff8e\" />\n    <part name=\"16b.bin\" crc=\"e300747a\" />\n    <part name=\"17b.bin\" crc=\"51105741\" />\n\n    \n    <part name=\"horekid.16\" crc=\"104b77cc\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"11b.bin\" crc=\"3b85e6ef\" offset=\"0x4000\" length=\"0x4000\" />\n    <part name=\"12b.bin\" crc=\"b3a27456\" offset=\"0x4000\" length=\"0x4000\" />\n    <part name=\"13b.bin\" crc=\"78631a6c\" offset=\"0x4000\" length=\"0x4000\" />\n\n    \n    <part repeat=\"0x2000\">FF</part>\n\n    \n    <part name=\"kid_prom.10f\" crc=\"ca13ce23\" />\n    <part name=\"kid_prom.11f\" crc=\"fb44285a\" />\n    <part name=\"kid_prom.12f\" crc=\"40d41237\" />\n    <part name=\"kid_prom.2g\" crc=\"4b9be0ed\" />\n\n    \n    <part name=\"kid_prom.4e\" crc=\"e4fb54ee\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "9d463c07603922ed4134dd66ff3edc86ce4063a392adec29e494ccc4b5033cfa"
+  },
+  {
+   "title": "Booby Kids (Italian manufactured graphic hack - bootleg of Kid no Hore Hore Daisakusen (bootleg))",
+   "output": "boobhack.rom",
+   "archives": [
+    "boobhack.zip",
+    "horekid.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"boobhack.zip|horekid.zip\">\n    <part>020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000cfffffffffffffff000000000000000000000000000000000000000000000000</part>\n    <interleave output=\"16\">\n      <part name=\"1-b.bin\" crc=\"3bbb475b\" map=\"01\" />\n      <part name=\"1-c.bin\" crc=\"786619c7\" map=\"10\" />\n    </interleave>\n    <interleave output=\"16\">\n      <part name=\"1-a.bin\" crc=\"ee7d52bb\" map=\"01\" />\n      <part name=\"1-d.bin\" crc=\"375c0c50\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"1-e.bin\" crc=\"da25ae10\" />\n    <part name=\"1-f.bin\" crc=\"616e4321\" />\n    <part name=\"1-g.bin\" crc=\"8c7d2be2\" />\n    <part name=\"1-h.bin\" crc=\"a0066b02\" />\n\n    \n    <part name=\"1-l.bin\" crc=\"a3caa07a\" />\n    <part name=\"1-m.bin\" crc=\"15b6cbdf\" />\n    <part name=\"1-n.bin\" crc=\"e300747a\" />\n    <part name=\"1-o.bin\" crc=\"cddc6a6c\" />\n\n    \n    <part name=\"1-p.bin\" crc=\"104b77cc\" />\n    <part repeat=\"0xe000\">FF</part>\n\n    \n    <part name=\"1-i.bin\" crc=\"49cd3b81\" />\n    <part name=\"1-j.bin\" crc=\"c1eaa938\" />\n    <part name=\"1-k.bin\" crc=\"0a2bc702\" />\n\n    \n    <part repeat=\"0x2000\">FF</part>\n\n    \n    <part name=\"kid_prom.10f\" crc=\"ca13ce23\" />\n    <part name=\"kid_prom.11f\" crc=\"fb44285a\" />\n    <part name=\"kid_prom.12f\" crc=\"40d41237\" />\n    <part name=\"kid_prom.2g\" crc=\"4b9be0ed\" />\n\n    \n    <part name=\"kid_prom.4e\" crc=\"e4fb54ee\" />\n\n    \n  </rom>",
+   "size": 517504,
+   "sha256": "0139211b1debb4a7fd29f921971ec421932a626dfa14ce14319a9f4c974b7501"
+  }
+ ]
+}
