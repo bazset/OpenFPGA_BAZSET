@@ -16,7 +16,7 @@
 
 [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) - [MRA recipes](mra/README.md) - [Source](source/) - [All BAZSET cores](../)
 
-[Controls](#play-controls) - [Setup](#pocket-setup) - [Games](#arcade-board)
+[Controls](#play-controls) - [Playing tips](#play-tips) - [Setup](#pocket-setup) - [Games](#arcade-board)
 
 </div>
 
@@ -27,6 +27,45 @@
 P.O.W.: Prisoners of War, Ikari III: The Rescue, Street Smart and SAR: Search and Rescue on SNK 68000 hardware in one Arcade Multi core. Owner-tested on Analogue Pocket. 15 selectable sets. Pick another game from the core settings menu with **Arcade Game**. SAR keeps its vertical shape.
 
 <a name="play-controls"></a>
+
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+<details><summary>View all 15 game/set screenshots</summary>
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/powj"><img src="../docs/assets/references/snk68/mame/powj.png" alt="Datsugoku - Prisoners of War (Japan) — original arcade gameplay screenshot" width="220"></a><br><b>Datsugoku - Prisoners of War (Japan)</b><br><a href="https://data.spludlow.co.uk/mame/machine/powj">MAME set: powj</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ikari3u"><img src="../docs/assets/references/snk68/mame/ikari3u.png" alt="Ikari III - The Rescue (US, Rotary Joystick) — original arcade gameplay screenshot" width="220"></a><br><b>Ikari III - The Rescue (US, Rotary Joystick)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ikari3u">MAME set: ikari3u</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ikari3"><img src="../docs/assets/references/snk68/mame/ikari3.png" alt="Ikari III - The Rescue (World Version 1, 8-Way Joystick) — original arcade gameplay screenshot" width="220"></a><br><b>Ikari III - The Rescue (World Version 1, 8-Way Joystick)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ikari3">MAME set: ikari3</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ikari3w"><img src="../docs/assets/references/snk68/mame/ikari3w.png" alt="Ikari III - The Rescue (World, Rotary Joystick) — original arcade gameplay screenshot" width="220"></a><br><b>Ikari III - The Rescue (World, Rotary Joystick)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ikari3w">MAME set: ikari3w</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ikari3j"><img src="../docs/assets/references/snk68/mame/ikari3j.png" alt="Ikari Three (Japan, Rotary Joystick) — original arcade gameplay screenshot" width="220"></a><br><b>Ikari Three (Japan, Rotary Joystick)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ikari3j">MAME set: ikari3j</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ikari3k"><img src="../docs/assets/references/snk68/mame/ikari3k.png" alt="Ikari Three (Korea, 8-Way Joystick) — original arcade gameplay screenshot" width="220"></a><br><b>Ikari Three (Korea, 8-Way Joystick)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ikari3k">MAME set: ikari3k</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/pow"><img src="../docs/assets/references/snk68/mame/pow.png" alt="P.O.W. - Prisoners of War (US Version 1) — original arcade gameplay screenshot" width="220"></a><br><b>P.O.W. - Prisoners of War (US Version 1)</b><br><a href="https://data.spludlow.co.uk/mame/machine/pow">MAME set: pow</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/powa"><img src="../docs/assets/references/snk68/mame/powa.png" alt="P.O.W. - Prisoners of War (US Version 1, Mask ROM Sprites) — original arcade gameplay screenshot" width="220"></a><br><b>P.O.W. - Prisoners of War (US Version 1, Mask ROM Sprites)</b><br><a href="https://data.spludlow.co.uk/mame/machine/powa">MAME set: powa</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/searcharj"><img src="../docs/assets/references/snk68/mame/searcharj.png" alt="SAR - Search And Rescue (Japan version 3) — original arcade gameplay screenshot" width="220"></a><br><b>SAR - Search And Rescue (Japan version 3)</b><br><a href="https://data.spludlow.co.uk/mame/machine/searcharj">MAME set: searcharj</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/searcharu"><img src="../docs/assets/references/snk68/mame/searcharu.png" alt="SAR - Search And Rescue (US) — original arcade gameplay screenshot" width="220"></a><br><b>SAR - Search And Rescue (US)</b><br><a href="https://data.spludlow.co.uk/mame/machine/searcharu">MAME set: searcharu</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/searchar"><img src="../docs/assets/references/snk68/mame/searchar.png" alt="SAR - Search And Rescue (World) — original arcade gameplay screenshot" width="220"></a><br><b>SAR - Search And Rescue (World)</b><br><a href="https://data.spludlow.co.uk/mame/machine/searchar">MAME set: searchar</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/streetsmj"><img src="../docs/assets/references/snk68/mame/streetsmj.png" alt="Street Smart (Japan version 1) — original arcade gameplay screenshot" width="220"></a><br><b>Street Smart (Japan version 1)</b><br><a href="https://data.spludlow.co.uk/mame/machine/streetsmj">MAME set: streetsmj</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/streetsm1"><img src="../docs/assets/references/snk68/mame/streetsm1.png" alt="Street Smart (US version 1) — original arcade gameplay screenshot" width="220"></a><br><b>Street Smart (US version 1)</b><br><a href="https://data.spludlow.co.uk/mame/machine/streetsm1">MAME set: streetsm1</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/streetsm"><img src="../docs/assets/references/snk68/mame/streetsm.png" alt="Street Smart (US Version 2) — original arcade gameplay screenshot" width="220"></a><br><b>Street Smart (US Version 2)</b><br><a href="https://data.spludlow.co.uk/mame/machine/streetsm">MAME set: streetsm</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/streetsmw"><img src="../docs/assets/references/snk68/mame/streetsmw.png" alt="Street Smart (World version 1) — original arcade gameplay screenshot" width="220"></a><br><b>Street Smart (World version 1)</b><br><a href="https://data.spludlow.co.uk/mame/machine/streetsmw">MAME set: streetsmw</a></td></tr>
+</table>
+
+</details>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+## Did you know?
+
+- Ikari III: The Rescue (1989) is the third Ikari Warriors game. ([source](https://www.hardcoregaming101.net/ikari-iii-the-rescue/))
+- The original Ikari III and SAR cabinets used rotary joysticks that could be twisted to aim. ([source](https://arcade-museum.com/Videogame/ikari-iii-the-rescue))
+- P.O.W. (1988) is known in Japan as Datsugoku, meaning prison break. ([source](https://en.wikipedia.org/wiki/P.O.W.:_Prisoners_of_War))
+
+<a name="play-tips"></a>
+
+## Playing tips
+
+- In P.O.W., pick up dropped weapons while you can.
+- In the brawlers, avoid letting enemies get on both sides of you.
+- In SAR, keep moving and clear the shooters first.
+
+## The hardware
+
+SNK's 68000 board: Motorola 68000 main CPU, Z80 sound CPU, Yamaha YM3812 and uPD7759 sound.
 
 ## Pocket controls
 

@@ -16,7 +16,7 @@
 
 [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) - [MRA recipes](mra/README.md) - [Source](source/) - [All BAZSET cores](../)
 
-[Controls](#play-controls) - [Setup](#pocket-setup) - [Games](#arcade-board)
+[Controls](#play-controls) - [Playing tips](#play-tips) - [Setup](#pocket-setup) - [Games](#arcade-board)
 
 </div>
 
@@ -52,6 +52,24 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 *Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
 
 <!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+## Did you know?
+
+- Renegade is the Western version of Nekketsu Kōha Kunio-kun, with its graphics redrawn for the new setting. ([source](https://www.exotica.org.uk/wiki/Lost_In_Translation/Renegade))
+- Super Dodge Ball (1987) stars the same Kunio series in Japan. ([source](https://en.wikipedia.org/wiki/Technos_Japan))
+- Mat Mania, a 1985 Technos wrestling game, is known in Japan as Exciting Hour. ([source](https://en.wikipedia.org/wiki/Technos_Japan))
+
+<a name="play-tips"></a>
+
+## Playing tips
+
+- In Renegade, do not let enemies surround you; attack behind as well as in front.
+- In Super Dodge Ball, practise catching before throwing big shots.
+- In the wrestling games, wear your opponent down before going for the pin.
+
+## The hardware
+
+Technos Japan's mid-1980s arcade boards built around 6502-family processors.
 
 ## Pocket controls
 

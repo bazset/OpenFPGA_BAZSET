@@ -16,7 +16,7 @@
 
 [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) - [MRA recipes](mra/README.md) - [Source](source/) - [All BAZSET cores](../)
 
-[Controls](#play-controls) - [Setup](#pocket-setup) - [Games](#arcade-board)
+[Controls](#play-controls) - [Playing tips](#play-tips) - [Setup](#pocket-setup) - [Games](#arcade-board)
 
 </div>
 
@@ -27,6 +27,38 @@
 Pacific Novelty's arcade games on Analogue Pocket: Thief, Shark Attack, NATO Defense and The Amazing Adventures of Mr. F. Lea in one Arcade Multi core. Owner-tested.
 
 <a name="play-controls"></a>
+
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/natodef"><img src="../docs/assets/references/pacific_novelty/mame/natodef.png" alt="NATO Defense — original arcade gameplay screenshot" width="220"></a><br><b>NATO Defense</b><br><a href="https://data.spludlow.co.uk/mame/machine/natodef">MAME set: natodef</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/natodefa"><img src="../docs/assets/references/pacific_novelty/mame/natodefa.png" alt="NATO Defense (Alternate Mazes) — original arcade gameplay screenshot" width="220"></a><br><b>NATO Defense (Alternate Mazes)</b><br><a href="https://data.spludlow.co.uk/mame/machine/natodefa">MAME set: natodefa</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/sharkatt"><img src="../docs/assets/references/pacific_novelty/mame/sharkatt.png" alt="Shark Attack — original arcade gameplay screenshot" width="220"></a><br><b>Shark Attack</b><br><a href="https://data.spludlow.co.uk/mame/machine/sharkatt">MAME set: sharkatt</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/mrflea"><img src="../docs/assets/references/pacific_novelty/mame/mrflea.png" alt="The Amazing Adventures Of Mr. F. Lea — original arcade gameplay screenshot" width="220"></a><br><b>The Amazing Adventures Of Mr. F. Lea</b><br><a href="https://data.spludlow.co.uk/mame/machine/mrflea">MAME set: mrflea</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/thief"><img src="../docs/assets/references/pacific_novelty/mame/thief.png" alt="Thief — original arcade gameplay screenshot" width="220"></a><br><b>Thief</b><br><a href="https://data.spludlow.co.uk/mame/machine/thief">MAME set: thief</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+## Did you know?
+
+- Pacific Novelty was founded by Bernie Stolar, who later became president of Sega of America. ([source](https://www.hardcoregaming101.net/shark-attack/))
+- Shark Attack began life as Deep Death (1980), and played real speech from a cassette tape. ([source](https://www.hardcoregaming101.net/shark-attack/))
+- Thief, a maze chase, was the company's biggest success. ([source](https://en.wikipedia.org/wiki/Pacific_Novelty))
+
+<a name="play-tips"></a>
+
+## Playing tips
+
+- In Thief, use the whole maze to split up the police cars.
+- In Shark Attack, mind the spears while you chase divers.
+- In NATO Defense, keep an eye on your ammunition.
+
+## The hardware
+
+Pacific Novelty's own early-1980s arcade board.
 
 ## Pocket controls
 

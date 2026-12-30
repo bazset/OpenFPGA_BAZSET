@@ -16,7 +16,7 @@
 
 [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) - [MRA recipes](mra/README.md) - [Source](source/) - [All BAZSET cores](../)
 
-[Controls](#play-controls) - [Setup](#pocket-setup) - [Games](#arcade-board)
+[Controls](#play-controls) - [Playing tips](#play-tips) - [Setup](#pocket-setup) - [Games](#arcade-board)
 
 </div>
 
@@ -27,6 +27,38 @@
 Ironman Ivan Stewart's Super Off-Road, Off-Road Track-Pak, Pig Out, Ataxx, Indy Heat and Brute Force on Leland hardware in one Arcade Multi core. Owner-tested on Analogue Pocket. 6 selectable sets. Pick another game from the core settings menu with **Arcade Game**.
 
 <a name="play-controls"></a>
+
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/ataxx"><img src="../docs/assets/references/leland/mame/ataxx.png" alt="Ataxx (rev 5) — original arcade gameplay screenshot" width="220"></a><br><b>Ataxx (rev 5)</b><br><a href="https://data.spludlow.co.uk/mame/machine/ataxx">MAME set: ataxx</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/brutforc"><img src="../docs/assets/references/leland/mame/brutforc.png" alt="Brute Force — original arcade gameplay screenshot" width="220"></a><br><b>Brute Force</b><br><a href="https://data.spludlow.co.uk/mame/machine/brutforc">MAME set: brutforc</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/indyheat"><img src="../docs/assets/references/leland/mame/indyheat.png" alt="Danny Sullivan&#x27;s Indy Heat (rev 1) — original arcade gameplay screenshot" width="220"></a><br><b>Danny Sullivan&#x27;s Indy Heat (rev 1)</b><br><a href="https://data.spludlow.co.uk/mame/machine/indyheat">MAME set: indyheat</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/offroad"><img src="../docs/assets/references/leland/mame/offroad.png" alt="Ironman Ivan Stewart&#x27;s Super Off-Road (rev 4) — original arcade gameplay screenshot" width="220"></a><br><b>Ironman Ivan Stewart&#x27;s Super Off-Road (rev 4)</b><br><a href="https://data.spludlow.co.uk/mame/machine/offroad">MAME set: offroad</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/offroadt"><img src="../docs/assets/references/leland/mame/offroadt.png" alt="Ironman Ivan Stewart&#x27;s Super Off-Road Track-Pak (rev 4) — original arcade gameplay screenshot" width="220"></a><br><b>Ironman Ivan Stewart&#x27;s Super Off-Road Track-Pak (rev 4)</b><br><a href="https://data.spludlow.co.uk/mame/machine/offroadt">MAME set: offroadt</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/pigout"><img src="../docs/assets/references/leland/mame/pigout.png" alt="Pig Out Dine Like a Swine! (rev 2) — original arcade gameplay screenshot" width="220"></a><br><b>Pig Out Dine Like a Swine! (rev 2)</b><br><a href="https://data.spludlow.co.uk/mame/machine/pigout">MAME set: pigout</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+## Did you know?
+
+- The original Super Off Road cabinet had three steering wheels, so three people could race at once. ([source](https://www.giantbomb.com/games/3030-9509/))
+- The game is endorsed by professional off-road racer Ivan "Ironman" Stewart. ([source](https://en.wikipedia.org/wiki/Super_Off-Road))
+- The Track-Pak upgrade added eight new arena tracks. ([source](https://arcade-museum.com/Videogame/ironman-ivan-stewarts-super-off-road-track-pak))
+
+<a name="play-tips"></a>
+
+## Playing tips
+
+- In the racing games, spend nitro on the straights and jumps, not in tight corners.
+- Buy tyres and acceleration early.
+- In Ataxx, think about what your opponent can capture next turn.
+
+## The hardware
+
+The Leland Corporation's late-1980s arcade hardware.
 
 ## Pocket controls
 

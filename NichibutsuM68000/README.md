@@ -16,7 +16,7 @@
 
 [ROM Builder guide](../docs/ROM_BUILDER_GUIDE.md) - [MRA recipes](mra/README.md) - [Source](source/) - [All BAZSET cores](../)
 
-[Controls](#play-controls) - [Setup](#pocket-setup) - [Games](#arcade-board)
+[Controls](#play-controls) - [Playing tips](#play-tips) - [Setup](#pocket-setup) - [Games](#arcade-board)
 
 </div>
 
@@ -27,6 +27,40 @@
 Terra Cresta, Soldier Girl Amazon and Kid no Hore Hore Daisakusen on Nichibutsu's 68000 hardware in one Arcade Multi core. Owner-tested on Analogue Pocket. 10 selectable sets, shown in their original vertical orientation.
 
 <a name="play-controls"></a>
+
+<!-- BAZSET_MAME_SCREENSHOTS_START -->
+## Game-by-game arcade screenshots
+
+One original-arcade screenshot for **each checked-in MRA set** in this core. Regional, revision and bootleg MRA variants remain separate. Additional custom-builder entries have one representative screenshot for the game. These are historical MAME images, **not BAZSET Pocket captures**. Each image links to the matching MAME machine record.
+
+<table>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/boobhack"><img src="../docs/assets/references/nichibutsu_m68000/mame/boobhack.png" alt="Booby Kids (Italian manufactured graphic hack - bootleg of Kid no Hore Hore Daisakusen (bootleg)) [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Booby Kids (Italian manufactured graphic hack - bootleg of Kid no Hore Hore Daisakusen (bootleg)) [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/boobhack">MAME set: boobhack</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/horekidb"><img src="../docs/assets/references/nichibutsu_m68000/mame/horekidb.png" alt="Kid no Hore Hore Daisakusen (bootleg set 1) [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Kid no Hore Hore Daisakusen (bootleg set 1) [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/horekidb">MAME set: horekidb</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/horekidb2"><img src="../docs/assets/references/nichibutsu_m68000/mame/horekidb2.png" alt="Kid no Hore Hore Daisakusen (bootleg set 2) [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Kid no Hore Hore Daisakusen (bootleg set 2) [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/horekidb2">MAME set: horekidb2</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/horekid"><img src="../docs/assets/references/nichibutsu_m68000/mame/horekid.png" alt="Kid no Hore Hore Daisakusen [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Kid no Hore Hore Daisakusen [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/horekid">MAME set: horekid</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/amatelas"><img src="../docs/assets/references/nichibutsu_m68000/mame/amatelas.png" alt="Sei Senshi Amatelass [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Sei Senshi Amatelass [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/amatelas">MAME set: amatelas</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/amazont"><img src="../docs/assets/references/nichibutsu_m68000/mame/amazont.png" alt="Soldier Girl Amazon (Tecfri license) [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Soldier Girl Amazon (Tecfri license) [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/amazont">MAME set: amazont</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/amazon"><img src="../docs/assets/references/nichibutsu_m68000/mame/amazon.png" alt="Soldier Girl Amazon [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Soldier Girl Amazon [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/amazon">MAME set: amazon</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/terracre"><img src="../docs/assets/references/nichibutsu_m68000/mame/terracre.png" alt="Terra Cresta (YM3526 set 1) [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Terra Cresta (YM3526 set 1) [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/terracre">MAME set: terracre</a></td><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/terracreo"><img src="../docs/assets/references/nichibutsu_m68000/mame/terracreo.png" alt="Terra Cresta (YM3526 set 2) [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Terra Cresta (YM3526 set 2) [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/terracreo">MAME set: terracreo</a></td></tr>
+<tr><td align="center" width="33%"><a href="https://data.spludlow.co.uk/mame/machine/terracrea"><img src="../docs/assets/references/nichibutsu_m68000/mame/terracrea.png" alt="Terra Cresta (YM3526 set 3) [MD] — original arcade gameplay screenshot" width="220"></a><br><b>Terra Cresta (YM3526 set 3) [MD]</b><br><a href="https://data.spludlow.co.uk/mame/machine/terracrea">MAME set: terracrea</a></td></tr>
+</table>
+
+*Screenshot source: [Spludlow Data Web — MAME machine database](https://data.spludlow.co.uk/). Image attribution and exact set-name mapping are recorded in [SCREENSHOT_SOURCE_AUDIT.tsv](../docs/SCREENSHOT_SOURCE_AUDIT.tsv).*
+
+<!-- BAZSET_MAME_SCREENSHOTS_END -->
+
+## Did you know?
+
+- Terra Cresta (1985) is the sequel to Nichibutsu's 1980 shooter Moon Cresta. ([source](https://en.wikipedia.org/wiki/Terra_Cresta))
+- Its signature idea is docking: collect ship sections to combine them and add firepower. ([source](https://www.hardcoregaming101.net/terra-cresta/))
+- The Cresta series continued as late as 2022, with PlatinumGames' Sol Cresta. ([source](https://en.wikipedia.org/wiki/Moon_Cresta))
+
+<a name="play-tips"></a>
+
+## Playing tips
+
+- In Terra Cresta, go after the hangar domes so you can dock early.
+- In Amazon, watch the ground as well as the sky.
+- In Horekid, plan your route before an enemy corners you.
+
+## The hardware
+
+Nichibutsu's mid-1980s Motorola 68000 arcade hardware.
 
 ## Pocket controls
 
