@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "4ce2b27a13c48ba3702ba7170fbe657c9f22872a",
+ "revision": "08aedc8fe9f3f95177935ab1429dbcedb2cceb3e",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -32001,6 +32001,194 @@
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/sega_vic_dual-14508d0092a6de7f.jpg"
   },
   {
+   "id": "seibuspi",
+   "title": "Seibu SPI Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/08aedc8fe9f3f95177935ab1429dbcedb2cceb3e/SeibuSPI/SeibuSPI_Pocket.zip",
+   "package_sha256": "72a1f696b6c0c06a888786d484056c45c19af2e0866274a1e93b5ba040406d62",
+   "package_size": 1061527,
+   "core_ids": [
+    "bazset.SeibuSPI"
+   ],
+   "platform_ids": [
+    "seibuspi"
+   ],
+   "files": [
+    {
+     "path": "Assets/seibuspi/bazset.SeibuSPI/Raiden Fighters (Germany).json",
+     "sha256": "400557bc386263e4b91ee092a3c5281ce21adc2dcf72034f43f72c58e37c0a73",
+     "size": 268
+    },
+    {
+     "path": "Assets/seibuspi/bazset.SeibuSPI/Raiden Fighters 2 - Operation Hell Dive (Germany).json",
+     "sha256": "bdb21908e567efb7ad587ae95e4e67300edefd951a1e4121fbac557842366c9f",
+     "size": 269
+    },
+    {
+     "path": "Assets/seibuspi/bazset.SeibuSPI/Raiden Fighters Jet (Germany).json",
+     "sha256": "ea3c79c7b09c366d938eeb4a311eebb8767c96144141a9def399902376644133",
+     "size": 269
+    },
+    {
+     "path": "Assets/seibuspi/bazset.SeibuSPI/Senkyu (Japan, newer).json",
+     "sha256": "27e6328907cd4f93f78bcd7073578954f3125b3da862aae956c168cd908ec73b",
+     "size": 270
+    },
+    {
+     "path": "Assets/seibuspi/bazset.SeibuSPI/Viper Phase 1 (New Version, World).json",
+     "sha256": "2ecd467dec18a71371bf9e525754a685e8b8e6120314b066826be545dacefe33",
+     "size": 270
+    },
+    {
+     "path": "Assets/seibuspi/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/core.json",
+     "sha256": "1e03d287cd5519cb359e5f7a0ad57056646a8b3549e64baabd4d0fbc5f90958f",
+     "size": 785
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/data.json",
+     "sha256": "b657e869003fa99d701eecfc3e4a5eb947263770af6018d2f85772dc812def18",
+     "size": 534
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/info.txt",
+     "sha256": "ba8056fbb6b45556ae1c4208e829d6841d086d99a9281b590e0478be598d2dd5",
+     "size": 139
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/input.json",
+     "sha256": "5e7d9430620b08c28316ad92cc76ffb1ea08ee96f4cbb456e418b6fe152ee85f",
+     "size": 686
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/licenses/Apache-2.0.txt",
+     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+     "size": 11358
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/licenses/GPL-3.txt",
+     "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+     "size": 35149
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/licenses/LICENSE.txt",
+     "sha256": "5973332be40999b03505e64e2014c7de1a2bc527ecf43d21dc66b87e537ccf5e",
+     "size": 732
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/seibuspi.rbf_r",
+     "sha256": "32d86871db3dadead181308026678d91c7c715ade429b134e7439647e0c6530c",
+     "size": 1730028
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.SeibuSPI/video.json",
+     "sha256": "34fe593d3ea0c2f60b8d21b4e5a5028bb1fb9a2c27481b2ae42bb66aa5abf655",
+     "size": 634
+    },
+    {
+     "path": "Platforms/_images/seibuspi.bin",
+     "sha256": "eeebb5fc67699f248b14fa392a69b2cd34b698c7cde7f516412489a0c0fb2f5b",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/seibuspi.json",
+     "sha256": "524edc940daacd80535b8ae2f8f71d2e2e0fc3fbf14420e00275310624cbe883",
+     "size": 145
+    }
+   ],
+   "adapter": "adapters/by-sha256/8228f7069d967a21ee799249e8af674b3185e6279e5b886d90497b7520eea804/seibuspi.exe",
+   "adapter_sha256": "8228f7069d967a21ee799249e8af674b3185e6279e5b886d90497b7520eea804",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Raiden Fighters (Germany)",
+     "output": "Assets/seibuspi/common/rdft.rom",
+     "canonical_output": "Assets/seibuspi/common/rdft.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rdft.zip"
+     ],
+     "sha256": "debceebfc32290368ed227f86ddefb68faf98a926daa0eb9c0e0f346d19bf7a5",
+     "size": 33554432
+    },
+    {
+     "title": "Raiden Fighters 2 - Operation Hell Dive (Germany)",
+     "output": "Assets/seibuspi/common/rdft2.rom",
+     "canonical_output": "Assets/seibuspi/common/rdft2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rdft2.zip"
+     ],
+     "sha256": "92d5856440baf35398524344ab24fb7ab75fef709d54a9dcdf6eb7185c11ef2e",
+     "size": 39845888
+    },
+    {
+     "title": "Raiden Fighters Jet (Germany)",
+     "output": "Assets/seibuspi/common/rfjet.rom",
+     "canonical_output": "Assets/seibuspi/common/rfjet.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "rfjet.zip"
+     ],
+     "sha256": "822e2445f26ea85c78ac556d8b556ed4cc062de4e82c08ceaf9395464c22af88",
+     "size": 46137344
+    },
+    {
+     "title": "Viper Phase 1 (New Version, World)",
+     "output": "Assets/seibuspi/common/viprp1.rom",
+     "canonical_output": "Assets/seibuspi/common/viprp1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "viprp1.zip"
+     ],
+     "sha256": "21cd9439c1691ba2b9bab7cc2a5b05ab17d120982f88cb5167cbed282a796993",
+     "size": 33554432
+    },
+    {
+     "title": "Senkyu (Japan, newer)",
+     "output": "Assets/seibuspi/common/senkyu.rom",
+     "canonical_output": "Assets/seibuspi/common/senkyu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "senkyu.zip"
+     ],
+     "sha256": "e587d02dab288669d7488dfb55f83b6fc5cebab481d92823f478aabb8e323528",
+     "size": 33554432
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Seibu Kaihatsu",
+   "description": "Raiden Fighters, Raiden Fighters 2, Raiden Fighters Jet, Viper Phase 1 and Senkyu. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "862fce203b40bab6e85a3a7abfa08e92a8004bf40c3a3c2b79bdfc698898f6f8",
+   "artwork_size": 258300,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/seibuspi-862fce203b40bab6.jpg"
+  },
+  {
    "id": "seicross",
    "title": "Seicross Arcade Multi",
    "version": "1.0.2",
@@ -43773,7 +43961,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T20:41:48.704846+00:00",
+ "generated_at": "2026-12-30T21:20:21.500454+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

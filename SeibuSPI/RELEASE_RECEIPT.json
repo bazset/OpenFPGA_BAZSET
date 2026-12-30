@@ -20,5 +20,9 @@
     "mappable Pause",
     "Dock",
     "player 2"
-  ]
+  ],
+  "public_core_commit": "08aedc8fe9f3f95177935ab1429dbcedb2cceb3e",
+  "manager_adapter_sha256": "8228f7069d967a21ee799249e8af674b3185e6279e5b886d90497b7520eea804",
+  "manager_install_test": "5 of 5 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }
