@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 29, 2026 - Williams Multicore 1.0.0
+
+- Released Williams Multicore 1.0.0 (Arcade Multi), 20 games, owner-tested on Analogue Pocket.
+- Windows ROM Builder and 20 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Williams/Williams_Pocket.zip) - [Game guide](../Williams/README.md)
+
 ## December 29, 2026 - Bally Midway MCR 1.0.0
 
 - Released Bally Midway MCR 1.0.0 (Arcade Multi), 33 sets, owner-tested on Analogue Pocket.

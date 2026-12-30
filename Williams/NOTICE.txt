@@ -1,0 +1,336 @@
+Public release with permission from RodimusFVC, confirmed by BAZSET.
+Analogue Pocket port: BAZSET.
+The MiSTer pause, high-score save and artwork modules are not part of this build.
+
+Williams core by Rodimus: github.com/RodimusFVC/Arcade-Williams_MiSTer
+Analogue Pocket port by bazset.
+
+=== Arcade-Williams (top level) ===
+//============================================================================
+//
+//  Williams 6809 raster arcade hardware for MiSTer
+//  Copyright (C) 2026 Rodimus
+//
+//  Top level carried over from the Rodimus Exidy core (Pac-Man core lineage, MikeJ / Sorgelig)
+//
+//  Permission is hereby granted, free of charge, to any person obtaining a
+//  copy of this software and associated documentation files (the "Software"),
+//  to deal in the Software without restriction, including without limitation
+//  the rights to use, copy, modify, merge, publish, distribute, sublicense,
+//  and/or sell copies of the Software, and to permit persons to whom the
+//  Software is furnished to do so, subject to the following conditions:
+//
+//  The above copyright notice and this permission notice shall be included in
+//  all copies or substantial portions of the Software.
+//
+//  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+//  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+//  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+//  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+//  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+//  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+//  DEALINGS IN THE SOFTWARE.
+//
+//============================================================================
+
+
+=== rtl\rodimus\fmsv\LICENSE ===
+Copyright (C) 2026 Rodimus
+
+fmsv: the FM synthesis engine shared by our Yamaha FM chips (ym2151sv, ym3526sv), in SystemVerilog, own design from
+the behaviour of the MAME model (the ymfm library's fm_operator / fm_engine parts every ymfm chip shares).
+
+Upstream attribution
+--------------------
+  rtl/fmsv*.sv (behaviour; the sine / power / envelope-increment tables in rtl/fmsv_tables.sv are generated from ymfm's
+  source by verify/gen_tables.py), verify/mame/*, verify/gen_tables.py
+    derived from : MAME 3rdparty/ymfm/src/ymfm_fm.ipp, ymfm_fm.h, ymfm.h
+    authors      : Aaron Giles (ymfm: "Copyright (c) 2021, Aaron Giles")
+    license      : BSD-3-Clause (ymfm's own licence text: verify/mame/3rdparty/ymfm/LICENSE, kept unchanged)
+
+  The modules were split out of our own ym2151sv (envelope, operator output, output format, tables) and ym3526sv
+  (2026-12-03); verify/Makefile is ours.
+
+Not derived from any other FPGA implementation.
+
+Everything in this folder is distributed under the BSD 3-Clause License below.
+
+BSD 3-Clause License
+--------------------
+
+Copyright (c) 2026 Rodimus
+Copyright (c) 2021, Aaron Giles
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+=== rtl\rodimus\hc55516\LICENSE ===
+Copyright (C) 2026 Rodimus
+
+hc55516: HC-55516 CVSD decoder, SystemVerilog port of the MAME model.
+
+Upstream attribution
+--------------------
+  rtl/hc55516.sv
+    derived from : MAME src/devices/sound/hc55516.cpp
+    authors      : Aaron Giles, Jonathan Gevaryahu (MAME copyright-holders)
+    license      : BSD-3-Clause
+
+  (MAME's file headers name the copyright holders but give no year, so none is stated below.)
+
+Everything in this chip folder is distributed under the BSD 3-Clause License below.
+
+BSD 3-Clause License
+--------------------
+
+Copyright (c) 2026 Rodimus
+Copyright (c) Aaron Giles
+Copyright (c) Jonathan Gevaryahu
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Attribution / licence notice
+----------------------------
+The attribution and licence terms in this file are our best reading of the upstream sources. Where an upstream gives
+no licence (or its terms are unclear), the code is offered under whatever terms that upstream carries. If anything
+here is wrong, incomplete or not what an author intended, please contact the maintainer (open an issue on this
+repository) and it will be corrected promptly.
+
+=== rtl\rodimus\m6800sv\LICENSE ===
+Copyright (C) 2026 Rodimus
+
+m6800sv: SystemVerilog Motorola / Hitachi 6800-family CPU core (rtl/) and its verification harness (verify/).
+Clean-room design from the Motorola / Hitachi datasheets and manuals (Claude/m6800sv/docs/SOURCES.md).
+
+Licence terms: TBD by the maintainer.
+
+verify/mame/ and the generated verify/m6800_ref.h contain MAME source (BSD-3-Clause; copyright-holders Aaron Giles and
+others, see the file headers), used only as the lockstep reference, never in rtl/.
+verify/motorola_users_group/: Motorola M6800 Users Group library (public test programs).
+
+=== rtl\rodimus\m6809sv\LICENSE ===
+Copyright (C) 2026 Rodimus
+
+m6809sv: SystemVerilog Motorola / Hitachi 6809-family CPU core (rtl/) and its verification harness (verify/).
+Clean-room design from the Motorola / Hitachi datasheets and manuals (Claude/m6809sv/docs/SOURCES.md).
+
+Licence terms: TBD by the maintainer.
+
+verify/mame/ and the generated verify/m6809_ref.h contain MAME source (BSD-3-Clause; copyright-holders Nathan Woods,
+Tim Lindner, Olivier Galibert, see the file headers), used only as the lockstep reference, never in rtl/.
+verify/flexemu_cputest/cputest.txt: W. Schwotzer's MC6809 CPU test (flexemu); verify/riddle_williams_emutest/: the
+Williams emulator test program (its own author); both test programs, not part of the design.
+
+=== rtl\rodimus\pia6821\LICENSE ===
+Copyright (C) 2026 Rodimus
+
+pia6821: Motorola MC6821 PIA. Own work (Rodimus). The source header says "Interface and timing after John E. Kent's
+pia6821.vhd" (System09): the port list and access timing follow that core; no code from it is known to be carried.
+Behaviour is checked against MAME src/devices/machine/6821pia.cpp (BSD-3-Clause).
+
+Note: whether any of Kent's VHDL was translated line-for-line is not recorded. If it was, add his attribution and
+licence terms here.
+
+BSD 3-Clause License
+--------------------
+
+Copyright (c) 2026 Rodimus
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Attribution / licence notice
+----------------------------
+The attribution and licence terms in this file are our best reading of the upstream sources. Where an upstream gives
+no licence (or its terms are unclear), the code is offered under whatever terms that upstream carries. If anything
+here is wrong, incomplete or not what an author intended, please contact the maintainer (open an issue on this
+repository) and it will be corrected promptly.
+
+=== rtl\rodimus\williams_sc\LICENSE ===
+Copyright (C) 2026 Rodimus
+
+williams_sc: Williams SC blitter, behaviour from the MAME model and Sean Riddle's measurements.
+
+Upstream attribution
+--------------------
+  rtl/williams_sc.sv
+    derived from : MAME src/mame/williams/williamsblitter.cpp
+    authors      : Aaron Giles (MAME copyright-holders)
+    license      : BSD-3-Clause
+    also         : Sean Riddle's blitter measurements (measured behaviour; no license stated)
+
+  (MAME's file headers name the copyright holders but give no year, so none is stated below.)
+
+Everything in this chip folder is distributed under the BSD 3-Clause License below.
+
+BSD 3-Clause License
+--------------------
+
+Copyright (c) 2026 Rodimus
+Copyright (c) Aaron Giles
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Attribution / licence notice
+----------------------------
+The attribution and licence terms in this file are our best reading of the upstream sources. Where an upstream gives
+no licence (or its terms are unclear), the code is offered under whatever terms that upstream carries. If anything
+here is wrong, incomplete or not what an author intended, please contact the maintainer (open an issue on this
+repository) and it will be corrected promptly.
+
+=== rtl\rodimus\ym2151sv\LICENSE ===
+Copyright (C) 2026 Rodimus
+
+ym2151sv: Yamaha YM2151 (OPM) FM synthesizer in SystemVerilog (also the YM2164 / OPP as MAME models it), own design
+from the behaviour of the MAME model (MAME's ym2151_device on the ymfm library).
+
+Upstream attribution
+--------------------
+  rtl/ym2151sv*.sv (behaviour, timing and quirks; the DT1 / key-code-to-phase tables in rtl/ym2151sv_tables.sv are
+  generated from ymfm's source by verify/gen_tables.py; ymfm credits the phase table to David Viens' analysis of the
+  chip; the shared FM engine this chip uses is in ../fmsv, with its own LICENSE), verify/mame/*, verify/gen_tables.py, verify/ref_api.cpp
+    derived from : MAME src/devices/sound/ymopm.cpp, ymopm.h, ymfm_mame.h
+                   MAME 3rdparty/ymfm/src/ymfm_opm.cpp, ymfm_opm.h, ymfm_fm.ipp, ymfm_fm.h, ymfm.h
+                   (verify/mame/ also carries ymfm_ssg.h, needed to compile ymfm_mame.h)
+    authors      : Aaron Giles (MAME copyright-holder of ymopm.* / ymfm_mame.h; ymfm: "Copyright (c) 2021, Aaron Giles")
+    license      : BSD-3-Clause (ymfm's own licence text: verify/mame/3rdparty/ymfm/LICENSE, kept unchanged)
+
+  verify/shim/*, verify/tb_ym2151.cpp, verify/ref_selftest.cpp, verify/run_full.py, verify/run_mutants.py,
+  verify/Makefile
+    adapted from our own ym3526sv/verify/ (same licence as this folder).
+
+Not derived from any other FPGA implementation of the OPM.
+
+Everything in this chip folder is distributed under the BSD 3-Clause License below.
+
+BSD 3-Clause License
+--------------------
+
+Copyright (c) 2026 Rodimus
+Copyright (c) 2021, Aaron Giles
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+

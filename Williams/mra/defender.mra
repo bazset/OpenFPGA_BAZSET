@@ -1,0 +1,32 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Defender</name>
+  <setname>defender</setname>
+  <rom index="0" zip="defender.zip">
+  <part crc="6870e8a5" name="defend.9" />
+  <part crc="f1f88938" name="defend.12" />
+  <part crc="b649e306" name="defend.8" />
+  <part crc="9deaf6d9" name="defend.11" />
+  <part crc="339e092e" name="defend.7" />
+  <part crc="a543b167" name="defend.10" />
+  <part crc="65f4efd1" name="defend.6" />
+  <part repeat="2048">00</part>
+  <part crc="c3e52d7e" name="defend.1" />
+  <part crc="9a72348b" name="defend.4" />
+  <part crc="89b75984" name="defend.2" />
+  <part crc="94f51e9b" name="defend.3" />
+  <part repeat="2048">00</part>
+  <part crc="fefd5b48" name="video_sound_rom_1.ic12" />
+  <part repeat="296972">00</part>
+  <part>80 80 80 80 80 80 80 80 06 05 07 08 14 13 20 02 01 00 00 00 00 00 00 00 2e 16 00 2f 11 12 15</part>
+  <part repeat="42">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 ff ff ff 03 ff ff ff ff ff ff 04 05 06 ff ff ff ff ff ff ff 07 ff ff ff ff ff ff ff ff ff ff ff ff ff 01 bb a0 87 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part repeat="30">f0</part>
+  <part>f2 f1 f2 f7 f0 f4 f4 f5 f2 f4 fa f0 f1 f8 f3 f1 f5 f5 f3 f4 f1 f4 fd f0 f1 f5 f9 f2 f0 f4 fc f4 f5 f4 f4 f0 f1 f4 f2 f8 f5 f5 f0 f4 f7 f4 f4 f0 f1 f2 f5 f2 f0 f4 f3 f5 f2 f4 f2 f0 f1 f1 f0 f3 f5 f4 fd f5 f2 f5 f3 f0 f0 f8 f2 f6 f5 f5 f3 f5 f3 f5 f2 f0 f0 f6 f0 f1 f0 f5 f4 f4 fd f4 f8 f0 f0 f5 fa f0 f1 f0 f0 f0 f3 f0 f3 f0 f1 f0 f4 f0 f1 f0 f1 f0 f0 f0 f0 f0 f0 f0 f5 f1 f5 f0 f1 f0 f5</part>
+  <part repeat="97">f0</part>
+  <part repeat="158464">00</part>
+  <part crc="fefd5b48" name="video_sound_rom_1.ic12" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

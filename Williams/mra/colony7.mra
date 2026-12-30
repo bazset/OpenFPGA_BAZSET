@@ -1,0 +1,25 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Colony 7</name>
+  <setname>colony7</setname>
+  <rom index="0" zip="colony7.zip">
+  <part crc="318b95af" name="cs06.bin" />
+  <part crc="d740faee" name="cs04.bin" />
+  <part crc="0b23638b" name="cs07.bin" />
+  <part crc="59e406a8" name="cs05.bin" />
+  <part crc="3bfde87a" name="cs08.bin" />
+  <part crc="3bfde87a" name="cs08.bin" />
+  <part crc="7ee75ae5" name="cs03.bin" />
+  <part crc="c60b08cb" name="cs02.bin" />
+  <part crc="1bc97436" name="cs01.bin" />
+  <part repeat="2048">00</part>
+  <part crc="6032293c" name="cs11.bin" />
+  <part repeat="301057">00</part>
+  <part>10 00 00 00 00 00 00 00 00 00 00 80 80 00 80 80 80 80 80 02 04 03 01 14 13 05 06 07 00 00 00 00 00 00 00 00 00 00 00 11 15</part>
+  <part repeat="43">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 ff ff ff ff ff ff ff ff ff ff 03 04 05 ff ff ff ff ff ff ff 06 ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 01 ff ff ff</part>
+  <part repeat="159548">00</part>
+  <part crc="6032293c" name="cs11.bin" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

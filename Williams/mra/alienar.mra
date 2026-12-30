@@ -1,0 +1,24 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Alien Arena</name>
+  <setname>alienar</setname>
+  <rom index="0" zip="alienar.zip">
+  <part crc="bb0c21be" name="aarom01" />
+  <part crc="165acd37" name="aarom02" />
+  <part crc="e5d51d92" name="aarom03" />
+  <part crc="24f6feb8" name="aarom04" />
+  <part crc="5b1ac59b" name="aarom05" />
+  <part crc="da7195a2" name="aarom06" />
+  <part crc="f9812be4" name="aarom07" />
+  <part crc="cd7f3a87" name="aarom08" />
+  <part crc="e6ce77b4" name="aarom09" />
+  <part crc="6feb0314" name="aarom10" />
+  <part crc="ae3a270e" name="aarom11" />
+  <part crc="6be9f09e" name="aarom12" />
+  <part repeat="280576">00</part>
+  <part>0a 00 00 00 00 00 00 00 00 00 00 00 80 80 80 80 80 80 80 80 01 02 03 04 13 14 05 06 00 00 00 00 00 00 00 00 2e 16 00 2f 11 12 15 00 09 0a 0b 0c 13 14 0d 0e</part>
+  <part repeat="33">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 08 ff ff ff ff 09 0a 0b ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="292668">00</part>
+</rom>
+</misterromdescription>

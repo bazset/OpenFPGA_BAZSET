@@ -1,0 +1,27 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Mayday</name>
+  <setname>mayday</setname>
+  <rom index="0" zip="mayday.zip">
+  <part crc="ea6a4ec8" name="ic04-4.bin" />
+  <part crc="0d797a3e" name="ic05-5.bin" />
+  <part crc="ee8bfcd6" name="ic06-6.bin" />
+  <part crc="d9c065e7" name="ic07-7d.bin" />
+  <part crc="a1ff6e62" name="ic03-3.bin" />
+  <part crc="62183aea" name="ic02-2.bin" />
+  <part crc="5dcb113f" name="ic01-1.bin" />
+  <part repeat="2048">00</part>
+  <part crc="fefd5b48" name="ic28-8.bin" />
+  <part repeat="296960">00</part>
+  <part>07 00 00 00 00 00 00 00 00 00 00 00 80 80 80 80 80 80 80 80 05 04 06 07 14 13 00 02 01 00 00 00 00 00 00 00 2e 16 17 00 11 12</part>
+  <part repeat="43">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 ff ff ff 03 ff ff ff ff ff ff 04 05 06 ff ff ff ff ff ff ff 07 ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part repeat="30">f0</part>
+  <part>f2 f0 f0 f0 f0 f4 f4 f5 f2 f4 fa f0 f1 f8 f0 f0 f0 f5 f3 f4 f3 f4 f4 f0 f1 f6 f0 f0 f0 f4 fc f4 f5 f4 f4 f0 f1 f4 f0 f0 f0 f5 f0 f4 f7 f4 f4 f0 f1 f2 f0 f0 f0 f4 f3 f5 f2 f4 f2 f0 f1 f0 f0 f0 f0 f4 fd f5 f2 f5 f3 f0 f0 f8 f0 f0 f0 f4 fb f4 fa f4 f6 f0 f0 f6 f0 f0 f0 f5 f4 f4 fd f4 f8 f0 f0 f5 fa f0 f1 f0 f0 f0 f3 f0 f3 f0 f1 f0 f1 f0 f1 f0 f1 f0 f0 f0 f0 f0 f0 f0 f0 f1 f0 f0 f1 f0 f5</part>
+  <part repeat="97">f0</part>
+  <part repeat="158464">00</part>
+  <part crc="fefd5b48" name="ic28-8.bin" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

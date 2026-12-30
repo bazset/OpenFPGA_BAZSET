@@ -1,0 +1,20 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Jin</name>
+  <setname>jin</setname>
+  <rom index="0" zip="jin.zip">
+  <part crc="6a4df97e" name="jin14.4c" />
+  <part crc="c4b9e93f" name="jin11.6c" />
+  <part crc="a8bc9fdd" name="jin12.7c" />
+  <part crc="79779b85" name="jin13.6d" />
+  <part repeat="2048">00</part>
+  <part crc="fefd5b48" name="jin15.3f" />
+  <part repeat="309248">00</part>
+  <part>08 90 00 00 00 00 e0 00 00 00 00 00 80 00 80 80 80 80 80 80 01 02 03 04 14 13 05 06 00 00 00 00 00 00 00 00 00 00 11 00 12</part>
+  <part repeat="44">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 ff ff ff ff ff ff ff ff ff ff ff ff 01 02 03 ff ff ff ff ff ff ff 04 ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 60 ff ff ff</part>
+  <part repeat="159548">00</part>
+  <part crc="fefd5b48" name="jin15.3f" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

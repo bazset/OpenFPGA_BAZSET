@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstream",
+  "owner_hardware_result": "Owner: T02 test pack, \"it works!! release it\" on Analogue Pocket (2026-12-29)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Williams/williams.rbf_r": "32e6125655899f73c07e5d9db4699a73da36575c808bf2b6de9c9e33258ff64d"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, About text, licence folder, MRA recipes; ROMs removed",
+  "zip_sha256": "809046d807846fc40fc7fa0cd92ef266cc610505aa072855b9ab79ce1fb60181",
+  "zip_bytes": 763174,
+  "builder_sha256": "6fe001f9837e0fef386f3bdd1127114e8891d188d12f8cc740e5bd471da88f23",
+  "rom_outputs_verified": 20,
+  "mra_sets": 20,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.12,
+  "factory_settings": "1 KB CMOS defaults captured in simulation for 17 games, included with owner approval",
+  "permissions": "Core by RodimusFVC; permission given to BAZSET. Component notices in NOTICE.txt.",
+  "not_done": [
+    "Golden Rule 63 evidence gate",
+    "gameplay screenshots and fun facts"
+  ]
+}

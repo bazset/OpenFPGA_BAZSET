@@ -1,0 +1,40 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>PlayBall</name>
+  <setname>playball</setname>
+  <rom index="0" zip="playball.zip">
+  <part crc="7ba8fd71" name="playball.01" />
+  <part crc="2387c3d4" name="playball.02" />
+  <part crc="d34cc5fd" name="playball.03" />
+  <part crc="f68c3a8e" name="playball.04" />
+  <part crc="a3f20810" name="playball.05" />
+  <part crc="f213e48e" name="playball.06" />
+  <part crc="9b5574e9" name="playball.07" />
+  <part crc="b2d2074a" name="playball.08" />
+  <part crc="c4566d0f" name="playball.09" />
+  <part crc="18787b52" name="playball.10" />
+  <part crc="1dd5c8f2" name="playball.11" />
+  <part crc="a700597b" name="playball.12" />
+  <part crc="7e4fc798" name="speech.ic4" />
+  <part crc="ddfe860c" name="speech.ic5" />
+  <part crc="8bfebf87" name="speech.ic6" />
+  <part crc="db351db6" name="speech.ic7" />
+  <part crc="f3076f9f" name="playball.snd" />
+  <part repeat="260096">00</part>
+  <part>09 10 00 00 00 00 00 00 00 00 00 00 80 80 80 80 80 80 80 80 13 03 04 14 00 00 00 00 00 00 00 00 00 00 00 00 2e 16 00 2f 11 12 15</part>
+  <part repeat="42">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 08 ff ff ff ff 09 0a 0b ff ff ff 0c 0d 0e 0f 10 ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part>f0 f5 f0 f3 f1 f0 f0 f3 f2 f0 f0 f0 f0 f1 f0 f4 f0 f1 f0 f0 f0 f1 f0 f0 f0 f0 f0 f0 f0 f0 f4 f3</part>
+  <part repeat="224">00</part>
+  <part repeat="65">f0</part>
+  <part>f1</part>
+  <part repeat="139966">00</part>
+  <part crc="7e4fc798" name="speech.ic4" />
+  <part crc="ddfe860c" name="speech.ic5" />
+  <part crc="8bfebf87" name="speech.ic6" />
+  <part crc="db351db6" name="speech.ic7" />
+  <part crc="f3076f9f" name="playball.snd" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

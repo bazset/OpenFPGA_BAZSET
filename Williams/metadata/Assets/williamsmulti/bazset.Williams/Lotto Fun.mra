@@ -1,0 +1,34 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Lotto Fun</name>
+  <setname>lottofun</setname>
+  <rom index="0" zip="lottofun.zip">
+  <part crc="5e9af236" name="vl4e.dat" />
+  <part crc="4b134ae2" name="vl4c.dat" />
+  <part crc="b2f1f95a" name="vl4a.dat" />
+  <part crc="c8681c55" name="vl5e.dat" />
+  <part crc="eb9351e0" name="vl5c.dat" />
+  <part crc="534f2fa1" name="vl5a.dat" />
+  <part crc="befac592" name="vl6e.dat" />
+  <part crc="a73d7f13" name="vl6c.dat" />
+  <part crc="5730a43d" name="vl6a.dat" />
+  <part crc="fb2aec2c" name="vl7a.dat" />
+  <part crc="9a496519" name="vl7c.dat" />
+  <part crc="032cab4b" name="vl7e.dat" />
+  <part crc="214b8a04" name="vl2532.snd" />
+  <part repeat="276480">00</part>
+  <part>13 00 00 00 00 00 00 00 00 00 00 00 80 80 80 80 80 80 80 80 01 02 03 04 13 00 00 00 00 00 00 00 00 00 00 00 2e 16 12 2f 11 00 15</part>
+  <part repeat="42">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 08 ff ff ff ff 09 0a 0b ff ff ff ff ff ff ff 0c ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part>f0 f0 f0 f5 f0 f0 f0 f7 f0 f0 f1 f5 f0 f0 f2 f0 f0 f0 f3 f0 f0 f1 f0 f0 f5 f0 f0 f0 f1 fa f1 f3 f0 fd f1 f5 f0 fa f0 f6 f0 fa f0 fc f1 f3 f1 f1 f0 fa f1 fa f1 fc f1 f3 f2 f4 f0 ff fa f6 f0 f0 f0 f6 f0 f0 f1 f2 f0 f1 f0 f0 f0 f0 f0 f5 f0 f0 f1 f0 f0 f0 f3 f0 f1 fa f1 f3 f0 fd f1 f5 f0 fa f0 f3 f0 fa f0 fc f1 f3 f1 f1 f0 fa f1 fa f1 fc f1 f3 f2 f4 f0 ff f9 f9 f0 f0 f0 f7 f0 f0 f1 f5 f0 f0 f7 f0 f1 f0 f0 f0 f0 f0 f0 f5 f0 f0 f1 f1 f0 f0 f2 f0 f0 f0 f5 f0 f1 fa f1 f3 f0 fd f1 f5 f0 fa f0 f4 f0 fa f0 fc f1 f3 f1 f1 f0 fa f1 fa f1 fc f1 f3 f2 f4 f0 ff fa fa f2 f0 f0 f0 f4 f0 f1 f0 f2 f0 f0 f0 f0 f9</part>
+  <part repeat="56">00</part>
+  <part>f0 f0 f5 fb f1 fb f5 fc f2 fd</part>
+  <part repeat="231">f0</part>
+  <part>f1 f0 f1 f2 f3 f4 f5 f6 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f1 f6</part>
+  <part repeat="24">f0</part>
+  <part repeat="156125">00</part>
+  <part crc="214b8a04" name="vl2532.snd" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

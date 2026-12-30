@@ -10,7 +10,7 @@
 
 Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee for the game's story, controls and setup guide, or [search the full collection](https://bazset.github.io/OpenFPGA_BAZSET/).
 
-![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-63-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-Analogue_Pocket-2563eb?style=for-the-badge) ![Projects](https://img.shields.io/badge/PROJECTS-64-eab308?style=for-the-badge) ![ROMs](https://img.shields.io/badge/GAME_ROMS-Not_included-555?style=for-the-badge)
 
 [![Patreon](https://img.shields.io/badge/CHAT%20%26%20QUIPS-Patreon-181818?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/bazset) [![Discord](https://img.shields.io/badge/JOIN-Slop_Goblins-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epjZXhukK) [![X](https://img.shields.io/badge/FOLLOW-%40bazset__-181818?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bazset_)
 
@@ -34,7 +34,7 @@ Classic arcade hardware on Analogue Pocket, one game at a time. Open a marquee f
 
 [Compatibility dashboard](docs/COMPATIBILITY.md) · [What's new](docs/WHATS_NEW.md) · [Report a core bug](https://github.com/bazset/OpenFPGA_BAZSET/issues/new?template=core_bug.yml)
 
-**62 public releases · 1 development / experimental projects · 63 total**
+**63 public releases · 1 development / experimental projects · 64 total**
 
 **525 selectable ROM sets across released packages** (including regional variants; individual hardware qualification is listed on each game page).
 
@@ -772,6 +772,17 @@ Five UPL arcade classics, from Ninja-Kid II to Atomic Robo-Kid and Omega Fighter
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
+<a href="Williams/"><img src="docs/assets/arcade/williams/marquee-color.jpg" alt="Williams Multicore marquee" width="480"></a><br>
+<h3><a href="Williams/">Williams Multicore</a></h3>
+<strong>Williams - 1980-1987</strong><br>
+<em>Arcade Multi - Action</em><br>
+<strong>20 games</strong><br><br>
+Defender, Stargate, Joust, Robotron 2084, Sinistar, Bubbles, Splat, Blaster and more Williams arcade games in one Arcade Multi core. 20 games. Owner-tested on Analogue Pocket.<br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22333a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Williams/Williams_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-233336?style=flat-square" alt="Download Williams Multicore 1.0.0"></a><br>
+<sub>1.0.0 - Owner-tested</sub><br><br>
+<a href="Williams/">Game guide</a> - <a href="Williams/#pocket-setup">Setup</a> - <a href="Williams/#play-controls">Controls</a> - <a href="Williams/mra/README.md">MRAs</a> - <a href="docs/assets/arcade/williams/marquee-color.jpg">Artwork</a>
+</td>
+<td align="center" valign="top" width="50%">
 <a href="Wizard_of_Wor/"><img src="docs/assets/readme/wizardofwor.webp" alt="Wizard of Wor original marquee" width="480"></a><br>
 <h3><a href="Wizard_of_Wor/">Wizard of Wor</a></h3>
 <strong>Midway · 1980</strong><br>
@@ -782,6 +793,8 @@ Battle the dungeon creatures in Midway's maze shooter. Standalone owner-tested A
 <sub>Build: 1.0.0 (P017) · Owner-tested; timing passed; Dock and multiplayer not independently verified</sub><br><br>
 <a href="Wizard_of_Wor/">Game guide</a> · <a href="Wizard_of_Wor/#pocket-setup">Setup</a> · <a href="Wizard_of_Wor/#play-controls">Controls</a> · <a href="docs/assets/readme/wizardofwor.webp">Artwork</a><br><a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Wizard_of_Wor/BAZSET_Wizard_of_Wor_ROM_Builder.exe">ROM Builder</a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%"><a href="Zero_Team_USA/"><img src="docs/assets/readme/zeroteamusa.webp" alt="Zero Team USA title artwork" width="480"></a><br>
 <h3><a href="Zero_Team_USA/">Zero Team USA</a></h3>
 <strong>Seibu Kaihatsu · 1993</strong><br><em>Beat 'em up · Horizontal</em><br><strong>1 selectable ROM set</strong><br><br>
@@ -789,6 +802,7 @@ A team-based arcade brawler.<br><br>
 <img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Zero_Team_USA/ZeroTeamUSA_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-0.1.0-238636?style=flat-square" alt="Download Zero Team USA"></a><br>
 <sub>Build: 0.1.0 (P011ZA) · Owner-tested on Pocket</sub><br><br>
 <a href="Zero_Team_USA/">Game guide</a> · <a href="Zero_Team_USA/#pocket-setup">Setup</a> · <a href="Zero_Team_USA/#play-controls">Controls</a> · <a href="docs/assets/readme/zeroteamusa.webp">Artwork</a></td>
+<td width="50%"></td>
 </tr>
 </table>
 

@@ -1,0 +1,42 @@
+# CHIPPOOL-2026-10-27: the shared pool packages come first
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/chip_pool_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_pool_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-Williams.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/williams_dispatcher.sv
+# UPDCTL-2026-10-25: Game Options > Controls: Updated (Defender family, Stargate)
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dispatcher/williams_updctl.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/williams1/williams1_main.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/williams_sc/williams_sc.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/williams1/williams2_video.sv
+set_global_assignment -name SEARCH_PATH rtl/boards/williams1
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/williams_snd/williams_sndbd.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/williams_snd/williams_bg.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/pia6821/pia6821.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/hc55516/hc55516.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_tables.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_rate.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_eg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_op.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_fp.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv_tables.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv_lfo.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv_pg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv_fleet.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6809sv/m6809sv_core.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6809sv/m6809sv.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_seq_6800.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_seq_6801.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_seq_6301.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_mcu.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_core.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv.sv
+
+set_global_assignment -name VERILOG_FILE rtl/mister_custom/pause.v
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/mister_custom/controllers.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_rom/dpram_dc.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dispatcher/rom_pool.sv

@@ -1,0 +1,29 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Speed Ball</name>
+  <setname>spdball</setname>
+  <rom index="0" zip="spdball.zip">
+  <part crc="7f4801bb" name="speedbal.01" />
+  <part crc="5cd5e489" name="speedbal.02" />
+  <part crc="280e11a4" name="speedbal.03" />
+  <part crc="3469cbbf" name="speedbal.04" />
+  <part crc="87373c89" name="speedbal.05" />
+  <part crc="48779a0d" name="speedbal.06" />
+  <part crc="2e5d8db6" name="speedbal.07" />
+  <part crc="c173cedf" name="speedbal.08" />
+  <part crc="415f424b" name="speedbal.09" />
+  <part crc="4a3add93" name="speedbal.10" />
+  <part crc="1fbcfaa5" name="speedbal.11" />
+  <part crc="f3458f41" name="speedbal.12" />
+  <part crc="78de20e2" name="speedbal.snd" />
+  <part repeat="276480">00</part>
+  <part>0f 00 00 00 00 00 00 00 00 00 00 00 80 80 80 80 80 80 80 80 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2e 16 00 2f 11 12 15 00 01 02 09 0a 05 00 0d 00 03 04 0b 0c 00 00 13 14</part>
+  <part repeat="25">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 08 ff ff ff ff 09 0a 0b ff ff ff ff ff ff ff 0c ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part>f0 f2 f0 f0 f0 f0 f0 f0 f0 f3 f0 f1 f0 f4 f0 f1 f0 f1 f0 f0 f0 f0 f0 f5 f0 f3 f0 f1 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f1 fa f1 fc f0 ff f1 fd f0 ff f1 f8 f1 fe f0 ff f0 fe f0 fa f0 fc f2 f3 f2 fd f0 fa f0 fa f0 fa f0 fa f0 fa f2 f1 f1 f3 f1 f6 f1 f6 f1 f3 f0 fb f1 f7 f1 fd f0 fa f0 ff f1 f6 f0 ff f0 fd f1 fe f1 fc f1 f9 f1 f8 f1 f3 f0 fd f1 fd f0 fa f1 f3 f1 f8 f0 fd f2 fe f2 f5 f2 f9 f4 fc f5 fc</part>
+  <part repeat="156524">00</part>
+  <part crc="78de20e2" name="speedbal.snd" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

@@ -1,0 +1,22 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Conquest</name>
+  <setname>conquest</setname>
+  <rom index="0" zip="conquest.zip">
+  <part crc="a384f4a2" name="conquest_a.bin" />
+  <part crc="9aab5516" name="conquest_b.bin" />
+  <part crc="9aab5516" name="conquest_b.bin" />
+  <part repeat="2048">00</part>
+  <part crc="fefd5b48" name="video_sound_rom_1.ic12" />
+  <part repeat="301056">00</part>
+  <part>10 10 00 00 00 00 00 00 00 00 00 00 80 80 80 80 80 80 80 80 05 06 00 00 14 13</part>
+  <part repeat="59">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 ff ff ff ff ff ff ff ff ff ff 04 05 ff ff ff ff ff ff ff 06 ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part>f2 f0 f0 f3 f0 f7 f0 f3 f0 f1 f0 f4 f0 f1 f0 f1 f0 f0 f0 f0 f0 f1 f0 f3 f0 f5 f1 f5 f0 f0 f0 f0 f0 f0 f1 f0 f0 f4 f1 f0 f2</part>
+  <part repeat="983">f0</part>
+  <part repeat="157696">00</part>
+  <part crc="fefd5b48" name="video_sound_rom_1.ic12" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

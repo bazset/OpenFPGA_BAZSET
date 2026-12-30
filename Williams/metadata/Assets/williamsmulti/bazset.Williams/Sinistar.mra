@@ -1,0 +1,36 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Sinistar</name>
+  <setname>sinistar</setname>
+  <rom index="0" zip="sinistar.zip">
+  <part crc="f6f3a22c" name="sinistar_rom_1-b_16-3004-53.1d" />
+  <part crc="cab3185c" name="sinistar_rom_2-b_16-3004-54.1c" />
+  <part crc="1ce1b3cc" name="sinistar_rom_3-b_16-3004-55.1a" />
+  <part crc="6da632ba" name="sinistar_rom_4-b_16-3004-56.2d" />
+  <part crc="b662e8fc" name="sinistar_rom_5-b_16-3004-57.2c" />
+  <part crc="2306183d" name="sinistar_rom_6-b_16-3004-58.2a" />
+  <part crc="e5dd918e" name="sinistar_rom_7-b_16-3004-59.3d" />
+  <part crc="4785a787" name="sinistar_rom_8-b_16-3004-60.3c" />
+  <part crc="50cb63ad" name="sinistar_rom_9-b_16-3004-61.3a" />
+  <part crc="3d670417" name="sinistar_rom_10-b_16-3004-62.4c" />
+  <part crc="3162bc50" name="sinistar_rom_11-b_16-3004-63.4a" />
+  <part crc="e1019568" name="3004_speech_ic7_r1_16-3004-52.ic7" />
+  <part crc="cf3b5ffd" name="3004_speech_ic5_r1_16-3004-50.ic5" />
+  <part crc="ff8d2645" name="3004_speech_ic6_r1_16-3004-51.ic6" />
+  <part crc="4b56a626" name="3004_speech_ic4_r1_16-3004-49.ic4" />
+  <part crc="b82f4ddb" name="video_sound_rom_9_std.808.ic12" />
+  <part repeat="264192">00</part>
+  <part>06 10 00 00 77 00 00 00 00 00 00 00 80 80 80 80 80 80 80 80 25 25 25 01 24 24 24 04 05 06 00 00 13 14 00 00 2e 16 00 2f 11 12 15</part>
+  <part repeat="42">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 08 ff ff ff ff ff 09 0a ff ff ff 0b 0c 0d 0e 0f ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part>f3 f0 f3 f0 f0 f3 f0 f5 f0 f1 f0 f1 f0 f3 f0 f1 f0 f4 f0 f1 f0 f1 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 00 00 00 00 f5 f1</part>
+  <part repeat="140246">00</part>
+  <part crc="e1019568" name="3004_speech_ic7_r1_16-3004-52.ic7" />
+  <part crc="cf3b5ffd" name="3004_speech_ic5_r1_16-3004-50.ic5" />
+  <part crc="ff8d2645" name="3004_speech_ic6_r1_16-3004-51.ic6" />
+  <part crc="4b56a626" name="3004_speech_ic4_r1_16-3004-49.ic4" />
+  <part crc="b82f4ddb" name="video_sound_rom_9_std.808.ic12" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

@@ -1,0 +1,33 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Joust</name>
+  <setname>joust</setname>
+  <rom index="0" zip="joust.zip">
+  <part crc="fe41b2af" name="joust_rom_1b_3006-13.e4" />
+  <part crc="501c143c" name="joust_rom_2b_3006-14.c4" />
+  <part crc="43f7161d" name="joust_rom_3b_3006-15.a4" />
+  <part crc="db5571b6" name="joust_rom_4b_3006-16.e5" />
+  <part crc="c686bb6b" name="joust_rom_5b_3006-17.c5" />
+  <part crc="fac5f2cf" name="joust_rom_6b_3006-18.a5" />
+  <part crc="81418240" name="joust_rom_7b_3006-19.e6" />
+  <part crc="ba5359ba" name="joust_rom_8b_3006-20.c6" />
+  <part crc="39643147" name="joust_rom_9b_3006-21.a6" />
+  <part crc="3f1c4f89" name="joust_rom_10b_3006-22.a7" />
+  <part crc="ea48b359" name="joust_rom_11b_3006-23.c7" />
+  <part crc="c710717b" name="joust_rom_12b_3006-24.e7" />
+  <part crc="f1835bdd" name="video_sound_rom_4_std_780.ic12" />
+  <part repeat="276480">00</part>
+  <part>03 00 00 00 00 00 00 00 00 00 00 00 80 80 80 80 80 80 80 80 03 04 05 00 14 13 00 00 00 00 00 00 00 00 00 00 2e 16 00 2f 11 12 15 00 0b 0c 0d 00 14 13</part>
+  <part repeat="35">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 08 ff ff ff ff 09 0a 0b ff ff ff ff ff ff ff 0c ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part>f2 f0 f0 f5 f0 f1 f0 f3 f0 f1 f0 f4 f0 f1 f0 f1 f0 f0 f0 f0 f0 f5 f0 f3 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f1 fa f1 fc f0 ff f1 fd f0 ff f1 f8 f1 fe f0 ff f0 fe f0 fa f0 fc f2 f3 f3 f2 f0 fa f0 fa f0 fa f0 fa f0 fa f2 f1 f1 f3 f1 f6 f1 f6 f1 f3 f0 fb f1 f7 f1 fd f0 fa f0 ff f1 f6 f0 ff f0 fd f1 fe f1 fc f1 f9 f1 f8 f1 f3 f0 fd f1 fd f0 fa f1 f3 f1 f8 f0 fd f2 fe f2 f5 f2 f9 f5 f1 f5 f2</part>
+  <part repeat="112">00</part>
+  <part>f0 f0</part>
+  <part repeat="60">00</part>
+  <part>f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa fa f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f1 f4 f1 fc f1 f8 f0 f0 f0 f2 f3 f3 f1 f0 f1 fa f1 f0 f2 f4 f0 f0 f0 f2 f2 f9 f1 f7 f1 f5 f1 f0 f1 f6 f0 f0 f0 f2 f2 f5 f5 f2 f0 fd f2 f1 f1 f5 f0 f0 f0 f2 f0 f5 f2 f2 f1 f4 f0 fb f1 f8 f0 f0 f0 f1 f7 f6 f3 f5 f1 f7 f1 fc f1 fd f0 f0 f0 f1 f6 f5 f3 f5</part>
+  <part repeat="155656">00</part>
+  <part crc="f1835bdd" name="video_sound_rom_4_std_780.ic12" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

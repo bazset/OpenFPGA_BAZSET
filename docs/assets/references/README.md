@@ -159,3 +159,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Konami 82: multicore marquee supplied by the owner.
 - Pacific Novelty Multicore: multicore marquee supplied by the owner.
 - Bally Midway MCR: multicore marquee supplied by the owner.
+- Williams Multicore: multicore marquee supplied by the owner.

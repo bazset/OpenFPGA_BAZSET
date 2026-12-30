@@ -1,0 +1,46 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Williams 1.0.0 -->
+  <name>Inferno</name>
+  <setname>inferno</setname>
+  <rom index="0" zip="inferno.zip">
+  <part crc="95bcf7b1" name="ic18.inf" />
+  <part crc="8bc4f935" name="ic16.inf" />
+  <part crc="a70508a7" name="ic14.inf" />
+  <part crc="7ffb87f9" name="ic12.inf" />
+  <part repeat="32768">00</part>
+  <part crc="b4684139" name="ic17.inf" />
+  <part crc="128a6ad6" name="ic15.inf" />
+  <part crc="83a9e4d6" name="ic13.inf" />
+  <part crc="c2e9c909" name="ic11.inf" />
+  <part crc="103a5951" name="ic25.inf" />
+  <part crc="c04749a0" name="ic23.inf" />
+  <part crc="c405f853" name="ic21.inf" />
+  <part crc="ade7645a" name="ic19.inf" />
+  <part crc="65a4ef79" name="ic57.inf" />
+  <part crc="4bb1c2a0" name="ic58.inf" />
+  <part crc="f3f7238f" name="ic41.inf" />
+  <part crc="4e3123b8" name="ic8.inf" />
+  <part crc="1a013185" name="ic9.inf" />
+  <part crc="dbf64a36" name="ic10.inf" />
+  <part repeat="157696">00</part>
+  <part>0c 00 00 00 ff 00 00 ff 00 00 00 00 80 80 80 80 80 80 80 80 01 03 04 02 18 1a 1b 19 20 22 00 00 00 00 13 14 2e 16 2f 11 12 00 15 00 09 0b 0c 0a 1c 1e 1f 1d</part>
+  <part repeat="33">00</part>
+  <part>01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 00 01 02 03 04 05 06 07 ff ff ff ff ff ff ff ff ff ff ff ff ff ff 28 29 ff ff ff ff ff ff 26 27 00 20 ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 ff ff ff ff</part>
+  <part repeat="828">00</part>
+  <part>f5 f0 f0 f5 f0 f1 f0 f3 f0 f1 f0 f4 f0 f1 f0 f1 f0 f0 f0 f0 f0 f5 f0 f3 f0 f1 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f1 fa f1 fc f0 ff f1 fd f0 ff f1 f8 f1 fe f0 ff f0 fe f0 fa f0 fc f2 f3 f2 fd f0 fa f0 fa f0 fa f0 fa f0 fa f2 f1 f1 f3 f1 f6 f1 f6 f1 f3 f0 fb f1 f7 f1 fd f0 fa f0 ff f1 f6 f0 ff f0 fd f1 fe f1 fc f1 f9 f1 f8 f1 f3 f0 fd f1 fd f0 fa f1 f3 f1 f8 f0 fd f2 fe f2 f5 f2 f9 f5 f5 f5 fc</part>
+  <part repeat="110">00</part>
+  <part>f0 f0</part>
+  <part repeat="66">00</part>
+  <part>f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa f0 fa fa f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f0 fa f0 fa f0 fa f2 f0 f0 f0 f4 f0 f0 f0 f1 fa f2 f0 f0 fb f0 f0 f0 f2 f3 f3 f1 f0 f1 fa f1 f0 f2 f4 f0 f0 f0 f2 f2 f9 f1 f7 f1 fa f0 fb f1 fc f0 f0 f0 f2 f2 f5 f5 f2 f0 ff f1 f4 f1 fd f0 f0 f0 f2 f0 f5 f2 f2 f1 f7 f1 f6 f0 fa f0 f0 f0 f1 f7 f1 f5 f7 f1 f6 f1 f9 f1 ff f0 f0 f0 f1 f6 f5 f3 f5</part>
+  <part repeat="61442">00</part>
+  <part crc="65a4ef79" name="ic57.inf" />
+  <part crc="4bb1c2a0" name="ic58.inf" />
+  <part crc="f3f7238f" name="ic41.inf" />
+  <part crc="4e3123b8" name="ic8.inf" />
+  <part crc="1a013185" name="ic9.inf" />
+  <part crc="dbf64a36" name="ic10.inf" />
+  <part repeat="49152">00</part>
+  <part crc="4e3123b8" name="ic8.inf" />
+  <part repeat="131072">00</part>
+</rom>
+</misterromdescription>

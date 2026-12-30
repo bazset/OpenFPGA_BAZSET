@@ -1070,5 +1070,24 @@
   "packaging_source": "MidwayMCR/artwork/midwaymcr.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "williams",
+  "name": "Williams Multicore",
+  "kind": "Owner-supplied multicore marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "3dfcf6c317c474e9cccc479256d1d09abdfd856fe6542c726d8df85108a1a444",
+  "core_directory": "Williams",
+  "published_package": "Williams/Williams_Pocket.zip",
+  "platform_image": "Platforms/_images/williamsmulti.bin",
+  "artwork_bin_sha256": "958fa65150641892bb7a4fa9063f511bfd4a2b4c8ab740a6b2d60d934cb74d4c",
+  "new_zip_sha256": "809046d807846fc40fc7fa0cd92ef266cc610505aa072855b9ab79ce1fb60181",
+  "new_zip_bytes": 763174,
+  "bitstream_sha256": {
+   "Cores/bazset.Williams/williams.rbf_r": "32e6125655899f73c07e5d9db4699a73da36575c808bf2b6de9c9e33258ff64d"
+  },
+  "packaging_source": "Williams/artwork/williamsmulti.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]
