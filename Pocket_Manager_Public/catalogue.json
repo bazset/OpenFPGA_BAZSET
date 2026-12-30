@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "d19da1324abc34dffa74d50123ac4c5f3728d310",
+ "revision": "f130724828553864cc53905804715629afe3145a",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -27639,6 +27639,430 @@
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/seta_68k-cbe957df902bfdc6.jpg"
   },
   {
+   "id": "snk68",
+   "title": "SNK 68K",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/f130724828553864cc53905804715629afe3145a/SNK68/SNK68_Pocket.zip",
+   "package_sha256": "f1c790435a03ddf039c32d9116b8432754cf8423cbf278ec58ba5aa5568f759e",
+   "package_size": 794134,
+   "core_ids": [
+    "bazset.SNK68"
+   ],
+   "platform_ids": [
+    "snk68"
+   ],
+   "files": [
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Datsugoku - Prisoners of War (Japan).json",
+     "sha256": "b024c305ac82b1ca2f7915266e860dbed3ef2e916bae54f1a1d7a585539c9a2a",
+     "size": 249
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Datsugoku - Prisoners of War (Japan).mra",
+     "sha256": "f1836d4aac2c29407c30e1ec87636a7d510d3dea78330f27845b5a9f9549b91f",
+     "size": 2340
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Ikari III - The Rescue (US, Rotary Joystick).json",
+     "sha256": "6c92e513a9847d8fa85a003d384f601ca841ec1c483f1d850e456a6f968175f6",
+     "size": 252
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Ikari III - The Rescue (US, Rotary Joystick).mra",
+     "sha256": "ce7077438dde0313233f63d73cdbef403ea06ce39e045fc21de315fb41b73c06",
+     "size": 2691
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Ikari III - The Rescue (World, Rotary Joystick).json",
+     "sha256": "f0f6922cfb7ad8142638ef2cd7b663b21cc3c735c80c6015228b8a0c542bff69",
+     "size": 252
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Ikari III - The Rescue (World, Rotary Joystick).mra",
+     "sha256": "5b45c9842a8e6c28e0d11287abe733f843f19d1eb50391cfa00b438d5eca9331",
+     "size": 1940
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Ikari Three (Japan, Rotary Joystick).json",
+     "sha256": "3637131bdc00b06c22a0ec41d6f68dbb0148291e0397c48a730069ba667867e8",
+     "size": 252
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Ikari Three (Japan, Rotary Joystick).mra",
+     "sha256": "524dd9c104022d7fd59ffb4a7d40e291234151bea367c69de09c4200d5570e60",
+     "size": 2687
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Ikari Three (Korea, 8-Way Joystick).json",
+     "sha256": "d23978fa9b75dde0e0267c8ec1341c10b713c8d52106f38f947b01da5daef8ab",
+     "size": 252
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Ikari Three (Korea, 8-Way Joystick).mra",
+     "sha256": "ea6872b2c2153abba6e0578db7479f56ff602fcd826b75309309ff0a8a1911bc",
+     "size": 1757
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/P.O.W. - Prisoners of War (US Version 1, Mask ROM Sprites).json",
+     "sha256": "4ea514d1ebfad085590129486f1fcbf253c0573421adea1377c84fb08c03097d",
+     "size": 249
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/P.O.W. - Prisoners of War (US Version 1, Mask ROM Sprites).mra",
+     "sha256": "56da23388c2d9fea3127e85e5eb13197d3326704ba7dd743ada45c86b043a969",
+     "size": 1413
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/SAR - Search And Rescue (Japan version 3).json",
+     "sha256": "f04f2a53bd08cea3047f21cb3f31a721e89db8954a37705dcbc305e5703de044",
+     "size": 254
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/SAR - Search And Rescue (Japan version 3).mra",
+     "sha256": "32abb2d0560880f2f09682da6bdd8555fe8365e4a55b0c78d3d74edd8aef6ac7",
+     "size": 1583
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/SAR - Search And Rescue (US).json",
+     "sha256": "14ece20fc35bd27bb8c849663662dee1131a981924ba6e65eb7ebf255d0bc835",
+     "size": 254
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/SAR - Search And Rescue (US).mra",
+     "sha256": "4a126620317d1e45f0d34eb1d700ba24bfc3d5af283918099b47fd92999cf86e",
+     "size": 1553
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Street Smart (Japan version 1).json",
+     "sha256": "a51c01a2113d33704c32d8c63c3565d7b9433de89f2ba4f8664fb27e542c6266",
+     "size": 254
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Street Smart (Japan version 1).mra",
+     "sha256": "d5465869e34e60a775aade031d9c4d347853a60ed41224cd8104a75903f19843",
+     "size": 1495
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Street Smart (US version 1).json",
+     "sha256": "840e850aa6043bb1196817c10dd71f5c6a15b3273bf9f44f5629279b8c920344",
+     "size": 254
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Street Smart (US version 1).mra",
+     "sha256": "b46f36928a62152905e46f030fdb2c6b637d61aea5ff517a7b20b64a18b9673c",
+     "size": 1491
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Street Smart (World version 1).json",
+     "sha256": "1c879f09e65123e4e2517941f87e3fdfdcce6130f79ac07a654caad632e3cd9e",
+     "size": 254
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Alternatives/Street Smart (World version 1).mra",
+     "sha256": "2818517c5e0dfaf9b07c8ce3b64022a5d3065e82373e1298812688c919ca538a",
+     "size": 1495
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Ikari III - The Rescue (World Version 1, 8-Way Joystick).json",
+     "sha256": "e1447b0fb9720c4e134456e7318969dce0b774c24b8481202b337e2005ccd962",
+     "size": 251
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Ikari III - The Rescue (World Version 1, 8-Way Joystick).mra",
+     "sha256": "e2eec6b0c4cdbbe2af6299965520f803983f9e9e202ad72de1672f296472463a",
+     "size": 2700
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/P.O.W. - Prisoners of War (US Version 1).json",
+     "sha256": "d4fee46b3f609c1168a9ec063c605732e4758f9e33d1f170b4250a1c8ffd5460",
+     "size": 248
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/P.O.W. - Prisoners of War (US Version 1).mra",
+     "sha256": "33fc6727cd9f81e7cb471c53e1c8140eac24e8996730c7ec12566ec117b7479d",
+     "size": 2350
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/SAR - Search And Rescue (World).json",
+     "sha256": "d203843cd26be8c9695531e8b227cb64b0f0b50345d3b6e49648cc99483b5c96",
+     "size": 253
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/SAR - Search And Rescue (World).mra",
+     "sha256": "65cf7974cc159a892be68d9d1d641be04932a764bf07c4a44b7266d7d1b416e9",
+     "size": 1545
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Street Smart (US Version 2).json",
+     "sha256": "ab2ddffd656c86a250b30d4ae3f2bb58bbe2ea8175d6bc041f402ccffd99007a",
+     "size": 253
+    },
+    {
+     "path": "Assets/snk68/bazset.SNK68/Street Smart (US Version 2).mra",
+     "sha256": "a3610578f90751e036aef3f1d2ef03c5ee11bc3a6cc0fc3a4762b3c735c255e9",
+     "size": 1482
+    },
+    {
+     "path": "Assets/snk68/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.SNK68/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.SNK68/core.json",
+     "sha256": "eea45e084302586f19e67bec803d83f0d11b8b824b4b9d8a205bf2008afcb55a",
+     "size": 768
+    },
+    {
+     "path": "Cores/bazset.SNK68/data.json",
+     "sha256": "db321368a4253f6a128d8ae72af2730c542e9e328afcb91bf9710822f1507441",
+     "size": 556
+    },
+    {
+     "path": "Cores/bazset.SNK68/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.SNK68/info.txt",
+     "sha256": "b4cd8ab4b140813096c216baf91d4d0af9a015fc6bbc6951a60603c956f6f4da",
+     "size": 116
+    },
+    {
+     "path": "Cores/bazset.SNK68/input.json",
+     "sha256": "e1da7ee466f4151d9f22bcd053c040cf031116c1236bc29ff3c8eed8521cf380",
+     "size": 918
+    },
+    {
+     "path": "Cores/bazset.SNK68/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.SNK68/licenses/LICENSE.txt",
+     "sha256": "354b5b106b50cd4f3d5befa1ac42c478edbc5f0a5b4d0b21503bccd15b1090bb",
+     "size": 59263
+    },
+    {
+     "path": "Cores/bazset.SNK68/snk68.rbf_r",
+     "sha256": "45ba7fe940b45f386402c11468d2b9a345e1c11d0062b1021ca923ef3edd6c7e",
+     "size": 1747956
+    },
+    {
+     "path": "Cores/bazset.SNK68/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.SNK68/video.json",
+     "sha256": "ac9e3388c97eaa5bd961827662041e2e34fc48e56381ba0fcacc166b55558b27",
+     "size": 633
+    },
+    {
+     "path": "Platforms/_images/snk68.bin",
+     "sha256": "fe5e44b7bcedbd0b0c81ea6724bf50ea7f8b115d65eaa0f0afc42c6449ba0598",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/snk68.json",
+     "sha256": "28ee8db1edf15ed09fb74f72a6a6ec88f407fee4b2c59c32f031dad2a4786e76",
+     "size": 132
+    }
+   ],
+   "adapter": "adapters/by-sha256/498097122a57be731b5295fe0871c4299c1ebca52a80bad48e753b970247951c/snk68.exe",
+   "adapter_sha256": "498097122a57be731b5295fe0871c4299c1ebca52a80bad48e753b970247951c",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Datsugoku - Prisoners of War (Japan)",
+     "output": "Assets/snk68/common/powj.rom",
+     "canonical_output": "Assets/snk68/common/powj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "powj.zip",
+      "pow.zip"
+     ],
+     "sha256": "bea474868e0e48198917ea7f45ab30abba9bbbff611f69d371e1c231eed9a97e",
+     "size": 3670236
+    },
+    {
+     "title": "Ikari III - The Rescue (US, Rotary Joystick)",
+     "output": "Assets/snk68/common/ikari3u.rom",
+     "canonical_output": "Assets/snk68/common/ikari3u.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ikari3u.zip",
+      "ikari3.zip"
+     ],
+     "sha256": "6001268eaeea2d4af49b40ce5efce1dce79fcfd32e5e0643d284efce00fec7bd",
+     "size": 3670032
+    },
+    {
+     "title": "Ikari III - The Rescue (World Version 1, 8-Way Joystick)",
+     "output": "Assets/snk68/common/ikari3.rom",
+     "canonical_output": "Assets/snk68/common/ikari3.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ikari3.zip"
+     ],
+     "sha256": "b3f9f3e0a3e7adbcca1e99601bd94cb6366b0eb3118522615333510416cd2f81",
+     "size": 3670032
+    },
+    {
+     "title": "Ikari III - The Rescue (World, Rotary Joystick)",
+     "output": "Assets/snk68/common/ikari3w.rom",
+     "canonical_output": "Assets/snk68/common/ikari3w.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ikari3w.zip",
+      "ikari3.zip"
+     ],
+     "sha256": "bb1f82913a96391cf6bd20e51f53e7450a8f446d9d3de995e6fcd4c3fe6b2c79",
+     "size": 3670700
+    },
+    {
+     "title": "Ikari Three (Japan, Rotary Joystick)",
+     "output": "Assets/snk68/common/ikari3j.rom",
+     "canonical_output": "Assets/snk68/common/ikari3j.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ikari3j.zip",
+      "ikari3.zip"
+     ],
+     "sha256": "4f2baa9d0457547e3b1c4b6a11eb9740b269f9ef5e9560319a6465cb38074118",
+     "size": 3670032
+    },
+    {
+     "title": "Ikari Three (Korea, 8-Way Joystick)",
+     "output": "Assets/snk68/common/ikari3k.rom",
+     "canonical_output": "Assets/snk68/common/ikari3k.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "ikari3k.zip",
+      "ikari3.zip"
+     ],
+     "sha256": "3c9f79af6a97146f4eafccf3ebd2d2185d42d61d61067bc0a0608379e36e09b4",
+     "size": 3670032
+    },
+    {
+     "title": "P.O.W. - Prisoners of War (US Version 1)",
+     "output": "Assets/snk68/common/pow.rom",
+     "canonical_output": "Assets/snk68/common/pow.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "pow.zip"
+     ],
+     "sha256": "220024e90782f4313c7355eac47efc44d076ee074d077dcffb2d18e2e9ac11a9",
+     "size": 3670236
+    },
+    {
+     "title": "P.O.W. - Prisoners of War (US Version 1, Mask ROM Sprites)",
+     "output": "Assets/snk68/common/powa.rom",
+     "canonical_output": "Assets/snk68/common/powa.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "powa.zip",
+      "pow.zip"
+     ],
+     "sha256": "220024e90782f4313c7355eac47efc44d076ee074d077dcffb2d18e2e9ac11a9",
+     "size": 3670236
+    },
+    {
+     "title": "SAR - Search And Rescue (Japan version 3)",
+     "output": "Assets/snk68/common/searcharj.rom",
+     "canonical_output": "Assets/snk68/common/searcharj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "searcharj.zip",
+      "searchar.zip"
+     ],
+     "sha256": "ad7029bde735f5f3bc9f69d14561b51aab9a838c3a7d868bb2f6c8ccb83b0cb4",
+     "size": 4194320
+    },
+    {
+     "title": "SAR - Search And Rescue (US)",
+     "output": "Assets/snk68/common/searcharu.rom",
+     "canonical_output": "Assets/snk68/common/searcharu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "searcharu.zip",
+      "searchar.zip"
+     ],
+     "sha256": "18c22627d87a85bc110c792178d382dc24ee5f79413dbf19eb390ed960b3e7ae",
+     "size": 4194320
+    },
+    {
+     "title": "SAR - Search And Rescue (World)",
+     "output": "Assets/snk68/common/searchar.rom",
+     "canonical_output": "Assets/snk68/common/searchar.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "searchar.zip"
+     ],
+     "sha256": "a600fbd33ed14452ca4b0733cde5a2f9292e6964fbce774b92f5cb57f559772a",
+     "size": 4194320
+    },
+    {
+     "title": "Street Smart (Japan version 1)",
+     "output": "Assets/snk68/common/streetsmj.rom",
+     "canonical_output": "Assets/snk68/common/streetsmj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "streetsmj.zip",
+      "streetsm.zip"
+     ],
+     "sha256": "e08e968eb78c4af8ba17ce969963505728e4d0a49fbbb89f3e949b9bcd0d7c52",
+     "size": 4194320
+    },
+    {
+     "title": "Street Smart (US Version 2)",
+     "output": "Assets/snk68/common/streetsm.rom",
+     "canonical_output": "Assets/snk68/common/streetsm.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "streetsm.zip"
+     ],
+     "sha256": "9b9688f74391e23774cca59298ff3b958a4a8e43723a3b6bbd34c1281829ccb4",
+     "size": 4194320
+    },
+    {
+     "title": "Street Smart (US version 1)",
+     "output": "Assets/snk68/common/streetsm1.rom",
+     "canonical_output": "Assets/snk68/common/streetsm1.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "streetsm1.zip",
+      "streetsm.zip"
+     ],
+     "sha256": "b28725b7cc428a02f85105b8755c01ef93674531f42e3ea6ac2bef44403c788e",
+     "size": 4194320
+    },
+    {
+     "title": "Street Smart (World version 1)",
+     "output": "Assets/snk68/common/streetsmw.rom",
+     "canonical_output": "Assets/snk68/common/streetsmw.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "streetsmw.zip",
+      "streetsm.zip"
+     ],
+     "sha256": "c092e8d3e2f07b4b5286fb8713454b0be5c4e9ce8ad70b952cc4ccb3417efc26",
+     "size": 4194320
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "SNK",
+   "description": "P.O.W., Ikari III, Street Smart and SAR in one core. 15 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "ae253daec28a80adac5374dce4f0812089f5c4641c7633543d70048d4fe43ef4",
+   "artwork_size": 122914,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/snk68-ae253daec28a80ad.jpg"
+  },
+  {
    "id": "solomons_key",
    "title": "Solomon's Key",
    "version": "1.0.0",
@@ -36473,7 +36897,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T02:28:44.839003+00:00",
+ "generated_at": "2026-12-30T14:00:00.808871+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
