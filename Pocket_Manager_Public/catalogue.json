@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "08aedc8fe9f3f95177935ab1429dbcedb2cceb3e",
+ "revision": "aa288d53963a72cdb0c4734617779ed3e83755bd",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -43644,9 +43644,9 @@
    "id": "xexex",
    "title": "Xexex",
    "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/2763de4bd365c0ddf4c180f66958942c95194eeb/Xexex/Xexex_Pocket.zip",
-   "package_sha256": "f829dc1b3a52caa398e564ff7a5c50431f8bc0e2d584136b1fd572c0644239a0",
-   "package_size": 813190,
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/aa288d53963a72cdb0c4734617779ed3e83755bd/Xexex/Xexex_Pocket.zip",
+   "package_sha256": "241535e0e3467b5ec16a86ac519b95be4495ecaeec986ced4d21ba968f79254e",
+   "package_size": 810971,
    "core_ids": [
     "bazset.Xexex"
    ],
@@ -43756,7 +43756,7 @@
     },
     {
      "path": "Platforms/_images/xexex.bin",
-     "sha256": "d74df605afbdd537e53a03c7e8750fe7b616a9ca4f098c759833aa95220e100c",
+     "sha256": "1679b4bc35bf82cfe665094835d246f9a641816511eb87bcc21ccf7a2f73c06e",
      "size": 171930
     },
     {
@@ -43821,9 +43821,9 @@
    "release_date": "2026-12-30",
    "studio": "Konami",
    "description": "Konami's 1991 side-scrolling shooter, with Orius. 4 versions. Owner-tested on Analogue Pocket.",
-   "artwork_sha256": "4df042b5dc6a918ebe9e17cf0e868c55504a387f8cdda26cab971f6cfac4b0e5",
-   "artwork_size": 132577,
-   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/xexex-4df042b5dc6a918e.jpg"
+   "artwork_sha256": "1691610fce5b0c40a5ed897ea12ddeb6902b8dba67824317c07bded21b443c96",
+   "artwork_size": 263710,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/xexex-1691610fce5b0c40.jpg"
   },
   {
    "id": "zero_team_usa",
@@ -43961,7 +43961,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T21:20:21.500454+00:00",
+ "generated_at": "2026-12-30T21:37:56.303019+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
