@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "a19a73320a30d5827859d68f044693fc4e9da3aa",
+ "revision": "a14c7887e9c47120513b3af84d8fada5052b14d5",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -15458,6 +15458,362 @@
    "artwork_sha256": "fb1b03dba72fd035444e0a17cffe86a829a19711f1ffa2e437d51f26eb52eb9b",
    "artwork_size": 328409,
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/namcosystem1-fb1b03dba72fd035.jpg"
+  },
+  {
+   "id": "nichibutsuarmedf",
+   "title": "Nichibutsu Armed F",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/a14c7887e9c47120513b3af84d8fada5052b14d5/NichibutsuArmedF/NichibutsuArmedF_Pocket.zip",
+   "package_sha256": "655711644189325cbfdd1d52ca34ef45a16fd689d49d125585584beb675f1107",
+   "package_size": 715992,
+   "core_ids": [
+    "bazset.NichibutsuArmedF"
+   ],
+   "platform_ids": [
+    "armedf"
+   ],
+   "files": [
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Armed F (Fillmore license).json",
+     "sha256": "205d6ff8135f58e30449950ed8f5e0a52322dceddbbda95aef948cf6d65bc82b",
+     "size": 188
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Armed F (Fillmore license).mra",
+     "sha256": "85a7a1e04dc24f891d3b2e9438317c100f950aac88a4cb1530584f59963f1069",
+     "size": 1863
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Crazy Climber 2 (Japan, Harder).json",
+     "sha256": "45451d916cba937aa02140daacd52f2c78ed40429e576176de64cd7216bbed9e",
+     "size": 190
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Crazy Climber 2 (Japan, Harder).mra",
+     "sha256": "6937bf96c632af5545126e43f2ba8a99e403006f93621f69d41784ff5135fb48",
+     "size": 2062
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Legion - Spinner-87 (World ver 2.03).json",
+     "sha256": "c6be3aa5c4df99423a3e224f9fbffefe658b7cfc6d059f795cc51306c6629a43",
+     "size": 187
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Legion - Spinner-87 (World ver 2.03).mra",
+     "sha256": "82e03d07a8db3fd18d9f42768ead64a2d06acc950c804b1e05bc07f5e98169c8",
+     "size": 1905
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Sky Robo.json",
+     "sha256": "228f73e85c88ab2a2298678c9a7b003ac93a43ee6ac36a8d3c45e1589f0a2250",
+     "size": 188
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Sky Robo.mra",
+     "sha256": "b5ac4203a7792da28a44ebdf21d588a5d7d6fe4a64e9ed45ceebee3aaadf0f56",
+     "size": 1654
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Terra Force (US).json",
+     "sha256": "0315452f410a1d3ee07169ce01d9979edc6847e235d8169105c19ac008f6cdc6",
+     "size": 188
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Terra Force (US).mra",
+     "sha256": "351bc7407b33f6f911b30bd44a61fad678bd9d440cb295e2138a6be27ceb3438",
+     "size": 1914
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Terra Force.json",
+     "sha256": "ec01093eb382ae7365f9d6b87dc3e6282ca60495360ca68bc7df73f35f3cff04",
+     "size": 187
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Alternatives/Terra Force.mra",
+     "sha256": "3c3aa2327fbb0309ac55925e82fbccee967cdfda16ed73231a0dc73405b99cda",
+     "size": 1782
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Armed F (Japan).json",
+     "sha256": "b0d71d36175b95549aa5100c1ec9a408b0172604a2afef5b2afd28dc0656becd",
+     "size": 187
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Armed F (Japan).mra",
+     "sha256": "942795ea7ce6ea3c1ed46d593381bf62ac0a102487ba84e772afb581635aece7",
+     "size": 1820
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Chouji Meikyuu Legion (Japan ver 1.05, set 2).json",
+     "sha256": "205eae3125d0c63b0c981b9e3ea1435542b6e87352059093eaaae07ac2fb1de7",
+     "size": 189
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Chouji Meikyuu Legion (Japan ver 1.05, set 2).mra",
+     "sha256": "046e7a86d08e4b15e0acf52fe97961fe23b40b787f25d389313aa601ea59d2c5",
+     "size": 1843
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Crazy Climber 2 (Japan).json",
+     "sha256": "9cb8709e7f28484cc816fa4aaf38ec13ddcbd4f53503c5c8f62e9fd316d2978b",
+     "size": 189
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Crazy Climber 2 (Japan).mra",
+     "sha256": "1a0cecea4b5399b834604800ad518ae4760c6a99a34eca14a402d7b2b83f1777",
+     "size": 2037
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Kozure Ookami (Japan).json",
+     "sha256": "82e522eaf90de9e545188ff987589c07d3d33cbf268d7b3332431b4ed30f8e68",
+     "size": 187
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Kozure Ookami (Japan).mra",
+     "sha256": "9c551226398ed3be700fd473a130e07e57e3c0151217474546a8085a3b26d87d",
+     "size": 1881
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Tatakae! Big Fighter (Japan).json",
+     "sha256": "0726d9f63da9fe0873153c1b19d1e7d7fc47a0bf686116cce4f454698edc4443",
+     "size": 189
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Tatakae! Big Fighter (Japan).mra",
+     "sha256": "1ae346da5ca0c1a8254986751a3c8bf285687a7825380852402bd4a6185cedf9",
+     "size": 1708
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Terra Force (Japan).json",
+     "sha256": "787a9fa5912343241ed9eb8d868b0bff034e5d1beb67f19c53dd03a265676f35",
+     "size": 188
+    },
+    {
+     "path": "Assets/armedf/bazset.NichibutsuArmedF/Terra Force (Japan).mra",
+     "sha256": "88a182f0fe1305303c6a42def390a567664a23389cd54b737bec3e6feeaaabbc",
+     "size": 1925
+    },
+    {
+     "path": "Assets/armedf/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/armedf.rbf_r",
+     "sha256": "ef6eff5d234bfcd38812481a2899b8e5055e4917f82bb2ed922fc8b7bb6506f1",
+     "size": 1829484
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/core.json",
+     "sha256": "d36554c762ae6b951775c859d999a1cb7f74782a74b9ab95b021daa6aad17d96",
+     "size": 767
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/data.json",
+     "sha256": "cf3f4cc3ff5d0f77a596f9e237bd212f4262b1a8077c77c0a92e0490b478d084",
+     "size": 533
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/info.txt",
+     "sha256": "deba3b87810212eac0ade4d77c148d52b1a1432446050c8ded4ff5238ea7a680",
+     "size": 134
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/input.json",
+     "sha256": "ecd7cfe8a801d714065469824ce4aeaf2ce5c20da0ffdcdd76f30edad91009b8",
+     "size": 1020
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/licenses/LICENSE.txt",
+     "sha256": "dc66c1de0537ac97749e6bbd2494623520c4df89029b69870f12d53bc8bf9288",
+     "size": 18489
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.NichibutsuArmedF/video.json",
+     "sha256": "d8196b07d3df4cfd8d56a20cc6e4ec7c857295bbd68dc5276bf524c361dd73e4",
+     "size": 938
+    },
+    {
+     "path": "Platforms/_images/armedf.bin",
+     "sha256": "df9b372a69f108cf3190afcfe56fa6b1cfd9083990a07159b7893605b7bb09a9",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/armedf.json",
+     "sha256": "49090e0e0e45489e0a48fc26eee3457d120b34df4b6a742692447df080aaa664",
+     "size": 140
+    }
+   ],
+   "adapter": "adapters/by-sha256/3d81d502d35cae81d0d65722f3e7d41f9c99ab733483e0ca1acdbfd8043f80c9/nichibutsuarmedf.exe",
+   "adapter_sha256": "3d81d502d35cae81d0d65722f3e7d41f9c99ab733483e0ca1acdbfd8043f80c9",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Armed F (Japan)",
+     "output": "Assets/armedf/common/armedf.rom",
+     "canonical_output": "Assets/armedf/common/armedf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "armedf.zip"
+     ],
+     "sha256": "fe230bdfa1e42b63be66e373eeee1922568ea478e221892909988d3dd2ae1bb1",
+     "size": 1654912
+    },
+    {
+     "title": "Armed F (Fillmore license)",
+     "output": "Assets/armedf/common/armedff.rom",
+     "canonical_output": "Assets/armedf/common/armedff.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "armedff.zip",
+      "armedf.zip"
+     ],
+     "sha256": "4f060a2768cc488d37ec123eb384930251e1b1bed5fa1f00feadaa4bceb3da6c",
+     "size": 1654912
+    },
+    {
+     "title": "Terra Force",
+     "output": "Assets/armedf/common/terraf.rom",
+     "canonical_output": "Assets/armedf/common/terraf.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "terraf.zip"
+     ],
+     "sha256": "4a3446cbeca8baddd9e1ef94c2b34d81db6931c6dea6ecea9be5616800d5f7e8",
+     "size": 1654912
+    },
+    {
+     "title": "Terra Force (US)",
+     "output": "Assets/armedf/common/terrafu.rom",
+     "canonical_output": "Assets/armedf/common/terrafu.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "terrafu.zip",
+      "terraf.zip"
+     ],
+     "sha256": "bd44424bfa6fb397b272864995570d5f3609493249a31765e1abe1ae5402a1df",
+     "size": 1654912
+    },
+    {
+     "title": "Terra Force (Japan)",
+     "output": "Assets/armedf/common/terrafj.rom",
+     "canonical_output": "Assets/armedf/common/terrafj.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "terrafj.zip",
+      "terraf.zip"
+     ],
+     "sha256": "2295eaef4b2bae1e2168e86db12c79fa08d30beda68464801d726e29ae9c1c67",
+     "size": 1654912
+    },
+    {
+     "title": "Legion - Spinner-87 (World ver 2.03)",
+     "output": "Assets/armedf/common/legion.rom",
+     "canonical_output": "Assets/armedf/common/legion.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "legion.zip"
+     ],
+     "sha256": "041b30aa5ad9a37961c4a3bc0529647f929f015ac2e9928d11dee78b0aada88d",
+     "size": 1654912
+    },
+    {
+     "title": "Chouji Meikyuu Legion (Japan ver 1.05, set 2)",
+     "output": "Assets/armedf/common/legionj2.rom",
+     "canonical_output": "Assets/armedf/common/legionj2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "legionj2.zip",
+      "legion.zip"
+     ],
+     "sha256": "8bafa72c89d0fabbcc79f8a7a1771aa2440f4eb0d3b74ae34fa118586fb25995",
+     "size": 1654912
+    },
+    {
+     "title": "Kozure Ookami (Japan)",
+     "output": "Assets/armedf/common/kozure.rom",
+     "canonical_output": "Assets/armedf/common/kozure.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "kozure.zip"
+     ],
+     "sha256": "bfca068e728878c4edd7783eff4dc03b449a0d50e4c48ebf3581b2c5fb716c1f",
+     "size": 1654912
+    },
+    {
+     "title": "Crazy Climber 2 (Japan)",
+     "output": "Assets/armedf/common/cclimbr2.rom",
+     "canonical_output": "Assets/armedf/common/cclimbr2.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cclimbr2.zip"
+     ],
+     "sha256": "b24a1398ff17995e4b16597919a2aa18509b9b3dff5ad1ac2453bcfdacde6b06",
+     "size": 1654912
+    },
+    {
+     "title": "Crazy Climber 2 (Japan, Harder)",
+     "output": "Assets/armedf/common/cclimbr2a.rom",
+     "canonical_output": "Assets/armedf/common/cclimbr2a.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "cclimbr2a.zip",
+      "cclimbr2.zip"
+     ],
+     "sha256": "04c2de15b9a8bc0f08b92daee67209acad85a5ce45ac2a66fce017d1f88027d8",
+     "size": 1654912
+    },
+    {
+     "title": "Tatakae! Big Fighter (Japan)",
+     "output": "Assets/armedf/common/bigfghtr.rom",
+     "canonical_output": "Assets/armedf/common/bigfghtr.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bigfghtr.zip",
+      "skyrobo.zip"
+     ],
+     "sha256": "9226b93e499fe0971b235e29398ab9f8e24d0c24a6668491d9029d3486b10bef",
+     "size": 1654912
+    },
+    {
+     "title": "Sky Robo",
+     "output": "Assets/armedf/common/skyrobo.rom",
+     "canonical_output": "Assets/armedf/common/skyrobo.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "skyrobo.zip"
+     ],
+     "sha256": "a056c3d5dce0fedbefb10b16d29ba6a28fa57b952839c8457748ddc15ed0ca77",
+     "size": 1654912
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Nichibutsu",
+   "description": "Armed F, Terra Force, Legion, Kozure Ookami, Crazy Climber 2 and Big Fighter. 12 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "f827aa88bbe3441c4b434ddabbb42ad55cef9d5ce39dda3e72f589557546f660",
+   "artwork_size": 222314,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/nichibutsuarmedf-f827aa88bbe3441c.jpg"
   },
   {
    "id": "nichibutsum68000",
@@ -38011,7 +38367,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T14:13:57.814239+00:00",
+ "generated_at": "2026-12-30T14:51:33.037097+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

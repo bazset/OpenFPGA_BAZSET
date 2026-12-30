@@ -18,5 +18,9 @@
   "permissions": "Open-source licence: va7deo/ArmedF GPL-2.0 with GPL-3.0, LGPL and T80 components; see NOTICE.txt.",
   "not_done": [
     "Golden Rule 63 evidence gate"
-  ]
+  ],
+  "public_core_commit": "a14c7887e9c47120513b3af84d8fada5052b14d5",
+  "manager_adapter_sha256": "3d81d502d35cae81d0d65722f3e7d41f9c99ab733483e0ca1acdbfd8043f80c9",
+  "manager_install_test": "12 of 12 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }
