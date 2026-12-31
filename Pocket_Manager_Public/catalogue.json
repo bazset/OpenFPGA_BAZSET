@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "1087e60f054a42fdc3c3d09150c8082ad03b7800",
+ "revision": "cf42a19cede0c8838a8ee5ac70799ae61d40edaa",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -37370,6 +37370,193 @@
    "first_release_at": "2026-12-12T19:07:02+00:00"
   },
   {
+   "id": "taitoz",
+   "title": "Taito Z Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/cf42a19cede0c8838a8ee5ac70799ae61d40edaa/TaitoZ/TaitoZ_Pocket.zip",
+   "package_sha256": "327879d73e48af5508dcabb0c318cb5383feefdf2f52a7eff537974669365044",
+   "package_size": 941271,
+   "core_ids": [
+    "bazset.TaitoZ"
+   ],
+   "platform_ids": [
+    "taitoz"
+   ],
+   "files": [
+    {
+     "path": "Assets/taitoz/bazset.TaitoZ/Battle Shark (World).json",
+     "sha256": "adcf34ff4b7e314393bdc4a2b903ee8d40b9f38b03ce06ff10b2d2d946b9c3b4",
+     "size": 187
+    },
+    {
+     "path": "Assets/taitoz/bazset.TaitoZ/Battle Shark (World).mra",
+     "sha256": "09e8048aefd00eadfc261752b995f98a8e1c3c4f8f9172d4dfe265b57491f948",
+     "size": 1709
+    },
+    {
+     "path": "Assets/taitoz/bazset.TaitoZ/Double Axle (US, Rev 1).json",
+     "sha256": "48e5189d208e17d7811b0a01ec6591e6e1dc3d2bfe8a74f94d3b600ce637c7db",
+     "size": 188
+    },
+    {
+     "path": "Assets/taitoz/bazset.TaitoZ/Double Axle (US, Rev 1).mra",
+     "sha256": "53fabd3cfc6f6d2a6dd464d2a8191535b12b6853c2a6aba77e9e39f7eeddd985",
+     "size": 1784
+    },
+    {
+     "path": "Assets/taitoz/bazset.TaitoZ/Racing Beat (World).json",
+     "sha256": "5fd279fc96df2b240d68864b5695574ed41ba5efbf321f538c9222cb7c2a404d",
+     "size": 188
+    },
+    {
+     "path": "Assets/taitoz/bazset.TaitoZ/Racing Beat (World).mra",
+     "sha256": "92ab038a9aa0796b118c5c2f2bfb7f87633291484cad0366406ce8c09519539a",
+     "size": 1773
+    },
+    {
+     "path": "Assets/taitoz/bazset.TaitoZ/Special Criminal Investigation (World set 1).json",
+     "sha256": "b182f9f12963833643fa9fd8262551f80db1b69666d76338212d0794520a2016",
+     "size": 184
+    },
+    {
+     "path": "Assets/taitoz/bazset.TaitoZ/Special Criminal Investigation (World set 1).mra",
+     "sha256": "078835c0a6b33dd9a0fe1cf6cf57fff1f311147a8c91b11bc1517185f919df84",
+     "size": 1717
+    },
+    {
+     "path": "Assets/taitoz/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/core.json",
+     "sha256": "be3ed0f69c121624ccca7395d9e72e7417e0be9926ad9cf79a4e56117dae8fb1",
+     "size": 792
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/data.json",
+     "sha256": "d1b874f880f54a5dfc33719bc45c0e486128503889c7f626298ad242de3d427c",
+     "size": 556
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/info.txt",
+     "sha256": "c0b6dc9f35f1225c5e883c2f4e673fec03ff99c383dbfbdf322bb4a279c3b21a",
+     "size": 207
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/input.json",
+     "sha256": "ab2143b9d35fea2322bf9d6e7b9531cb16751899a5aa387439a68e2e7072796d",
+     "size": 928
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/licenses/GPL-3.0.txt",
+     "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+     "size": 35823
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/licenses/LICENSE.txt",
+     "sha256": "9dd9f2709be388b8a21d53b76ca8064838d89a8b8d73839583d80fe32cc2ad86",
+     "size": 18923
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/taitoz.rbf_r",
+     "sha256": "7c4e0659a545dd4b72695e3f5295e908359b5fa3f989ef090bd5d6779afe0471",
+     "size": 2024316
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.TaitoZ/video.json",
+     "sha256": "82e2c1fe3f885847de19d521a01ec9225382ba710251017b3c419f55ad96b6aa",
+     "size": 632
+    },
+    {
+     "path": "Platforms/_images/taitoz.bin",
+     "sha256": "927aa8802ce969c3e4e3cdc2d86ac248156a21c2398e4f42ad47b01402e385a8",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/taitoz.json",
+     "sha256": "19e54e84d124a272b199c6b29c7122f63ec4bfd41cef4321ef73e805d661b333",
+     "size": 134
+    }
+   ],
+   "adapter": "adapters/by-sha256/88152714747463587e386a7c738dd516db2a17baa5e8f9e5382438e1977bf5b0/taitoz.exe",
+   "adapter_sha256": "88152714747463587e386a7c738dd516db2a17baa5e8f9e5382438e1977bf5b0",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Special Criminal Investigation (World set 1)",
+     "output": "Assets/taitoz/common/sci.rom",
+     "canonical_output": "Assets/taitoz/common/sci.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "sci.zip"
+     ],
+     "sha256": "6d537c86239f033155d996eaf5398eb6104ccb1131aa5fd9b9db6fb2b524604a",
+     "size": 6621488
+    },
+    {
+     "title": "Battle Shark (World)",
+     "output": "Assets/taitoz/common/bshark.rom",
+     "canonical_output": "Assets/taitoz/common/bshark.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "bshark.zip"
+     ],
+     "sha256": "7dfd354320bd7a8b98f066ad339f2c98a58a73834e1da05f0b928fb7518eefc3",
+     "size": 5835052
+    },
+    {
+     "title": "Double Axle (US, Rev 1)",
+     "output": "Assets/taitoz/common/dblaxle.rom",
+     "canonical_output": "Assets/taitoz/common/dblaxle.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "dblaxle.zip"
+     ],
+     "sha256": "f63cd19a557787e8aaed41357e5915b4f73cb6ea695ff499a2348374cf7793bb",
+     "size": 9374000
+    },
+    {
+     "title": "Racing Beat (World)",
+     "output": "Assets/taitoz/common/racingb.rom",
+     "canonical_output": "Assets/taitoz/common/racingb.rom",
+     "legacy_outputs": [],
+     "archives": [
+      "racingb.zip"
+     ],
+     "sha256": "b142a3435bd489bbd46f0deec4729a39fd9cd40a2abb85c9709bb4ad21814be8",
+     "size": 9374000
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Taito",
+   "description": "S.C.I., Battle Shark, Double Axle and Racing Beat in one Pocket multicore. Work in progress: it will be completed when wickerwaka completes his core.",
+   "artwork_sha256": "f6322c951ac50d1b99bf3a55ab9ba642f160261c0b24531d3a949b68971719b5",
+   "artwork_size": 296154,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/taitoz-f6322c951ac50d1b.jpg"
+  },
+  {
    "id": "technos6502",
    "title": "Technos 6502",
    "version": "1.0.0",
@@ -45339,7 +45526,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-30T23:29:08.589897+00:00",
+ "generated_at": "2026-12-31T02:15:07.659308+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

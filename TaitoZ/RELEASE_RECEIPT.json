@@ -19,5 +19,9 @@
   "permissions": "GPL upstream (wickerwaka); combined work GPL-3.0-or-later with source published.",
   "not_done": [
     "Golden Rule 63 evidence gate"
-  ]
+  ],
+  "public_core_commit": "cf42a19cede0c8838a8ee5ac70799ae61d40edaa",
+  "manager_adapter_sha256": "88152714747463587e386a7c738dd516db2a17baa5e8f9e5382438e1977bf5b0",
+  "manager_install_test": "4 of 4 sets, isolated card folder, real local ROMs",
+  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
 }
