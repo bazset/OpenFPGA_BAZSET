@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "build": "T05 bitstream",
+  "work_in_progress": "Work in progress: this core will be completed when wickerwaka completes his core.",
+  "owner_hardware_result": "Owner on Analogue Pocket, T05 (2026-12-30): \"they work\" (all four games)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.TaitoZ/taitoz.rbf_r": "7c4e0659a545dd4b72695e3f5295e908359b5fa3f989ef090bd5d6779afe0471"
+  },
+  "bitstream_unchanged": true,
+  "metadata_changes_from_tested_pack": "version, date, link, description, About text, icon, licence folder, MRA recipes; ROMs removed",
+  "zip_sha256": "327879d73e48af5508dcabb0c318cb5383feefdf2f52a7eff537974669365044",
+  "zip_bytes": 941271,
+  "builder_sha256": "a2a624331e82504131c470f9f5ac18ce49443f5d8ea8b7aadcdeb58cbacf66be",
+  "rom_outputs_verified": 4,
+  "mra_sets": 4,
+  "mra_parity": "byte-identical to builder output (mra-tools-c)",
+  "roms_in_zip": false,
+  "worst_slack_ns": 0.086,
+  "permissions": "GPL upstream (wickerwaka); combined work GPL-3.0-or-later with source published.",
+  "not_done": [
+    "Golden Rule 63 evidence gate"
+  ]
+}

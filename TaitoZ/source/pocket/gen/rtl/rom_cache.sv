@@ -1,0 +1,126 @@
+import system_consts::*;
+
+// ROM of a 68000 from SDRAM. busy is high from the select until data is valid, the CPU's clock has to
+// stop for that time.
+module rom_cache #(
+    parameter bit [31:0] SDR_BASE = 32'd0
+) (
+    input clk,
+    input reset,
+
+    output reg [26:0]   sdr_addr,
+    input [63:0]        sdr_data,
+    output reg          sdr_req,
+    input               sdr_ack,
+
+    input               cs_n,
+    output              busy,
+    input  [22:0]       cpu_addr,
+    output [15:0]       data
+);
+
+localparam CACHE_WIDTH = 8;
+
+wire [22-CACHE_WIDTH:0] tag = { version, cpu_addr[22:CACHE_WIDTH+2] };
+wire [CACHE_WIDTH-1:0] index = cpu_addr[CACHE_WIDTH+1:2];
+
+reg [1:0] version;
+reg [63:0] cache_data[2**CACHE_WIDTH];
+reg [22-CACHE_WIDTH:0] cache_tag[2**CACHE_WIDTH];
+
+reg [63:0] cache_line;
+reg [22-CACHE_WIDTH:0] cached_tag;
+
+always_comb begin
+    unique case(cpu_addr[1:0])
+    2'b00: data = cache_line[15:0];
+    2'b01: data = cache_line[31:16];
+    2'b10: data = cache_line[47:32];
+    2'b11: data = cache_line[63:48];
+    endcase
+end
+
+enum { IDLE, CACHE_CHECK, SDR_WAIT, READY } state = IDLE;
+
+assign busy = ~cs_n & state != READY;
+
+reg prev_reset;
+
+always_ff @(posedge clk) begin
+    cache_line <= cache_data[index];
+    cached_tag <= cache_tag[index];
+
+    prev_reset <= reset;
+
+    if (reset) begin
+        state <= IDLE;
+        if (~prev_reset) version <= version + 2'd1;
+    end else begin
+        if (~cs_n && state == IDLE) begin
+            state <= CACHE_CHECK;
+        end else if (state == CACHE_CHECK) begin
+            if (cached_tag == tag) begin
+                state <= READY;
+            end else begin
+                sdr_addr <= SDR_BASE[26:0] + { 3'b0, cpu_addr[22:2], 3'b000 };
+                sdr_req <= ~sdr_req;
+                state <= SDR_WAIT;
+            end
+        end else if (state == SDR_WAIT) begin
+            if (sdr_req == sdr_ack) begin
+                cache_tag[index] <= tag;
+                cache_data[index] <= sdr_data;
+                cache_line <= sdr_data;
+                state <= READY;
+            end
+        end else if (cs_n && state == READY) begin
+            state <= IDLE;
+        end
+    end
+end
+
+endmodule
+
+// Two users of one 64-bit SDRAM port, the first one has priority
+module sdr_share(
+    input clk,
+
+    output reg [26:0]   sdr_addr,
+    input [63:0]        sdr_data,
+    output reg          sdr_req,
+    input               sdr_ack,
+
+    input [26:0]        a_addr,
+    output reg [63:0]   a_data,
+    input               a_req,
+    output reg          a_ack,
+
+    input [26:0]        b_addr,
+    output reg [63:0]   b_data,
+    input               b_req,
+    output reg          b_ack
+);
+
+reg active, active_b;
+
+always_ff @(posedge clk) begin
+    if (active) begin
+        if (sdr_req == sdr_ack) begin
+            active <= 0;
+            if (active_b) begin
+                b_data <= sdr_data;
+                b_ack <= b_req;
+            end else begin
+                a_data <= sdr_data;
+                a_ack <= a_req;
+            end
+        end
+    end else if (a_req != a_ack || b_req != b_ack) begin
+        active <= 1;
+        active_b <= a_req == a_ack;
+        sdr_addr <= a_req != a_ack ? a_addr : b_addr;
+        sdr_req <= ~sdr_req;
+    end
+end
+
+endmodule

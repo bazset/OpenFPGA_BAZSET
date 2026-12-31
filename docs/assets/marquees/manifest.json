@@ -1364,5 +1364,24 @@
   "packaging_source": "BallySente/artwork/ballysente.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "taitoz",
+  "name": "Taito Z Multicore",
+  "kind": "Owner-supplied Taito Z Multicore marquee, grayscale on the Pocket",
+  "source_url": "supplied by the repository owner",
+  "sha256": "e5539016a4a72eec37131ed6e947975f84c0eccfc45cf3ef0f13feaa2ebc4c63",
+  "core_directory": "TaitoZ",
+  "published_package": "TaitoZ/TaitoZ_Pocket.zip",
+  "platform_image": "Platforms/_images/taitoz.bin",
+  "artwork_bin_sha256": "927aa8802ce969c3e4e3cdc2d86ac248156a21c2398e4f42ad47b01402e385a8",
+  "new_zip_sha256": "327879d73e48af5508dcabb0c318cb5383feefdf2f52a7eff537974669365044",
+  "new_zip_bytes": 941271,
+  "bitstream_sha256": {
+   "Cores/bazset.TaitoZ/taitoz.rbf_r": "7c4e0659a545dd4b72695e3f5295e908359b5fa3f989ef090bd5d6779afe0471"
+  },
+  "packaging_source": "TaitoZ/artwork/taitoz.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

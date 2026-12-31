@@ -1,0 +1,49 @@
+{
+ "game": "Taito Z Multicore",
+ "publisher": "Taito",
+ "core_version": "1.0.0",
+ "mame_version": "0.277",
+ "asset_directory": "Assets/taitoz/common",
+ "variants": [
+  {
+   "title": "Special Criminal Investigation (World set 1)",
+   "output": "sci.rom",
+   "archives": [
+    "sci.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"sci.zip\"><part>04 00</part><part>00080000</part><interleave output=\"16\">\n\t\t\t<part crc=\"0fecea17\" name=\"c09-37.43\" map=\"10\" />\n\t\t\t<part crc=\"e46ebd9b\" name=\"c09-38.40\" map=\"01\" />\n\t\t</interleave><interleave output=\"16\">\n\t\t\t<part crc=\"f4404f87\" name=\"c09-42.38\" map=\"10\" />\n\t\t\t<part crc=\"de87bcb9\" name=\"c09-39.41\" map=\"01\" />\n\t\t</interleave><part>07020000</part><interleave output=\"16\">\n\t\t\t<part crc=\"cf4e6c5b\" name=\"c09-33.6\" map=\"10\" />\n\t\t\t<part crc=\"a4713719\" name=\"c09-32.5\" map=\"01\" />\n\t\t</interleave><part>03020000</part><part crc=\"a21b3151\" name=\"c09-34.31\" /><part>01080000</part><part crc=\"890b38f0\" name=\"c09-05.16\" /><part>02200000</part><interleave output=\"64\">\n\t\t\t<part crc=\"2cbb3c9b\" name=\"c09-04.52\" map=\"00000021\" />\n\t\t\t<part crc=\"a83a0389\" name=\"c09-02.54\" map=\"00002100\" />\n\t\t\t<part crc=\"a31d0e80\" name=\"c09-03.53\" map=\"00210000\" />\n\t\t\t<part crc=\"64bfea10\" name=\"c09-01.55\" map=\"21000000\" />\n\t\t</interleave><part>06080000</part><part crc=\"963bc82b\" name=\"c09-07.15\" /><part>08080000</part><part crc=\"12df6d7b\" name=\"c09-06.37\" /><part>04180000</part><part crc=\"ad78bf46\" name=\"c09-14.42\" /><part crc=\"d57c41d3\" name=\"c09-13.43\" /><part crc=\"56c99fa5\" name=\"c09-12.44\" /><part>05080000</part><part crc=\"e63b9095\" name=\"c09-15.29\" /><part>09010800</part><part crc=\"7245a6f6\" name=\"c09-16.17\" /><part crc=\"10728853\" name=\"c09-17.24\" /><part crc=\"643e8bfc\" name=\"c09-18.25\" /><part>0a000100</part><part crc=\"cd8ffd80\" name=\"c09-20.71\" /><part repeat=\"2\">00</part></rom>",
+   "size": 6621488,
+   "sha256": "6d537c86239f033155d996eaf5398eb6104ccb1131aa5fd9b9db6fb2b524604a"
+  },
+  {
+   "title": "Battle Shark (World)",
+   "output": "bshark.rom",
+   "archives": [
+    "bshark.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"bshark.zip\"><part>03 00</part><part>00080000</part><interleave output=\"16\">\n\t\t\t<part crc=\"df1fa629\" name=\"c34_71.98\" map=\"10\" />\n\t\t\t<part crc=\"a54c137a\" name=\"c34_69.75\" map=\"01\" />\n\t\t</interleave><interleave output=\"16\">\n\t\t\t<part crc=\"d77d81e2\" name=\"c34_70.97\" map=\"10\" />\n\t\t\t<part crc=\"4e374ce2\" name=\"c34_68.74\" map=\"01\" />\n\t\t</interleave><part>07080000</part><interleave output=\"16\">\n\t\t\t<part crc=\"6869fa99\" name=\"c34_74.128\" map=\"10\" />\n\t\t\t<part crc=\"c09c0f91\" name=\"c34_72.112\" map=\"01\" />\n\t\t</interleave><interleave output=\"16\">\n\t\t\t<part crc=\"6ba65542\" name=\"c34_75.129\" map=\"10\" />\n\t\t\t<part crc=\"f2fe62b5\" name=\"c34_73.113\" map=\"01\" />\n\t\t</interleave><part>01080000</part><part crc=\"596b83da\" name=\"c34_05.3\" /><part>02200000</part><interleave output=\"64\">\n\t\t\t<part crc=\"2446b0da\" name=\"c34_04.17\" map=\"00000021\" />\n\t\t\t<part crc=\"a18eab78\" name=\"c34_03.16\" map=\"00002100\" />\n\t\t\t<part crc=\"8488ba10\" name=\"c34_02.15\" map=\"00210000\" />\n\t\t\t<part crc=\"3ebe8c63\" name=\"c34_01.14\" map=\"21000000\" />\n\t\t</interleave><part>06080000</part><part crc=\"edb07808\" name=\"c34_07.42\" /><part>08080000</part><part crc=\"d200b6eb\" name=\"c34_06.12\" /><part>04080000</part><part crc=\"89a30450\" name=\"c34_08.127\" /><part>05080000</part><part crc=\"39d12b50\" name=\"c34_09.126\" /><part>09010800</part><part crc=\"7245a6f6\" name=\"c34_18.22\" /><part crc=\"10728853\" name=\"c34_21.7\" /><part crc=\"643e8bfc\" name=\"c34_22.8\" /><part>0a000100</part><part crc=\"2ee9c404\" name=\"c34_19.72\" /><part repeat=\"2\">00</part></rom>",
+   "size": 5835052,
+   "sha256": "7dfd354320bd7a8b98f066ad339f2c98a58a73834e1da05f0b928fb7518eefc3"
+  },
+  {
+   "title": "Double Axle (US, Rev 1)",
+   "output": "dblaxle.rom",
+   "archives": [
+    "dblaxle.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"dblaxle.zip\"><part>08 00</part><part>00080000</part><interleave output=\"16\">\n\t\t\t<part crc=\"a6f0c631\" name=\"c78_49-1.2\" map=\"10\" />\n\t\t\t<part crc=\"ef24e83b\" name=\"c78_51-1.4\" map=\"01\" />\n\t\t</interleave><interleave output=\"16\">\n\t\t\t<part crc=\"8b0440f4\" name=\"c78_50-1.3\" map=\"10\" />\n\t\t\t<part crc=\"2bb91763\" name=\"c78_53-1.5\" map=\"01\" />\n\t\t</interleave><part>07040000</part><interleave output=\"16\">\n\t\t\t<part crc=\"026aac18\" name=\"c78-30-1.35\" map=\"10\" />\n\t\t\t<part crc=\"67ce23e8\" name=\"c78-31-1.36\" map=\"01\" />\n\t\t</interleave><part>03020000</part><part crc=\"f2186943\" name=\"c78-34.c42\" /><part>01100000</part><interleave output=\"32\">\n\t\t\t<part crc=\"44b1897c\" name=\"c78-10.12\" map=\"1200\" />\n\t\t\t<part crc=\"7db3d4a3\" name=\"c78-11.11\" map=\"0012\" />\n\t\t</interleave><part>02400000</part><interleave output=\"64\">\n\t\t\t<part crc=\"6c725211\" name=\"c78-08.25\" map=\"00000021\" />\n\t\t\t<part crc=\"9da00d5b\" name=\"c78-07.33\" map=\"00002100\" />\n\t\t\t<part crc=\"8309e91b\" name=\"c78-06.23\" map=\"00210000\" />\n\t\t\t<part crc=\"90001f68\" name=\"c78-05.31\" map=\"21000000\" />\n\t\t</interleave><part>06080000</part><part crc=\"0dbde6f5\" name=\"c78-09.12\" /><part>08080000</part><part crc=\"cc1aa37c\" name=\"c78-04.3\" /><part>04180000</part><part crc=\"b0267404\" name=\"c78-12.33\" /><part crc=\"1b363aa2\" name=\"c78-13.46\" /><part>05080000</part><part crc=\"9cad4dfb\" name=\"c78-14.31\" /><part>09010800</part><part crc=\"7245a6f6\" name=\"c78-25.15\" /><part crc=\"10728853\" name=\"c84-11.17\" /><part crc=\"643e8bfc\" name=\"c84-10.16\" /><part>0a000100</part><part crc=\"2926bf27\" name=\"c78-21.74\" /><part repeat=\"2\">00</part></rom>",
+   "size": 9374000,
+   "sha256": "f63cd19a557787e8aaed41357e5915b4f73cb6ea695ff499a2348374cf7793bb"
+  },
+  {
+   "title": "Racing Beat (World)",
+   "output": "racingb.rom",
+   "archives": [
+    "racingb.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"racingb.zip\"><part>09 00</part><part>00080000</part><interleave output=\"16\">\n\t\t\t<part crc=\"119a8d3b\" name=\"c84-110.3\" map=\"10\" />\n\t\t\t<part crc=\"1f095692\" name=\"c84-111.5\" map=\"01\" />\n\t\t</interleave><interleave output=\"16\">\n\t\t\t<part crc=\"37077fc6\" name=\"c84-104.2\" map=\"10\" />\n\t\t\t<part crc=\"4ca1d1c2\" name=\"c84-103.4\" map=\"01\" />\n\t\t</interleave><part>07040000</part><interleave output=\"16\">\n\t\t\t<part crc=\"24778f40\" name=\"c84-99.35\" map=\"10\" />\n\t\t\t<part crc=\"2b99258a\" name=\"c84-100.36\" map=\"01\" />\n\t\t</interleave><part>03020000</part><part crc=\"9322106e\" name=\"c84-101.42\" /><part>01100000</part><interleave output=\"32\">\n\t\t\t<part crc=\"83ee0e8d\" name=\"c84-90.12\" map=\"1200\" />\n\t\t\t<part crc=\"aae43c87\" name=\"c84-89.11\" map=\"0012\" />\n\t\t</interleave><part>02400000</part><interleave output=\"64\">\n\t\t\t<part crc=\"56e8fd55\" name=\"c84-92.25\" map=\"00000021\" />\n\t\t\t<part crc=\"6117c19b\" name=\"c84-94.33\" map=\"00002100\" />\n\t\t\t<part crc=\"b1b0146c\" name=\"c84-91.23\" map=\"00210000\" />\n\t\t\t<part crc=\"8837bb4e\" name=\"c84-93.31\" map=\"21000000\" />\n\t\t</interleave><part>06080000</part><part crc=\"34dc486b\" name=\"c84-84.12\" /><part>08080000</part><part crc=\"edd1f49c\" name=\"c84-88.3\" /><part>04180000</part><part crc=\"98d9771e\" name=\"c84-86.33\" /><part crc=\"9c1dd80c\" name=\"c84-87.46\" /><part>05080000</part><part crc=\"24cd838d\" name=\"c84-85.31\" /><part>09010800</part><part crc=\"7245a6f6\" name=\"c84-19.15\" /><part crc=\"10728853\" name=\"c84-11.17\" /><part crc=\"643e8bfc\" name=\"c84-10.16\" /><part>0a000100</part><part crc=\"71217472\" name=\"c84-09.74\" /><part repeat=\"2\">00</part></rom>",
+   "size": 9374000,
+   "sha256": "b142a3435bd489bbd46f0deec4729a39fd9cd40a2abb85c9709bb4ad21814be8"
+  }
+ ]
+}

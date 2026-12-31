@@ -4,6 +4,13 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Taito Z Multicore 1.0.0 (work in progress)
+
+- Released Taito Z Multicore 1.0.0 (Arcade Multi): S.C.I., Battle Shark, Double Axle, Racing Beat.
+- Work in progress: this core will be completed when wickerwaka completes his core.
+- Windows ROM Builder and 4 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/TaitoZ/TaitoZ_Pocket.zip) - [Game guide](../TaitoZ/README.md)
+
 ## December 30, 2026 - Bally/Sente SAC-1 Multicore 1.0.0
 
 - Released Bally/Sente SAC-1 Multicore 1.0.0 (Arcade Multi), 40 sets.

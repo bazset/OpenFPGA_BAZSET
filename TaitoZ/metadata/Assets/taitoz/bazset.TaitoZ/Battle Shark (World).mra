@@ -1,0 +1,23 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Taito Z Multicore 1.0.0 -->
+  <name>Battle Shark (World)</name>
+  <setname>bshark</setname>
+  <rom index="0" zip="bshark.zip"><part>03 00</part><part>00080000</part><interleave output="16">
+			<part crc="df1fa629" name="c34_71.98" map="10" />
+			<part crc="a54c137a" name="c34_69.75" map="01" />
+		</interleave><interleave output="16">
+			<part crc="d77d81e2" name="c34_70.97" map="10" />
+			<part crc="4e374ce2" name="c34_68.74" map="01" />
+		</interleave><part>07080000</part><interleave output="16">
+			<part crc="6869fa99" name="c34_74.128" map="10" />
+			<part crc="c09c0f91" name="c34_72.112" map="01" />
+		</interleave><interleave output="16">
+			<part crc="6ba65542" name="c34_75.129" map="10" />
+			<part crc="f2fe62b5" name="c34_73.113" map="01" />
+		</interleave><part>01080000</part><part crc="596b83da" name="c34_05.3" /><part>02200000</part><interleave output="64">
+			<part crc="2446b0da" name="c34_04.17" map="00000021" />
+			<part crc="a18eab78" name="c34_03.16" map="00002100" />
+			<part crc="8488ba10" name="c34_02.15" map="00210000" />
+			<part crc="3ebe8c63" name="c34_01.14" map="21000000" />
+		</interleave><part>06080000</part><part crc="edb07808" name="c34_07.42" /><part>08080000</part><part crc="d200b6eb" name="c34_06.12" /><part>04080000</part><part crc="89a30450" name="c34_08.127" /><part>05080000</part><part crc="39d12b50" name="c34_09.126" /><part>09010800</part><part crc="7245a6f6" name="c34_18.22" /><part crc="10728853" name="c34_21.7" /><part crc="643e8bfc" name="c34_22.8" /><part>0a000100</part><part crc="2ee9c404" name="c34_19.72" /><part repeat="2">00</part></rom>
+</misterromdescription>

@@ -1,0 +1,13 @@
+output_files/
+roms/
+build_id.v
+**/.DS_Store
+*.bak
+db/
+incremental_db/
+deploy.done
+
+util/taito_emu
+util/vasmz80_oldstyle
+util/cfg/
+util/video_view_levels.json
