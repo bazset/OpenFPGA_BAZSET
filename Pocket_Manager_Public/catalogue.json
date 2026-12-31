@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "48e80c7e153be866e82e4eacf5ffb18b25c02348",
+ "revision": "bd93cba8adc6a49e80fc3686355a412dfd3fa253",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -250,10 +250,10 @@
   {
    "id": "atari68k",
    "title": "Atari 68K Multicore",
-   "version": "1.0.0",
-   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/579ec91ac7e2db3c0b5a17e14b18381c17922632/Atari68K/Atari68K_Pocket.zip",
-   "package_sha256": "f236af3ea666e4371d7dd4ff2dd676beddb2fb315ce8ff9630bd6cebcd04cbfc",
-   "package_size": 2929333,
+   "version": "1.0.1",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/bd93cba8adc6a49e80fc3686355a412dfd3fa253/Atari68K/Atari68K_Pocket.zip",
+   "package_sha256": "57ec775f4ce341b73c6b27b61392219459e22e5dc9658b7ac6a2d88664e58258",
+   "package_size": 2933600,
    "core_ids": [
     "bazset.Atari68K"
    ],
@@ -1203,7 +1203,7 @@
     },
     {
      "path": "Cores/bazset.Atari68K/core.json",
-     "sha256": "a0fed6bbf5d1edda8ef62f81d07191ee6f3f32878bbf0bbc90f2e6e6d2df595f",
+     "sha256": "7a00c3854688441244747d1f66438ef300b3b45e0b42b0229275a3d0c39eb465",
      "size": 1065
     },
     {
@@ -1243,13 +1243,13 @@
     },
     {
      "path": "Cores/bazset.Atari68K/main.rbf_r",
-     "sha256": "6a295a85b4c3330a82575e112ba7c05e1ffba60740137c37a77c10271310b02a",
-     "size": 1834972
+     "sha256": "8e18aa590f9ce4474928f93fe7d87ca45178653c53f653827d729fe2301e45cf",
+     "size": 1844384
     },
     {
      "path": "Cores/bazset.Atari68K/main2.rbf_r",
-     "sha256": "2cdc8d738fac8054ee43db9e0c93727d8a7bcbe616a46b520be475d470484904",
-     "size": 1817440
+     "sha256": "c85433ae9aa6eb9ab66a7aa1214f353a749dc8952bf839f81f8fc2dcdccde786",
+     "size": 1813016
     },
     {
      "path": "Cores/bazset.Atari68K/variants.json",
@@ -1263,8 +1263,8 @@
     },
     {
      "path": "Cores/bazset.Atari68K/wide.rbf_r",
-     "sha256": "212328742782effc71a607a6bea99fbef9365e05dc6cebed40dd8c5caf173ff4",
-     "size": 1698612
+     "sha256": "673a0ad725c707547ab2380002050b56dc2ddf48de0ad9306f0d8f4bc8ef178f",
+     "size": 1707736
     },
     {
      "path": "Platforms/_images/atari68k.bin",
@@ -45803,7 +45803,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-31T02:26:24.108259+00:00",
+ "generated_at": "2026-12-31T20:22:47.504777+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",
