@@ -68,8 +68,8 @@ Three owner-tested vertical shooters: Asuka &amp; Asuka, Earth Joker and Galmede
 <em>Arcade Multi · Action</em><br>
 <strong>93 sets</strong><br><br>
 Food Fight, Gauntlet, Marble Madness, Klax, Road Blasters, Xybots and more Atari 68000 arcade games in one Arcade Multi core.<br><br>
-<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Atari68K/Atari68K_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.0-238636?style=flat-square" alt="Download Atari 68K Multicore 1.0.0"></a><br>
-<sub>1.0.0 · Owner-tested</sub><br><br>
+<img src="https://img.shields.io/badge/STATUS-RELEASED-22863a?style=flat-square" alt="Released"> <a href="https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Atari68K/Atari68K_Pocket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-1.0.1-238636?style=flat-square" alt="Download Atari 68K Multicore 1.0.1"></a><br>
+<sub>1.0.1 · Owner-tested</sub><br><br>
 <a href="Atari68K/">Game guide</a> · <a href="Atari68K/#pocket-setup">Setup</a> · <a href="Atari68K/#play-controls">Controls</a> · <a href="Atari68K/mra/README.md">MRAs</a> · <a href="docs/assets/arcade/atari68k/marquee-color.jpg">Artwork</a>
 </td>
 </tr>

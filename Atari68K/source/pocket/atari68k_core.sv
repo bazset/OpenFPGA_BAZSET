@@ -79,7 +79,7 @@ function automatic [15:0] joy(input [31:0] k);
     joy[8] = k[14]; joy[9] = k[15]; joy[10] = k[9];                // Coin = Select, Start, 2P start = R
     joy[12] = k[10]; joy[13] = k[11];                              // L2 / R2 (dock pads)
 endfunction
-wire [15:0] joystick_0 = joy(k1), joystick_1 = joy(k2), joystick_2 = joy(k3), joystick_3 = joy(k4);
+wire [15:0] joystick_1 = joy(k2), joystick_2 = joy(k3), joystick_3 = joy(k4);
 wire [12:0] kb = 13'd0;
 // no OSD on the Pocket (BAZFRAME standard: Display Modes and Controls only) and no spinner/analog-stick
 // pad on this board family yet -- every upstream config/control reference below reads as 0 / disabled
@@ -96,12 +96,35 @@ always @(posedge clk_sys) begin
     if (reset) pause_t <= 0;
     else if (k1[8] && !l_q) pause_t <= !pause_t;
 end
-assign pause_cpu = in_menu || pause_t;
+reg no_pause = 1'b0;    // Vindicators and Xybots use L as a game button
+assign pause_cpu = in_menu || (pause_t && !no_pause);
 wire bhbl, bvbl;
 
 // ---- from Arcade-Atari68K.sv, unchanged: game config ----
 __CONFIG__
 wire [2:0] an_mode = game_cfg[194:192];   // System 1 input mode (unused on Food Fight; needed by the controls cut below)
+// signals the controls block needs (MiSTer declares them outside the cut); vblank clocks every analog control
+wire vblank = video_vblank;
+wire osd_dl = game_var == 8'd8 || game_var == 8'd9;     // Bad Lands, Blasteroids dials
+wire [7:0] paddle_0 = 8'd0;
+wire [24:0] ps2_mouse = 25'd0;
+reg twin = 1'b0;                                        // game uses P1 right stick (control id 40)
+always @(posedge clk_sys) begin
+    if (ioctl_wr && ioctl_index == 8'd1) begin
+        if (ioctl_addr == 25'd0) twin <= 1'b0;
+        else if (ioctl_addr >= 25'd16 && ioctl_addr < 25'd64 && ioctl_dout[6:0] == 7'd40) twin <= 1'b1;
+    end
+    no_pause <= twin || game_var == 8'd6;
+end
+reg [15:0] joystick_0;
+always @* begin
+    joystick_0 = joy(k1);
+    if (twin) begin            // Vindicators: right tread X up / B down; buttons A, Y, R, L
+        joystick_0[4] = k1[4]; joystick_0[5] = k1[7]; joystick_0[6] = k1[9]; joystick_0[7] = k1[8];
+        joystick_0[10] = 1'b0; joystick_0[12] = k1[5] | k1[10]; joystick_0[13] = k1[6] | k1[11];
+    end
+    if (game_var == 8'd6) joystick_0[11] = k1[8];       // Xybots: L = twist left
+end
 // ---- from Arcade-Atari68K.sv: controls and port map ----
 __CONTROLS__
 

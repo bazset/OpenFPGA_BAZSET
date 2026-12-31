@@ -47,6 +47,10 @@
 - Includes a Windows ROM Builder and MRA recipes. No game ROMs.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Xexex/Xexex_Pocket.zip) · [Game guide](../Xexex/README.md)
 
+## December 31, 2026 - Atari 68K Multicore 1.0.1
+
+- Fixed: the trackball, dials, steering wheel and pedal did not respond in 1.0.0. Vindicators now has its right tread (X up, B down) and Xybots can twist left.
+
 ## December 30, 2026 - Atari 68K Multicore 1.0.0
 
 - Released Atari 68K Multicore 1.0.0 (Arcade Multi): 17 games, 93 sets.

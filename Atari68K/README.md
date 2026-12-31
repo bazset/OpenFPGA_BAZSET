@@ -10,7 +10,7 @@
 
 **Atari Games · 1982-1990 · ANALOGUE POCKET · Arcade Multi**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![CORE](https://img.shields.io/badge/CORE-1.0.0-555?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-openFPGA-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![CORE](https://img.shields.io/badge/CORE-1.0.1-555?style=for-the-badge)
 
 [![Download core](https://img.shields.io/badge/DOWNLOAD-CORE_ZIP-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Atari68K/Atari68K_Pocket.zip) [![ROM Builder EXE](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder-238636?style=for-the-badge)](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Atari68K/BAZSET_Atari68K_ROM_Builder.exe)
 
@@ -111,7 +111,7 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 | Publisher | Atari Games and others |
 | Years | 1982-1990 |
 | Games | 17 (93 versions) |
-| Core version | 1.0.0 |
+| Core version | 1.0.1 |
 | Core release date | December 30, 2026 |
 
 <a name="play-controls"></a>
@@ -132,7 +132,9 @@ One original-arcade screenshot for **each checked-in MRA set** in this core. Reg
 | R | Player 2 start |
 | L | Pause |
 
-Xybots layout: A fire, Y player 2 start, R twist right.
+Xybots layout: A fire, L twist left, R twist right, Y player 2 start.
+
+Vindicators layout: D-pad up/down left tread, X/B right tread up/down, buttons on A, Y, R and L.
 
 <a name="pocket-setup"></a>
 
@@ -149,8 +151,8 @@ No game ROMs are included.
 
 Owner-tested on Analogue Pocket as an all-games pack. Not every version was individually verified. Timing passes (+0.889 ns worst setup slack). Dock and multiplayer are not verified.
 
-- Xybots: Twist Left has no Pocket button (L is Pause), so you can only twist right.
-- Vindicators and Vindicators Part II were built for twin sticks; the second tread is only partly controllable.
+- Vindicators and Vindicators Part II: right tread is X up and B down; their buttons are A, Y, R and L.
+- In Vindicators and Xybots, L is a game button: pause with the Pocket menu.
 - Marble Madness, Road Runner, Road Blasters, Blasteroids and Bad Lands had analog controls; on Pocket they use the D-pad.
 - If a game does not load after you played a different one, power the Pocket off and on.
 - High scores and settings are not saved.

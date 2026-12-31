@@ -1259,13 +1259,13 @@
   "published_package": "Atari68K/Atari68K_Pocket.zip",
   "platform_image": "Platforms/_images/atari68k.bin",
   "artwork_bin_sha256": "906967c3ad293850f0db68a381883ef95d7d81282db0268741812599240efbcc",
-  "new_zip_sha256": "f236af3ea666e4371d7dd4ff2dd676beddb2fb315ce8ff9630bd6cebcd04cbfc",
-  "new_zip_bytes": 2929333,
+  "new_zip_sha256": "57ec775f4ce341b73c6b27b61392219459e22e5dc9658b7ac6a2d88664e58258",
+  "new_zip_bytes": 2933600,
   "bitstream_sha256": {
    "Cores/bazset.Atari68K/foodf.rbf_r": "cd869177348f48b2e2765017d0b01169d328bc19d5324fbaf919fa9c42e4ec3a",
-   "Cores/bazset.Atari68K/main.rbf_r": "6a295a85b4c3330a82575e112ba7c05e1ffba60740137c37a77c10271310b02a",
-   "Cores/bazset.Atari68K/main2.rbf_r": "2cdc8d738fac8054ee43db9e0c93727d8a7bcbe616a46b520be475d470484904",
-   "Cores/bazset.Atari68K/wide.rbf_r": "212328742782effc71a607a6bea99fbef9365e05dc6cebed40dd8c5caf173ff4"
+   "Cores/bazset.Atari68K/main.rbf_r": "8e18aa590f9ce4474928f93fe7d87ca45178653c53f653827d729fe2301e45cf",
+   "Cores/bazset.Atari68K/main2.rbf_r": "c85433ae9aa6eb9ab66a7aa1214f353a749dc8952bf839f81f8fc2dcdccde786",
+   "Cores/bazset.Atari68K/wide.rbf_r": "673a0ad725c707547ab2380002050b56dc2ddf48de0ad9306f0d8f4bc8ef178f"
   },
   "packaging_source": "Atari68K/artwork/atari68k.bin",
   "owner_approved": true

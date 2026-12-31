@@ -1,5 +1,14 @@
 # Verification
 
+## 1.0.1 (2026-12-31)
+
+- main, main2 and wide rebuilt; foodf unchanged from 1.0.0. Released files are those in the owner test pack.
+- Timing met; worst setup slack of the rebuilt files is in timing_summary.txt.
+- openfpga-validator 0.7.0: passed.
+- Per-game control results were not recorded.
+
+## 1.0.0
+
 - Owner tested the 0.3.0 all-games pack on Analogue Pocket (2026-12-30). The released bitstreams are byte-identical to it.
 - Not every one of the 93 sets was individually verified.
 - ROM Builder: 93 of 93 outputs match the ROMs in the tested pack.
@@ -10,8 +19,8 @@
 
 ## Known limits
 
-- Xybots: Twist Left has no Pocket button (L is Pause), so you can only twist right.
-- Vindicators and Vindicators Part II were built for twin sticks; the second tread is only partly controllable.
+- Vindicators and Vindicators Part II: right tread is X up and B down; their buttons are A, Y, R and L.
+- In Vindicators and Xybots, L is a game button: pause with the Pocket menu.
 - Marble Madness, Road Runner, Road Blasters, Blasteroids and Bad Lands had analog controls; on Pocket they use the D-pad.
 - If a game does not load after you played a different one, power the Pocket off and on.
 - High scores and settings are not saved.

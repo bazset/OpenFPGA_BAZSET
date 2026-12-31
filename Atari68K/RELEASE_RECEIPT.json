@@ -1,27 +1,26 @@
 {
-  "version": "1.0.0",
-  "build": "0.3.0 bitstreams",
-  "owner_hardware_result": "Owner: all-games pack worked perfectly on Analogue Pocket (2026-12-30)",
+  "version": "1.0.1",
+  "build": "1.0.1",
+  "owner_hardware_result": "Owner approved release of the 1.0.1 test pack (2026-12-31); per-game results not recorded",
   "tested_bitstream_sha256": {
     "Cores/bazset.Atari68K/foodf.rbf_r": "cd869177348f48b2e2765017d0b01169d328bc19d5324fbaf919fa9c42e4ec3a",
-    "Cores/bazset.Atari68K/main.rbf_r": "6a295a85b4c3330a82575e112ba7c05e1ffba60740137c37a77c10271310b02a",
-    "Cores/bazset.Atari68K/main2.rbf_r": "2cdc8d738fac8054ee43db9e0c93727d8a7bcbe616a46b520be475d470484904",
-    "Cores/bazset.Atari68K/wide.rbf_r": "212328742782effc71a607a6bea99fbef9365e05dc6cebed40dd8c5caf173ff4"
+    "Cores/bazset.Atari68K/main.rbf_r": "8e18aa590f9ce4474928f93fe7d87ca45178653c53f653827d729fe2301e45cf",
+    "Cores/bazset.Atari68K/main2.rbf_r": "c85433ae9aa6eb9ab66a7aa1214f353a749dc8952bf839f81f8fc2dcdccde786",
+    "Cores/bazset.Atari68K/wide.rbf_r": "673a0ad725c707547ab2380002050b56dc2ddf48de0ad9306f0d8f4bc8ef178f"
   },
   "bitstream_unchanged": true,
-  "metadata_changes_from_tested_pack": "version, date, link, icon, About text, licence text, MRA recipes beside instance JSONs; ROMs removed",
-  "zip_sha256": "f236af3ea666e4371d7dd4ff2dd676beddb2fb315ce8ff9630bd6cebcd04cbfc",
-  "zip_bytes": 2929333,
+  "metadata_changes_from_tested_pack": "date; ROMs removed",
+  "zip_sha256": "57ec775f4ce341b73c6b27b61392219459e22e5dc9658b7ac6a2d88664e58258",
+  "zip_bytes": 2933600,
   "builder_sha256": "b8693134da3809cd9236f3dcc2d2f6b8ff86ec222a688b5336ef3c3410726322",
   "rom_outputs_verified": 93,
   "mra_sets": 93,
   "mra_parity": "byte-identical to builder output (mra-tools-c)",
   "roms_in_zip": false,
-  "worst_setup_slack_ns": 0.889,
   "permissions": "Core by RodimusFVC; permission to release on Pocket granted to BAZSET. Component notices in NOTICE.txt.",
   "known_limits": [
-    "Xybots: Twist Left has no Pocket button (L is Pause), so you can only twist right",
-    "Vindicators and Vindicators Part II were built for twin sticks; the second tread is only partly controllable",
+    "Vindicators and Vindicators Part II: right tread is X up and B down; their buttons are A, Y, R and L",
+    "In Vindicators and Xybots, L is a game button: pause with the Pocket menu",
     "Marble Madness, Road Runner, Road Blasters, Blasteroids and Bad Lands had analog controls; on Pocket they use the D-pad",
     "If a game does not load after you played a different one, power the Pocket off and on",
     "High scores and settings are not saved",
@@ -31,8 +30,5 @@
     "per-set gameplay verification",
     "Golden Rule 63 evidence gate"
   ],
-  "public_core_commit": "579ec91ac7e2db3c0b5a17e14b18381c17922632",
-  "manager_adapter_sha256": "4e5bce7ee4d95cef6cf79ef3aaa5d9427eb2434ecd29707b0ad1a359e5494dbb",
-  "manager_install_test": "93 of 93 sets, isolated card folder, real local ROMs",
-  "validator": "openfpga-validator@0.7.0 exit 0 (local, exact ZIP)"
+  "changes": "Fixed: the trackball, dials, steering wheel and pedal did not respond in 1.0.0. Vindicators now has its right tread (X up, B down) and Xybots can twist left."
 }

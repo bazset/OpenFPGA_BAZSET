@@ -9,8 +9,8 @@
       "description": "Atari 68K Multicore (BAZFRAME)",
       "author": "bazset",
       "url": "https://github.com/bazset/OpenFPGA_BAZSET/tree/main/Atari68K",
-      "version": "1.0.0",
-      "date_release": "2026-12-30"
+      "version": "1.0.1",
+      "date_release": "2026-12-31"
     },
     "framework": {
       "target_product": "Analogue Pocket",
