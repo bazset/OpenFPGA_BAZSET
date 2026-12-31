@@ -175,3 +175,4 @@ The game READMEs now include one representative MAME screenshot for every checke
 - Kaneko Pandora Multicore: marquee artwork supplied by the BAZSET owner.
 - Bally/Sente SAC-1 Multicore: marquee supplied by the owner.
 - Taito Z Multicore: marquee supplied by the owner.
+- Raiden Multicore: platform artwork supplied by the BAZSET owner.

@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "build": "T02 bitstreams",
+  "owner_hardware_result": "Owner: it works perfect now (2026-12-30)",
+  "tested_bitstream_sha256": {
+    "Cores/bazset.Raiden/raiden.rbf_r": "2a590bf0497b1cae5c0808975399fe44e953126d2aef31f9aab2078ee15004c7",
+    "Cores/bazset.Raiden/raiden2.rbf_r": "976719f043cdc6180fc978901c8d603c57fd7f149888e15bd4f03f855866aaf8"
+  },
+  "bitstream_unchanged": true,
+  "zip_sha256": "d38c297539efe291883b451d4ebe0aff697ef6da71071bcf8fff124d9bd76ad5",
+  "zip_bytes": 1651492,
+  "builder_sha256": "ff89038ce710943877c3ee5595152f8e1075d111c6d1f35cc5fa94eaa676b5b9",
+  "rom_outputs_verified": 8,
+  "mra_sets": 8,
+  "mra_parity": "byte-identical (mra-tools-c)",
+  "validator": "openfpga-validator@0.7.0 exit 0",
+  "roms_in_zip": false,
+  "timing": "not met: -0.746 ns (raiden), -9.050 ns (raiden2)",
+  "permissions": "x86sv by Rodimus, permission granted to BAZSET; rmonic79 cores GPL-3.0 with source published."
+}

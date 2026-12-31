@@ -1,0 +1,2 @@
+raiden.rbf_r (Raiden): slow-model worst setup slack -0.746 ns (NOT met)
+raiden2.rbf_r (Raiden II / DX): slow-model worst setup slack -9.050 ns, dram_clk hold -0.502 ns (NOT met); fast model passes

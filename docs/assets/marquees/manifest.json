@@ -1383,5 +1383,25 @@
   "packaging_source": "TaitoZ/artwork/taitoz.bin",
   "owner_approved": true,
   "artwork_round_trip_exact": true
+ },
+ {
+  "id": "raiden",
+  "name": "Raiden Multicore",
+  "kind": "Platform artwork supplied by the owner, converted to grayscale",
+  "source_url": "https://github.com/bazset/OpenFPGA_BAZSET/blob/main/docs/assets/arcade/raiden/marquee-color.jpg",
+  "sha256": "902213f9536e2c2c68add101b438ae08533a9f91a3e10bb1b6b11c693cabb932",
+  "core_directory": "Raiden",
+  "published_package": "Raiden/Raiden_Pocket.zip",
+  "platform_image": "Platforms/_images/raiden.bin",
+  "artwork_bin_sha256": "f18c9bfcfc042f541d8b599cf69a4d503c2d9ecbee0fc548e09dfaa72ed3aec3",
+  "new_zip_sha256": "d38c297539efe291883b451d4ebe0aff697ef6da71071bcf8fff124d9bd76ad5",
+  "new_zip_bytes": 1651492,
+  "bitstream_sha256": {
+   "Cores/bazset.Raiden/raiden.rbf_r": "2a590bf0497b1cae5c0808975399fe44e953126d2aef31f9aab2078ee15004c7",
+   "Cores/bazset.Raiden/raiden2.rbf_r": "976719f043cdc6180fc978901c8d603c57fd7f149888e15bd4f03f855866aaf8"
+  },
+  "packaging_source": "Raiden/artwork/raiden.bin",
+  "owner_approved": true,
+  "artwork_round_trip_exact": true
  }
 ]

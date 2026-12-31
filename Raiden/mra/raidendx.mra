@@ -1,0 +1,52 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Raiden 1.0.0 -->
+  <name>Raiden DX (UK)</name>
+  <setname>raidendx</setname>
+  <rom index="0" zip="raidendx.zip|raiden2.zip"><part>01 00 00 00</part><interleave output="32">
+      <part name="1d.4n" crc="14d725fc" offset="0x000000" length="0x40000" map="0001" />
+      <part name="2d.4p" crc="5e7e45cb" offset="0x000000" length="0x40000" map="0010" />
+      <part name="3d.6n" crc="f0a47e67" offset="0x000000" length="0x40000" map="0100" />
+      <part name="4d.6p" crc="2a2003e8" offset="0x000000" length="0x40000" map="1000" />
+    </interleave>
+
+    
+    <part name="seibu_7.u0724" crc="c73986d4" />
+
+    
+    <part name="dx_back-1.u075" crc="90970355" />
+    <part name="dx_back-2.u0714" crc="5799af3e" />
+
+    
+    <part name="seibu_6.u1017" crc="9a9196da" />
+
+    
+    <part name="seibu_5.u1110" crc="8c46857a" />
+
+    
+    <part repeat="0x90000">00</part>
+
+    
+    <interleave output="32">
+      <part name="raiden_2_obj-1.u0811" crc="ff08ef0b" map="0021" />
+      <part name="raiden_2_obj-2.u082" crc="638eb771" map="2100" />
+    </interleave>
+    <interleave output="32">
+      <part name="dx_obj-3.u0837" crc="ba381227" map="0021" />
+      <part name="dx_obj-4.u0836" crc="65e50d19" map="2100" />
+    </interleave>
+
+    
+    <part name="raiden_2_pcm.u1018" crc="8cf0d17e" />
+
+    
+    <part repeat="0xC0000">00</part>
+
+    
+    <interleave output="32">
+      <part name="1d.4n" crc="14d725fc" offset="0x40000" length="0x40000" map="0001" />
+      <part name="2d.4p" crc="5e7e45cb" offset="0x40000" length="0x40000" map="0010" />
+      <part name="3d.6n" crc="f0a47e67" offset="0x40000" length="0x40000" map="0100" />
+      <part name="4d.6p" crc="2a2003e8" offset="0x40000" length="0x40000" map="1000" />
+    </interleave>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,95 @@
+{
+ "game": "Raiden Multicore",
+ "publisher": "Seibu Kaihatsu",
+ "core_version": "1.0.0",
+ "mame_version": "0.2xx",
+ "asset_directory": "Assets/raiden/common",
+ "variants": [
+  {
+   "title": "Raiden (World)",
+   "output": "Raiden (World).rom",
+   "archives": [
+    "raiden.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"raiden.zip\"><part>00 ff ff 00</part><interleave output=\"16\">\n      <part name=\"1.u0253\" crc=\"a4b12785\" map=\"01\" />\n      <part name=\"2.u0252\" crc=\"17640bd5\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"3.u022\" crc=\"f6af09d0\" map=\"01\" />\n      <part name=\"4.u023\" crc=\"6bdfd416\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"5.u042\" crc=\"ed03562e\" map=\"01\" />\n      <part name=\"6.u043\" crc=\"a19d5b5d\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"8.u212\" crc=\"cbe055c7\" />\n\n    \n    <interleave output=\"16\">\n      <part name=\"10\" crc=\"5f90786a\" map=\"10\" />\n      <part name=\"9\" crc=\"1922b25e\" map=\"01\" />\n    </interleave>\n\n    \n    <part name=\"sei420\" crc=\"da151f0b\" />\n\n    \n    <part name=\"sei430\" crc=\"ac1f57ac\" />\n\n    \n    <part name=\"sei440\" crc=\"946d7bde\" />\n\n    \n    <part name=\"7.u203\" crc=\"8f927822\" />\n  </rom>",
+   "size": 2424836,
+   "sha256": "f2dfadf46abf776aa4f362eda65cdc9382e185367942cd832740065b9609da1c"
+  },
+  {
+   "title": "Raiden (World set 2, newer hardware)",
+   "output": "Raiden (World set 2, newer hardware).rom",
+   "archives": [
+    "raidenb.zip",
+    "raiden.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"raidenb.zip|raiden.zip\"><part>01 ff ff 00</part><interleave output=\"16\">\n      <part name=\"1.u0253\" crc=\"a4b12785\" map=\"01\" />\n      <part name=\"2.u0252\" crc=\"17640bd5\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"3__,raidenb.u022\" crc=\"9d735bf5\" map=\"01\" />\n      <part name=\"4__,raidenb.u023\" crc=\"8d184b99\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"5__,raidenb.u042\" crc=\"7aca6d61\" map=\"01\" />\n      <part name=\"6__,raidenb.u043\" crc=\"e3d35cc2\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"rai6.u212\" crc=\"723a483b\" />\n\n    \n    <interleave output=\"16\">\n      <part name=\"10\" crc=\"5f90786a\" map=\"10\" />\n      <part name=\"9\" crc=\"1922b25e\" map=\"01\" />\n    </interleave>\n\n    \n    <part name=\"sei420\" crc=\"da151f0b\" />\n\n    \n    <part name=\"sei430\" crc=\"ac1f57ac\" />\n\n    \n    <part name=\"sei440\" crc=\"946d7bde\" />\n\n    \n    <part name=\"7.u203\" crc=\"8f927822\" />\n  </rom>",
+   "size": 2424836,
+   "sha256": "cb49cdaf25ac658ed5e2f29ee53d4aa52519c5878b1e59d8fe41f9f0014c9026"
+  },
+  {
+   "title": "Raiden (Japan)",
+   "output": "Raiden (Japan).rom",
+   "archives": [
+    "raidenj.zip",
+    "raiden.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"raidenj.zip|raiden.zip\"><part>00 ff ff 00</part><interleave output=\"16\">\n      <part name=\"1.u0253\" crc=\"a4b12785\" map=\"01\" />\n      <part name=\"2.u0252\" crc=\"17640bd5\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"3.u022\" crc=\"f6af09d0\" map=\"01\" />\n      <part name=\"4j.u023\" crc=\"505c4c5d\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"5.u042\" crc=\"ed03562e\" map=\"01\" />\n      <part name=\"6.u043\" crc=\"a19d5b5d\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"8.u212\" crc=\"cbe055c7\" />\n\n    \n    <interleave output=\"16\">\n      <part name=\"10\" crc=\"5f90786a\" map=\"10\" />\n      <part name=\"9\" crc=\"1922b25e\" map=\"01\" />\n    </interleave>\n\n    \n    <part name=\"sei420\" crc=\"da151f0b\" />\n\n    \n    <part name=\"sei430\" crc=\"ac1f57ac\" />\n\n    \n    <part name=\"sei440\" crc=\"946d7bde\" />\n\n    \n    <part name=\"7.u203\" crc=\"8f927822\" />\n  </rom>",
+   "size": 2424836,
+   "sha256": "8424bb8df825001d5df66801b64ee5f7440077a5b2eb47af7a5320be16fe1121"
+  },
+  {
+   "title": "Raiden (US)",
+   "output": "Raiden (US).rom",
+   "archives": [
+    "raidenu.zip",
+    "raiden.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"raidenu.zip|raiden.zip\"><part>00 ff ff 00</part><interleave output=\"16\">\n      <part name=\"1.u0253\" crc=\"a4b12785\" map=\"01\" />\n      <part name=\"2.u0252\" crc=\"17640bd5\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"3a.u022\" crc=\"a8fadbdd\" map=\"01\" />\n      <part name=\"4a.u023\" crc=\"bafb268d\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"5.u042\" crc=\"ed03562e\" map=\"01\" />\n      <part name=\"6.u043\" crc=\"a19d5b5d\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"8.u212\" crc=\"cbe055c7\" />\n\n    \n    <interleave output=\"16\">\n      <part name=\"10\" crc=\"5f90786a\" map=\"10\" />\n      <part name=\"9\" crc=\"1922b25e\" map=\"01\" />\n    </interleave>\n\n    \n    <part name=\"sei420\" crc=\"da151f0b\" />\n\n    \n    <part name=\"sei430\" crc=\"ac1f57ac\" />\n\n    \n    <part name=\"sei440\" crc=\"946d7bde\" />\n\n    \n    <part name=\"7.u203\" crc=\"8f927822\" />\n  </rom>",
+   "size": 2424836,
+   "sha256": "0ed9f62422dc9987824d17162bcd285702efb09a1b4ee6a3acf09c6ad7dab02a"
+  },
+  {
+   "title": "Raiden (Korea)",
+   "output": "Raiden (Korea).rom",
+   "archives": [
+    "raidenk.zip",
+    "raiden.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"raidenk.zip|raiden.zip\"><part>00 ff ff 00</part><interleave output=\"16\">\n      <part name=\"1.u0253\" crc=\"a4b12785\" map=\"01\" />\n      <part name=\"2.u0252\" crc=\"17640bd5\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"3.u022\" crc=\"f6af09d0\" map=\"01\" />\n      <part name=\"4k.u023\" crc=\"fddf24da\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"5.u042\" crc=\"ed03562e\" map=\"01\" />\n      <part name=\"6.u043\" crc=\"a19d5b5d\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"8.u212\" crc=\"cbe055c7\" />\n\n    \n    <interleave output=\"16\">\n      <part name=\"10\" crc=\"5f90786a\" map=\"10\" />\n      <part name=\"9\" crc=\"1922b25e\" map=\"01\" />\n    </interleave>\n\n    \n    <part name=\"sei420\" crc=\"da151f0b\" />\n\n    \n    <part name=\"sei430\" crc=\"ac1f57ac\" />\n\n    \n    <part name=\"sei440\" crc=\"946d7bde\" />\n\n    \n    <part name=\"7.u203\" crc=\"8f927822\" />\n  </rom>",
+   "size": 2424836,
+   "sha256": "4113c5cec1c086efe249a2c81fa383b700b321be7dbf528d556fa5d38652ddd8"
+  },
+  {
+   "title": "Raiden (Taiwan)",
+   "output": "Raiden (Taiwan).rom",
+   "archives": [
+    "raident.zip",
+    "raiden.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"raident.zip|raiden.zip\"><part>00 ff ff 00</part><interleave output=\"16\">\n      <part name=\"1.u0253\" crc=\"a4b12785\" map=\"01\" />\n      <part name=\"2.u0252\" crc=\"17640bd5\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"3.u022\" crc=\"f6af09d0\" map=\"01\" />\n      <part name=\"4t.u023\" crc=\"61eefab1\" map=\"10\" />\n    </interleave>\n\n    \n    <interleave output=\"16\">\n      <part name=\"5.u042\" crc=\"ed03562e\" map=\"01\" />\n      <part name=\"6.u043\" crc=\"a19d5b5d\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"8.u212\" crc=\"cbe055c7\" />\n\n    \n    <interleave output=\"16\">\n      <part name=\"10\" crc=\"5f90786a\" map=\"10\" />\n      <part name=\"9\" crc=\"1922b25e\" map=\"01\" />\n    </interleave>\n\n    \n    <part name=\"sei420\" crc=\"da151f0b\" />\n\n    \n    <part name=\"sei430\" crc=\"ac1f57ac\" />\n\n    \n    <part name=\"sei440\" crc=\"946d7bde\" />\n\n    \n    <part name=\"7.u203\" crc=\"8f927822\" />\n  </rom>",
+   "size": 2424836,
+   "sha256": "c95fafdbbf1a85f4d135c23af02cfabf7b85237f649eb69c4daa19f8b8203258"
+  },
+  {
+   "title": "Raiden II (US, set 1)",
+   "output": "Raiden II (US, set 1).rom",
+   "archives": [
+    "raiden2.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"raiden2.zip\"><part>00 00 00 00</part><interleave output=\"16\">\n      <part name=\"prg0.u0211\" crc=\"09475ec4\" map=\"01\" />\n      <part name=\"prg1.u0212\" crc=\"4609b5f2\" map=\"10\" />\n    </interleave>\n\n    \n    <part name=\"seibu7.u0724\" crc=\"c9ec9469\" />\n\n    \n    <part name=\"raiden_2_seibu_bg-1.u0714\" crc=\"e61ad38e\" />\n    <part name=\"raiden_2_seibu_bg-2.u075\" crc=\"a694a4bb\" />\n\n    \n    <part name=\"seibu6.u1017\" crc=\"fb0fca23\" />\n\n    \n    <part name=\"snd.u1110\" crc=\"f51a28f9\" />\n\n    \n    <part repeat=\"0x90000\">00</part>\n\n    \n    <interleave output=\"32\">\n      <part name=\"raiden_2_seibu_obj-1.u0811\" crc=\"ff08ef0b\" map=\"0021\" />\n      <part name=\"raiden_2_seibu_obj-2.u082\" crc=\"638eb771\" map=\"2100\" />\n    </interleave>\n    <interleave output=\"32\">\n      <part name=\"raiden_2_seibu_obj-3.u0837\" crc=\"897a0322\" map=\"0021\" />\n      <part name=\"raiden_2_seibu_obj-4.u0836\" crc=\"b676e188\" map=\"2100\" />\n    </interleave>\n\n    \n    <part name=\"raiden_2_pcm.u1018\" crc=\"8cf0d17e\" />\n  </rom>",
+   "size": 14942212,
+   "sha256": "9b0a015ca5155069fa58ecfd0137be160b7107ffe8e9068e838f75073011c37b"
+  },
+  {
+   "title": "Raiden DX (UK)",
+   "output": "Raiden DX (UK).rom",
+   "archives": [
+    "raidendx.zip",
+    "raiden2.zip"
+   ],
+   "recipe": "<rom index=\"0\" zip=\"raidendx.zip|raiden2.zip\"><part>01 00 00 00</part><interleave output=\"32\">\n      <part name=\"1d.4n\" crc=\"14d725fc\" offset=\"0x000000\" length=\"0x40000\" map=\"0001\" />\n      <part name=\"2d.4p\" crc=\"5e7e45cb\" offset=\"0x000000\" length=\"0x40000\" map=\"0010\" />\n      <part name=\"3d.6n\" crc=\"f0a47e67\" offset=\"0x000000\" length=\"0x40000\" map=\"0100\" />\n      <part name=\"4d.6p\" crc=\"2a2003e8\" offset=\"0x000000\" length=\"0x40000\" map=\"1000\" />\n    </interleave>\n\n    \n    <part name=\"seibu_7.u0724\" crc=\"c73986d4\" />\n\n    \n    <part name=\"dx_back-1.u075\" crc=\"90970355\" />\n    <part name=\"dx_back-2.u0714\" crc=\"5799af3e\" />\n\n    \n    <part name=\"seibu_6.u1017\" crc=\"9a9196da\" />\n\n    \n    <part name=\"seibu_5.u1110\" crc=\"8c46857a\" />\n\n    \n    <part repeat=\"0x90000\">00</part>\n\n    \n    <interleave output=\"32\">\n      <part name=\"raiden_2_obj-1.u0811\" crc=\"ff08ef0b\" map=\"0021\" />\n      <part name=\"raiden_2_obj-2.u082\" crc=\"638eb771\" map=\"2100\" />\n    </interleave>\n    <interleave output=\"32\">\n      <part name=\"dx_obj-3.u0837\" crc=\"ba381227\" map=\"0021\" />\n      <part name=\"dx_obj-4.u0836\" crc=\"65e50d19\" map=\"2100\" />\n    </interleave>\n\n    \n    <part name=\"raiden_2_pcm.u1018\" crc=\"8cf0d17e\" />\n\n    \n    <part repeat=\"0xC0000\">00</part>\n\n    \n    <interleave output=\"32\">\n      <part name=\"1d.4n\" crc=\"14d725fc\" offset=\"0x40000\" length=\"0x40000\" map=\"0001\" />\n      <part name=\"2d.4p\" crc=\"5e7e45cb\" offset=\"0x40000\" length=\"0x40000\" map=\"0010\" />\n      <part name=\"3d.6n\" crc=\"f0a47e67\" offset=\"0x40000\" length=\"0x40000\" map=\"0100\" />\n      <part name=\"4d.6p\" crc=\"2a2003e8\" offset=\"0x40000\" length=\"0x40000\" map=\"1000\" />\n    </interleave>\n  </rom>",
+   "size": 16777220,
+   "sha256": "4f560bbe873a876adc21678985bf174a9e5484921ad0fd5a7cf68c02f4033837"
+  }
+ ]
+}

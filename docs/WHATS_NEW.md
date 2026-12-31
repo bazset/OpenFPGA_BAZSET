@@ -4,6 +4,12 @@
 - Copy the new core files over the old ones. Your ROMs and Settings stay as they are; no ROM rebuild needed.
 - [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Taito_F2/Taito_F2_Pocket.zip) · [Game guide](../Taito_F2/)
 
+## December 30, 2026 - Raiden Multicore 1.0.0
+
+- Released Raiden Multicore 1.0.0 (Arcade Multi): Raiden, Raiden II and Raiden DX, owner-tested on Analogue Pocket.
+- Includes a Windows ROM Builder and 8 MRA recipes. No game ROMs.
+- [Download](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Raiden/Raiden_Pocket.zip) · [Game guide](../Raiden/README.md)
+
 ## December 30, 2026 - Taito Z Multicore 1.0.0 (work in progress)
 
 - Released Taito Z Multicore 1.0.0 (Arcade Multi): S.C.I., Battle Shark, Double Axle, Racing Beat.

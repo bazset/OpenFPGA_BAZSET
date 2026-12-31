@@ -7,7 +7,7 @@
 
 [🎮 Arcade Collection](https://bazset.github.io/OpenFPGA_BAZSET/) · [GitHub catalogue](../README.md) · [ROM Builder guide](ROM_BUILDER_GUIDE.md) · [MRA coverage](MRA_COVERAGE.md) · [What's new](WHATS_NEW.md)
 
-**78 released · 1 development / experimental · 79 total**
+**79 released · 1 development / experimental · 80 total**
 
 </div>
 
@@ -78,6 +78,7 @@ This dashboard tracks **public packages**, not private test builds. Released cor
 | [PlayChoice-10 Multicore](../PlayChoice10/) | Released | 1.0.0 | Horizontal | Owner-tested; timing passes (+0.122 ns worst slack); not every set individually verified; nothing is saved (including the Punch-Out!! battery save); light gun shooting and Dock not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/PlayChoice10/PlayChoice10_Pocket.zip) |
 | [Puckman Multi](../Puckman_Multi/) | Released | 1.1.1 | Per game | Owner-tested on Pocket including Ms. Pac-Man; other sets not individually verified; internal timing passes, +0.121 ns worst slack; external I/O unconstrained; Dock, player 2 and non-vertical rotation not verified; fixed DIP settings | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/Puckman_Multi_Pocket.zip) |
 | [Qix](../Qix/) | Released | 1.0.0 (P015) | Vertical | Owner-tested P015; reported minimum internal timing slack +0.151 ns; Dock, multiplayer and persistent NVRAM not independently verified. | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Qix/Qix_Pocket.zip) |
+| [Raiden Multicore](../Raiden/) | Released | 1.0.0 | Vertical | Owner-tested; not every set individually verified. FPGA timing is not fully met (worst setup slack -0.746 ns Raiden, -9.050 ns Raiden II / DX), so behaviour may vary between units; high scores are not saved; player 2 and Dock not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Raiden/Raiden_Pocket.zip) |
 | [Sega System 1 / 2](../Sega_System_1_2/) | Released | 1.0.1 (P001) | Varies by title | Owner smoke test passed; full catalogue and multiplayer unverified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_1_2/SegaSystem12_Pocket.zip) |
 | [Sega System 16](../Sega_System_16/) | Released | 1.0.0 | Horizontal and vertical | Owner-tested; timing passes (+0.366 ns worst setup slack); not every set individually verified; high scores are not saved; no DIP switch menu; Dock and player 2 not verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_16/SegaSystem16_Pocket.zip) |
 | [Sega System E Arcade Multi](../Sega_System_E/) | Released | 1.0.1 (P003) | Horizontal and vertical | Owner-tested; multiplayer and Dock not independently verified | [ZIP](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_E/Sega_System_E_Pocket.zip) |
@@ -177,6 +178,7 @@ All public packages omit game ROMs. Use the included builder where provided and 
 | [PlayChoice-10 Multicore](../PlayChoice10/) | 56 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/PlayChoice10/BAZSET_PlayChoice10_ROM_Builder.exe) - [MRAs](../PlayChoice10/mra/README.md) | Assets/playchoice10/common/ |
 | [Puckman Multi](../Puckman_Multi/) | Your MAME sets (see guide) | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Puckman_Multi/BAZSET_PuckmanMulti_ROM_Builder.exe) · [MRAs](../Puckman_Multi/mra/README.md) | Assets/pacman_bf/common/roms/ |
 | [Qix](../Qix/) | qix.zip | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Qix/BAZSET_Qix_ROM_Builder.exe) · [MRAs](../Qix/mra/README.md) | Assets/qix/common/ |
+| [Raiden Multicore](../Raiden/) | 8 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Raiden/BAZSET_Raiden_ROM_Builder.exe) · [MRAs](../Raiden/mra/README.md) | Assets/raiden/common/ |
 | [Sega System 1 / 2](../Sega_System_1_2/) | [59 game/version profiles](../Sega_System_1_2/#game-and-mame-rom-catalogue) | [Game guide](../Sega_System_1_2/) | Native batch builder and ROM preflight included |
 | [Sega System 16](../Sega_System_16/) | 174 sets, see game guide | [ROM Builder](https://github.com/bazset/OpenFPGA_BAZSET/raw/refs/heads/main/Sega_System_16/BAZSET_SegaSystem16_ROM_Builder.exe) · [MRAs](../Sega_System_16/mra/README.md) | Assets/segas16/common/ |
 | [Sega System E Arcade Multi](../Sega_System_E/) |fantzn2.zip, hangonjr.zip, megrescu.zip, opaopa.zip, ridleofp.zip, slapshtr.zip, tetrisse.zip, transfrm.zip, astrofl.zip | [Guide](../Sega_System_E/README.md) | Included Windows GUI; [setup](ROM_BUILDER_GUIDE.md) |

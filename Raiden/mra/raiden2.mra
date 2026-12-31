@@ -1,0 +1,39 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Raiden 1.0.0 -->
+  <name>Raiden II (US, set 1)</name>
+  <setname>raiden2</setname>
+  <rom index="0" zip="raiden2.zip"><part>00 00 00 00</part><interleave output="16">
+      <part name="prg0.u0211" crc="09475ec4" map="01" />
+      <part name="prg1.u0212" crc="4609b5f2" map="10" />
+    </interleave>
+
+    
+    <part name="seibu7.u0724" crc="c9ec9469" />
+
+    
+    <part name="raiden_2_seibu_bg-1.u0714" crc="e61ad38e" />
+    <part name="raiden_2_seibu_bg-2.u075" crc="a694a4bb" />
+
+    
+    <part name="seibu6.u1017" crc="fb0fca23" />
+
+    
+    <part name="snd.u1110" crc="f51a28f9" />
+
+    
+    <part repeat="0x90000">00</part>
+
+    
+    <interleave output="32">
+      <part name="raiden_2_seibu_obj-1.u0811" crc="ff08ef0b" map="0021" />
+      <part name="raiden_2_seibu_obj-2.u082" crc="638eb771" map="2100" />
+    </interleave>
+    <interleave output="32">
+      <part name="raiden_2_seibu_obj-3.u0837" crc="897a0322" map="0021" />
+      <part name="raiden_2_seibu_obj-4.u0836" crc="b676e188" map="2100" />
+    </interleave>
+
+    
+    <part name="raiden_2_pcm.u1018" crc="8cf0d17e" />
+  </rom>
+</misterromdescription>

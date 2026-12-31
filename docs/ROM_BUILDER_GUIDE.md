@@ -50,6 +50,7 @@ A fresh install includes the menu picture when you copy the full `Platforms` fol
 | [Mach Breakers](../Mach_Breakers/) | `Platforms/_images/machbreakers.bin` | [View](assets/marquees/machbreakers.png) |
 | [Diver Boy](../Diver_Boy/) | `Platforms/_images/diverboy.bin` | [View](assets/marquees/diverboy.png) |
 | [Qix](../Qix/) | `Platforms/_images/qix.bin` | [View](assets/marquees/qix.png) |
+| [Raiden Multicore](../Raiden/) | `Platforms/_images/raiden.bin` | [View](assets/marquees/raiden.png) |
 | [Taito Z Multicore](../TaitoZ/) | `Platforms/_images/taitoz.bin` | [View](assets/marquees/taitoz.png) |
 | [Bally/Sente SAC-1 Multicore](../BallySente/) | `Platforms/_images/ballysente.bin` | [View](assets/marquees/ballysente.png) |
 | [Kaneko Pandora Multicore](../KanekoPandora/) | `Platforms/_images/kpandora.bin` | [View](assets/marquees/kanekopandora.png) |
@@ -191,6 +192,7 @@ These are the confirmed asset paths for the regular public BAZSET Pocket package
 | [Mach Breakers](../Mach_Breakers/) — 1.0.1 | `machbrkr.zip` + `namcoc75.zip` | `Assets/machbreakers/common/machbreakers.rom` |
 | [Diver Boy](../Diver_Boy/) — 1.0.0 | `diverboy.zip` | `Assets/diverboy/common/diverboy.rom` |
 | [Pack 'n Bang Bang](../Pack_n_Bang_Bang/) — 1.0.1 | `packbang.zip` | `Assets/packbang/common/packbang.rom` |
+| [Raiden Multicore](../Raiden/) — 1.0.0 | Your game's MAME ZIP | `Assets/raiden/common/<set>.rom` |
 | [Taito Z Multicore](../TaitoZ/) 1.0.0 | Game archive(s) listed in the game guide | `Assets/taitoz/common/<set>.rom` |
 | [Bally/Sente SAC-1 Multicore](../BallySente/) 1.0.0 | Game archive(s) listed in the game guide, plus `sente6vb.zip` | `Assets/ballysente/common/<set>.rom` |
 | [Kaneko Pandora Multicore](../KanekoPandora/) - 1.0.0 | Your MAME ZIP (plus parent for split sets) | Assets/kpandora/common/<set>.rom |

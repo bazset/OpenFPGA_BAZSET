@@ -49,6 +49,7 @@ The existing BAZSET GUI ROM Builder remains available. These are offline Pocket 
 | [Mach Breakers](../Mach_Breakers/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.1 ZIP |
 | [Diver Boy](../Diver_Boy/mra/README.md) | 1 | Passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
 | [Qix](../Qix/mra/README.md) | 1 | All recipes passed real ROM parity; exact MRA files included in v1.0.0 ZIP |
+| [Raiden Multicore](../Raiden/mra/README.md) | 8 | Passed real ROM parity; MRA files beside instance JSONs in v1.0.0 ZIP |
 | [Taito Z Multicore](../TaitoZ/mra/README.md) | 4 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
 | [Bally/Sente SAC-1 Multicore](../BallySente/mra/README.md) | 40 | Passed real ROM parity; MRA beside each instance JSON in v1.0.0 ZIP |
 | [Kaneko Pandora Multicore](../KanekoPandora/mra/README.md) | 13 | Passed real ROM parity; MRA files beside each instance JSON in the v1.0.0 ZIP |

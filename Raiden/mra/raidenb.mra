@@ -1,0 +1,43 @@
+<misterromdescription>
+  <!-- Analogue Pocket ROM recipe (offline), BAZSET Raiden 1.0.0 -->
+  <name>Raiden (World set 2, newer hardware)</name>
+  <setname>raidenb</setname>
+  <rom index="0" zip="raidenb.zip|raiden.zip"><part>01 ff ff 00</part><interleave output="16">
+      <part name="1.u0253" crc="a4b12785" map="01" />
+      <part name="2.u0252" crc="17640bd5" map="10" />
+    </interleave>
+
+    
+    <interleave output="16">
+      <part name="3__,raidenb.u022" crc="9d735bf5" map="01" />
+      <part name="4__,raidenb.u023" crc="8d184b99" map="10" />
+    </interleave>
+
+    
+    <interleave output="16">
+      <part name="5__,raidenb.u042" crc="7aca6d61" map="01" />
+      <part name="6__,raidenb.u043" crc="e3d35cc2" map="10" />
+    </interleave>
+
+    
+    <part name="rai6.u212" crc="723a483b" />
+
+    
+    <interleave output="16">
+      <part name="10" crc="5f90786a" map="10" />
+      <part name="9" crc="1922b25e" map="01" />
+    </interleave>
+
+    
+    <part name="sei420" crc="da151f0b" />
+
+    
+    <part name="sei430" crc="ac1f57ac" />
+
+    
+    <part name="sei440" crc="946d7bde" />
+
+    
+    <part name="7.u203" crc="8f927822" />
+  </rom>
+</misterromdescription>
