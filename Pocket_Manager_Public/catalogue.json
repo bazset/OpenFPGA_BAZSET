@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": "cf42a19cede0c8838a8ee5ac70799ae61d40edaa",
+ "revision": "48e80c7e153be866e82e4eacf5ffb18b25c02348",
  "cores": [
   {
    "id": "asuka_and_asuka",
@@ -26273,6 +26273,283 @@
    "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/qix-9ee317790def6844.jpg"
   },
   {
+   "id": "raiden",
+   "title": "Raiden Multicore",
+   "version": "1.0.0",
+   "url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/48e80c7e153be866e82e4eacf5ffb18b25c02348/Raiden/Raiden_Pocket.zip",
+   "package_sha256": "d38c297539efe291883b451d4ebe0aff697ef6da71071bcf8fff124d9bd76ad5",
+   "package_size": 1651492,
+   "core_ids": [
+    "bazset.Raiden"
+   ],
+   "platform_ids": [
+    "raiden"
+   ],
+   "files": [
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (Japan).json",
+     "sha256": "1cea5c6809f89d75a0d2f2a1a4233c8d1c41797698a29a187773690de61a9118",
+     "size": 259
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (Japan).mra",
+     "sha256": "b2eaacabfdeabeb78fc4b824491496f55a8e65b957dde55154409a69bc1bbcc0",
+     "size": 1114
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (Korea).json",
+     "sha256": "91ec94226b933c10c51a96c996939f8126b66d71a64b2772c34169af3a49e1a1",
+     "size": 259
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (Korea).mra",
+     "sha256": "e4b03298d159fb61d2ada9764f102f527c6e54f2c9b082e80b8d370050bda3f2",
+     "size": 1114
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (Taiwan).json",
+     "sha256": "ef8618416ace10be1a02622b436867418a4f1e2293bae288c80717a5acfc0db6",
+     "size": 260
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (Taiwan).mra",
+     "sha256": "d9f9823d40502641df90f233e264a28bcc10ccc3e099a22403d40db570697771",
+     "size": 1115
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (US).json",
+     "sha256": "f80e6c4017fdd46ceffd43ac69a27a6dbec516c97e5607d53b2b128c18172792",
+     "size": 256
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (US).mra",
+     "sha256": "16bf87a163986af1ceda1d45d9eae62457479c2e30a3b8d2588c8b38a2d1a978",
+     "size": 1112
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (World set 2, newer hardware).json",
+     "sha256": "a5d9a47754b828235ed5c689841f28352d4b4c15515d1835cd13002a7730f4a6",
+     "size": 281
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (World set 2, newer hardware).mra",
+     "sha256": "e5c914bd74bf4152ec5b0bc77c37929101b4a4766056b601fb7e4fe5a6d3759f",
+     "size": 1178
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (World).json",
+     "sha256": "7ee1bc8aad85f3d8f40e03fd32f9fe20c784fccfc71177ef7f6bc54e1bc4af22",
+     "size": 259
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden (World).mra",
+     "sha256": "ab720f628b224bbb8ad9f6dc850181050fba17ea2ecf4261a0081eea768199ba",
+     "size": 1100
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden DX (UK).json",
+     "sha256": "64c2105e8f6a3e83e2d5623002329adfb2131157d07c9ff9577982045051f749",
+     "size": 259
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden DX (UK).mra",
+     "sha256": "e4ad4e6c516bf2cf8486b6f6573a434847b2dcaae1f2c098d4d381b9aae8ec34",
+     "size": 1842
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden II (US, set 1).json",
+     "sha256": "75d489c0bfebb6e47b0120599bc2d0ace28f1fec6399f916ba0ded9190de7728",
+     "size": 266
+    },
+    {
+     "path": "Assets/raiden/bazset.Raiden/Raiden II (US, set 1).mra",
+     "sha256": "3b563d999074ceb16a131848254f5cae78a2a93390e8b038e19b492d0ca63c51",
+     "size": 1195
+    },
+    {
+     "path": "Assets/raiden/common/README.txt",
+     "sha256": "7392c700a44c712fdb8c76a24ec2f70d530be3fb3a31504ae2ce80f533be4447",
+     "size": 67
+    },
+    {
+     "path": "Cores/bazset.Raiden/audio.json",
+     "sha256": "22d9536084f85980842ae4a1b09501c1d139354695dfc2a330cd512bf87f674f",
+     "size": 45
+    },
+    {
+     "path": "Cores/bazset.Raiden/core.json",
+     "sha256": "3fb034454425dbc406b5b2c476d2c73062a88d07ac03ef388be25f5392927cee",
+     "size": 875
+    },
+    {
+     "path": "Cores/bazset.Raiden/data.json",
+     "sha256": "344666de59a8a0476767f7c7282891ccbbb19017e08fbade494cc5356541c222",
+     "size": 534
+    },
+    {
+     "path": "Cores/bazset.Raiden/icon.bin",
+     "sha256": "a44007aa5cd5fd9657830b2ec7f63812278f4e40d3fef0134d2699bf60062873",
+     "size": 2592
+    },
+    {
+     "path": "Cores/bazset.Raiden/info.txt",
+     "sha256": "0d987f4dfe9d6804beb8128f10caf44dd734d707ef49797f2e62f05126f4357a",
+     "size": 136
+    },
+    {
+     "path": "Cores/bazset.Raiden/input.json",
+     "sha256": "698b55048c7a53ca5e3647fabc1632ef4b211031a51c4b68073c942d15089c43",
+     "size": 577
+    },
+    {
+     "path": "Cores/bazset.Raiden/interact.json",
+     "sha256": "a87d3492c9dd76c7de084c3c5dbe3a504b5b43c6af6c6397419d859053d22712",
+     "size": 89
+    },
+    {
+     "path": "Cores/bazset.Raiden/licenses/LICENSE.txt",
+     "sha256": "c394febe26d98a180ec21f55e29aa9b26fc18d3c5468fde81a80951e949c8f9c",
+     "size": 35739
+    },
+    {
+     "path": "Cores/bazset.Raiden/raiden.rbf_r",
+     "sha256": "2a590bf0497b1cae5c0808975399fe44e953126d2aef31f9aab2078ee15004c7",
+     "size": 1936636
+    },
+    {
+     "path": "Cores/bazset.Raiden/raiden2.rbf_r",
+     "sha256": "976719f043cdc6180fc978901c8d603c57fd7f149888e15bd4f03f855866aaf8",
+     "size": 2123944
+    },
+    {
+     "path": "Cores/bazset.Raiden/variants.json",
+     "sha256": "872668fd31f159c9c35957b75b0f9bffffc052e04aa796506de5f2afa90745bd",
+     "size": 72
+    },
+    {
+     "path": "Cores/bazset.Raiden/video.json",
+     "sha256": "52ac791c6b25de7ae118d97590f1b8eeba5a06c9909300ddd777e6314a0fdfe7",
+     "size": 636
+    },
+    {
+     "path": "Platforms/_images/raiden.bin",
+     "sha256": "f18c9bfcfc042f541d8b599cf69a4d503c2d9ecbee0fc548e09dfaa72ed3aec3",
+     "size": 171930
+    },
+    {
+     "path": "Platforms/raiden.json",
+     "sha256": "1710a562bbdd149d83aa21ae54e1a9a4e8bf84765c3f541e9b5c2c90af66f761",
+     "size": 148
+    }
+   ],
+   "adapter": "adapters/by-sha256/df2c54470a46e25eec84e95a01537ba2303c7e7bd5368420e0a4597aac874908/raiden.exe",
+   "adapter_sha256": "df2c54470a46e25eec84e95a01537ba2303c7e7bd5368420e0a4597aac874908",
+   "extras": [],
+   "mode": "common",
+   "games": [
+    {
+     "title": "Raiden (World)",
+     "output": "Assets/raiden/common/Raiden (World).rom",
+     "canonical_output": "Assets/raiden/common/Raiden (World).rom",
+     "legacy_outputs": [],
+     "archives": [
+      "raiden.zip"
+     ],
+     "sha256": "f2dfadf46abf776aa4f362eda65cdc9382e185367942cd832740065b9609da1c",
+     "size": 2424836
+    },
+    {
+     "title": "Raiden (World set 2, newer hardware)",
+     "output": "Assets/raiden/common/Raiden (World set 2, newer hardware).rom",
+     "canonical_output": "Assets/raiden/common/Raiden (World set 2, newer hardware).rom",
+     "legacy_outputs": [],
+     "archives": [
+      "raidenb.zip",
+      "raiden.zip"
+     ],
+     "sha256": "cb49cdaf25ac658ed5e2f29ee53d4aa52519c5878b1e59d8fe41f9f0014c9026",
+     "size": 2424836
+    },
+    {
+     "title": "Raiden (Japan)",
+     "output": "Assets/raiden/common/Raiden (Japan).rom",
+     "canonical_output": "Assets/raiden/common/Raiden (Japan).rom",
+     "legacy_outputs": [],
+     "archives": [
+      "raidenj.zip",
+      "raiden.zip"
+     ],
+     "sha256": "8424bb8df825001d5df66801b64ee5f7440077a5b2eb47af7a5320be16fe1121",
+     "size": 2424836
+    },
+    {
+     "title": "Raiden (US)",
+     "output": "Assets/raiden/common/Raiden (US).rom",
+     "canonical_output": "Assets/raiden/common/Raiden (US).rom",
+     "legacy_outputs": [],
+     "archives": [
+      "raidenu.zip",
+      "raiden.zip"
+     ],
+     "sha256": "0ed9f62422dc9987824d17162bcd285702efb09a1b4ee6a3acf09c6ad7dab02a",
+     "size": 2424836
+    },
+    {
+     "title": "Raiden (Korea)",
+     "output": "Assets/raiden/common/Raiden (Korea).rom",
+     "canonical_output": "Assets/raiden/common/Raiden (Korea).rom",
+     "legacy_outputs": [],
+     "archives": [
+      "raidenk.zip",
+      "raiden.zip"
+     ],
+     "sha256": "4113c5cec1c086efe249a2c81fa383b700b321be7dbf528d556fa5d38652ddd8",
+     "size": 2424836
+    },
+    {
+     "title": "Raiden (Taiwan)",
+     "output": "Assets/raiden/common/Raiden (Taiwan).rom",
+     "canonical_output": "Assets/raiden/common/Raiden (Taiwan).rom",
+     "legacy_outputs": [],
+     "archives": [
+      "raident.zip",
+      "raiden.zip"
+     ],
+     "sha256": "c95fafdbbf1a85f4d135c23af02cfabf7b85237f649eb69c4daa19f8b8203258",
+     "size": 2424836
+    },
+    {
+     "title": "Raiden II (US, set 1)",
+     "output": "Assets/raiden/common/Raiden II (US, set 1).rom",
+     "canonical_output": "Assets/raiden/common/Raiden II (US, set 1).rom",
+     "legacy_outputs": [],
+     "archives": [
+      "raiden2.zip"
+     ],
+     "sha256": "9b0a015ca5155069fa58ecfd0137be160b7107ffe8e9068e838f75073011c37b",
+     "size": 14942212
+    },
+    {
+     "title": "Raiden DX (UK)",
+     "output": "Assets/raiden/common/Raiden DX (UK).rom",
+     "canonical_output": "Assets/raiden/common/Raiden DX (UK).rom",
+     "legacy_outputs": [],
+     "archives": [
+      "raidendx.zip",
+      "raiden2.zip"
+     ],
+     "sha256": "4f560bbe873a876adc21678985bf174a9e5484921ad0fd5a7cf68c02f4033837",
+     "size": 16777220
+    }
+   ],
+   "release_date": "2026-12-30",
+   "studio": "Seibu Kaihatsu",
+   "description": "Raiden, Raiden II and Raiden DX. 8 sets. Owner-tested on Analogue Pocket.",
+   "artwork_sha256": "d5ee6f804348af21c604b82b927dee9c987407d03355acba206246086cbe17ec",
+   "artwork_size": 275995,
+   "artwork_url": "https://raw.githubusercontent.com/bazset/OpenFPGA_BAZSET/main/Pocket_Manager_Public/theme/live-art/raiden-d5ee6f804348af21.jpg"
+  },
+  {
    "id": "sega_system_1_2",
    "title": "Sega System 1 / System 2",
    "version": "1.0.1",
@@ -45526,7 +45803,7 @@
    "first_release_at": "2026-12-16T00:37:00.260464Z"
   }
  ],
- "generated_at": "2026-12-31T02:15:07.659308+00:00",
+ "generated_at": "2026-12-31T02:26:24.108259+00:00",
  "previews": [
   {
    "id": "primal_rage_ii",

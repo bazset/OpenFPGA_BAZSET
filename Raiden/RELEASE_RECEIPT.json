@@ -16,5 +16,8 @@
   "validator": "openfpga-validator@0.7.0 exit 0",
   "roms_in_zip": false,
   "timing": "not met: -0.746 ns (raiden), -9.050 ns (raiden2)",
-  "permissions": "x86sv by Rodimus, permission granted to BAZSET; rmonic79 cores GPL-3.0 with source published."
+  "permissions": "x86sv by Rodimus, permission granted to BAZSET; rmonic79 cores GPL-3.0 with source published.",
+  "public_core_commit": "48e80c7e153be866e82e4eacf5ffb18b25c02348",
+  "manager_adapter_sha256": "df2c54470a46e25eec84e95a01537ba2303c7e7bd5368420e0a4597aac874908",
+  "manager_install_test": "8 of 8 sets, isolated card folder"
 }
